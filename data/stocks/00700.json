@@ -1,0 +1,14 @@
+{
+  "code": "00700",
+  "name": "騰訊控股",
+  "update_date": "2026-08-06",
+  "price": 375.4,
+  "change_pct": 1.85,
+  "ai_rating": "買入 / 強勢突破",
+  "target_price_range": { "low": 360.0, "high": 410.0 },
+  "swot_analysis": {
+    "strengths": ["本土遊戲業務回暖", "AI 廣告演算法提升 ROAS"],
+    "risks": ["總體消費復甦進度慢於預期"]
+  },
+  "deep_analysis_markdown": "### 1. 核心邏輯\n騰訊近期在AI大模型賦能業務上展現出顯著效益...\n\n### 2. 資金與技術面分析\n突破 370 港元重要阻力位，成交量顯著放大..."
+}

@@ -1,0 +1,17 @@
+{
+  "update_date": "2026-08-06",
+  "market_sentiment": {
+    "score": 68,
+    "status": "偏向樂觀 (Bullish)",
+    "summary": "北水持續淨流入，科技股拉升恆指突破 200 天線。"
+  },
+  "indices": [
+    { "name": "恆生指數 (HSI)", "close": 17800, "change_pct": 1.25, "ai_signal": "看好" },
+    { "name": "恆生科技指數 (HSTECH)", "close": 3650, "change_pct": 2.10, "ai_signal": "強勢看好" }
+  ],
+  "ai_daily_overview": "今日港股在大科技股帶動下高開高走，整體大市寬度改善...",
+  "key_charts_data": {
+    "support_level": 17400,
+    "resistance_level": 18200
+  }
+}

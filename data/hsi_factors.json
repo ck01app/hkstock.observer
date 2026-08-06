@@ -1,0 +1,29 @@
+{
+  "update_date": "2026-08-06",
+  "stocks": [
+    {
+      "code": "00700",
+      "name": "騰訊控股",
+      "total_score": 85,
+      "factors": {
+        "valuation": 78,
+        "technical": 88,
+        "capital": 92,
+        "sentiment": 82
+      },
+      "ai_quick_comment": "北水連續 5 日加倉，技術面向上突破。"
+    },
+    {
+      "code": "09988",
+      "name": "阿里巴巴-SW",
+      "total_score": 72,
+      "factors": {
+        "valuation": 85,
+        "technical": 65,
+        "capital": 70,
+        "sentiment": 68
+      },
+      "ai_quick_comment": "估值極具吸引力，惟短線受制於 50 天線。"
+    }
+  ]
+}

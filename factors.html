@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>港股智算 AI - 藍籌四層因子</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen">
+  <nav class="bg-slate-800 border-b border-slate-700 sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 flex justify-between items-center h-16">
+      <div class="text-xl font-bold text-blue-400">📈 港股智算 AI</div>
+      <div class="flex space-x-1 sm:space-x-4 text-sm sm:text-base">
+        <a href="index.html" class="px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-700">1. 大市總覽</a>
+        <a href="factors.html" class="px-3 py-2 rounded-lg bg-blue-600 text-white font-medium">2. 藍籌四層因子</a>
+        <a href="stock.html" class="px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-700">5. 問冧把 (AI 個股)</a>
+        <a href="academy.html" class="px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-700">7. 投資技巧</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-6xl mx-auto px-4 py-8 space-y-6">
+    <h1 class="text-2xl font-bold text-blue-400">恆生指數成分股 · 四層因子評分矩陣</h1>
+    <p class="text-sm text-slate-400">因子維度包含：估值 (Valuation)、技術 (Technical)、資金 (Capital)、情緒 (Sentiment)</p>
+
+    <div class="bg-slate-800 rounded-xl border border-slate-700 overflow-x-auto">
+      <table class="w-full text-left text-sm text-slate-300">
+        <thead class="bg-slate-800 border-b border-slate-700 text-slate-400 uppercase text-xs">
+          <tr>
+            <th class="p-4">股票代碼/名稱</th>
+            <th class="p-4">綜合評分</th>
+            <th class="p-4">基本面估值</th>
+            <th class="p-4">技術面指標</th>
+            <th class="p-4">資金面/北水</th>
+            <th class="p-4">市場情緒</th>
+            <th class="p-4">AI 一句話短評</th>
+          </tr>
+        </thead>
+        <tbody id="factors-table-body" class="divide-y divide-slate-700">
+          <!-- JS 動態渲染 -->
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <script>
+    fetch('./data/hsi_factors.json')
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById('factors-table-body').innerHTML = data.stocks.map(s => `
+          <tr class="hover:bg-slate-700/50 transition">
+            <td class="p-4 font-bold text-slate-100">
+              <a href="stock.html?code=${s.code}" class="text-blue-400 hover:underline">
+                ${s.name} (${s.code})
+              </a>
+            </td>
+            <td class="p-4"><span class="px-2.5 py-1 bg-blue-600/30 text-blue-300 font-bold rounded">${s.total_score}</span></td>
+            <td class="p-4">${s.factors.valuation}</td>
+            <td class="p-4">${s.factors.technical}</td>
+            <td class="p-4">${s.factors.capital}</td>
+            <td class="p-4">${s.factors.sentiment}</td>
+            <td class="p-4 text-xs text-slate-400">${s.ai_quick_comment}</td>
+          </tr>
+        `).join('');
+      });
+  </script>
+</body>
+</html>
