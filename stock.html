@@ -1,69 +1,4 @@
-<!DOCTYPE html>
-<html lang="zh-HK" class="light">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>問冧把 AI 個股診斷 | 港股智算 AI</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <!-- TradingView Widget 腳本 -->
-  <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
-  <style>
-    .card-pro {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-    }
-  </style>
-</head>
-<body class="bg-slate-50 text-slate-800 font-sans min-h-screen antialiased">
-
-  <!-- Header Nav -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-3">
-        <div class="w-9 h-9 rounded-lg bg-blue-600 flex items-center justify-center font-black text-xl text-white shadow-md shadow-blue-600/20">AI</div>
-        <span class="text-lg font-extrabold text-slate-900">港股智算 AI</span>
-      </a>
-      <nav class="flex items-center gap-2">
-        <a href="index.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-100">1. 大市總覽</a>
-        <a href="factors.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-100">2. 藍籌四層因子</a>
-        <a href="stock.html" class="px-3.5 py-2 rounded-lg text-sm font-semibold bg-blue-600 text-white shadow-sm shadow-blue-600/20">5. 問冧把 AI 診斷</a>
-        <a href="academy.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-100">7. 投資技巧</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="max-w-5xl mx-auto px-4 py-8 space-y-6">
-    <!-- 個股選擇器按鈕 -->
-    <div class="card-pro p-4 rounded-xl flex items-center justify-between">
-      <div class="flex items-center gap-2">
-        <span class="text-xs font-bold text-slate-400 font-mono uppercase">Select Bluechip:</span>
-        <a href="stock.html?code=00700" class="px-3 py-1 bg-slate-100 hover:bg-blue-600 hover:text-white rounded-lg text-xs font-semibold transition">00700 騰訊</a>
-        <a href="stock.html?code=09988" class="px-3 py-1 bg-slate-100 hover:bg-blue-600 hover:text-white rounded-lg text-xs font-semibold transition">09988 阿里</a>
-      </div>
-      <span class="text-xs text-slate-400">支援 URL ?code=代號</span>
-    </div>
-
-    <!-- AI 分析主卡片 -->
-    <div id="stock-report" class="card-pro rounded-2xl p-6 md:p-8 space-y-6 bg-white">
-      <p class="text-slate-400 animate-pulse">正在載入 AI 技術診斷報告...</p>
-    </div>
-
-    <!-- 機構級動態 TradingView K 線圖表區塊 -->
-    <div class="card-pro rounded-2xl p-6 bg-white space-y-4">
-      <div class="flex items-center justify-between">
-        <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
-          <i data-lucide="line-chart" class="w-5 h-5 text-blue-600"></i>
-          <span>即時技術指標與走勢圖 (TradingView Engine)</span>
-        </h3>
-        <span class="text-xs text-slate-400 font-mono">Live Interactive Chart</span>
-      </div>
-      <div id="tradingview_chart_container" class="w-full h-[450px] rounded-xl overflow-hidden border border-slate-200"></div>
-    </div>
-  </main>
-
-  <script>
+<script>
     lucide.createIcons();
 
     const urlParams = new URLSearchParams(window.location.search);
@@ -119,10 +54,12 @@
         `;
       });
 
-    // 2. 初始化 TradingView 高級圖表
+    // 2. 修復 TradingView 港股代碼格式 (使用 700 或 HKEX:700 標準格式)
+    const formattedCode = parseInt(code, 10).toString(); // 去除前面的 0，例如 "00700" -> "700"
+
     new TradingView.widget({
       "autosize": true,
-      "symbol": `HKEX:${parseInt(code, 10)}`, // 轉成 TradingView 代碼格式 (例如 HKEX:700)
+      "symbol": `HKEX:${formattedCode}`,
       "interval": "D",
       "timezone": "Asia/Hong_Kong",
       "theme": "light",
@@ -134,5 +71,3 @@
       "container_id": "tradingview_chart_container"
     });
   </script>
-</body>
-</html>
