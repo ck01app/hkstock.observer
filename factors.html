@@ -1,67 +1,176 @@
 <!DOCTYPE html>
-<html lang="zh-HK">
+<html lang="zh-HK" class="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>港股智算 AI - 藍籌四層因子</title>
+  <title>港股智算 AI | 藍籌四層因子量化矩陣</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Chart.js CDN 用於渲染雷達圖 -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    .card-pro {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+      transition: all 0.2s ease-in-out;
+    }
+    .card-pro:hover {
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08);
+      transform: translateY(-2px);
+    }
+  </style>
 </head>
-<body class="bg-slate-900 text-slate-100 min-h-screen">
-  <nav class="bg-slate-800 border-b border-slate-700 sticky top-0 z-50">
-    <div class="max-w-6xl mx-auto px-4 flex justify-between items-center h-16">
-      <div class="text-xl font-bold text-blue-400">📈 港股智算 AI</div>
-      <div class="flex space-x-1 sm:space-x-4 text-sm sm:text-base">
-        <a href="index.html" class="px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-700">1. 大市總覽</a>
-        <a href="factors.html" class="px-3 py-2 rounded-lg bg-blue-600 text-white font-medium">2. 藍籌四層因子</a>
-        <a href="stock.html" class="px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-700">5. 問冧把 (AI 個股)</a>
-        <a href="academy.html" class="px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-700">7. 投資技巧</a>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen antialiased">
+
+  <!-- Header Nav -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-lg bg-blue-600 flex items-center justify-center font-black text-xl text-white shadow-md shadow-blue-600/20">AI</div>
+        <span class="text-lg font-extrabold text-slate-900">港股智算 AI</span>
+      </a>
+      <nav class="flex items-center gap-2">
+        <a href="index.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-100">1. 大市總覽</a>
+        <a href="factors.html" class="px-3.5 py-2 rounded-lg text-sm font-semibold bg-blue-600 text-white shadow-sm shadow-blue-600/20">2. 藍籌四層因子</a>
+        <a href="stock.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-100">5. 問冧把 AI 診斷</a>
+        <a href="academy.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-100">7. 投資技巧</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 py-8 space-y-8">
+    <div class="flex flex-col md:flex-row justify-between md:items-end gap-4 border-b border-slate-200 pb-5">
+      <div>
+        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-bold mb-2">
+          <i data-lucide="layers" class="w-3.5 h-3.5"></i> 4-Factor Institutional Model
+        </div>
+        <h1 class="text-2xl font-extrabold text-slate-900">藍籌股 · 四層因子雷達診斷矩陣</h1>
+      </div>
+      <p class="text-xs text-slate-500 font-mono">維度：基本面估值 (Valuation) | 技術面 (Technical) | 資金面 (Capital) | 情緒面 (Sentiment)</p>
+    </div>
+
+    <!-- 視覺化雷達圖展示卡片 -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="card-pro p-6 rounded-2xl flex flex-col items-center justify-center bg-white">
+        <h3 class="text-sm font-bold text-slate-700 mb-2">頂級因子強勢股雷達圖 Comparison</h3>
+        <div class="w-full max-w-[280px] h-[280px]">
+          <canvas id="factorRadarChart"></canvas>
+        </div>
+      </div>
+
+      <div class="lg:col-span-2 card-pro p-6 rounded-2xl bg-white flex flex-col justify-between">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">🤖 量化因子診斷邏輯說說明</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            本系統每日透過多因子回測模型，針對恆指藍籌股進行 4 大維度的交叉分析。綜合分數高於 80 分之個股，過去歷史數據顯示短線獲得資金突破的概率顯著提升。
+          </p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+            <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+              <div class="text-xs text-slate-400">估值 Val</div>
+              <div class="text-base font-black text-slate-800 mt-1">PE/PB 分位</div>
+            </div>
+            <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+              <div class="text-xs text-slate-400">技術 Tech</div>
+              <div class="text-base font-black text-slate-800 mt-1">均線排列/RSI</div>
+            </div>
+            <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+              <div class="text-xs text-slate-400">資金 Cap</div>
+              <div class="text-base font-black text-slate-800 mt-1">北水淨買入</div>
+            </div>
+            <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+              <div class="text-xs text-slate-400">情緒 Sent</div>
+              <div class="text-base font-black text-slate-800 mt-1">牛熊街貨比</div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
-  </nav>
 
-  <main class="max-w-6xl mx-auto px-4 py-8 space-y-6">
-    <h1 class="text-2xl font-bold text-blue-400">恆生指數成分股 · 四層因子評分矩陣</h1>
-    <p class="text-sm text-slate-400">因子維度包含：估值 (Valuation)、技術 (Technical)、資金 (Capital)、情緒 (Sentiment)</p>
-
-    <div class="bg-slate-800 rounded-xl border border-slate-700 overflow-x-auto">
-      <table class="w-full text-left text-sm text-slate-300">
-        <thead class="bg-slate-800 border-b border-slate-700 text-slate-400 uppercase text-xs">
-          <tr>
-            <th class="p-4">股票代碼/名稱</th>
-            <th class="p-4">綜合評分</th>
-            <th class="p-4">基本面估值</th>
-            <th class="p-4">技術面指標</th>
-            <th class="p-4">資金面/北水</th>
-            <th class="p-4">市場情緒</th>
-            <th class="p-4">AI 一句話短評</th>
-          </tr>
-        </thead>
-        <tbody id="factors-table-body" class="divide-y divide-slate-700">
-          <!-- JS 動態渲染 -->
-        </tbody>
-      </table>
+    <!-- 四層因子數據表格 -->
+    <div class="card-pro rounded-2xl overflow-hidden">
+      <div class="px-6 py-4 bg-slate-50 border-b border-slate-200 font-bold text-sm text-slate-700">
+        藍籌股因子分數詳情表
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-sm text-slate-600">
+          <thead class="bg-slate-100/70 border-b border-slate-200 text-slate-500 uppercase text-xs font-mono">
+            <tr>
+              <th class="p-4">股票</th>
+              <th class="p-4">綜合評分</th>
+              <th class="p-4">估值 (Valuation)</th>
+              <th class="p-4">技術 (Technical)</th>
+              <th class="p-4">資金 (Capital)</th>
+              <th class="p-4">情緒 (Sentiment)</th>
+              <th class="p-4">AI 診斷</th>
+            </tr>
+          </thead>
+          <tbody id="factors-table-body" class="divide-y divide-slate-200">
+            <!-- JS 動態渲染 -->
+          </tbody>
+        </table>
+      </div>
     </div>
   </main>
 
   <script>
+    lucide.createIcons();
+
     fetch('./data/hsi_factors.json')
       .then(res => res.json())
       .then(data => {
+        // 1. 渲染表格
         document.getElementById('factors-table-body').innerHTML = data.stocks.map(s => `
-          <tr class="hover:bg-slate-700/50 transition">
-            <td class="p-4 font-bold text-slate-100">
-              <a href="stock.html?code=${s.code}" class="text-blue-400 hover:underline">
-                ${s.name} (${s.code})
+          <tr class="hover:bg-blue-50/50 transition">
+            <td class="p-4 font-bold text-slate-900">
+              <a href="stock.html?code=${s.code}" class="text-blue-600 hover:underline flex items-center gap-1">
+                <span>${s.name} (${s.code})</span>
+                <i data-lucide="external-link" class="w-3 h-3"></i>
               </a>
             </td>
-            <td class="p-4"><span class="px-2.5 py-1 bg-blue-600/30 text-blue-300 font-bold rounded">${s.total_score}</span></td>
-            <td class="p-4">${s.factors.valuation}</td>
-            <td class="p-4">${s.factors.technical}</td>
-            <td class="p-4">${s.factors.capital}</td>
-            <td class="p-4">${s.factors.sentiment}</td>
-            <td class="p-4 text-xs text-slate-400">${s.ai_quick_comment}</td>
+            <td class="p-4"><span class="px-2.5 py-1 bg-blue-600 text-white font-mono font-bold rounded-md shadow-sm">${s.total_score}</span></td>
+            <td class="p-4 font-mono">${s.factors.valuation}</td>
+            <td class="p-4 font-mono">${s.factors.technical}</td>
+            <td class="p-4 font-mono">${s.factors.capital}</td>
+            <td class="p-4 font-mono">${s.factors.sentiment}</td>
+            <td class="p-4 text-xs text-slate-500 font-medium">${s.ai_quick_comment}</td>
           </tr>
         `).join('');
+        lucide.createIcons();
+
+        // 2. 渲染動態雷達圖 (Chart.js)
+        const topStock = data.stocks[0];
+        const ctx = document.getElementById('factorRadarChart').getContext('2d');
+        new Chart(ctx, {
+          type: 'radar',
+          data: {
+            labels: ['估值 Valuation', '技術 Technical', '資金 Capital', '情緒 Sentiment'],
+            datasets: [{
+              label: `${topStock.name} (${topStock.code})`,
+              data: [
+                topStock.factors.valuation,
+                topStock.factors.technical,
+                topStock.factors.capital,
+                topStock.factors.sentiment
+              ],
+              backgroundColor: 'rgba(37, 99, 235, 0.2)',
+              borderColor: 'rgba(37, 99, 235, 1)',
+              borderWidth: 2,
+              pointBackgroundColor: 'rgba(37, 99, 235, 1)'
+            }]
+          },
+          options: {
+            scales: {
+              r: {
+                angleLines: { color: '#e2e8f0' },
+                grid: { color: '#e2e8f0' },
+                suggestedMin: 0,
+                suggestedMax: 100
+              }
+            },
+            plugins: { legend: { display: true, position: 'bottom' } }
+          }
+        });
       });
   </script>
 </body>
