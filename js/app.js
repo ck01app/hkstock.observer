@@ -522,14 +522,23 @@ function loadCounter() {
   fetch('/api/counter', { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (j) {
-      odo($('#odoTotal'), j.total || 0);
-      $('#odoToday').textContent = ' ' + (j.today != null ? j.today : '—');
+      // 確保傳入 odo 的是 DOM 節點
+      const elTotal = document.getElementById('odoTotal');
+      const elToday = document.getElementById('odoToday');
+      
+      if (elTotal) odo(elTotal, j.total || 0);
+      if (elToday) elToday.textContent = ' ' + (j.today != null ? j.today : '—');
     })
-    .catch(function () {
+    .catch(function (err) {
+      console.warn('Counter API fallback:', err);
       /* Local fallback for dev / when the Function is not deployed yet */
       var v = (+store.get('hkp-visits') || 0) + 1; store.set('hkp-visits', String(v));
-      odo($('#odoTotal'), 86512 + v * 3);
-      $('#odoToday').textContent = ' —';
+      
+      const elTotal = document.getElementById('odoTotal');
+      const elToday = document.getElementById('odoToday');
+      
+      if (elTotal) odo(elTotal, 86512 + v * 3);
+      if (elToday) elToday.textContent = ' —';
     });
 }
 function openModal(sel) { var m = $(sel); m.classList.add('open'); $('.x', m).focus(); document.body.style.overflow = 'hidden'; }
