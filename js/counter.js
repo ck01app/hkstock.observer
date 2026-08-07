@@ -10,13 +10,11 @@ function hash(str) {
   return h.toString(36);
 }
 
-export async function onRequestGet({ request, env }) {
-  const kv = env.COUNTER; // ⚠️ 請確保 Cloudflare Pages 的 Binding 變數名稱叫做 COUNTER
+async function handleCounter(request, env) {
+  const kv = env.COUNTER;
   if (!kv) return new Response(JSON.stringify({ error: 'COUNTER KV binding is not configured' }), { status: 500, headers: HEADERS });
 
-  // 修正：使用香港/本地時區獲取 YYYY-MM-DD，避免跨日時間錯亂（領先 UTC 8小時）
   const today = new Date().toLocaleDateString('zh-HK', { timeZone: 'Asia/Hong_Kong', year: 'numeric', month: '2-digit', day: '2-digit' }).replace(/\//g, '-');
-  
   const ip = request.headers.get('cf-connecting-ip') || 'unknown';
   const ua = (request.headers.get('user-agent') || '').slice(0, 60);
   const seenKey = 'seen:' + today + ':' + hash(ip + '|' + ua);
@@ -24,10 +22,10 @@ export async function onRequestGet({ request, env }) {
   let isNew = false;
   if (!(await kv.get(seenKey))) {
     isNew = true;
-    await kv.put(seenKey, '1', { expirationTtl: 172800 }); // auto-expires in 2 days
+    await kv.put(seenKey, '1', { expirationTtl: 172800 });
   }
 
-  let total = parseInt((await kv.get('total')) || '10000', 10); 
+  let total = parseInt((await kv.get('total')) || '10000', 10);
   let day = parseInt((await kv.get('day:' + today)) || '0', 10);
 
   if (isNew) {
@@ -40,6 +38,22 @@ export async function onRequestGet({ request, env }) {
   return new Response(JSON.stringify({ total: total, today: day }), { headers: HEADERS });
 }
 
-export async function onRequestOptions() {
-  return new Response(null, { status: 204, headers: HEADERS });
-}
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+
+    if (request.method === 'OPTIONS') {
+      return new Response(null, { status: 204, headers: HEADERS });
+    }
+
+    if (url.pathname === '/api/counter') {
+      if (request.method === 'GET') {
+        return handleCounter(request, env);
+      }
+      return new Response(JSON.stringify({ error: 'Method not allowed' }), { status: 405, headers: HEADERS });
+    }
+
+    // All other paths: serve static assets
+    return env.ASSETS.fetch(request);
+  }
+};
