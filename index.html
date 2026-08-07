@@ -4,369 +4,42 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>滙港脈搏 HK Market Pulse — 港股數據研究站</title>
-<meta name="description" content="雙語港股資訊站:恒指走勢、藍籌四層因子分析、AI 研究摘要、市場數據與投資格言。Bilingual HK equities research.">
+<title>hkstock.observer — 港股數據研究站</title>
+<meta name="description" content="hkstock.observer — 雙語港股資訊站:恒指走勢、藍籌四層因子分析、AI 研究摘要、市場數據與投資格言。Bilingual HK equities research.">
+<link rel="canonical" href="https://hkstock.observer/">
+<meta property="og:site_name" content="hkstock.observer">
+<meta property="og:url" content="https://hkstock.observer/">
+<meta property="og:title" content="hkstock.observer — 港股數據研究站">
+<meta property="og:description" content="恒指走勢、藍籌四層因子分析、AI 港股研究、市場數據。Data refreshed after each market close.">
+<meta name="theme-color" content="#0c1424">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c1424'/%3E%3Cpath d='M4 20h5l3-9 4 13 3-7 3 3h6' stroke='%23d9a441' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<script>/* set theme before paint to avoid flash */
-try{var t=localStorage.getItem('hkp-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;}catch(e){}</script>
+<script>try{var t=localStorage.getItem('hkp-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+HK:wght@400;500;700;900&display=swap" rel="stylesheet">
-<style>
-/* ============ 1. TOKENS ============ */
-:root{
-  --bg:#eef1f6; --bg2:#e6ebf3; --panel:#ffffff; --panel2:#f5f7fb;
-  --ink:#0e1a2b; --ink2:#2e415c; --muted:#61708a;
-  --line:#d8e0ec; --line2:#c3d0e2;
-  --accent:#0f4fa8; --accent-soft:#dfe9fa;
-  --gold:#b78a2e; --gold-soft:#f4e9cf;
-  --up:#d5382f; --up-bg:rgba(213,56,47,.11);      /* HK convention: red = up */
-  --down:#0e9f63; --down-bg:rgba(14,159,99,.11);  /* green = down */
-  --shadow:0 10px 30px rgba(16,38,74,.09);
-  --grid-ln:rgba(15,79,168,.055);
-  --disp:'Barlow Condensed','Noto Sans HK',sans-serif;
-  --body:'Noto Sans HK',system-ui,sans-serif;
-  --mono:'IBM Plex Mono','Noto Sans HK',monospace;
-  --r:14px;
-}
-[data-theme="dark"]{
-  --bg:#0a0f1a; --bg2:#0d1524; --panel:#111a2c; --panel2:#17223a;
-  --ink:#e9eef7; --ink2:#c4cfe2; --muted:#8595b0;
-  --line:#22304c; --line2:#31436a;
-  --accent:#66a5ff; --accent-soft:#152a4d;
-  --gold:#d9a441; --gold-soft:#3a2f17;
-  --up:#ff6157; --up-bg:rgba(255,97,87,.14);
-  --down:#34c68c; --down-bg:rgba(52,198,140,.14);
-  --shadow:0 14px 34px rgba(0,0,0,.45);
-  --grid-ln:rgba(102,165,255,.05);
-}
-/* ============ 2. BASE ============ */
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:var(--body);background:var(--bg);color:var(--ink);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased;transition:background .35s,color .35s}
-.bgfx{position:fixed;inset:0;z-index:0;pointer-events:none;
-  background:radial-gradient(950px 520px at 88% -8%,var(--accent-soft),transparent 62%),
-             radial-gradient(760px 460px at -8% 34%,color-mix(in srgb,var(--gold) 12%,transparent),transparent 60%),
-             linear-gradient(var(--grid-ln) 1px,transparent 1px),
-             linear-gradient(90deg,var(--grid-ln) 1px,transparent 1px),var(--bg);
-  background-size:auto,auto,46px 46px,46px 46px,auto;transition:background .35s}
-::selection{background:var(--gold);color:#fff}
-a{color:var(--accent)}
-button{font-family:inherit;cursor:pointer;color:inherit}
-:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:6px}
-.wrap{max-width:1280px;margin:0 auto;padding:0 22px}
-.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
-.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:#fff;padding:10px 16px;z-index:200;border-radius:0 0 10px 0}
-.skip:focus{left:0}
-.up{color:var(--up)} .down{color:var(--down)}
-.pill{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700;background:var(--panel2)}
-.pill .dot{width:7px;height:7px;border-radius:50%;background:var(--up);animation:pulse 1.6s ease infinite}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--up) 45%,transparent)}60%{box-shadow:0 0 0 7px transparent}}
-.chg{font-family:var(--mono);font-weight:600;font-size:13px;padding:2px 8px;border-radius:7px}
-.chg.up{background:var(--up-bg)} .chg.down{background:var(--down-bg)}
-/* ============ 3. TICKER TAPE ============ */
-.ticker{position:relative;z-index:20;background:#0c1424;color:#c8d4e8;border-bottom:2px solid var(--gold);overflow:hidden}
-.ticker-track{display:flex;gap:34px;width:max-content;padding:8px 0;animation:tick 46s linear infinite}
-.ticker:hover .ticker-track{animation-play-state:paused}
-@keyframes tick{to{transform:translateX(-50%)}}
-.titem{display:flex;gap:9px;align-items:baseline;font-size:12.5px;white-space:nowrap}
-.titem b{font-family:var(--mono);font-weight:600;color:#fff}
-.titem .nm{color:#8fa2c2}
-/* ============ 4. MASTHEAD ============ */
-.masthead{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;position:relative;z-index:5}
-.brand{display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit}
-.brand svg{width:46px;height:46px;flex:none}
-.brand-name{font-family:var(--disp);font-weight:800;font-size:26px;letter-spacing:1.5px;text-transform:uppercase;line-height:1}
-.brand-tag{font-size:11.5px;color:var(--muted);letter-spacing:.6px;margin-top:3px}
-.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
-.icon-btn,.seg-btn{border:1px solid var(--line2);background:var(--panel);border-radius:10px;width:38px;height:38px;display:grid;place-items:center;transition:transform .2s,border-color .2s,background .2s}
-.icon-btn:hover,.seg-btn:hover{transform:translateY(-2px);border-color:var(--gold)}
-.seg-btn{width:auto;padding:0 14px;font-weight:800;font-size:13px;font-family:var(--disp);letter-spacing:1px}
-[data-theme="light"] .ic-moon{display:none}
-[data-theme="dark"] .ic-sun{display:none}
-/* ============ 5. NAV TABS ============ */
-.nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 84%,transparent);backdrop-filter:blur(10px);border-block:1px solid var(--line)}
-.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
-.tabs::-webkit-scrollbar{display:none}
-.tab{flex:none;display:flex;align-items:center;gap:10px;background:none;border:none;padding:12px 16px;position:relative;color:var(--ink2);border-radius:0;transition:color .2s}
-.tab svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.tab .lbl{text-align:left;line-height:1.15}
-.tab .lbl b{display:block;font-size:15px;font-weight:700}
-.tab .lbl i{display:block;font-style:normal;font-family:var(--disp);font-size:10.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted)}
-.tab::after{content:"";position:absolute;left:14px;right:14px;bottom:-1px;height:3px;background:var(--gold);border-radius:3px 3px 0 0;transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.6,0,.2,1)}
-.tab:hover{color:var(--ink)}
-.tab[aria-selected="true"]{color:var(--accent)}
-.tab[aria-selected="true"]::after{transform:scaleX(1)}
-/* ============ 6. LAYOUT / PANELS / CARDS ============ */
-main{position:relative;z-index:2;padding:26px 0 60px}
-.panel{display:none}
-.panel.active{display:block;animation:rise .45s cubic-bezier(.3,.7,.3,1) both}
-@keyframes rise{from{opacity:0;transform:translateY(16px)}}
-.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:22px}
-.kicker{font-family:var(--disp);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:13px;color:var(--gold);display:flex;align-items:center;gap:10px}
-.kicker::before{content:"";width:26px;height:2px;background:var(--gold)}
-.sec-head h1{font-size:clamp(26px,3.4vw,40px);font-weight:900;line-height:1.2;margin:6px 0 4px}
-.sec-head p{color:var(--muted);max-width:640px}
-.grid{display:grid;gap:18px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:20px;position:relative;transition:transform .25s,border-color .25s,box-shadow .25s}
-.card:hover{border-color:var(--line2)}
-.card h3{font-family:var(--disp);font-size:19px;font-weight:700;letter-spacing:.4px;text-transform:uppercase}
-.card h3 small{display:block;font-family:var(--body);font-size:12px;color:var(--muted);font-weight:500;letter-spacing:0;text-transform:none;margin-top:2px}
-.stamp{position:absolute;top:14px;right:14px;font-size:10px;font-weight:700;letter-spacing:1px;color:var(--muted);border:1px dashed var(--line2);border-radius:6px;padding:2px 7px}
-.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.3,.7,.3,1)}
-.rv.in{opacity:1;transform:none}
-/* ============ 7. OVERVIEW ============ */
-.ov-grid{grid-template-columns:minmax(0,2.1fr) minmax(0,1fr)}
-.chart-card{padding:0;overflow:hidden}
-.chart-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:20px 22px 6px}
-.hsi-price{font-family:var(--disp);font-weight:800;font-size:clamp(38px,5vw,54px);line-height:1;letter-spacing:.5px}
-.hsi-meta{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:12.5px;margin-top:8px}
-.hsi-meta b{color:var(--ink);font-family:var(--mono);font-weight:600}
-.ranges{display:flex;gap:4px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:4px}
-.ranges button{border:none;background:transparent;border-radius:7px;padding:5px 11px;font-family:var(--disp);font-weight:700;font-size:13px;letter-spacing:1px;color:var(--muted);transition:.2s}
-.ranges button:hover{color:var(--ink)}
-.ranges button.on{background:var(--accent);color:#fff}
-.chart-wrap{position:relative;height:340px;margin:6px 8px 8px}
-.chart-wrap canvas{width:100%;height:100%;display:block;touch-action:pan-y}
-.ctip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:9px;padding:8px 11px;font-size:12px;line-height:1.5;box-shadow:var(--shadow);display:none;z-index:3;white-space:nowrap}
-.ctip b{font-family:var(--mono)}
-.chart-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px dashed var(--line);padding:10px 22px;font-size:12px;color:var(--muted)}
-.kpi{display:flex;flex-direction:column;gap:12px}
-.kpi .card{padding:16px 18px}
-.kpi .card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(16,38,74,.14)}
-.kpi-label{font-size:12.5px;color:var(--muted);font-weight:700}
-.kpi-val{font-family:var(--disp);font-weight:800;font-size:31px;line-height:1.1;margin-top:2px}
-.kpi-row{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
-.breadth-bar{height:12px;border-radius:7px;overflow:hidden;display:flex;background:var(--panel2);border:1px solid var(--line);margin:10px 0 8px}
-.breadth-bar span{transition:width .8s cubic-bezier(.3,.7,.3,1)}
-.breadth-bar .bu{background:var(--up)} .breadth-bar .bf{background:var(--line2)} .breadth-bar .bd{background:var(--down)}
-.b-legend{display:flex;gap:14px;font-size:12px;color:var(--muted);flex-wrap:wrap}
-.b-legend i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px;vertical-align:-1px}
-.hl-list{list-style:none;display:grid;gap:9px}
-.hl-list li{display:flex;gap:10px;font-size:13.5px;color:var(--ink2)}
-.hl-list li::before{content:"▸";color:var(--gold);font-weight:900;flex:none}
-.mini-notes{grid-template-columns:repeat(3,1fr);margin-top:18px}
-.mini-notes .card{padding:16px 18px}
-.mini-notes h4{font-size:13px;color:var(--muted);font-weight:700}
-.mini-notes .v{font-family:var(--disp);font-weight:800;font-size:26px;margin:2px 0}
-.mini-notes p{font-size:12.5px;color:var(--muted)}
-/* ============ 8. FACTOR MATRIX ============ */
-.f-legend{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
-.f-chip{display:flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:8px 12px;font-size:12.5px}
-.f-chip b{font-size:13px}
-.f-chip i{font-style:normal;color:var(--muted);font-size:11.5px}
-.f-chip .sq{width:11px;height:11px;border-radius:3px;flex:none}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-.fbtn{border:1px solid var(--line2);background:var(--panel);border-radius:999px;padding:7px 15px;font-size:13px;font-weight:700;transition:.2s}
-.fbtn:hover{transform:translateY(-2px);border-color:var(--gold)}
-.fbtn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.f-detail{display:grid;grid-template-columns:minmax(220px,.9fr) minmax(0,1.6fr);gap:24px;margin-bottom:18px;border-left:4px solid var(--gold)}
-.f-detail .id b{font-size:22px;font-weight:900}
-.f-detail .id .code{font-family:var(--mono);color:var(--muted);font-size:13px;margin-left:8px}
-.f-detail .comp{font-family:var(--disp);font-weight:800;font-size:56px;line-height:1;color:var(--gold)}
-.f-detail .comp small{font-size:15px;color:var(--muted);font-weight:600}
-.fbar{display:grid;grid-template-columns:86px 1fr 34px;align-items:center;gap:12px;font-size:13px;margin-bottom:9px}
-.fbar .track{height:9px;background:var(--panel2);border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.fbar .fill{height:100%;border-radius:6px;width:0;transition:width .7s cubic-bezier(.3,.7,.3,1)}
-.fbar .sc{font-family:var(--mono);font-weight:600;text-align:right}
-.f-note{font-size:13px;color:var(--ink2);background:var(--panel2);border-radius:10px;padding:10px 14px;margin-top:8px}
-.tagrow{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
-.tagrow .pill{font-size:11px}
-.tbl-card{padding:0;overflow:hidden}
-.tbl-scroll{overflow:auto;max-height:560px}
-table.tbl{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px;min-width:760px}
-.tbl th{position:sticky;top:0;background:var(--panel2);z-index:2;font-family:var(--disp);font-size:14px;letter-spacing:1px;text-transform:uppercase;text-align:right;padding:12px 14px;border-bottom:2px solid var(--line);white-space:nowrap;color:var(--ink2)}
-.tbl th:nth-child(-n+2){text-align:left}
-.tbl th[data-k]{cursor:pointer;user-select:none}
-.tbl th[data-k]:hover{color:var(--accent)}
-.tbl th .arr{font-size:10px;margin-left:4px;color:var(--gold)}
-.tbl td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
-.tbl td:nth-child(-n+2){text-align:left}
-.tbl tbody tr{cursor:pointer;transition:background .15s}
-.tbl tbody tr:hover{background:var(--panel2)}
-.tbl tbody tr.sel{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--gold)}
-.tbl .nm b{font-weight:700}
-.tbl .nm i{font-style:normal;display:block;font-size:11px;color:var(--muted);font-family:var(--mono)}
-.heat{display:inline-block;min-width:42px;padding:3px 8px;border-radius:8px;font-family:var(--mono);font-weight:600;font-size:12.5px}
-.comp-badge{font-family:var(--disp);font-weight:800;font-size:17px}
-.method-note{font-size:12px;color:var(--muted);padding:12px 18px;border-top:1px dashed var(--line)}
-/* ============ 9. AI ============ */
-.ai-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}
-.gauge-card{text-align:center}
-.gauge{width:min(260px,86%);margin:6px auto 0}
-.gauge .track{stroke:var(--line)}
-.gauge .fillArc{stroke:url(#ggrad);transition:stroke-dashoffset 1s cubic-bezier(.3,.7,.3,1)}
-.gauge .needle{transform-origin:100px 100px;transition:transform 1s cubic-bezier(.34,1.4,.4,1)}
-.g-score{font-family:var(--disp);font-weight:800;font-size:44px;line-height:1}
-.g-word{font-weight:800;font-size:14px}
-.ai-line{border-left:3px solid var(--gold);padding:12px 16px;background:var(--panel2);border-radius:0 12px 12px 0;font-size:14px;min-height:74px;margin-top:14px;text-align:left;color:var(--ink2)}
-.ai-line .cursor{display:inline-block;width:2px;height:1em;background:var(--gold);vertical-align:-2px;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.btn{border:1px solid var(--line2);background:var(--panel2);border-radius:10px;padding:8px 15px;font-weight:700;font-size:13px;display:inline-flex;gap:7px;align-items:center;transition:.2s}
-.btn:hover{transform:translateY(-2px);border-color:var(--gold)}
-.btn.gold{background:var(--gold);border-color:var(--gold);color:#fff}
-.ai-reports{grid-template-columns:repeat(2,1fr)}
-.report{display:flex;flex-direction:column;gap:10px}
-.report:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(16,38,74,.16)}
-.report .top{display:flex;justify-content:space-between;gap:10px;align-items:center}
-.sent{font-size:11.5px;font-weight:800;letter-spacing:.6px;border-radius:6px;padding:3px 9px}
-.sent.bull{background:var(--up-bg);color:var(--up)}
-.sent.bear{background:var(--down-bg);color:var(--down)}
-.sent.neutral{background:var(--accent-soft);color:var(--accent)}
-.model-badge{font-family:var(--mono);font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
-.report h4{font-size:16.5px;font-weight:900;line-height:1.4}
-.report p{font-size:13px;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.conf{height:6px;border-radius:4px;background:var(--panel2);border:1px solid var(--line);overflow:hidden}
-.conf i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--up));width:0;transition:width .9s ease}
-.report .meta{display:flex;gap:12px;font-size:11.5px;color:var(--muted);flex-wrap:wrap}
-.report .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:13px}
-.report .foot a{text-decoration:none;font-weight:800}
-.report .foot a:hover{text-decoration:underline}
-.ai-stats{grid-template-columns:repeat(3,1fr);margin-top:18px}
-.ai-stats .card{padding:14px 18px;text-align:center}
-.ai-stats .v{font-family:var(--disp);font-weight:800;font-size:28px}
-.ai-stats .l{font-size:12px;color:var(--muted)}
-/* ============ 10. MARKET DATA ============ */
-.md-grid{grid-template-columns:repeat(12,1fr)}
-.md-grid>.card{grid-column:span 4}
-.md-grid>.card.wide{grid-column:span 8}
-.md-grid>.card.full{grid-column:span 12}
-.stat-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
-.stat-row:last-child{border:none}
-.stat-row .l{color:var(--muted)}
-.stat-row .v{font-family:var(--mono);font-weight:600;font-size:15px}
-.hrow{display:grid;grid-template-columns:64px 1fr 56px;gap:10px;align-items:center;font-size:12.5px;margin-bottom:9px}
-.hrow .track{height:10px;background:var(--panel2);border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.hrow .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--gold));width:0;transition:width .9s ease;border-radius:6px}
-.hrow .v{font-family:var(--mono);font-weight:600;text-align:right}
-.peg{margin-top:14px}
-.peg-scale{position:relative;height:10px;border-radius:6px;background:linear-gradient(90deg,var(--down-bg),var(--panel2) 50%,var(--up-bg));border:1px solid var(--line)}
-.peg-dot{position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:var(--gold);border:3px solid var(--panel);box-shadow:var(--shadow);transform:translate(-50%,-50%);transition:left .8s cubic-bezier(.3,.7,.3,1)}
-.peg-lb{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:6px;font-family:var(--mono)}
-.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.tile{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;transition:.2s}
-.tile:hover{border-color:var(--gold);transform:translateY(-2px)}
-.tile .l{font-size:11.5px;color:var(--muted);font-weight:700}
-.tile .v{font-family:var(--disp);font-weight:800;font-size:24px;line-height:1.15}
-.tile .s{font-size:11px;color:var(--muted)}
-.donut-wrap{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-.donut{width:104px;height:104px;border-radius:50%;position:relative;flex:none}
-.donut::after{content:"";position:absolute;inset:14px;border-radius:50%;background:var(--panel)}
-.donut b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--disp);font-weight:800;font-size:21px;z-index:1}
-.perf-row{display:grid;grid-template-columns:90px 1fr;gap:12px;align-items:center;margin-bottom:14px;font-size:13px}
-.perf-row .bars{display:grid;gap:5px}
-.pbar{display:grid;grid-template-columns:38px 1fr 52px;gap:8px;align-items:center;font-size:11px;color:var(--muted)}
-.pbar .track{height:7px;border-radius:5px;background:var(--panel2);border:1px solid var(--line);overflow:hidden}
-.pbar .fill{height:100%;border-radius:5px;width:0;transition:width .9s ease}
-.pbar .v{font-family:var(--mono);font-weight:600;text-align:right}
-.sector-heat{display:flex;gap:7px;flex-wrap:wrap}
-.scell{border-radius:11px;padding:11px 10px;text-align:center;min-width:96px;flex:1 1 0;transition:transform .2s;cursor:default}
-.scell:hover{transform:translateY(-3px) scale(1.02)}
-.scell b{display:block;font-size:13px}
-.scell .c{font-family:var(--mono);font-weight:600;font-size:13px;display:block;margin:2px 0}
-.scell .w{font-size:10.5px;opacity:.75}
-/* ============ 11. QUOTES ============ */
-.quote-card{display:grid;grid-template-columns:1fr auto;gap:26px;align-items:center;padding:clamp(26px,4vw,44px);overflow:hidden}
-.quote-card::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 220px at 12% -20%,var(--gold-soft),transparent 70%);pointer-events:none}
-.q-mark{font-family:var(--disp);font-size:90px;line-height:.6;color:var(--gold);opacity:.5;user-select:none}
-.q-text{font-size:clamp(20px,2.8vw,30px);font-weight:900;line-height:1.5;position:relative}
-.q-en{font-family:var(--mono);font-size:13px;color:var(--muted);margin-top:12px;font-style:italic}
-.q-src{margin-top:14px;font-size:13px;color:var(--gold);font-weight:700}
-.seal{width:66px;height:66px;background:#c3342e;color:#fdf3ec;display:grid;place-items:center;border-radius:11px;font-weight:900;font-size:17px;writing-mode:vertical-rl;letter-spacing:5px;transform:rotate(7deg);box-shadow:inset 0 0 0 2px rgba(255,255,255,.35),0 8px 18px rgba(195,52,46,.35);flex:none}
-.q-ctl{display:flex;align-items:center;gap:14px;margin-top:18px}
-.q-prog{flex:1;height:4px;border-radius:3px;background:var(--line);overflow:hidden}
-.q-prog i{display:block;height:100%;width:0;background:var(--gold)}
-.q-prog i.run{animation:qp var(--qd,7s) linear forwards}
-@keyframes qp{to{width:100%}}
-.quote-chips{grid-template-columns:repeat(4,1fr);margin-top:18px}
-.qchip{padding:16px;cursor:pointer}
-.qchip:hover{transform:translateY(-4px);border-color:var(--gold)}
-.qchip p{font-size:13.5px;font-weight:700;line-height:1.5}
-.qchip span{font-size:11px;color:var(--muted);display:block;margin-top:6px}
-/* ============ 12. FOOTER ============ */
-.risk-strip{position:relative;z-index:2;background:var(--gold-soft);border-block:1px solid var(--line);padding:10px 0;font-size:12.5px;color:var(--ink2)}
-.risk-strip button{background:none;border:none;font-weight:800;color:var(--accent);text-decoration:underline}
-footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid var(--line);padding:44px 0 0}
-.f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:34px;padding-bottom:34px}
-.f-grid h4{font-family:var(--disp);font-size:16px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:12px;color:var(--gold)}
-.f-grid p,.f-grid li{font-size:13px;color:var(--muted)}
-.f-grid ul{list-style:none;display:grid;gap:8px}
-.f-grid a{color:var(--ink2);text-decoration:none;transition:color .15s}
-.f-grid a:hover{color:var(--gold)}
-.odo{display:flex;gap:4px;margin:8px 0 4px}
-.odo span{font-family:var(--mono);font-weight:600;font-size:20px;background:var(--panel2);border:1px solid var(--line);border-radius:7px;padding:4px 7px;min-width:30px;text-align:center}
-.disc-box{border-left:4px solid var(--gold);background:var(--panel2);border-radius:0 12px 12px 0;padding:16px 20px;font-size:12px;color:var(--muted);line-height:1.8;margin-bottom:26px}
-.f-bottom{border-top:1px solid var(--line);padding:16px 0;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
-.toTop{position:fixed;right:22px;bottom:22px;z-index:60;width:44px;height:44px;border-radius:12px;border:1px solid var(--line2);background:var(--panel);box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(12px);transition:.3s}
-.toTop.show{opacity:1;pointer-events:auto;transform:none}
-.toTop:hover{border-color:var(--gold);transform:translateY(-3px)}
-/* ============ 13. MODALS / TOAST ============ */
-.mback{position:fixed;inset:0;background:rgba(8,14,26,.58);backdrop-filter:blur(4px);display:none;place-items:center;z-index:100;padding:20px}
-.mback.open{display:grid}
-.modal{background:var(--panel);border:1px solid var(--line);border-radius:18px;max-width:620px;width:100%;max-height:82vh;overflow:auto;padding:30px;animation:pop .3s cubic-bezier(.3,1.3,.4,1)}
-@keyframes pop{from{opacity:0;transform:scale(.94) translateY(14px)}}
-.modal h3{font-family:var(--disp);font-size:24px;font-weight:800;letter-spacing:1px;text-transform:uppercase;margin-bottom:14px}
-.modal p{font-size:13.5px;color:var(--ink2);margin-bottom:12px;line-height:1.85}
-.modal .x{float:right;border:none;background:none;font-size:22px;color:var(--muted)}
-.field{margin-bottom:14px}
-.field label{display:block;font-size:12.5px;font-weight:700;margin-bottom:5px;color:var(--ink2)}
-.field input,.field textarea{width:100%;border:1px solid var(--line2);border-radius:10px;background:var(--panel2);color:var(--ink);padding:10px 13px;font:inherit;font-size:14px;transition:border-color .2s}
-.field input:focus,.field textarea:focus{outline:none;border-color:var(--gold)}
-.field .err{font-size:11.5px;color:var(--up);display:none;margin-top:4px}
-.field.bad input,.field.bad textarea{border-color:var(--up)}
-.field.bad .err{display:block}
-#toastWrap{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);z-index:120;display:flex;flex-direction:column;gap:8px;align-items:center}
-.toast{background:var(--ink);color:var(--bg);padding:11px 20px;border-radius:11px;font-size:13.5px;font-weight:700;box-shadow:var(--shadow);animation:rise .3s ease both}
-/* ============ 14. RESPONSIVE / MOTION ============ */
-@media(max-width:1080px){
-  .ov-grid,.ai-grid{grid-template-columns:1fr}
-  .md-grid>.card,.md-grid>.card.wide{grid-column:span 6}
-  .md-grid>.card.full{grid-column:span 12}
-  .ai-reports{grid-template-columns:repeat(2,1fr)}
-  .f-grid{grid-template-columns:1fr 1fr}
-  .quote-chips{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:720px){
-  .md-grid>.card,.md-grid>.card.wide{grid-column:span 12}
-  .mini-notes{grid-template-columns:1fr}
-  .f-detail{grid-template-columns:1fr}
-  .ai-reports,.quote-chips{grid-template-columns:1fr}
-  .f-grid{grid-template-columns:1fr}
-  .quote-card{grid-template-columns:1fr}
-  .seal{position:absolute;top:18px;right:18px;width:52px;height:52px;font-size:14px}
-  .tab .lbl i{display:none}
-  .brand-name{font-size:20px}
-}
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
-  .ticker-track{animation:none;flex-wrap:wrap;width:auto}
-}
-</style>
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">跳到主要内容</a>
 <div class="bgfx" aria-hidden="true"></div>
+<div id="errBanner" class="err-banner" hidden></div>
 
-<!-- ══ TICKER TAPE ══ -->
+<!-- TICKER TAPE -->
 <div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
 
-<!-- ══ MASTHEAD ══ -->
+<!-- MASTHEAD -->
 <div class="wrap">
   <header class="masthead">
     <a class="brand" href="#overview" data-goto="overview">
       <svg viewBox="0 0 48 48" aria-hidden="true">
-        <rect x="7" y="14" width="6" height="18" rx="1.5" fill="var(--up)" opacity=".85"/>
-        <line x1="10" y1="8" x2="10" y2="38" stroke="var(--up)" stroke-width="2"/>
-        <rect x="21" y="10" width="6" height="16" rx="1.5" fill="var(--down)" opacity=".85"/>
-        <line x1="24" y1="6" x2="24" y2="30" stroke="var(--down)" stroke-width="2"/>
-        <rect x="35" y="18" width="6" height="16" rx="1.5" fill="var(--up)" opacity=".85"/>
-        <line x1="38" y1="12" x2="38" y2="40" stroke="var(--up)" stroke-width="2"/>
+        <rect x="7" y="14" width="6" height="18" rx="1.5" fill="var(--up)" opacity=".85"/><line x1="10" y1="8" x2="10" y2="38" stroke="var(--up)" stroke-width="2"/>
+        <rect x="21" y="10" width="6" height="16" rx="1.5" fill="var(--down)" opacity=".85"/><line x1="24" y1="6" x2="24" y2="30" stroke="var(--down)" stroke-width="2"/>
+        <rect x="35" y="18" width="6" height="16" rx="1.5" fill="var(--up)" opacity=".85"/><line x1="38" y1="12" x2="38" y2="40" stroke="var(--up)" stroke-width="2"/>
         <path d="M2 34 L14 26 L24 30 L34 16 L46 22" stroke="var(--gold)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
-      <span><span class="brand-name">HK Market Pulse</span><span class="brand-tag" data-i18n="brand.tag">滙港脈搏・雙語港股數據研究站</span></span>
+      <span><span class="brand-name">hkstock.observer</span><span class="brand-tag" data-i18n="brand.tag">雙語港股數據研究站</span></span>
     </a>
     <div class="controls">
-      <span class="pill"><i class="dot"></i><span data-i18n="common.live">模擬實時</span></span>
-      <span class="pill" data-i18n="common.demo">示範數據</span>
+      <span class="pill"><i class="dot"></i><span id="dataBadge" data-i18n="common.afterhours">收市數據</span></span>
       <button class="seg-btn" id="langBtn" aria-label="Switch language / 切換語言">EN</button>
       <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
         <svg class="ic-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M19.4 4.6l-1.8 1.8M6.4 17.6l-1.8 1.8"/></svg>
@@ -376,7 +49,7 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
   </header>
 </div>
 
-<!-- ══ NAV ══ -->
+<!-- NAV -->
 <nav class="nav" aria-label="Main">
   <div class="wrap">
     <div class="tabs" role="tablist">
@@ -391,15 +64,15 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
 
 <main id="main" class="wrap">
 
-  <!-- ═════════ TAB 1 · 大市總覽 ═════════ -->
+  <!-- TAB 1 · 大市總覽 -->
   <section class="panel active" id="panel-overview" role="tabpanel">
     <div class="sec-head">
       <div><div class="kicker" data-i18n="s1.kick">大市總覽</div>
         <h1 data-i18n="s1.title">恒指走勢與核心指標</h1>
         <p data-i18n="s1.sub">即時掌握大市脈搏:指數走勢、成交、北水與市場廣度。</p></div>
-      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
-        <span style="font-size:12px;color:var(--muted)"><span data-i18n="common.updated">最後更新</span> <b class="num" id="lastUpd">--:--</b></span>
-        <button class="btn" id="refreshBtn">↻ <span data-i18n="common.refresh">重新整理</span></button>
+      <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+        <span class="asof"><span data-i18n="common.asOf">數據截至</span> <b class="num" id="asOf">—</b></span>
+        <button class="btn" id="reloadBtn">↻ <span data-i18n="common.reload">重新載入數據</span></button>
       </div>
     </div>
 
@@ -412,13 +85,13 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
               <span class="pill">HSI</span>
               <span class="chg up" id="hsiChg">▲ 1.24%</span>
             </div>
-            <div class="hsi-price num" id="hsiPx">25,838.62</div>
+            <div class="hsi-price num" id="hsiPx">—</div>
             <div class="hsi-meta">
-              <span><span data-i18n="s1.prev">前收</span> <b id="mPrev">25,521.37</b></span>
-              <span><span data-i18n="s1.open">開市</span> <b id="mOpen">25,560.20</b></span>
-              <span><span data-i18n="s1.high">最高</span> <b class="up" id="mHigh">25,871.90</b></span>
-              <span><span data-i18n="s1.low">最低</span> <b class="down" id="mLow">25,533.10</b></span>
-              <span><span data-i18n="s1.vol">成交量</span> <b id="mVol">184.2億股</b></span>
+              <span><span data-i18n="s1.prev">前收</span> <b id="mPrev">—</b></span>
+              <span><span data-i18n="s1.open">開市</span> <b id="mOpen">—</b></span>
+              <span><span data-i18n="s1.high">最高</span> <b class="up" id="mHigh">—</b></span>
+              <span><span data-i18n="s1.low">最低</span> <b class="down" id="mLow">—</b></span>
+              <span><span data-i18n="s1.vol">成交量</span> <b id="mVol">—</b></span>
             </div>
           </div>
           <div class="ranges" id="rangeGroup" role="group" aria-label="Chart range">
@@ -434,27 +107,27 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
           <div class="ctip" id="chartTip"></div>
         </div>
         <div class="chart-foot">
-          <span data-i18n="s1.dashNote">虛線為前收市價 · 圖表為模擬數據</span>
+          <span data-i18n="s1.dashNote">虛線為前收市價</span>
           <span class="num" id="rangeLabel">1D</span>
         </div>
       </div>
 
       <div class="kpi">
         <div class="card rv"><div class="kpi-label" data-i18n="kpi.hstech">恒生科技指數</div>
-          <div class="kpi-row"><span class="kpi-val num" id="kHstech">5,672.40</span><span class="chg up">▲ 1.86%</span></div></div>
+          <div class="kpi-row"><span class="kpi-val num" id="kHstech">—</span><span class="chg up" id="kHstechChg"></span></div></div>
         <div class="card rv"><div class="kpi-label" data-i18n="kpi.hscei">國企指數</div>
-          <div class="kpi-row"><span class="kpi-val num" id="kHscei">9,156.33</span><span class="chg up">▲ 0.92%</span></div></div>
+          <div class="kpi-row"><span class="kpi-val num" id="kHscei">—</span><span class="chg up" id="kHsceiChg"></span></div></div>
         <div class="card rv"><div class="kpi-label" data-i18n="kpi.turnover">大市成交額</div>
-          <div class="kpi-row"><span class="kpi-val num"><span class="count" data-to="2134" data-dec="0">0</span><small style="font-size:15px"> 億</small></span><span class="chg up" data-i18n="s1.turnoverChg">高於五日平均</span></div></div>
+          <div class="kpi-row"><span class="kpi-val num" id="kTurn">—</span><span class="pill" data-i18n="kpi.turnoverNote">全日</span></div></div>
         <div class="card rv"><div class="kpi-label" data-i18n="kpi.south">北水淨流入(今日)</div>
-          <div class="kpi-row"><span class="kpi-val num up">+<span class="count" data-to="92.4" data-dec="1">0</span><small style="font-size:15px"> 億</small></span><span class="pill"><i class="dot"></i><span data-i18n="s1.day9">連續9日</span></span></div></div>
+          <div class="kpi-row"><span class="kpi-val num up" id="kSouth">—</span><span class="pill" id="kSouthDays"></span></div></div>
         <div class="card rv">
           <div class="kpi-label" data-i18n="s1.breadth">市場廣度(主板)</div>
-          <div class="breadth-bar"><span class="bu" id="bUpBar" style="width:50%"></span><span class="bf" id="bFlatBar" style="width:19%"></span><span class="bd" id="bDownBar" style="width:31%"></span></div>
+          <div class="breadth-bar"><span class="bu" id="bUpBar"></span><span class="bf" id="bFlatBar"></span><span class="bd" id="bDownBar"></span></div>
           <div class="b-legend">
-            <span><i style="background:var(--up)"></i><span data-i18n="s1.up">上升</span> <b class="num" id="bUp">34</b></span>
-            <span><i style="background:var(--line2)"></i><span data-i18n="s1.flat">平盤</span> <b class="num" id="bFlat">13</b></span>
-            <span><i style="background:var(--down)"></i><span data-i18n="s1.down">下跌</span> <b class="num" id="bDown">21</b></span>
+            <span><i style="background:var(--up)"></i><span data-i18n="s1.up">上升</span> <b class="num" id="bUp">0</b></span>
+            <span><i style="background:var(--line2)"></i><span data-i18n="s1.flat">平盤</span> <b class="num" id="bFlat">0</b></span>
+            <span><i style="background:var(--down)"></i><span data-i18n="s1.down">下跌</span> <b class="num" id="bDown">0</b></span>
           </div>
         </div>
       </div>
@@ -462,12 +135,12 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
 
     <div class="grid mini-notes">
       <div class="card rv"><h4 data-i18n="s1.today">今日要點</h4><ul class="hl-list" id="hlList" style="margin-top:10px"></ul></div>
-      <div class="card rv"><h4 data-i18n="s1.note2t">沽空比率</h4><div class="v num down">16.8%</div><p data-i18n="s1.note2b">高於五年中位數,短線留意淡倉回補。</p></div>
-      <div class="card rv"><h4 data-i18n="s1.note1t">期指結算</h4><div class="v num">8月28日</div><p data-i18n="s1.note1b">下週結算,結算日前後波動或加大。</p></div>
+      <div class="card rv"><h4 data-i18n="s1.note2t">沽空比率</h4><div class="v num down" id="mnShort">—</div><p data-i18n="s1.note2b">高於五年中位數,短線留意淡倉回補。</p></div>
+      <div class="card rv"><h4 data-i18n="s1.note1t">數據更新</h4><div class="v" style="font-size:16px;line-height:1.4" data-i18n="f.dataUpdate">數據於每個交易日收市後由自動化流程更新。</div></div>
     </div>
   </section>
 
-  <!-- ═════════ TAB 2 · 藍籌四層因子 ═════════ -->
+  <!-- TAB 2 · 藍籌四層因子 -->
   <section class="panel" id="panel-factors" role="tabpanel">
     <div class="sec-head">
       <div><div class="kicker" data-i18n="s2.kick">藍籌分析</div>
@@ -485,16 +158,13 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
     <div class="card f-detail rv" id="fDetail"></div>
     <div class="card tbl-card rv">
       <div class="tbl-scroll">
-        <table class="tbl" id="fTable">
-          <thead><tr id="fHead"></tr></thead>
-          <tbody id="fBody"></tbody>
-        </table>
+        <table class="tbl"><thead><tr id="fHead"></tr></thead><tbody id="fBody"></tbody></table>
       </div>
-      <div class="method-note" data-i18n="s2.method">方法:四項因子各佔 25%,評分 1–10;數據僅供示範。</div>
+      <div class="method-note" data-i18n="s2.method">方法:四項因子各佔 25%,評分 1–10。</div>
     </div>
   </section>
 
-  <!-- ═════════ TAB 3 · AI 港股分析 ═════════ -->
+  <!-- TAB 3 · AI 港股分析 -->
   <section class="panel" id="panel-ai" role="tabpanel">
     <div class="sec-head">
       <div><div class="kicker" data-i18n="s3.kick">AI 研究</div>
@@ -503,8 +173,7 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
     </div>
     <div class="grid ai-grid">
       <div class="card gauge-card rv">
-        <span class="stamp" data-i18n="common.demo">示範數據</span>
-        <h3 data-i18n="s3.sent">AI 綜合情緒指數<small>Composite sentiment across 82 HK stocks</small></h3>
+        <h3 data-i18n="s3.sent">AI 綜合情緒指數</h3>
         <svg class="gauge" viewBox="0 0 200 118" aria-hidden="true">
           <defs><linearGradient id="ggrad" x1="0" y1="0" x2="1" y2="0">
             <stop offset="0" stop-color="var(--down)"/><stop offset=".5" stop-color="var(--gold)"/><stop offset="1" stop-color="var(--up)"/>
@@ -513,10 +182,10 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
           <path class="fillArc" id="gFill" d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke-width="13" stroke-linecap="round" stroke-dasharray="251.3" stroke-dashoffset="251.3"/>
           <g class="needle" id="gNeedle"><line x1="100" y1="100" x2="100" y2="34" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="var(--gold)"/></g>
         </svg>
-        <div class="g-score num" id="gScore">64</div>
-        <div class="g-word up" id="gWord">偏多</div>
+        <div class="g-score num" id="gScore">—</div>
+        <div class="g-word up" id="gWord"></div>
         <div class="ai-line"><span data-i18n="s3.oneliner" style="font-weight:800">今日 AI 觀點</span><br><span id="aiLine"></span><span class="cursor"></span></div>
-        <button class="btn" id="regenBtn" style="margin-top:12px">✦ <span data-i18n="s3.regen">重新生成</span></button>
+        <button class="btn" id="regenBtn" style="margin-top:12px">✦ <span data-i18n="s3.regen">換一句</span></button>
       </div>
       <div class="grid ai-reports" id="aiCards"></div>
     </div>
@@ -527,7 +196,7 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
     </div>
   </section>
 
-  <!-- ═════════ TAB 4 · 市場數據 ═════════ -->
+  <!-- TAB 4 · 市場數據 -->
   <section class="panel" id="panel-data" role="tabpanel">
     <div class="sec-head">
       <div><div class="kicker" data-i18n="s4.kick">市場數據</div>
@@ -537,7 +206,7 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
     <div class="grid md-grid" id="mdGrid"></div>
   </section>
 
-  <!-- ═════════ TAB 5 · 投資格言 ═════════ -->
+  <!-- TAB 5 · 投資格言 -->
   <section class="panel" id="panel-quotes" role="tabpanel">
     <div class="sec-head">
       <div><div class="kicker" data-i18n="s5.kick">投資格言</div>
@@ -562,7 +231,6 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
   </section>
 </main>
 
-<!-- ══ RISK STRIP + FOOTER ══ -->
 <div class="risk-strip"><div class="wrap" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
   ⚠️ <span data-i18n="f.riskShort">投資涉及風險,證券價格可升可跌,過往表現並非未來表現的指標。</span>
   <button id="btnDisc" data-i18n="f.discLink">閱讀完整免責聲明 →</button>
@@ -573,9 +241,10 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
     <div class="f-grid">
       <div>
         <h4 data-i18n="f.about">關於我們</h4>
-        <p data-i18n="f.aboutBody">滙港脈搏由本地數據工程師與財經編輯組成,以開源網頁技術打造免費、雙語、清晰的港股資訊平台。我們相信:數據要坦白,觀點要清楚。</p>
+        <p data-i18n="f.aboutBody">hkstock.observer 以開源網頁技術打造免費、雙語、清晰的港股資訊平台。我們相信:數據要坦白,觀點要清楚。</p>
         <p style="margin-top:12px"><span data-i18n="f.visits">累計訪客</span></p>
         <div class="odo" id="odoTotal" aria-live="polite"></div>
+        <p style="margin-top:6px;font-size:12px;color:var(--muted)"><span data-i18n="f.today">今日到訪</span>:<b class="num" id="odoToday"> —</b></p>
       </div>
       <div>
         <h4 data-i18n="f.links">快速連結</h4>
@@ -584,34 +253,32 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
       <div>
         <h4 data-i18n="f.contact">聯絡我們</h4>
         <ul>
-          <li>✉ info@hkmarketpulse.hk</li>
-          <li data-i18n="f.loc">📍 香港・數碼港</li>
+          <li>✉ hello@hkstock.observer</li>
           <li><button class="btn" id="btnCt" style="margin-top:6px" data-i18n="f.ctBtn">發送訊息</button></li>
         </ul>
       </div>
       <div>
         <h4 data-i18n="f.disc">免責聲明</h4>
         <p data-i18n="f.discShort">本網站內容僅供參考,不構成任何投資建議。投資涉及風險。</p>
-        <p style="margin-top:12px;font-size:11.5px" data-i18n="f.dataNote">所有報價、因子評分與 AI 內容均為示範/模擬數據,並非即時市場資訊。</p>
+        <p style="margin-top:12px;font-size:11.5px" data-i18n="f.dataNote">數據於每個交易日收市後由自動化流程生成並更新。</p>
       </div>
     </div>
-    <div class="disc-box" data-i18n="f.discLong">本網站所載一切內容僅供參考及教育用途,並不構成任何投資建議、要約、招攬或推薦。證券及衍生工具價格可升可跌,投資者或會損失全部本金。過往表現、模擬數據與預測並非未來表現的指標。閣下應按本身的投資目標、財務狀況及風險承受能力,尋求獨立專業意見。本網站概不就因使用本網站內容而引致的任何損失承擔責任。</div>
+    <div class="disc-box" data-i18n="f.discLong">本網站所載一切內容僅供參考及教育用途,並不構成任何投資建議、要約、招攬或推薦。證券及衍生工具價格可升可跌,投資者或會損失全部本金。過往表現並非未來表現的指標。閣下應按本身的投資目標、財務狀況及風險承受能力,尋求獨立專業意見。</div>
     <div class="f-bottom">
-      <span>© 2026 HK Market Pulse · <span data-i18n="f.rights">僅供示範 Demo purposes only</span></span>
-      <span data-i18n="f.made">以 Vanilla JS 製於香港 · Made with vanilla JS in Hong Kong</span>
+      <span>© 2026 hkstock.observer · <span data-i18n="f.rights">保留所有權利</span></span>
+      <span data-i18n="f.made">以 Vanilla JS 建構 · Built with vanilla JS</span>
     </div>
   </div>
 </footer>
 
 <button class="toTop" id="toTop" aria-label="Back to top">↑</button>
 
-<!-- ══ MODALS ══ -->
 <div class="mback" id="modalDisc" role="dialog" aria-modal="true">
   <div class="modal">
     <button class="x" data-close aria-label="Close">✕</button>
     <h3 data-i18n="m.disc.title">免責聲明及風險警告</h3>
     <p data-i18n="m.disc.p1">本網站所有內容(包括但不限於圖表、因子評分、AI 生成摘要及市場數據)僅供參考及教育用途,並不構成任何投資建議、要約、招攬、推薦或認購任何證券的邀請。</p>
-    <p data-i18n="m.disc.p2">投資涉及風險。證券及衍生工具的價格可升可跌,投資者可能損失全部本金。過往表現並非未來表現的指標。本網站展示的數據為模擬示範數據,並非即時市場報價,可能存在延遲、錯誤或遺漏。</p>
+    <p data-i18n="m.disc.p2">投資涉及風險。證券及衍生工具的價格可升可跌,投資者可能損失全部本金。過往表現並非未來表現的指標。本網站數據於收市後更新,並非即時報價,可能存在延遲、錯誤或遺漏。</p>
     <p data-i18n="m.disc.p3">閣下在作出任何投資決定前,應細閱有關產品的銷售文件,並按本身的投資目標、財務狀況及風險承受能力,徵詢獨立專業意見。本網站及其營運者概不就因使用或依賴本網站內容而直接或間接引致的任何損失或損害承擔責任。</p>
   </div>
 </div>
@@ -619,7 +286,7 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
   <div class="modal">
     <button class="x" data-close aria-label="Close">✕</button>
     <h3 data-i18n="m.ct.title">聯絡我們</h3>
-    <p data-i18n="m.ct.note">歡迎提供意見或查詢;亦可直接電郵 info@hkmarketpulse.hk。</p>
+    <p data-i18n="m.ct.note">歡迎提供意見或查詢;亦可直接電郵 hello@hkstock.observer。</p>
     <form id="ctForm" novalidate>
       <div class="field"><label for="cName" data-i18n="form.name">姓名</label><input id="cName" required><span class="err" data-i18n="form.nameErr">請輸入姓名</span></div>
       <div class="field"><label for="cMail" data-i18n="form.email">電郵</label><input id="cMail" type="email" required><span class="err" data-i18n="form.emailErr">請輸入有效電郵</span></div>
@@ -630,459 +297,6 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
 </div>
 <div id="toastWrap" aria-live="polite"></div>
 <noscript><div style="padding:20px;text-align:center">請啟用 JavaScript 以瀏覽本網站。Please enable JavaScript.</div></noscript>
-
-<script>
-'use strict';
-/* ═════════════════════ HELPERS ═════════════════════ */
-const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
-const state={lang:(navigator.language||'').toLowerCase().startsWith('zh')?'zh':'en', tab:'overview'};
-const L=()=>state.lang, other=()=>L()==='zh'?'en':'zh';
-const fmt=(n,d=2)=>n.toLocaleString(L()==='zh'?'zh-HK':'en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
-const fmtB=n=>(L()==='zh'?fmt(n,1)+' 億':'HK$'+fmt(n,1)+'B');
-const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
-
-/* ═════════════════════ I18N ═════════════════════ */
-const I18N={
-zh:{'skip':'跳到主要内容','brand.tag':'滙港脈搏・雙語港股數據研究站','common.live':'模擬實時','common.demo':'示範數據','common.updated':'最後更新','common.refresh':'重新整理',
-'nav.overview':'大市總覽','nav.overview.cap':'Market Overview','nav.factors':'藍籌四層因子分析','nav.factors.cap':'Factor Matrix','nav.ai':'AI 港股分析','nav.ai.cap':'AI Insights','nav.data':'市場數據','nav.data.cap':'Market Data','nav.quotes':'投資格言','nav.quotes.cap':'Investment Wisdom',
-'s1.kick':'大市總覽','s1.title':'恒指走勢與核心指標','s1.sub':'即時掌握大市脈搏:指數走勢、成交、北水與市場廣度。','s1.hsi':'恒生指數','s1.prev':'前收','s1.open':'開市','s1.high':'最高','s1.low':'最低','s1.vol':'成交量','s1.volUnit':'億股','s1.dashNote':'虛線為前收市價 · 圖表為模擬數據','s1.turnoverChg':'高於五日平均','s1.day9':'連續9日','s1.breadth':'市場廣度(主板)','s1.up':'上升','s1.down':'下跌','s1.flat':'平盤','s1.today':'今日要點','s1.note1t':'期指結算','s1.note1b':'下週結算,結算日前後波動或加大。','s1.note2t':'沽空比率','s1.note2b':'高於五年中位數,短線留意淡倉回補。','s1.ttT':'時間','s1.ttP':'指數','s1.ttC':'較前收',
-'r.1d':'1日','r.5d':'5日','r.1m':'1月','r.3m':'3月','r.1y':'1年',
-'kpi.hstech':'恒生科技指數','kpi.hscei':'國企指數','kpi.turnover':'大市成交額','kpi.south':'北水淨流入(今日)',
-'s2.kick':'藍籌分析','s2.title':'四層因子矩陣','s2.sub':'以估值、動能、質素、技術四個維度掃描恒指成份股。點擊欄位排序,點擊個股查看詳情。','s2.method':'方法:四項因子各佔 25%,評分 1–10;數據僅供示範。','s2.stock':'股票','s2.px':'價格 · 變動','s2.comp':'綜合','s2.score':'綜合評分','s2.note':'分析師筆記',
-'f.v':'估值','f.vd':'市盈率 · 市帳率 · 股息率','f.m':'動能','f.md':'3/6/12個月相對強弱','f.q':'質素','f.qd':'ROE · 盈利穩定性 · 槓桿','f.t':'技術','f.td':'均線形態 · RSI · 突破',
-'flt.all':'全部','flt.v':'價值之選','flt.m':'動能領先','flt.q':'質素首選','flt.t':'技術突破',
-'s3.kick':'AI 研究','s3.title':'AI 港股分析','s3.sub':'由大型語言模型生成、經編輯校閱的研究摘要與市場情緒量度。','s3.sent':'AI 綜合情緒指數','s3.sentSub':'覆蓋 82 隻港股之綜合情緒','s3.oneliner':'今日 AI 觀點','s3.regen':'重新生成','s3.read':'閱讀全文','s3.bull':'偏多','s3.bear':'偏淡','s3.neutral':'中性','s3.caut':'審慎','s3.conf':'模型信心','s3.stat1':'訊號命中率(回測)','s3.stat2':'覆蓋成份股','s3.stat3':'更新頻率','s3.daily':'每日','s3.min':'分鐘',
-'s4.kick':'市場數據','s4.title':'利率、匯率與資金流','s4.sub':'宏觀與市場結構一覽:拆息、聯繫匯率、商品、沽空與集資。','g.rates':'港美利率','g.fx':'匯率','g.global':'環球商品與風險','g.struct':'港股結構','g.perf':'指數階段表現','g.sector':'行業熱力圖(1日)','d.hO':'隔夜','d.h1':'1個月','d.h3':'3個月','d.pegb':'強方保證 7.75','d.pegs':'弱方保證 7.85','d.usdhkd':'美元兌港元','d.usdcnh':'美元兌離岸人民幣','d.us10':'美債 10 年期','d.gold':'倫敦金 (US$/oz)','d.brent':'布蘭特原油 (US$)','d.vix':'VIX 波動指數','d.dxy':'美元指數','d.short':'沽空比率','d.margin':'孖展結餘','d.sbT':'北水今日','d.sbY':'北水年初至今','d.ipo':'IPO 集資 (YTD)','d.w':'比重','d.m1':'1個月','d.m3':'3個月','d.ytd':'年初至今','d.vsAvg':'較五日平均','d.yoy':'按年',
-'s5.kick':'投資格言','s5.title':'前輩智慧,簡短記取','s5.sub':'從經典投資格言中提煉的簡短智慧,中英對照。','s5.seal':'格言',
-'f.about':'關於我們','f.aboutBody':'滙港脈搏由本地數據工程師與財經編輯組成,以開源網頁技術打造免費、雙語、清晰的港股資訊平台。我們相信:數據要坦白,觀點要清楚。','f.links':'快速連結','f.contact':'聯絡我們','f.ctBtn':'發送訊息','f.loc':'📍 香港・數碼港','f.disc':'免責聲明','f.discShort':'本網站內容僅供參考,不構成任何投資建議。投資涉及風險。','f.discLink':'閱讀完整免責聲明 →','f.dataNote':'所有報價、因子評分與 AI 內容均為示範/模擬數據,並非即時市場資訊。','f.discLong':'本網站所載一切內容僅供參考及教育用途,並不構成任何投資建議、要約、招攬或推薦。證券及衍生工具價格可升可跌,投資者或會損失全部本金。過往表現、模擬數據與預測並非未來表現的指標。閣下應按本身的投資目標、財務狀況及風險承受能力,尋求獨立專業意見。本網站概不就因使用本網站內容而引致的任何損失承擔責任。','f.visits':'累計訪客','f.riskShort':'投資涉及風險,證券價格可升可跌,過往表現並非未來表現的指標。','f.rights':'僅供示範 Demo purposes only','f.made':'以 Vanilla JS 製於香港 · Made with vanilla JS in Hong Kong','f.top':'回到頂端',
-'m.disc.title':'免責聲明及風險警告','m.disc.p1':'本網站所有內容(包括但不限於圖表、因子評分、AI 生成摘要及市場數據)僅供參考及教育用途,並不構成任何投資建議、要約、招攬、推薦或認購任何證券的邀請。','m.disc.p2':'投資涉及風險。證券及衍生工具的價格可升可跌,投資者可能損失全部本金。過往表現並非未來表現的指標。本網站展示的數據為模擬示範數據,並非即時市場報價,可能存在延遲、錯誤或遺漏。','m.disc.p3':'閣下在作出任何投資決定前,應細閱有關產品的銷售文件,並按本身的投資目標、財務狀況及風險承受能力,徵詢獨立專業意見。本網站及其營運者概不就因使用或依賴本網站內容而直接或間接引致的任何損失或損害承擔責任。','m.ct.title':'聯絡我們','m.ct.note':'歡迎提供意見或查詢;亦可直接電郵 info@hkmarketpulse.hk。','form.name':'姓名','form.email':'電郵','form.msg':'內容','form.send':'發送訊息','form.nameErr':'請輸入姓名','form.emailErr':'請輸入有效電郵','form.msgErr':'請輸入內容','form.ok':'感謝來訊,我們會於兩個工作天內回覆。','toast.refresh':'已更新(模擬數據)','toast.report':'完整版報告將於正式上線時提供'},
-en:{'skip':'Skip to content','brand.tag':'Bilingual HK Equities Research Desk','common.live':'SIMULATED LIVE','common.demo':'Demo data','common.updated':'Last updated','common.refresh':'Refresh',
-'nav.overview':'Market Overview','nav.overview.cap':'大市總覽','nav.factors':'Blue-chip Factor Matrix','nav.factors.cap':'藍籌四層因子','nav.ai':'AI Insights','nav.ai.cap':'AI 港股分析','nav.data':'Market Data','nav.data.cap':'市場數據','nav.quotes':'Investment Wisdom','nav.quotes.cap':'投資格言',
-'s1.kick':'MARKET OVERVIEW','s1.title':'HSI Trend & Core Indicators','s1.sub':'Track the broad market: index trend, turnover, southbound flows and breadth.','s1.hsi':'Hang Seng Index','s1.prev':'Prev Close','s1.open':'Open','s1.high':'High','s1.low':'Low','s1.vol':'Volume','s1.volUnit':'B shs','s1.dashNote':'Dashed line = previous close · chart shows simulated data','s1.turnoverChg':'Above 5-day avg','s1.day9':'9th straight day','s1.breadth':'Market Breadth (Main Board)','s1.up':'Advancers','s1.down':'Decliners','s1.flat':'Unchanged','s1.today':"Today's Highlights",'s1.note1t':'Futures Settlement','s1.note1b':'August futures settle next week; expect higher volatility around the date.','s1.note2t':'Short-selling Ratio','s1.note2b':'Above the 5-year median; watch for short covering.','s1.ttT':'Time','s1.ttP':'Index','s1.ttC':'vs Prev',
-'r.1d':'1D','r.5d':'5D','r.1m':'1M','r.3m':'3M','r.1y':'1Y',
-'kpi.hstech':'HSTECH Index','kpi.hscei':'HSCEI (China Enterprises)','kpi.turnover':'Market Turnover','kpi.south':'Southbound Net (Today)',
-'s2.kick':'BLUE-CHIP FACTORS','s2.title':'Four-layer Factor Matrix','s2.sub':'Scan HSI constituents across valuation, momentum, quality and technicals. Click headers to sort; click a stock for detail.','s2.method':'Method: equal 25% weight per factor, scored 1–10. Demo data only.','s2.stock':'Stock','s2.px':'Price · Chg','s2.comp':'Composite','s2.score':'Composite score','s2.note':'Analyst note',
-'f.v':'Valuation','f.vd':'P/E · P/B · Dividend yield','f.m':'Momentum','f.md':'3/6/12M relative strength','f.q':'Quality','f.qd':'ROE · Earnings stability · Leverage','f.t':'Technicals','f.td':'MA structure · RSI · Breakouts',
-'flt.all':'All','flt.v':'Value picks','flt.m':'Momentum leaders','flt.q':'Quality picks','flt.t':'Technical breakouts',
-'s3.kick':'AI RESEARCH','s3.title':'AI-powered HK Insights','s3.sub':'Model-generated, editor-reviewed research briefs and sentiment gauges.','s3.sent':'AI Composite Sentiment','s3.sentSub':'Across 82 HK stocks','s3.oneliner':"Today's AI take",'s3.regen':'Regenerate','s3.read':'Read report','s3.bull':'Bullish','s3.bear':'Bearish','s3.neutral':'Neutral','s3.caut':'Cautious','s3.conf':'Model confidence','s3.stat1':'Signal hit rate (backtest)','s3.stat2':'Constituents covered','s3.stat3':'Update cadence','s3.daily':'Daily','s3.min':'min',
-'s4.kick':'MARKET DATA','s4.title':'Rates, FX & Flows','s4.sub':'Macro and market structure at a glance: HIBOR, the peg, commodities, shorting and IPOs.','g.rates':'HK & US Rates','g.fx':'Foreign Exchange','g.global':'Global & Risk','g.struct':'HK Market Structure','g.perf':'Index Performance','g.sector':'Sector Heatmap (1D)','d.hO':'Overnight','d.h1':'1 Month','d.h3':'3 Months','d.pegb':'Strong-side 7.75','d.pegs':'Weak-side 7.85','d.usdhkd':'USD/HKD','d.usdcnh':'USD/CNH','d.us10':'US 10-Year','d.gold':'Gold (US$/oz)','d.brent':'Brent Crude (US$)','d.vix':'VIX','d.dxy':'Dollar Index','d.short':'Short-selling ratio','d.margin':'Margin balance','d.sbT':'Southbound today','d.sbY':'Southbound YTD','d.ipo':'IPO proceeds (YTD)','d.w':'Weight','d.m1':'1M','d.m3':'3M','d.ytd':'YTD','d.vsAvg':'vs 5-day avg','d.yoy':'YoY',
-'s5.kick':'INVESTMENT WISDOM','s5.title':'Timeless lessons, briefly kept','s5.sub':'Bite-size wisdom from classic investing maxims, side by side in Chinese and English.','s5.seal':'格言',
-'f.about':'About Us','f.aboutBody':'HK Market Pulse is built by HK data engineers and finance editors using open web technology — a free, bilingual, clear window into HK equities. Honest data, clear views.','f.links':'Quick Links','f.contact':'Contact Us','f.ctBtn':'Send message','f.loc':'📍 Cyberport, Hong Kong','f.disc':'Disclaimer','f.discShort':'Content is for reference only and is not investment advice. Investment involves risks.','f.discLink':'Read full disclaimer →','f.dataNote':'All quotes, factor scores and AI content are demo/simulated data, not live market information.','f.discLong':'All content on this website is provided for reference and educational purposes only and does not constitute investment advice, an offer, solicitation or recommendation. Prices of securities and derivatives may go up as well as down; investors may lose their entire capital. Past performance, simulated data and forecasts are not indicative of future results. You should seek independent professional advice based on your own objectives, financial situation and risk tolerance. The website and its operators accept no liability for any loss arising from the use of its content.','f.visits':'Total visitors','f.riskShort':'Investment involves risks. Prices may go up or down; past performance is not indicative of future results.','f.rights':'Demo purposes only','f.made':'Made with vanilla JS in Hong Kong','f.top':'Back to top',
-'m.disc.title':'Disclaimer & Risk Warning','m.disc.p1':'All content on this website (including charts, factor scores, AI-generated summaries and market data) is for reference and educational purposes only and does not constitute investment advice, an offer, solicitation, recommendation or invitation to subscribe for securities.','m.disc.p2':'Investment involves risks. Prices may go up or down and investors may lose their entire capital. Past performance is not indicative of future results. Data shown here is simulated demo data, not live market quotes, and may contain delays, errors or omissions.','m.disc.p3':'Before making any investment decision, read the relevant offering documents and seek independent professional advice suited to your objectives, financial situation and risk tolerance. The website and its operators accept no liability for any direct or indirect loss arising from use of, or reliance on, this content.','m.ct.title':'Contact Us','m.ct.note':'Questions and feedback welcome — or email info@hkmarketpulse.hk directly.','form.name':'Name','form.email':'Email','form.msg':'Message','form.send':'Send message','form.nameErr':'Please enter your name','form.emailErr':'Please enter a valid email','form.msgErr':'Please enter a message','form.ok':'Thanks! We will reply within two business days.','toast.refresh':'Refreshed (demo data)','toast.report':'Full reports will be available at launch'}
-};
-const t=k=>(I18N[L()]&&I18N[L()][k])||k;
-const pick=o=>typeof o==='object'&&o!==null?(o[L()]??''):o;
-
-/* ═════════════════════ DEMO DATA (replace with real APIs) ═════════════════════ */
-const TICKER=[
- {code:'HSI',zh:'恒生指數',en:'HSI',px:25838.62,chg:1.24},{code:'HSTECH',zh:'恒生科技',en:'HSTECH',px:5672.40,chg:1.86},
- {code:'HSCEI',zh:'國企指數',en:'HSCEI',px:9156.33,chg:0.92},{code:'0700',zh:'騰訊',en:'Tencent',px:458.20,chg:2.15},
- {code:'9988',zh:'阿里巴巴',en:'Alibaba',px:118.40,chg:3.05},{code:'0005',zh:'滙控',en:'HSBC',px:71.35,chg:-0.28},
- {code:'1299',zh:'友邦',en:'AIA',px:62.85,chg:0.88},{code:'1810',zh:'小米',en:'Xiaomi',px:54.65,chg:2.44},
- {code:'0941',zh:'中移動',en:'China Mobile',px:82.10,chg:0.31},{code:'0939',zh:'建行',en:'CCB',px:7.21,chg:-0.55},
- {code:'0388',zh:'港交所',en:'HKEX',px:372.40,chg:1.62},{code:'3690',zh:'美團',en:'Meituan',px:143.70,chg:2.87},
- {code:'USDHKD',zh:'美元兌港元',en:'USD/HKD',px:7.812,chg:-0.02,d:3},{code:'XAU',zh:'倫敦金',en:'Gold',px:2412.5,chg:0.35,d:1}];
-const HSI={px:25838.62,chg:1.24,prev:25521.37,open:25560.20,high:25871.90,low:25533.10,vol:184.2};
-const HIGHLIGHTS={zh:['恒指企穩 50 天線上方,科技股領漲。','成交額連續第五日突破二千億。','北水連續九日淨流入,今日 +92 億。','沽空比率 16.8%,短線注意回補。'],
- en:['HSI holds above its 50-day line, led by tech.','Turnover exceeds HK$200B for a fifth straight session.','Ninth straight day of southbound net buying (+HK$9.2B today).','Short-selling at 16.8% — watch for covering.']};
-const STOCKS=[
- {c:'0700',zh:'騰訊控股',en:'Tencent',px:458.2,chg:2.15,v:8,m:9,q:9,t:8,tags:{zh:['AI 概念','平台經濟'],en:['AI theme','Platforms']},note:{zh:'動能與質素兼備,遊戲與廣告復甦支撐盈利;估值仍低於十年中位數。',en:'Momentum plus quality; gaming and ads recovery supports earnings while valuation stays below its 10-yr median.'}},
- {c:'9988',zh:'阿里巴巴-W',en:'Alibaba-W',px:118.4,chg:3.05,v:9,m:8,q:7,t:8,tags:{zh:['低估值','回購'],en:['Cheap','Buybacks']},note:{zh:'回購與雲業務重估推動動能,估值分位偏低。',en:'Buybacks and cloud re-rating drive momentum; valuation percentile remains low.'}},
- {c:'1810',zh:'小米集團-W',en:'Xiaomi-W',px:54.65,chg:2.44,v:6,m:9,q:7,t:9,tags:{zh:['電動車','AIoT'],en:['EV','AIoT']},note:{zh:'技術面強勢,電動車交付量為關鍵催化劑。',en:'Technically strong; EV deliveries are the key catalyst.'}},
- {c:'0388',zh:'香港交易所',en:'HKEX',px:372.4,chg:1.62,v:5,m:8,q:9,t:8,tags:{zh:['成交量受益','壟斷優勢'],en:['Volume play','Moat']},note:{zh:'成交與 IPO 復甦直接受益者,質素極高但估值不便宜。',en:'Direct beneficiary of turnover and IPO revival; superb quality but not cheap.'}},
- {c:'1299',zh:'友邦保險',en:'AIA',px:62.85,chg:0.88,v:6,m:5,q:9,t:5,tags:{zh:['質素之選','回購'],en:['Quality','Buybacks']},note:{zh:'長線質素核心;短期動能偏弱,適合漸進吸納。',en:'Long-term quality core; momentum soft near term — accumulate gradually.'}},
- {c:'0005',zh:'滙豐控股',en:'HSBC',px:71.35,chg:-0.28,v:7,m:6,q:8,t:6,tags:{zh:['高息','回購'],en:['High yield','Buybacks']},note:{zh:'高息加回購,利率回落下留意淨息差壓力。',en:'Yield plus buybacks; watch NIM pressure as rates fall.'}},
- {c:'0941',zh:'中國移動',en:'China Mobile',px:82.10,chg:0.31,v:7,m:7,q:8,t:7,tags:{zh:['高息','算力'],en:['High yield','Compute']},note:{zh:'現金流穩定,算力與數據要素提供第二增長曲線。',en:'Stable cash flow; compute and data assets offer a second growth curve.'}},
- {c:'3690',zh:'美團-W',en:'Meituan-W',px:143.7,chg:2.87,v:7,m:8,q:7,t:8,tags:{zh:['本地生活','競爭緩和'],en:['Local services','Easing rivalry']},note:{zh:'競爭格局改善,利潤率趨勢向上。',en:'Competitive landscape improving; margin trend upward.'}},
- {c:'0939',zh:'建設銀行',en:'CCB',px:7.21,chg:-0.55,v:9,m:4,q:7,t:5,tags:{zh:['高息','內銀'],en:['High yield','Ccbanks']},note:{zh:'估值與股息率吸引,動能疲弱,屬防守型配置。',en:'Valuation and yield attractive but momentum weak — a defensive holding.'}},
- {c:'0883',zh:'中國海洋石油',en:'CNOOC',px:19.84,chg:0.62,v:8,m:7,q:8,t:7,tags:{zh:['高息','能源'],en:['High yield','Energy']},note:{zh:'低開採成本加高派息,油價區間內表現穩健。',en:'Low lifting cost plus high payout; solid within the oil price range.'}},
- {c:'9618',zh:'京東集團-SW',en:'JD.com-SW',px:128.3,chg:1.44,v:9,m:7,q:6,t:7,tags:{zh:['低估值','補貼戰'],en:['Cheap','Subsidy war']},note:{zh:'估值偏低,但零售補貼戰令利潤能見度下降。',en:'Cheap, but the retail subsidy war lowers profit visibility.'}},
- {c:'2318',zh:'中國平安',en:'Ping An',px:52.30,chg:0.95,v:7,m:6,q:7,t:6,tags:{zh:['內險','地產敞口'],en:['Insurance','Property exposure']},note:{zh:'新業務價值回升,內房相關減值風險仍未完全出清。',en:'NBV recovering; property-linked impairment risk not fully cleared.'}},
- {c:'0027',zh:'銀河娛樂',en:'Galaxy Ent',px:41.15,chg:1.12,v:6,m:7,q:6,t:7,tags:{zh:['博彩復甦','澳門'],en:['Gaming recovery','Macau']},note:{zh:'澳門人流持續改善,估值修復需時。',en:'Macau visitor flows improving steadily; valuation repair takes time.'}},
- {c:'1024',zh:'快手-W',en:'Kuaishou-W',px:55.80,chg:2.02,v:7,m:8,q:6,t:8,tags:{zh:['短視頻','AI 應用'],en:['Short video','AI apps']},note:{zh:'電商與廣告增長強勁,AI 應用落地領先。',en:'E-commerce and ads growing fast; ahead in AI application roll-out.'}},
- {c:'0016',zh:'新鴻基地產',en:'SHK Properties',px:96.40,chg:-0.42,v:7,m:4,q:7,t:4,tags:{zh:['本土地產','減息受益'],en:['HK property','Rate-cut play']},note:{zh:'減息週期中具重估潛力,惟技術面仍弱。',en:'Re-rating potential in a cutting cycle, though technicals remain weak.'}},
- {c:'2628',zh:'中國人壽',en:'China Life',px:16.92,chg:0.36,v:8,m:5,q:6,t:5,tags:{zh:['內險','債市敏感'],en:['Insurance','Bond-sensitive']},note:{zh:'估值偏低,盈利對投資收益波動敏感。',en:'Cheap, but earnings are sensitive to investment returns.'}}];
-STOCKS.forEach(s=>s.comp=+((s.v+s.m+s.q+s.t)/4).toFixed(1));
-const REPORTS=[
- {date:'2026-08-05',model:'Qwen3-Max',sent:'bull',conf:62,read:6,zhT:'恒指下半年情境推演:資金、盈利、估值三線並進',enT:'HSI H2 scenarios: flows, earnings and valuation converge',
-  zhA:'南水持續流入疊加盈利上修,模型將下半年基準情境目標區間上調至 26,800–27,500;主要風險為美債利率反覆與地緣事件。',enA:'Sustained southbound inflows plus earnings upgrades lift our base-case HSI range to 26,800–27,500; the key risk remains UST yield whipsaw.',tags:{zh:['資金流','情境分析'],en:['Flows','Scenarios']}},
- {date:'2026-08-04',model:'Qwen3-Max · Vision',sent:'neutral',conf:55,read:8,zhT:'港股 AI 產業鏈掃描:算力先行,應用變現分化',enT:"HK's AI chain: compute leads, monetisation diverges",
-  zhA:'算力相關訂單能見度最高;應用層估值已反映樂觀預期。模型建議以因子組合取代單一主題押注,並控制單一主題倉位上限。',enA:'Compute order visibility is highest; application-layer valuations already price in optimism. Prefer factor baskets over single-theme bets, with a theme-cap on position size.',tags:{zh:['AI 產業鏈'],en:['AI chain']}},
- {date:'2026-08-01',model:'Qwen3-Max',sent:'caut',conf:58,read:7,zhT:'高息股壓力測試:利率路徑下的電訊、房託與內銀',enT:'Yield stress-test: telcos, REITs and CCBanks under rate paths',
-  zhA:'若聯儲局延長高利率,股息率差距收窄,高息組合短期跑輸機率約 34%;模型建議以質素因子過濾,保留現金流最穩健的一線。',enA:'If the Fed stays higher-for-longer, the yield gap narrows — roughly 34% odds high-yield baskets underperform near term. Filter with quality; keep only the most robust cash-flow names.',tags:{zh:['壓力測試','高息'],en:['Stress test','Yield']}},
- {date:'2026-07-29',model:'Qwen3-Max · Flow',sent:'bull',conf:66,read:5,zhT:'北水追蹤:誰在買入?三大板塊吸金結構拆解',enT:'Southbound tracker: who is buying? A three-sector inflow anatomy',
-  zhA:'過去二十個交易日,科技、電訊與能源合計佔北水淨流入約 71%,被動與主動資金比例約 4:6,主動資金偏好正由龍頭擴散至二線。',enA:'Over 20 sessions, tech, telcos and energy took about 71% of net southbound inflows; the passive-to-active split is roughly 4:6, with active money broadening from leaders to second-tier names.',tags:{zh:['北水','資金流'],en:['Southbound','Flows']}}];
-const AI_LINES={zh:['模型顯示:恒指短線動能轉強,但估值分位仍處十年中位數以下,風險回報比偏正面。','北水連續九日淨流入,科技與高息兩極吸金,成交結構健康。','隱含波動率回落,適合以因子配置取代追漲殺跌。'],
- en:['Models show short-term HSI momentum improving while valuation stays below its 10-year median — risk/reward leans positive.','Nine straight sessions of southbound net inflows into tech and yield; the turnover structure looks healthy.','Implied volatility is easing; favour factor allocation over chasing moves.']};
-const QUOTES=[
- {zh:'人棄我取,人取我予。',en:'Buy what others discard; sell what others chase.',zs:'司馬遷・《史記・貨殖列傳》',es:'Sima Qian · Records of the Grand Historian'},
- {zh:'別人恐懼時我貪婪,別人貪婪時我恐懼。',en:'Be fearful when others are greedy, and greedy when others are fearful.',zs:'華倫・巴菲特',es:'Warren Buffett'},
- {zh:'時間在市場中,勝過預測市場進出。',en:'Time in the market beats timing the market.',zs:'華爾街格言',es:'Wall Street maxim'},
- {zh:'牛市在悲觀中誕生,在懷疑中成長,在樂觀中成熟,在狂熱中死亡。',en:'Bull markets are born on pessimism, grow on skepticism, mature on optimism, and die on euphoria.',zs:'鄧普頓爵士',es:'Sir John Templeton'},
- {zh:'截斷虧損,讓利潤奔跑。',en:'Cut your losses short and let your profits run.',zs:'交易第一課',es:'Trading 101'},
- {zh:'不要把所有雞蛋放在同一個籃子裡。',en:'Don\u2019t put all your eggs in one basket.',zs:'分散風險原則',es:'The diversification principle'},
- {zh:'風險來自你不知道自己在做什麼。',en:'Risk comes from not knowing what you are doing.',zs:'華倫・巴菲特',es:'Warren Buffett'},
- {zh:'市場保持非理性的時間,可以比你保持償付能力的時間更長。',en:'The market can stay irrational longer than you can stay solvent.',zs:'凱恩斯',es:'J. M. Keynes'}];
-const MD={hibor:{o:3.92,m1:3.86,m3:3.71},us10:4.28,usdhkd:7.812,usdcnh:7.14,gold:{v:2412.5,c:.4},brent:{v:78.4,c:-.6},vix:{v:14.2,c:-3.1},dxy:{v:102.8,c:.1},short:16.8,margin:2084,sbT:92.4,sbY:6128,ipo:{v:896,yoy:48},
- perf:{HSI:{m1:3.2,m3:8.9,ytd:14.6},HSTECH:{m1:5.1,m3:12.4,ytd:21.3},HSCEI:{m1:2.8,m3:7.5,ytd:12.9}},
- sectors:[{zh:'資訊科技',en:'Info Tech',w:25,c:1.8},{zh:'金融業',en:'Financials',w:28,c:-0.4},{zh:'非必需消費',en:'Cons. Discret.',w:10,c:1.2},{zh:'必需消費',en:'Cons. Staples',w:6,c:-0.3},{zh:'地產建築',en:'Properties',w:8,c:-0.8},{zh:'能源',en:'Energy',w:6,c:0.6},{zh:'電訊',en:'Telecom',w:6,c:0.2},{zh:'醫療保健',en:'Healthcare',w:5,c:-0.5},{zh:'公用事業',en:'Utilities',w:4,c:0.1},{zh:'綜合企業',en:'Conglomerates',w:2,c:-0.2}]};
-
-/* ═════════════════════ THEME & LANGUAGE ═════════════════════ */
-function setTheme(th){document.documentElement.dataset.theme=th;store.set('hkp-theme',th);renderFactorHeatCells();renderMarket();drawChart(1);}
-$('#themeBtn').onclick=()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
-function applyI18n(){
- document.documentElement.lang=L()==='zh'?'zh-HK':'en';
- document.title=L()==='zh'?'滙港脈搏 HK Market Pulse — 港股數據研究站':'HK Market Pulse — HK Equities Research';
- $$('[data-i18n]').forEach(el=>el.textContent=t(el.dataset.i18n));
- $('#langBtn').textContent=L()==='zh'?'EN':'中文';
-}
-$('#langBtn').onclick=()=>{state.lang=other();applyI18n();renderAll();toast('');};
-function renderAll(){renderTicker();renderOverview();renderFactors();renderAI();renderMarket();renderQuotes();renderFooterLinks();setLastUpdated();}
-
-/* ═════════════════════ TABS / ROUTING ═════════════════════ */
-const TABS=['overview','factors','ai','data','quotes'];
-function setTab(id,push=true){
- if(!TABS.includes(id))id='overview';
- state.tab=id;
- $$('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===id));
- $$('.panel').forEach(p=>p.classList.toggle('active',p.id==='panel-'+id));
- if(push)history.replaceState(null,'','#'+id);
- const panel=$('#panel-'+id);
- observe(panel);
- if(id==='overview')requestAnimationFrame(()=>{fitCanvas();animateChart();});
- if(id==='factors')requestAnimationFrame(animateFactorBars);
- if(id==='ai')requestAnimationFrame(()=>{animateGauge();animateConf();});
- if(id==='data')requestAnimationFrame(animateMdBars);
- window.scrollTo({top:$('.nav').offsetTop,behavior:RM?'auto':'smooth'});
-}
-$$('.tab').forEach(b=>b.onclick=()=>setTab(b.dataset.tab));
-addEventListener('hashchange',()=>setTab(location.hash.slice(1),false));
-document.addEventListener('click',e=>{const g=e.target.closest('[data-goto]');if(g){e.preventDefault();setTab(g.dataset.goto);}});
-
-/* ═════════════════════ REVEAL + COUNT-UP ═════════════════════ */
-const io=new IntersectionObserver(es=>es.forEach(en=>{
- if(!en.isIntersecting)return;
- en.target.classList.add('in');
- en.target.querySelectorAll?.('.count').forEach(runCount);
- if(en.target.classList.contains('count'))runCount(en.target);
- io.unobserve(en.target);
-}),{threshold:.12});
-function observe(root){root.querySelectorAll('.rv,.count').forEach(el=>{if(!el.classList.contains('in'))io.observe(el);});}
-function runCount(el){
- if(el.dataset.done)return;el.dataset.done=1;
- const to=parseFloat(el.dataset.to),dec=+(el.dataset.dec||0),t0=performance.now(),dur=RM?1:950;
- (function step(now){const p=clamp((now-t0)/dur,0,1),e=1-Math.pow(1-p,3);
-  el.textContent=fmt(to*e,dec);if(p<1)requestAnimationFrame(step);})(t0);
-}
-
-/* ═════════════════════ TICKER ═════════════════════ */
-function renderTicker(){
- const one=TICKER.map(d=>{const up=d.chg>=0;
-  return `<span class="titem"><span class="nm">${pick(d)||d.code}</span><b>${fmt(d.px,d.d??2)}</b><span class="${up?'up':'down'}" style="color:${up?'#ff8a80':'#5ee6a8'}">${up?'▲':'▼'} ${fmt(Math.abs(d.chg),2)}%</span></span>`;}).join('');
- $('#tickerTrack').innerHTML=one+one;
-}
-
-/* ═════════════════════ OVERVIEW ═════════════════════ */
-function renderOverview(){
- $('#hsiName').textContent=t('s1.hsi');
- $('#hsiPx').textContent=fmt(HSI.px);
- $('#hsiChg').textContent=(HSI.chg>=0?'▲ ':'▼ ')+fmt(Math.abs(HSI.chg))+'%';
- $('#hsiChg').className='chg '+(HSI.chg>=0?'up':'down');
- $('#mPrev').textContent=fmt(HSI.prev);$('#mOpen').textContent=fmt(HSI.open);
- $('#mHigh').textContent=fmt(HSI.high);$('#mLow').textContent=fmt(HSI.low);
- $('#mVol').textContent=fmt(HSI.vol,1)+' '+t('s1.volUnit');
- $('#hlList').innerHTML=pick(HIGHLIGHTS).map(h=>`<li>${h}</li>`).join('');
- $('#rangeLabel').textContent=chart.range;
-}
-function setLastUpdated(){$('#lastUpd').textContent=new Date().toLocaleTimeString(L()==='zh'?'zh-HK':'en-GB',{hour:'2-digit',minute:'2-digit'});}
-
-/* ── Canvas chart ── */
-const cvs=$('#chartCv'),ctx=cvs.getContext('2d'),wrapEl=$('#chartWrap'),tip=$('#chartTip');
-const chart={range:'1D',data:[],prev:HSI.prev,labels:[],vols:[]};
-const RCFG={'1D':{n:78,vol:.0013},'5D':{n:160,vol:.0011},'1M':{n:22,vol:.008},'3M':{n:66,vol:.011},'1Y':{n:252,vol:.016}};
-function genSeries(){
- const{n,vol}=RCFG[chart.range];const end=HSI.px;const arr=[end];let p=end;
- for(let i=1;i<n;i++){p=p/(1+(Math.random()-.484)*vol);arr.unshift(p);}
- chart.data=arr;
- chart.vols=Array.from({length:n},()=>Math.random());
- const lbl=[];const now=new Date();
- for(let i=0;i<n;i++){
-  if(chart.range==='1D'){const mins=Math.round(i/(n-1)*390);const h=9+Math.floor((30+mins)/60),m=(30+mins)%60;lbl.push(String(h).padStart(2,'0')+':'+String(m).padStart(2,'0'));}
-  else{const d=new Date(now);const perDay=chart.range==='5D'?n/5:1;d.setDate(d.getDate()-Math.round((n-1-i)*perDay));lbl.push((d.getMonth()+1)+'/'+d.getDate());}
- }
- chart.labels=lbl;
-}
-function fitCanvas(){const d=devicePixelRatio||1;const w=wrapEl.clientWidth,h=wrapEl.clientHeight;
- cvs.width=w*d;cvs.height=h*d;ctx.setTransform(d,0,0,d,0,0);}
-function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim();}
-function drawChart(prog=1,hov=-1){
- const w=wrapEl.clientWidth,h=wrapEl.clientHeight;if(w<10)return;
- ctx.clearRect(0,0,w,h);
- const d=chart.data,n=d.length,vis=Math.max(2,Math.ceil(n*prog));
- const padL=6,padR=58,padT=14,volH=h*.14,xlabH=20;
- const plotH=h-padT-volH-xlabH-8;
- let mn=Math.min(...d,chart.prev),mx=Math.max(...d,chart.prev);const pad=(mx-mn)*.08||1;mn-=pad;mx+=pad;
- const X=i=>padL+i*(w-padL-padR)/(n-1),Y=v=>padT+(mx-v)/(mx-mn)*plotH;
- const cLine=css('--line'),cMut=css('--muted'),cAcc=css('--accent'),cUp=css('--up'),cDn=css('--down');
- /* grid + right labels */
- ctx.font='10.5px IBM Plex Mono';ctx.textAlign='left';
- for(let g=0;g<=4;g++){const v=mn+(mx-mn)*g/4,y=Y(v);
-  ctx.strokeStyle=cLine;ctx.globalAlpha=.55;ctx.setLineDash([3,4]);ctx.beginPath();ctx.moveTo(padL,y);ctx.lineTo(w-padR+8,y);ctx.stroke();ctx.setLineDash([]);ctx.globalAlpha=1;
-  ctx.fillStyle=cMut;ctx.fillText(fmt(v,0),w-padR+14,y+3);}
- /* previous close */
- const yp=Y(chart.prev);ctx.strokeStyle=cMut;ctx.setLineDash([6,5]);ctx.beginPath();ctx.moveTo(padL,yp);ctx.lineTo(w-padR+8,yp);ctx.stroke();ctx.setLineDash([]);
- /* volume bars */
- const vb=plotH+padT+10;
- for(let i=0;i<vis;i++){const bw=Math.max(1,(w-padL-padR)/n*.62);
-  ctx.fillStyle=(d[i]>=(d[i-1]??d[i]))?cUp:cDn;ctx.globalAlpha=.45;
-  ctx.fillRect(X(i)-bw/2,vb+volH*(1-chart.vols[i]),bw,volH*chart.vols[i]);ctx.globalAlpha=1;}
- /* area + line */
- const grad=ctx.createLinearGradient(0,padT,0,padT+plotH);
- grad.addColorStop(0,cAcc+'');ctx.globalAlpha=.18;
- ctx.beginPath();ctx.moveTo(X(0),Y(d[0]));
- for(let i=1;i<vis;i++)ctx.lineTo(X(i),Y(d[i]));
- ctx.lineTo(X(vis-1),padT+plotH);ctx.lineTo(X(0),padT+plotH);ctx.closePath();ctx.fillStyle=grad;ctx.fill();ctx.globalAlpha=1;
- ctx.beginPath();ctx.moveTo(X(0),Y(d[0]));
- for(let i=1;i<vis;i++)ctx.lineTo(X(i),Y(d[i]));
- ctx.strokeStyle=cAcc;ctx.lineWidth=2.2;ctx.lineJoin='round';ctx.stroke();ctx.lineWidth=1;
- /* last point pulse */
- if(prog>=1){const lx=X(vis-1),ly=Y(d[vis-1]);
-  ctx.beginPath();ctx.arc(lx,ly,4,0,7);ctx.fillStyle=cAcc;ctx.fill();
-  ctx.beginPath();ctx.arc(lx,ly,9,0,7);ctx.strokeStyle=cAcc;ctx.globalAlpha=.35;ctx.stroke();ctx.globalAlpha=1;}
- /* x labels */
- ctx.fillStyle=cMut;ctx.textAlign='center';
- const steps=5;for(let g=0;g<=steps;g++){const i=Math.round((n-1)*g/steps);ctx.fillText(chart.labels[i]||'',padL+i*(w-padL-padR)/(n-1),h-6);}
- /* hover crosshair */
- if(hov>=0&&hov<n){const hx=X(hov),hy=Y(d[hov]);
-  ctx.strokeStyle=cMut;ctx.setLineDash([4,4]);ctx.beginPath();ctx.moveTo(hx,padT);ctx.lineTo(hx,padT+plotH+volH+6);ctx.stroke();ctx.setLineDash([]);
-  ctx.beginPath();ctx.arc(hx,hy,4.5,0,7);ctx.fillStyle=css('--gold');ctx.fill();ctx.strokeStyle=css('--panel');ctx.stroke();
-  const chg=(d[hov]-chart.prev)/chart.prev*100;
-  tip.style.display='block';
-  tip.innerHTML=`<div>${t('s1.ttT')} <b>${chart.labels[hov]}</b></div><div>${t('s1.ttP')} <b>${fmt(d[hov])}</b></div><div>${t('s1.ttC')} <b style="color:${chg>=0?'#ff8a80':'#5ee6a8'}">${chg>=0?'+':''}${fmt(chg,2)}%</b></div>`;
-  const tw=tip.offsetWidth;tip.style.left=clamp(hx+14,4,w-tw-8)+'px';tip.style.top=Math.max(6,hy-70)+'px';
- }else tip.style.display='none';
-}
-function animateChart(){
- if(RM){drawChart(1);return;}
- const t0=performance.now(),dur=680;
- (function f(now){const p=clamp((now-t0)/dur,0,1);drawChart(1-Math.pow(1-p,3));if(p<1)requestAnimationFrame(f);})(t0);
-}
-cvs.addEventListener('pointermove',e=>{const r=cvs.getBoundingClientRect();const n=chart.data.length;
- const i=Math.round(clamp((e.clientX-r.left-6)/(r.width-64),0,1)*(n-1));drawChart(1,i);});
-cvs.addEventListener('pointerleave',()=>drawChart(1));
-addEventListener('resize',()=>{fitCanvas();drawChart(1);});
-$('#rangeGroup').addEventListener('click',e=>{const b=e.target.closest('button[data-r]');if(!b)return;
- $$('#rangeGroup button').forEach(x=>x.classList.toggle('on',x===b));
- chart.range=b.dataset.r;$('#rangeLabel').textContent=chart.range;genSeries();fitCanvas();animateChart();});
-$('#refreshBtn').onclick=()=>{
- HSI.px=+(HSI.px*(1+(Math.random()-.45)*.004)).toFixed(2);
- HSI.chg=+((HSI.px-HSI.prev)/HSI.prev*100).toFixed(2);
- genSeries();fitCanvas();animateChart();renderOverview();setLastUpdated();toast(t('toast.refresh'));};
-
-/* ═════════════════════ FACTOR MATRIX ═════════════════════ */
-const FK=[['v','f.v','f.vd'],['m','f.m','f.md'],['q','f.q','f.qd'],['t','f.t','f.td']];
-let fSort={k:'comp',dir:-1},fFilter='all',fSel=STOCKS[0].c;
-const isDark=()=>document.documentElement.dataset.theme==='dark';
-function heat(score){const tt=score/10,hue=145-137*tt;
- return isDark()?`background:hsl(${hue} 75% 52% / .2);color:hsl(${hue} 90% 72%)`:`background:hsl(${hue} 72% 45% / .15);color:hsl(${hue} 72% 30%)`;}
-function renderFactors(){
- $('#fLegend').innerHTML=FK.map(([k,l,dd],i)=>`<span class="f-chip"><i class="sq" style="background:${['var(--accent)','var(--gold)','var(--up)','var(--down)'][i]}"></i><span><b>${t(l)}</b><br><i>${t(dd)}</i></span></span>`).join('');
- const arrow=k=>fSort.k===k?`<span class="arr">${fSort.dir<0?'▼':'▲'}</span>`:'';
- $('#fHead').innerHTML=`<th>${t('s2.stock')}</th><th>${t('s2.px')}</th>`+
-  FK.map(([k,l])=>`<th data-k="${k}">${t(l)}${arrow(k)}</th>`).join('')+
-  `<th data-k="comp" style="color:var(--gold)">${t('s2.comp')}${arrow('comp')}</th>`;
- renderFactorHeatCells();renderFactorDetail();
-}
-function filteredStocks(){
- let list=[...STOCKS];
- if(fFilter==='all')list.sort((a,b)=>b.comp-a.comp);
- else list.sort((a,b)=>b[fFilter]-a[fFilter]);
- return fFilter==='all'?list:list.slice(0,8);
-}
-function renderFactorHeatCells(){
- $('#fBody').innerHTML=filteredStocks().map(s=>{
-  const up=s.chg>=0;
-  return `<tr data-c="${s.c}" class="${s.c===fSel?'sel':''}">
-   <td class="nm"><b>${pick(s)}</b><i>${s.c}.HK</i></td>
-   <td><span class="num">${fmt(s.px)}</span> <span class="chg ${up?'up':'down'}">${up?'▲':'▼'}${fmt(Math.abs(s.chg),2)}%</span></td>
-   ${FK.map(([k])=>`<td><span class="heat" style="${heat(s[k])}">${s[k]}</span></td>`).join('')}
-   <td><span class="comp-badge" style="color:var(--gold)">${fmt(s.comp,1)}</span></td></tr>`;}).join('');
- $$('#fBody tr').forEach(tr=>tr.onclick=()=>{fSel=tr.dataset.c;renderFactorHeatCells();renderFactorDetail();animateFactorBars();});
- renderFactorDetail();
-}
-function renderFactorDetail(){
- const s=STOCKS.find(x=>x.c===fSel)||STOCKS[0];const up=s.chg>=0;
- $('#fDetail').innerHTML=`
-  <div class="id"><span class="pill">${s.c}.HK</span>
-   <div style="margin-top:8px"><b>${pick(s)}</b></div>
-   <div class="num" style="margin-top:4px">${fmt(s.px)} <span class="chg ${up?'up':'down'}">${up?'▲':'▼'}${fmt(Math.abs(s.chg),2)}%</span></div>
-   <div class="tagrow">${pick(s.tags).map(g=>`<span class="pill">${g}</span>`).join('')}</div>
-   <div style="margin-top:14px;font-size:12px;color:var(--muted)">${t('s2.score')}</div>
-   <div class="comp">${fmt(s.comp,1)}<small> / 10</small></div></div>
-  <div>${FK.map(([k,l])=>`<div class="fbar"><span>${t(l)}</span><span class="track"><i class="fill" data-w="${s[k]*10}" style="background:${['var(--accent)','var(--gold)','var(--up)','var(--down)'][FK.findIndex(f=>f[0]===k)]}"></i></span><span class="sc">${s[k]}</span></div>`).join('')}
-   <div class="f-note"><b>${t('s2.note')}:</b> ${pick(s.note)}</div></div>`;
- animateFactorBars();
-}
-function animateFactorBars(){requestAnimationFrame(()=>$$('#fDetail .fill').forEach(f=>f.style.width=f.dataset.w+'%'));}
-$('#fHead').addEventListener('click',e=>{const th=e.target.closest('th[data-k]');if(!th)return;
- const k=th.dataset.k;
- if(fSort.k===k)fSort.dir*=-1;else{fSort.k=k;fSort.dir=-1;}
- const list=filteredStocks().sort((a,b)=>(b[k]-a[k])*fSort.dir);
- $('#fBody').innerHTML='';const tmp=list;
- fFilter==='all'?null:null;
- renderSorted(tmp);
-});
-function renderSorted(list){
- $('#fBody').innerHTML=list.map(s=>{const up=s.chg>=0;
-  return `<tr data-c="${s.c}" class="${s.c===fSel?'sel':''}">
-   <td class="nm"><b>${pick(s)}</b><i>${s.c}.HK</i></td>
-   <td><span class="num">${fmt(s.px)}</span> <span class="chg ${up?'up':'down'}">${up?'▲':'▼'}${fmt(Math.abs(s.chg),2)}%</span></td>
-   ${FK.map(([k])=>`<td><span class="heat" style="${heat(s[k])}">${s[k]}</span></td>`).join('')}
-   <td><span class="comp-badge" style="color:var(--gold)">${fmt(s.comp,1)}</span></td></tr>`;}).join('');
- $$('#fBody tr').forEach(tr=>tr.onclick=()=>{fSel=tr.dataset.c;renderFactorHeatCells();});
- /* re-draw sort arrows */
- $$('#fHead th[data-k]').forEach(th=>{th.querySelector('.arr')?.remove();
-  if(th.dataset.k===fSort.k)th.insertAdjacentHTML('beforeend',`<span class="arr">${fSort.dir<0?'▼':'▲'}</span>`);});
-}
-$('#fFilters').addEventListener('click',e=>{const b=e.target.closest('.fbtn');if(!b)return;
- $$('.fbtn').forEach(x=>x.classList.toggle('on',x===b));
- fFilter=b.dataset.f;renderFactorHeatCells();});
-
-/* ═════════════════════ AI ═════════════════════ */
-let aiIdx=0,typeTimer=null;
-function renderAI(){
- const wordKey=64>=60?'s3.bull':64>=45?'s3.neutral':'s3.bear';
- $('#gWord').textContent=t(wordKey);
- $('#aiCards').innerHTML=REPORTS.map((r,i)=>{
-  const sk=r.sent==='bull'?'s3.bull':r.sent==='bear'?'s3.bear':r.sent==='caut'?'s3.caut':'s3.neutral';
-  const cls=r.sent==='bull'?'bull':r.sent==='bear'?'bear':'neutral';
-  return `<div class="card report rv">
-   <div class="top"><span class="sent ${cls}">${t(sk)}</span><span class="model-badge">${r.model}</span></div>
-   <h4>${pick({zh:r.zhT,en:r.enT})}</h4>
-   <p>${pick({zh:r.zhA,en:r.enA})}</p>
-   <div><div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-bottom:4px"><span>${t('s3.conf')}</span><b class="num">${r.conf}%</b></div><div class="conf"><i data-w="${r.conf}"></i></div></div>
-   <div class="meta"><span>📅 ${r.date}</span><span>⏱ ${r.read} ${t('s3.min')}</span>${pick(r.tags).map(g=>`<span>#${g}</span>`).join('')}</div>
-   <div class="foot"><a href="#" data-demo>${t('s3.read')} →</a></div></div>`;}).join('');
- $$('#aiCards [data-demo]').forEach(a=>a.onclick=e=>{e.preventDefault();toast(t('toast.report'));});
- observe($('#panel-ai'));typeLine();
-}
-function animateGauge(){$('#gFill').style.strokeDashoffset=251.3*(1-64/100);$('#gNeedle').style.transform=`rotate(${-90+64*1.8}deg)`;$('#gScore').textContent='64';}
-function animateConf(){requestAnimationFrame(()=>$$('#aiCards .conf i').forEach(i=>i.style.width=i.dataset.w+'%'));}
-function typeLine(){
- clearInterval(typeTimer);const line=AI_LINES[L()][aiIdx%AI_LINES[L()].length];const el=$('#aiLine');
- if(RM){el.textContent=line;return;}
- el.textContent='';let i=0;
- typeTimer=setInterval(()=>{el.textContent=line.slice(0,++i);if(i>=line.length)clearInterval(typeTimer);},18);
-}
-$('#regenBtn').onclick=()=>{aiIdx++;typeLine();};
-
-/* ═════════════════════ MARKET DATA ═════════════════════ */
-function renderMarket(){
- const g=$('#mdGrid');
- const srow=(l,v,extra='')=>`<div class="stat-row"><span class="l">${l}</span><span class="v">${v}${extra}</span></div>`;
- const pill=(c)=>`<span class="chg ${c>=0?'up':'down'}" style="font-size:11px">${c>=0?'▲':'▼'}${fmt(Math.abs(c),1)}%</span>`;
- const pegPos=clamp((MD.usdhkd-7.75)/(7.85-7.75)*100,0,100);
- g.innerHTML=`
- <div class="card rv"><span class="stamp">${t('common.demo')}</span><h3>${t('g.rates')}</h3>
-   ${[['d.hO',MD.hibor.o],['d.h1',MD.hibor.m1],['d.h3',MD.hibor.m3]].map(([k,v])=>`<div class="hrow"><span>${t(k)}</span><span class="track"><i class="fill" data-w="${v/5*100}"></i></span><span class="v">${fmt(v,2)}%</span></div>`).join('')}
-   ${srow(t('d.us10'),fmt(MD.us10,2)+'%')}</div>
- <div class="card rv"><h3>${t('g.fx')}</h3>
-   ${srow(t('d.usdhkd'),fmt(MD.usdhkd,3))}
-   <div class="peg"><div class="peg-scale"><span class="peg-dot" style="left:${pegPos}%"></span></div>
-   <div class="peg-lb"><span>${t('d.pegb')}</span><span>${t('d.pegs')}</span></div></div>
-   ${srow(t('d.usdcnh'),fmt(MD.usdcnh,2))}</div>
- <div class="card rv"><h3>${t('g.global')}</h3>
-   ${srow(t('d.gold'),fmt(MD.gold.v,1),pill(MD.gold.c))}
-   ${srow(t('d.brent'),fmt(MD.brent.v,1),pill(MD.brent.c))}
-   ${srow(t('d.vix'),fmt(MD.vix.v,1),pill(MD.vix.c))}
-   ${srow(t('d.dxy'),fmt(MD.dxy.v,1),pill(MD.dxy.c))}</div>
- <div class="card rv"><h3>${t('g.struct')}</h3>
-   <div class="donut-wrap"><div class="donut" style="background:conic-gradient(var(--down) ${MD.short}%,var(--line) 0)"><b class="num">${fmt(MD.short,1)}%</b></div>
-   <div style="flex:1"><div class="stat-row" style="border:none;padding:2px 0"><span class="l">${t('d.short')}</span></div>
-   <div style="font-size:11.5px;color:var(--muted)">${t('s1.note2b')}</div></div></div>
-   <div class="tiles" style="margin-top:12px">
-     <div class="tile"><div class="l">${t('d.margin')}</div><div class="v num">${fmtB(MD.margin)}</div></div>
-     <div class="tile"><div class="l">${t('d.sbT')}</div><div class="v num up">+${fmtB(MD.sbT)}</div></div>
-     <div class="tile"><div class="l">${t('d.sbY')}</div><div class="v num up">+${fmtB(MD.sbY)}</div></div>
-     <div class="tile"><div class="l">${t('d.ipo')}</div><div class="v num">${fmtB(MD.ipo.v)}</div><div class="s up">▲ ${MD.ipo.yoy}% ${t('d.yoy')}</div></div>
-   </div></div>
- <div class="card wide rv"><h3>${t('g.perf')}<small>%</small></h3>
-   ${Object.entries(MD.perf).map(([ix,p])=>`<div class="perf-row"><b>${ix}</b><div class="bars">
-     ${[['d.m1',p.m1],['d.m3',p.m3],['d.ytd',p.ytd]].map(([k,v])=>`<div class="pbar"><span>${t(k)}</span><span class="track"><i class="fill ${v>=0?'':'dn'}" data-w="${clamp(Math.abs(v)/25*100,2,100)}" style="background:${v>=0?'var(--up)':'var(--down)'}"></i></span><span class="v ${v>=0?'up':'down'}">${v>=0?'+':''}${fmt(v,1)}%</span></div>`).join('')}
-   </div></div>`).join('')}</div>
- <div class="card full rv"><h3>${t('g.sector')}</h3>
-   <div class="sector-heat">${MD.sectors.map(s=>{
-     const tt=clamp((s.c+2)/4,0,1),hue=145-137*tt,fg=isDark()?`hsl(${hue} 85% 74%)`:`hsl(${hue} 70% 30%)`;
-     return `<div class="scell" style="background:hsl(${hue} 72% 46% / ${isDark()?.2:.15});color:${fg};flex-grow:${s.w}" title="${t('d.w')} ${s.w}%"><b>${pick(s)}</b><span class="c">${s.c>=0?'+':''}${fmt(s.c,1)}%</span><span class="w">${t('d.w')} ${s.w}%</span></div>`;}).join('')}
-   </div></div>`;
- observe($('#panel-data'));
-}
-function animateMdBars(){requestAnimationFrame(()=>$$('#mdGrid .fill').forEach(f=>f.style.width=f.dataset.w+'%'));}
-
-/* ═════════════════════ QUOTES ═════════════════════ */
-let qIdx=0,qTimer=null;const QD=7000;
-function showQuote(i){
- qIdx=(i+QUOTES.length)%QUOTES.length;const q=QUOTES[qIdx];
- const box=$('#panel-quotes .quote-card');
- box.style.animation='none';void box.offsetWidth;box.style.animation='';
- $('#qText').textContent='「'+q[L()==='zh'?'zh':'en']+'」';
- $('#qEn').textContent=L()==='zh'?q.en:'「'+q.zh+'」';
- $('#qSrc').textContent='— '+(L()==='zh'?q.zs:q.es);
- const p=$('#qProg');p.classList.remove('run');void p.offsetWidth;p.style.setProperty('--qd',QD+'ms');if(!RM)p.classList.add('run');
- clearTimeout(qTimer);if(!RM)qTimer=setTimeout(()=>showQuote(qIdx+1),QD);
-}
-function renderQuotes(){
- showQuote(qIdx);
- $('#quoteChips').innerHTML=QUOTES.map((q,i)=>`<div class="card qchip rv" data-i="${i}"><p>「${q.zh}」</p><span>${q.zs}</span></div>`).join('');
- $$('.qchip').forEach(c=>c.onclick=()=>showQuote(+c.dataset.i));
- observe($('#panel-quotes'));
-}
-$('#qPrev').onclick=()=>showQuote(qIdx-1);
-$('#qNext').onclick=()=>showQuote(qIdx+1);
-
-/* ═════════════════════ FOOTER / COUNTER / MODALS / TOAST ═════════════════════ */
-function renderFooterLinks(){
- $('#fLinks').innerHTML=TABS.map(id=>`<li><a href="#${id}" data-goto="${id}">${t('nav.'+id)}</a></li>`).join('')+
-  `<li><a href="#" id="lnDisc">${t('f.disc')}</a></li><li><a href="#" id="lnCt">${t('f.ctBtn')}</a></li>`;
- $('#lnDisc').onclick=e=>{e.preventDefault();openModal('#modalDisc');};
- $('#lnCt').onclick=e=>{e.preventDefault();openModal('#modalCt');};
-}
-function odo(el,val){
- const s=String(val).padStart(6,'0');el.innerHTML=[...s].map(d=>`<span>${d}</span>`).join('');
- if(RM)return;
- el.querySelectorAll('span').forEach((sp,i)=>{sp.animate([{transform:'translateY(-60%)',opacity:0},{transform:'none',opacity:1}],{duration:420+i*90,easing:'cubic-bezier(.3,1.2,.4,1)'});});
-}
-(function visitors(){
- const visits=(+store.get('hkp-visits'||0))+1;store.set('hkp-visits',visits);
- const day=Math.floor((Date.now()-new Date(new Date().getFullYear(),0,0))/864e5);
- odo($('#odoTotal'),86512+visits*3+day*137);
-})();
-function openModal(sel){const m=$(sel);m.classList.add('open');m.querySelector('.x').focus();document.body.style.overflow='hidden';}
-function closeModal(m){m.classList.remove('open');document.body.style.overflow='';}
-$$('.mback').forEach(m=>{m.addEventListener('click',e=>{if(e.target===m||e.target.closest('[data-close]'))closeModal(m);});});
-addEventListener('keydown',e=>{if(e.key==='Escape')$$('.mback.open').forEach(closeModal);});
-$('#btnDisc').onclick=()=>openModal('#modalDisc');
-$('#btnCt').onclick=()=>openModal('#modalCt');
-$('#ctForm').addEventListener('submit',e=>{
- e.preventDefault();let ok=true;
- const chk=(id,fn)=>{const f=$(id).closest('.field');const bad=!fn($(id).value.trim());f.classList.toggle('bad',bad);if(bad)ok=false;};
- chk('#cName',v=>v.length>0);chk('#cMail',v=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v));chk('#cMsg',v=>v.length>0);
- if(ok){closeModal($('#modalCt'));e.target.reset();toast(t('form.ok'));}
-});
-function toast(msg){if(!msg)return;const d=document.createElement('div');d.className='toast';d.textContent=msg;
- $('#toastWrap').appendChild(d);setTimeout(()=>{d.style.opacity=0;d.style.transition='opacity .4s';setTimeout(()=>d.remove(),400);},2600);}
-const toTop=$('#toTop');
-addEventListener('scroll',()=>toTop.classList.toggle('show',scrollY>600),{passive:true});
-toTop.onclick=()=>scrollTo({top:0,behavior:RM?'auto':'smooth'});
-
-/* ═════════════════════ INIT ═════════════════════ */
-applyI18n();
-renderAll();
-genSeries();fitCanvas();
-setTab(location.hash.slice(1)||'overview',false);
-setInterval(setLastUpdated,60000);
-</script>
+<script src="js/app.js"></script>
 </body>
 </html>
