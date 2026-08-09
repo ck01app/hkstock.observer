@@ -106,7 +106,7 @@ en:{
 'toast.reload':'Data reloaded','toast.report':'Full reports will be available at launch',
 'nav.dugu':'Dugu Thirteen Forms','nav.dugu.cap':'獨孤十三式',
 's6.kick':'THE CODEX','s6.title':'The Dugu Thirteen Forms','s6.sub':'The mid-to-long-term investing codex: four heart-methods, thirteen forms, bilingual, to be刻 in the heart.',
-'err.fallback':'Could not load data/market.json — showing built-in demo data','err.fatal':'Script error'，
+'err.fallback':'Could not load data/market.json — showing built-in demo data','err.fatal':'Script error',
 'm.disc.p1':'All content on this website (including but not limited to charts, factor scores, AI-generated summaries and market data) is for reference and educational purposes only and does not constitute investment advice, an offer, solicitation, recommendation or invitation to subscribe for any securities.',
 'm.disc.p2':'Investment involves risks. Prices of securities and derivatives may go up or down and investors may lose your entire capital. Past performance is not indicative of future results. Data on this site is refreshed after market close, is not live quotes, and may contain delays, errors or omissions.',
 'm.disc.p3':'Before making any investment decision, read the relevant offering documents and seek independent professional advice suited to your objectives, financial situation and risk tolerance. The website and its operators accept no liability for any direct or indirect loss arising from use of, or reliance on, this content.'
