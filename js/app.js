@@ -739,7 +739,7 @@ function showFatal(msg) {
 
 /* ---------- render all ---------- */
 function renderAll() {
-  renderTicker(); renderOverview(); renderFactors(); renderAI(); renderMarket(); renderQuotes(); renderFooterLinks(); renderAll();
+  renderTicker(); renderOverview(); renderFactors(); renderAI(); renderMarket(); renderQuotes(); renderDugu(); renderFooterLinks();
 }
 
 /* ---------- events (bound once; re-rendered content uses delegation) ---------- */
