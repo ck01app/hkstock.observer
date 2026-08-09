@@ -470,6 +470,7 @@ function drawRadar(canvas, scores, labels) {
 }
 
 function openRadarModal(stock) {
+  if (!$('#modalRadar')) return;  
   $('#radarTitle').textContent = pick(stock) + ' (' + stock.c + '.HK)';
   openModal('#modalRadar');
   var scores = FACTOR_KEYS.map(function(k) { return stock[k] || 5; });

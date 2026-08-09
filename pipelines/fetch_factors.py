@@ -182,7 +182,7 @@ def main():
                 pc = float(r["prev_close_price"])
                 zh, en = NAME_MAP.get(code, (str(r["name"]), str(r["name"])))
                 stocks.append({
-                    "c": code.split(".")[1], "zh": r["name"], "en": r["name"],
+                    "c": code.split(".")[1], "zh": zh, "en": en,
                     "px": round(float(r["last_price"]), 2),
                     "chg": round((float(r["last_price"]) / pc - 1) * 100, 2) if pc > 0 else 0.0,
                     "cf": r10(s_cf), "bq": r10(s_bq), "fn": r10(s_fn), "tc": r10(s_tc), "vp": r10(s_vp),
