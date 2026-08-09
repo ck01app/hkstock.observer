@@ -356,3 +356,28 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
 .wip-tape{flex:1;height:100%;background:repeating-linear-gradient(45deg,#f7b500 0 12px,#141414 12px 24px);opacity:.9}
 .wip-msg{padding:0 20px;color:#f7b500;font-weight:800;font-size:13.5px;letter-spacing:.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:none;max-width:72%}
 @media(max-width:600px){.wip-msg{font-size:11.5px;max-width:80%}}
+
+/* ── 獨孤十三式 ── */
+.dg-poem{padding:34px;position:relative;background:linear-gradient(160deg,var(--panel),var(--gold-soft));border:1px solid var(--line)}
+.dg-poem h3{font-family:var(--disp);letter-spacing:2px;color:var(--gold);margin-bottom:12px}
+.dg-lines p{font-size:clamp(18px,2.6vw,26px);font-weight:900;line-height:2}
+.dg-lines.alt{margin-top:12px}
+.dg-lines.alt p{font-size:12.5px;color:var(--muted);font-style:italic;font-weight:400;font-family:var(--mono);line-height:1.8}
+.dg-nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px;position:sticky;top:52px;z-index:5}
+.dg-chapter{margin:28px 0;scroll-margin-top:110px}
+.dg-chapter>h3{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:900;border-left:4px solid var(--gold);padding-left:12px;margin-bottom:14px}
+.dg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dg-form{padding:20px;position:relative;overflow:hidden}
+.dg-form:hover{transform:translateY(-4px);border-color:var(--gold)}
+.dg-med{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font-weight:900;writing-mode:vertical-rl;font-size:13px;letter-spacing:2px;box-shadow:0 6px 14px rgba(0,0,0,.25);transition:transform .3s}
+.dg-form:hover .dg-med{transform:rotate(-10deg) scale(1.1)}
+.dg-form h4{font-size:18px;font-weight:900;padding-right:52px}
+.dg-form h4 i{display:block;font-style:normal;font-family:var(--disp);font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--gold);margin-top:2px}
+.dg-mantra{margin:10px 0 6px;font-weight:800;font-size:14px}
+.dg-mantra b{color:var(--gold);margin-right:6px;font-size:11px;border:1px solid var(--gold);border-radius:5px;padding:1px 6px}
+.dg-secret{font-size:13px;color:var(--ink2);line-height:1.8}
+.dg-alt{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
+.dg-alt .dg-mantra{font-size:12.5px}
+.dg-alt .dg-secret{font-size:12px;color:var(--muted)}
+@media(max-width:1080px){.dg-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.dg-grid{grid-template-columns:1fr}.dg-nav{top:48px}}

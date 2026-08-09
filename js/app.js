@@ -58,7 +58,12 @@ zh:{
 'm.disc.title':'免責聲明及風險警告','m.ct.title':'聯絡我們','m.ct.note':'歡迎提供意見或查詢;亦可直接電郵 hello@hkstock.observer。',
 'form.name':'姓名','form.email':'電郵','form.msg':'內容','form.send':'發送訊息','form.nameErr':'請輸入姓名','form.emailErr':'請輸入有效電郵',
 'form.msgErr':'請輸入內容','form.ok':'感謝來訊,我們會於兩個工作天內回覆。','toast.reload':'已重新載入數據',
-'toast.report':'完整版報告將於正式上線時提供','err.fallback':'未能載入 data/market.json,現顯示內置示範數據','err.fatal':'頁面腳本出現錯誤'
+'toast.report':'完整版報告將於正式上線時提供','err.fallback':'未能載入 data/market.json,現顯示內置示範數據','err.fatal':'頁面腳本出現錯誤',
+'nav.dugu':'獨孤十三式','nav.dugu.cap':'Dugu 13 Forms',
+'s6.kick':'心法秘籍','s6.title':'獨孤十三式','s6.sub':'中長線投資真經:四大心法、十三招式,中英對照,銘記於心。',
+'m.disc.p1':'本網站所有內容(包括但不限於圖表、因子評分、AI 生成摘要及市場數據)僅供參考及教育用途,並不構成任何投資建議、要約、招攬、推薦或認購任何證券的邀請。',
+'m.disc.p2':'投資涉及風險。證券及衍生工具的價格可升可跌,投資者可能損失全部本金。過往表現並非未來表現的指標。本網站數據於收市後更新,並非即時報價,可能存在延遲、錯誤或遺漏。',
+'m.disc.p3':'閣下在作出任何投資決定前,應細閱有關產品的銷售文件,並按本身的投資目標、財務狀況及風險承受能力,徵詢獨立專業意見。本網站及其營運者概不就因使用或依賴本網站內容而直接或間接引致的任何損失或損害承擔責任。'
 },
 en:{
 'skip':'Skip to content','brand.tag':'Bilingual HK Equities Research','common.afterhours':'After-close data','common.asOf':'Data as of',
@@ -99,7 +104,13 @@ en:{
 'form.email':'Email','form.msg':'Message','form.send':'Send message','form.nameErr':'Please enter your name',
 'form.emailErr':'Please enter a valid email','form.msgErr':'Please enter a message','form.ok':'Thanks! We will reply within two business days.',
 'toast.reload':'Data reloaded','toast.report':'Full reports will be available at launch',
-'err.fallback':'Could not load data/market.json — showing built-in demo data','err.fatal':'Script error'}
+'nav.dugu':'Dugu Thirteen Forms','nav.dugu.cap':'獨孤十三式',
+'s6.kick':'THE CODEX','s6.title':'The Dugu Thirteen Forms','s6.sub':'The mid-to-long-term investing codex: four heart-methods, thirteen forms, bilingual, to be刻 in the heart.',
+'err.fallback':'Could not load data/market.json — showing built-in demo data','err.fatal':'Script error'，
+'m.disc.p1':'All content on this website (including but not limited to charts, factor scores, AI-generated summaries and market data) is for reference and educational purposes only and does not constitute investment advice, an offer, solicitation, recommendation or invitation to subscribe for any securities.',
+'m.disc.p2':'Investment involves risks. Prices of securities and derivatives may go up or down and investors may lose your entire capital. Past performance is not indicative of future results. Data on this site is refreshed after market close, is not live quotes, and may contain delays, errors or omissions.',
+'m.disc.p3':'Before making any investment decision, read the relevant offering documents and seek independent professional advice suited to your objectives, financial situation and risk tolerance. The website and its operators accept no liability for any direct or indirect loss arising from use of, or reliance on, this content.'
+}
 };
 
 /* ---------- built-in fallback (used only if data/market.json is unavailable) ---------- */
@@ -618,7 +629,59 @@ function renderQuotes() {
   }).join('');
   observe($('#panel-quotes'));
 }
+/* ---------- 揸沽十三式 (Tab 6) ---------- */
+var CN = ['一','二','三','四','五','六','七','八','九','十','十一','十二','十三'];
+var DUGU = {
+  creed: ['總綱','The Grand Creed'],
+  poem: [['揸沽天下勢為先,龍頭一出萬劍偏。','九層築台分批入,古井無波勝神仙。'],
+         ['First, the tide that rules the realm; when the true leader draws, ten thousand swords turn.','Raise your tower in nine tiers, enter tranche by tranche; a heart like an ancient well, unrippled, outshines the immortals.']],
+  chapters: [
+    { ic:'🌌', nz:'觀天象', ne:'Reading the Heavens', cz:'第一心法:觀天象(大勢篇)', ce:'Heart Method I · Reading the Heavens (The Great Tide)', forms: [
+      ['乾坤定鼎','The Sovereign Tripod','大盤不活不出手','No living market, no drawn blade.','觀股海之牛熊交替。熊市末期萬籟俱寂時暗中播種,牛市高潮人聲鼎沸時拂袖收割。','Watch the bull-and-bear tides of the sea of stocks. When the bear\u2019s end falls utterly silent, sow seeds in secret; when the bull\u2019s climax roars with crowds, sweep your sleeve and reap.'],
+      ['御風隨行','Ride the Wind','順應天道不對抗','Follow the Way of Heaven; never defy it.','熊市末期萬籟俱寂時暗中播種,牛市高潮人聲鼎沸時拂袖收割。不與天爭,只與時偕。','Sow in secret when the bear\u2019s end is hushed; reap with a sweep of your sleeve at the bull\u2019s roaring peak. Never wrestle with heaven — move with time.'],
+      ['滄海尋蹤','Sound the Sea','量水深淺知行情','Measure the water\u2019s depth to know the tide.','水大魚大,水乾魚亡。無量之市(缺乏資金關注)絕不落子,在市場最寂靜無聲處尋找長線良機。','Deep water breeds big fish; dry water kills them. Never place a piece in a volume-less market starved of capital\u2019s attention; hunt long-term chances where the market is at its most silent.'] ]},
+    { ic:'🔍', nz:'擇優劣', ne:'Weighing the Worthy', cz:'第二心法:擇優劣(選股篇)', ce:'Heart Method II · Weighing the Worthy (Stock Selection)', forms: [
+      ['擒王斬旗','Seize the King','炒股必炒大龍頭','To trade stocks, trade only the great leaders.','天下武功,唯尊至強。龍頭企業擁有金剛不壞的「護城河」,抗風險能力最強,統領江湖。','Among all arts under heaven, only the strongest is honoured. Champion firms possess an indestructible moat and the greatest shield against risk — they command the jianghu.'],
+      ['照妖顯形','The Demon Mirror','業績為骨看真金','Earnings are the bone; look for true gold.','莫聽市井故事之誘惑。以營收增長、高ROE、健康現金流為內功根基,骨骼精奇者方可入選。','Heed not the tavern storytellers. Take revenue growth, high ROE and healthy cash flow as the inner-gong foundation; only the marvellous-boned may be chosen.'],
+      ['避凶除殘','Flee the Ominous','垃圾爛股不沾手','Touch not rotten garbage stocks.','邪魔歪道,避之唯恐不及。基本面有問題的垃圾股多拿一日,便是自廢武功一步。','Crooked evils are to be fled, not courted. Each extra day held in a fundamentally rotten stock is one step of self-crippled kung fu.'] ]},
+    { ic:'♟️', nz:'佈陣盤', ne:'Laying the Formation', cz:'第三心法:佈陣盤(策略篇)', ce:'Heart Method III · Laying the Formation (Strategy)', forms: [
+      ['神龍探水','The Dragon Tests the Water','好價不來耐心等','No good price? Wait with patience.','頂尖高手過招,靜待對方露出破綻。好公司遇到估值過高之時,寧可錯過,也絕不盲目追高。','When grandmasters duel, they wait for a flaw to appear. When a fine company\u2019s valuation runs too high, rather miss the move than blindly chase the height.'],
+      ['九層築台','The Nine-Tier Tower','建倉分批金字塔','Build positions in tranches, pyramid-wise.','不求一劍封喉。逢低分段將好股納入囊中,跌越深買越穩,拉低平均成本,攻守兼備。','Seek not to end it with one thrust. Gather fine stocks in segments as they fall; the deeper the drop the steadier the buy — lowering average cost, armed for attack and defence alike.'],
+      ['借水推舟','Borrow the Water','紅利滾動利疊利','Let dividends roll, profit upon profit.','此乃長線複利之最高內功。將收到的股息紅利化為內力再投入,讓財富雪球越滾越大。','The supreme inner-gong of long-term compounding: turn every dividend into inner strength and reinvest it; let the snowball of wealth roll ever larger.'] ]},
+    { ic:'🧘', nz:'修內力', ne:'Cultivating Inner Power', cz:'第四心法:修內力(心態篇)', ce:'Heart Method IV · Cultivating Inner Power (Mindset)', forms: [
+      ['強弩留弦','Leave the Bow Unbent','空倉三成備不虞','Keep three-tenths cash against the unforeseen.','拉得太滿的弓弦最易折斷。手中永遠留有三分現金和保守投資,遇市場暴跌方能從容抄底。','A bow drawn too full snaps soonest. Keep ever three parts of cash and conservative holdings in hand; only then can you calmly scoop the bottom when the market crashes.'],
+      ['金蟬脫殼','The Cicada Sheds Its Shell','基本變壞果斷離','Fundamentals turn bad? Depart at once.','長線非頑固死扛,此非盲目信仰。若企業根基(基本面)已壞,當使此式,斷然割愛,保全真氣。','Long-term holding is not stubborn clinging; it is no blind faith. If the company\u2019s foundation is broken, unleash this form — cut the love decisively, preserve your true qi.'],
+      ['古井無波','The Ancient Well','屏蔽雜音心如水','Shut out the noise; heart like still water.','任憑耳邊風浪起,我自端坐泰山頂。屏蔽市場日常波動與小道消息,拿得住好股,耐得住寂寞。','Let winds and waves rage at your ears; you sit enthroned atop Mount Tai. Screen out daily tremors and alley rumours — hold the good stock, endure the loneliness.'],
+      ['閉關思過','The Closed-Door Reckoning','月月追蹤排陣盤','Track monthly; re-arrange the formation.','一日三省吾身。每月細查核心持股之財報,若企業戰略或競爭力有變,隨時調整陣法。','Thrice daily examine yourself. Each month scrutinise the financials of your core holdings; should strategy or competitiveness shift, adjust the formation at once.'] ]}
+  ]
+};
 
+function renderDugu() {
+  var zh = L() === 'zh', P = zh ? 0 : 1, S = zh ? 1 : 0, n = 0;
+  var h = '<div class="card dg-poem rv"><div class="seal">獨孤</div><h3>' + DUGU.creed[P] + ' · ' + DUGU.creed[S] + '</h3>' +
+    '<div class="dg-lines">' + DUGU.poem[P].map(function (l) { return '<p>' + l + '</p>'; }).join('') + '</div>' +
+    '<div class="dg-lines alt">' + DUGU.poem[S].map(function (l) { return '<p>' + l + '</p>'; }).join('') + '</div></div>';
+  h += '<div class="dg-nav rv">' + DUGU.chapters.map(function (c, i) {
+    return '<button class="fbtn" data-dg="' + i + '">' + c.ic + ' ' + (zh ? c.nz : c.ne) + '</button>'; }).join('') + '</div>';
+  DUGU.chapters.forEach(function (c, ci) {
+    h += '<div class="dg-chapter rv" id="dg-' + ci + '"><h3><span>' + c.ic + '</span>' + (zh ? c.cz : c.ce) + '</h3><div class="dg-grid">';
+    c.forms.forEach(function (f) {
+      h += '<div class="card dg-form rv"><div class="dg-med">' + CN[n] + '</div>' +
+        '<h4>' + f[0] + '<i>' + f[1] + '</i></h4>' +
+        '<div class="dg-mantra"><b>' + (zh ? '口訣' : 'MANTRA') + '</b>' + f[2 + P * 0] + '</div>';
+      // primary mantra/secret then translation
+      h = h.replace('</div>$', ''); // no-op safeguard
+      h += '<div class="dg-mantra"><b>' + (zh ? '口訣' : 'MANTRA') + '</b>' + (zh ? f[2] : f[3]) + '</div>' +
+        '<p class="dg-secret">' + (zh ? f[4] : f[5]) + '</p>' +
+        '<div class="dg-alt"><div class="dg-mantra"><b>' + (zh ? 'MANTRA' : '口訣') + '</b>' + (zh ? f[3] : f[2]) + '</div>' +
+        '<p class="dg-secret">' + (zh ? f[5] : f[4]) + '</p></div></div>';
+      n++;
+    });
+    h += '</div></div>';
+  });
+  $('#duguBody').innerHTML = h;
+  observe($('#panel-dugu'));
+}
 /* ---------- footer / counter / modals / toast ---------- */
 function renderFooterLinks() {
   $('#fLinks').innerHTML = TABS.map(function (id) {
@@ -676,7 +739,7 @@ function showFatal(msg) {
 
 /* ---------- render all ---------- */
 function renderAll() {
-  renderTicker(); renderOverview(); renderFactors(); renderAI(); renderMarket(); renderQuotes(); renderFooterLinks();
+  renderTicker(); renderOverview(); renderFactors(); renderAI(); renderMarket(); renderQuotes(); renderFooterLinks(); renderAll();
 }
 
 /* ---------- events (bound once; re-rendered content uses delegation) ---------- */
@@ -745,6 +808,11 @@ function bindEvents() {
   $('#quoteChips').addEventListener('click', function (e) {
     var c = e.target.closest('.qchip'); if (!c) return;
     showQuote(+c.dataset.i);
+  });
+  $('#duguBody').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-dg]'); if (!b) return;
+    var el = $('#dg-' + b.dataset.dg);
+    if (el) el.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'start' });
   });
   /* modals */
   $$('.mback').forEach(function (m) {
