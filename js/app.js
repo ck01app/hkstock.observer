@@ -220,7 +220,7 @@ function setTab(id, push) {
   if (id === 'overview') requestAnimationFrame(function () { fitCanvas(); animateChart(); });
   if (id === 'ai') requestAnimationFrame(function () { animateGauge(); animateConf(); });
   if (id === 'data') requestAnimationFrame(animateMdBars);
-  window.scrollTo({ top: $('.nav').offsetTop, behavior: RM ? 'auto' : 'smooth' });
+  window.scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' });
 }
 
 /* ---------- ticker ---------- */
@@ -633,7 +633,7 @@ function renderQuotes() {
 var CN = ['一','二','三','四','五','六','七','八','九','十','十一','十二','十三'];
 var DUGU = {
   creed: ['總綱','The Grand Creed'],
-  poem: [['揸沽天下勢為先,龍頭一出萬劍偏。','九層築台分批入,古井無波勝神仙。'],
+  poem: [['揸沽天下勢為先, 龍頭一出萬劍偏。','九層築台分批入, 古井無波勝神仙。'],
          ['First, the tide that rules the realm; when the true leader draws, ten thousand swords turn.','Raise your tower in nine tiers, enter tranche by tranche; a heart like an ancient well, unrippled, outshines the immortals.']],
   chapters: [
     { ic:'🌌', nz:'觀天象', ne:'Reading the Heavens', cz:'第一心法:觀天象(大勢篇)', ce:'Heart Method I · Reading the Heavens (The Great Tide)', forms: [
@@ -641,7 +641,7 @@ var DUGU = {
       ['御風隨行','Ride the Wind','順應天道不對抗','Follow the Way of Heaven; never defy it.','熊市末期萬籟俱寂時暗中播種,牛市高潮人聲鼎沸時拂袖收割。不與天爭,只與時偕。','Sow in secret when the bear\u2019s end is hushed; reap with a sweep of your sleeve at the bull\u2019s roaring peak. Never wrestle with heaven — move with time.'],
       ['滄海尋蹤','Sound the Sea','量水深淺知行情','Measure the water\u2019s depth to know the tide.','水大魚大,水乾魚亡。無量之市(缺乏資金關注)絕不落子,在市場最寂靜無聲處尋找長線良機。','Deep water breeds big fish; dry water kills them. Never place a piece in a volume-less market starved of capital\u2019s attention; hunt long-term chances where the market is at its most silent.'] ]},
     { ic:'🔍', nz:'擇優劣', ne:'Weighing the Worthy', cz:'第二心法:擇優劣(選股篇)', ce:'Heart Method II · Weighing the Worthy (Stock Selection)', forms: [
-      ['擒王斬旗','Seize the King','炒股必炒大龍頭','To trade stocks, trade only the great leaders.','天下武功,唯尊至強。龍頭企業擁有金剛不壞的「護城河」,抗風險能力最強,統領江湖。','Among all arts under heaven, only the strongest is honoured. Champion firms possess an indestructible moat and the greatest shield against risk — they command the jianghu.'],
+      ['擒王斬旗','Seize the King','炒股必炒龍頭股','To trade stocks, trade only the great leaders.','天下武功,唯尊至強。龍頭企業擁有金剛不壞的「護城河」,抗風險能力最強,統領江湖。','Among all arts under heaven, only the strongest is honoured. Champion firms possess an indestructible moat and the greatest shield against risk — they command the jianghu.'],
       ['照妖顯形','The Demon Mirror','業績為骨看真金','Earnings are the bone; look for true gold.','莫聽市井故事之誘惑。以營收增長、高ROE、健康現金流為內功根基,骨骼精奇者方可入選。','Heed not the tavern storytellers. Take revenue growth, high ROE and healthy cash flow as the inner-gong foundation; only the marvellous-boned may be chosen.'],
       ['避凶除殘','Flee the Ominous','垃圾爛股不沾手','Touch not rotten garbage stocks.','邪魔歪道,避之唯恐不及。基本面有問題的垃圾股多拿一日,便是自廢武功一步。','Crooked evils are to be fled, not courted. Each extra day held in a fundamentally rotten stock is one step of self-crippled kung fu.'] ]},
     { ic:'♟️', nz:'佈陣盤', ne:'Laying the Formation', cz:'第三心法:佈陣盤(策略篇)', ce:'Heart Method III · Laying the Formation (Strategy)', forms: [
@@ -668,10 +668,7 @@ function renderDugu() {
     c.forms.forEach(function (f) {
       h += '<div class="card dg-form rv"><div class="dg-med">' + CN[n] + '</div>' +
         '<h4>' + f[0] + '<i>' + f[1] + '</i></h4>' +
-        '<div class="dg-mantra"><b>' + (zh ? '口訣' : 'MANTRA') + '</b>' + f[2 + P * 0] + '</div>';
-      // primary mantra/secret then translation
-      h = h.replace('</div>$', ''); // no-op safeguard
-      h += '<div class="dg-mantra"><b>' + (zh ? '口訣' : 'MANTRA') + '</b>' + (zh ? f[2] : f[3]) + '</div>' +
+        '<div class="dg-mantra"><b>' + (zh ? '口訣' : 'MANTRA') + '</b>' + (zh ? f[2] : f[3]) + '</div>' +
         '<p class="dg-secret">' + (zh ? f[4] : f[5]) + '</p>' +
         '<div class="dg-alt"><div class="dg-mantra"><b>' + (zh ? 'MANTRA' : '口訣') + '</b>' + (zh ? f[3] : f[2]) + '</div>' +
         '<p class="dg-secret">' + (zh ? f[5] : f[4]) + '</p></div></div>';
