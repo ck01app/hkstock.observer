@@ -13,7 +13,7 @@ from futu import OpenQuoteContext, KLType, AuType, RET_OK
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import (DATA_PATH, FUTU_HOST, FUTU_PORT, get_hsi_constituents, get_sector,
-                    read_json, write_json, now_hkt_iso)
+                    read_json, write_json, now_hkt_iso, NAME_MAP)
 
 W = {"cf": .30, "bq": .20, "fn": .20, "tc": .20, "vp": .10}
 DECISIONS = {"bullish": ("🟢", "看好", "Bullish"), "bearish": ("🔴", "看淡", "Bearish"),
@@ -180,6 +180,7 @@ def main():
                 comp = W["cf"]*s_cf + W["bq"]*s_bq + W["fn"]*s_fn + W["tc"]*s_tc + W["vp"]*s_vp
                 hsi_sum += comp * wgt[code]; w_sum += wgt[code]
                 pc = float(r["prev_close_price"])
+                zh, en = NAME_MAP.get(code, (str(r["name"]), str(r["name"])))
                 stocks.append({
                     "c": code.split(".")[1], "zh": r["name"], "en": r["name"],
                     "px": round(float(r["last_price"]), 2),

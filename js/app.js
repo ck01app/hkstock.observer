@@ -26,7 +26,7 @@ function t(k) { return (I18N[L()] && I18N[L()][k]) || k; }
 var I18N = {
 zh:{
 'skip':'跳到主要内容','brand.tag':'雙語港股數據研究站','common.afterhours':'收市數據','common.asOf':'數據截至','common.reload':'重新載入數據',
-'nav.overview':'大市總覽','nav.overview.cap':'Market Overview','nav.factors':'藍籌四層因子分析','nav.factors.cap':'Factor Matrix',
+'nav.overview':'大市總覽','nav.overview.cap':'Market Overview','nav.factors':'藍籌五層因子分析','nav.factors.cap':'Factor Matrix',
 'nav.ai':'AI 港股分析','nav.ai.cap':'AI Insights','nav.data':'市場數據','nav.data.cap':'Market Data','nav.quotes':'投資格言','nav.quotes.cap':'Investment Wisdom',
 's1.kick':'大市總覽','s1.title':'恒指走勢與核心指標','s1.sub':'即時掌握大市脈搏:指數走勢、成交、北水與市場廣度。','s1.hsi':'恒生指數','s1.prev':'前收',
 's1.open':'開市','s1.high':'最高','s1.low':'最低','s1.vol':'成交量','s1.volUnit':'億股','s1.dashNote':'虛線為前收市價','s1.breadth':'市場廣度(主板)',
@@ -34,10 +34,11 @@ zh:{
 's1.note2b':'高於五年中位數,短線留意淡倉回補。','s1.ttT':'時間','s1.ttP':'指數','s1.ttC':'較前收',
 'r.1d':'1日','r.5d':'5日','r.1m':'1月','r.3m':'3月','r.1y':'1年',
 'kpi.hstech':'恒生科技指數','kpi.hscei':'國企指數','kpi.turnover':'大市成交額','kpi.turnoverNote':'全日','kpi.south':'北水淨流入(今日)',
-'s2.kick':'藍籌分析','s2.title':'四層因子矩陣','s2.sub':'以估值、動能、質素、技術四個維度掃描恒指成份股。點擊欄位排序,點擊個股查看詳情。',
-'s2.method':'方法:四項因子各佔 25%,評分 1–10。','s2.stock':'股票','s2.px':'價格 · 變動','s2.comp':'綜合','s2.score':'綜合評分','s2.note':'分析師筆記',
-'f.v':'估值','f.vd':'市盈率 · 市帳率 · 股息率','f.m':'動能','f.md':'3/6/12個月相對強弱','f.q':'質素','f.qd':'ROE · 盈利穩定性 · 槓桿','f.t':'技術',
-'f.td':'均線形態 · RSI · 突破','flt.all':'全部','flt.v':'價值之選','flt.m':'動能領先','flt.q':'質素首選','flt.t':'技術突破',
+'s2.kick':'藍籌分析','s2.title':'五因子五角雷達',
+'s2.sub':'以資金流向、經紀掛單、基本面、技術面、量價形態五個維度掃描恒指成份股。點擊欄位排序，點擊個股查看五角雷達與觸發信號。',
+'s2.method':'方法：五因子加權評分（資金 30%・經紀 20%・基本面 20%・技術面 20%・量價 10%），評分 0–10；數據於收市後更新。',
+'s2.stock':'股票','s2.px':'價格 · 變動','s2.comp':'綜合','s2.score':'綜合評分','s2.note':'信號摘要',
+'flt.all':'全部',
 's3.kick':'AI 研究','s3.title':'AI 港股分析','s3.sub':'由大型語言模型生成、經編輯校閱的研究摘要與市場情緒量度。',
 's3.sent':'AI 綜合情緒指數','s3.oneliner':'今日 AI 觀點','s3.regen':'換一句','s3.read':'閱讀全文','s3.bull':'偏多',
 's3.bear':'偏淡','s3.neutral':'中性','s3.caut':'審慎','s3.conf':'模型信心','s3.stat1':'訊號命中率(回測)','s3.stat2':'覆蓋成份股',
@@ -62,7 +63,7 @@ zh:{
 en:{
 'skip':'Skip to content','brand.tag':'Bilingual HK Equities Research','common.afterhours':'After-close data','common.asOf':'Data as of',
 'common.reload':'Reload data','nav.overview':'Market Overview','nav.overview.cap':'大市總覽','nav.factors':'Blue-chip Factor Matrix',
-'nav.factors.cap':'藍籌四層因子','nav.ai':'AI Insights','nav.ai.cap':'AI 港股分析','nav.data':'Market Data','nav.data.cap':'市場數據',
+'nav.factors.cap':'藍籌五層因子','nav.ai':'AI Insights','nav.ai.cap':'AI 港股分析','nav.data':'Market Data','nav.data.cap':'市場數據',
 'nav.quotes':'Investment Wisdom','nav.quotes.cap':'投資格言','s1.kick':'MARKET OVERVIEW','s1.title':'HSI Trend & Core Indicators',
 's1.sub':'Track the broad market: index trend, turnover, southbound flows and breadth.','s1.hsi':'Hang Seng Index','s1.prev':'Prev Close',
 's1.open':'Open','s1.high':'High','s1.low':'Low','s1.vol':'Volume','s1.volUnit':'B shs','s1.dashNote':'Dashed line = previous close',
@@ -70,13 +71,11 @@ en:{
 's1.note1t':'Data updates','s1.note2t':'Short-selling Ratio','s1.note2b':'Above the 5-year median; watch for short covering.',
 's1.ttT':'Time','s1.ttP':'Index','s1.ttC':'vs Prev','r.1d':'1D','r.5d':'5D','r.1m':'1M','r.3m':'3M','r.1y':'1Y',
 'kpi.hstech':'HSTECH Index','kpi.hscei':'HSCEI (China Enterprises)','kpi.turnover':'Market Turnover','kpi.turnoverNote':'Full day',
-'kpi.south':'Southbound Net (Today)','s2.kick':'BLUE-CHIP FACTORS','s2.title':'Four-layer Factor Matrix',
-'s2.sub':'Scan HSI constituents across valuation, momentum, quality and technicals. Click headers to sort; click a stock for detail.',
-'s2.method':'Method: equal 25% weight per factor, scored 1–10.','s2.stock':'Stock','s2.px':'Price · Chg','s2.comp':'Composite',
-'s2.score':'Composite score','s2.note':'Analyst note',
-'f.v':'Valuation','f.vd':'P/E · P/B · Dividend yield','f.m':'Momentum','f.md':'3/6/12M relative strength','f.q':'Quality',
-'f.qd':'ROE · Earnings stability · Leverage','f.t':'Technicals','f.td':'MA structure · RSI · Breakouts',
-'flt.all':'All','flt.v':'Value picks','flt.m':'Momentum leaders','flt.q':'Quality picks','flt.t':'Technical breakouts',
+'kpi.south':'Southbound Net (Today)','s2.kick':'BLUE-CHIP FACTORS','s2.title':'Five-layer Factor Matrix',
+'s2.sub':'Scan HSI constituents across five dimensions — capital flow, broker queue, fundamentals, technicals and volume-price. Click headers to sort; click a stock for its pentagon radar and triggered signals.',
+'s2.method':'Method: five-factor weighted score (Flow 30% · Broker 20% · Fundamentals 20% · Technicals 20% · Vol-Price 10%), scaled 0–10; refreshed after market close.',
+'s2.stock':'Stock','s2.px':'Price · Chg','s2.comp':'Composite','s2.score':'Composite Score','s2.note':'Signal Summary',
+'flt.all':'All',
 's3.kick':'AI RESEARCH','s3.title':'AI-powered HK Insights','s3.sub':'Model-generated, editor-reviewed research briefs and sentiment gauges.',
 's3.sent':'AI Composite Sentiment','s3.oneliner':"Today's AI take",'s3.regen':'Another take','s3.read':'Read report','s3.bull':'Bullish',
 's3.bear':'Bearish','s3.neutral':'Neutral','s3.caut':'Cautious','s3.conf':'Model confidence','s3.stat1':'Signal hit rate (backtest)',
@@ -208,7 +207,6 @@ function setTab(id, push) {
   if (push !== false) { try { history.replaceState(null, '', '#' + id); } catch (e) {} }
   observe($('#panel-' + id));
   if (id === 'overview') requestAnimationFrame(function () { fitCanvas(); animateChart(); });
-  if (id === 'factors') requestAnimationFrame(animateFactorBars);
   if (id === 'ai') requestAnimationFrame(function () { animateGauge(); animateConf(); });
   if (id === 'data') requestAnimationFrame(animateMdBars);
   window.scrollTo({ top: $('.nav').offsetTop, behavior: RM ? 'auto' : 'smooth' });
