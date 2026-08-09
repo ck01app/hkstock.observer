@@ -20,6 +20,11 @@
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">跳到主要内容</a>
+<div class="wip" role="alert">
+  <span class="wip-tape" aria-hidden="true"></span>
+  <span class="wip-msg">🚧 <span data-i18n="common.wip">網站建設中，尚未正式開放，數據僅供測試</span> 🚧</span>
+  <span class="wip-tape" aria-hidden="true"></span>
+</div>
 <div class="bgfx" aria-hidden="true"></div>
 <div id="errBanner" class="err-banner" hidden></div>
 
@@ -140,30 +145,34 @@
     </div>
   </section>
 
-  <!-- TAB 2 · 藍籌四層因子 -->
+  <!-- TAB 2 · 藍籌五因子 -->
   <section class="panel" id="panel-factors" role="tabpanel">
     <div class="sec-head">
       <div><div class="kicker" data-i18n="s2.kick">藍籌分析</div>
-        <h1 data-i18n="s2.title">四層因子矩陣</h1>
-        <p data-i18n="s2.sub">以估值、動能、質素、技術四個維度掃描恒指成份股。點擊欄位排序,點擊個股查看詳情。</p></div>
+        <h1 data-i18n="s2.title">五因子五角雷達</h1>
+        <p data-i18n="s2.sub">以資金流向、經紀掛單、基本面、技術面、量價形態五個維度掃描恒指成份股。</p></div>
     </div>
+
+    <div class="card verdict-banner rv" id="fVerdict"></div>
+
     <div class="f-legend rv" id="fLegend"></div>
     <div class="filters rv" id="fFilters">
       <button class="fbtn on" data-f="all" data-i18n="flt.all">全部</button>
-      <button class="fbtn" data-f="v" data-i18n="flt.v">價值之選</button>
-      <button class="fbtn" data-f="m" data-i18n="flt.m">動能領先</button>
-      <button class="fbtn" data-f="q" data-i18n="flt.q">質素首選</button>
-      <button class="fbtn" data-f="t" data-i18n="flt.t">技術突破</button>
+      <button class="fbtn" data-f="cf" data-i18n="flt.cf">資金之選</button>
+      <button class="fbtn" data-f="bq" data-i18n="flt.bq">機構支撐</button>
+      <button class="fbtn" data-f="fn" data-i18n="flt.fn">價值首選</button>
+      <button class="fbtn" data-f="tc" data-i18n="flt.tc">趨勢突破</button>
+      <button class="fbtn" data-f="vp" data-i18n="flt.vp">量價異動</button>
     </div>
-    <div class="card f-detail rv" id="fDetail"></div>
+    
     <div class="card tbl-card rv">
       <div class="tbl-scroll">
         <table class="tbl"><thead><tr id="fHead"></tr></thead><tbody id="fBody"></tbody></table>
       </div>
-      <div class="method-note" data-i18n="s2.method">方法:四項因子各佔 25%,評分 1–10。</div>
+      <div class="method-note" data-i18n="s2.method">方法: 五因子加權評分 (30/20/20/20/10)；點擊個股查看五角雷達圖及觸發信號。</div>
     </div>
   </section>
-
+  
   <!-- TAB 3 · AI 港股分析 -->
   <section class="panel" id="panel-ai" role="tabpanel">
     <div class="sec-head">

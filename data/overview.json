@@ -1,0 +1,146 @@
+{
+  "asOf": "2026-08-07T16:10:00+08:00",
+  "ticker": [
+    {
+      "code": "HSI",
+      "zh": "恒生指數",
+      "en": "HSI",
+      "px": 25838.62,
+      "chg": 1.24
+    },
+    {
+      "code": "HSTECH",
+      "zh": "恒生科技",
+      "en": "HSTECH",
+      "px": 5672.4,
+      "chg": 1.86
+    },
+    {
+      "code": "HSCEI",
+      "zh": "國企指數",
+      "en": "HSCEI",
+      "px": 9156.33,
+      "chg": 0.92
+    },
+    {
+      "code": "0700",
+      "zh": "騰訊",
+      "en": "Tencent",
+      "px": 458.2,
+      "chg": 2.15
+    },
+    {
+      "code": "9988",
+      "zh": "阿里巴巴",
+      "en": "Alibaba",
+      "px": 118.4,
+      "chg": 3.05
+    },
+    {
+      "code": "0005",
+      "zh": "滙控",
+      "en": "HSBC",
+      "px": 71.35,
+      "chg": -0.28
+    },
+    {
+      "code": "1299",
+      "zh": "友邦",
+      "en": "AIA",
+      "px": 62.85,
+      "chg": 0.88
+    },
+    {
+      "code": "1810",
+      "zh": "小米",
+      "en": "Xiaomi",
+      "px": 54.65,
+      "chg": 2.44
+    },
+    {
+      "code": "0941",
+      "zh": "中移動",
+      "en": "China Mobile",
+      "px": 82.1,
+      "chg": 0.31
+    },
+    {
+      "code": "0939",
+      "zh": "建行",
+      "en": "CCB",
+      "px": 7.21,
+      "chg": -0.55
+    },
+    {
+      "code": "0388",
+      "zh": "港交所",
+      "en": "HKEX",
+      "px": 372.4,
+      "chg": 1.62
+    },
+    {
+      "code": "3690",
+      "zh": "美團",
+      "en": "Meituan",
+      "px": 143.7,
+      "chg": 2.87
+    },
+    {
+      "code": "USDHKD",
+      "zh": "美元兌港元",
+      "en": "USD/HKD",
+      "px": 7.812,
+      "chg": -0.02,
+      "d": 3
+    },
+    {
+      "code": "XAU",
+      "zh": "倫敦金",
+      "en": "Gold",
+      "px": 2412.5,
+      "chg": 0.35,
+      "d": 1
+    }
+  ],
+  "hsi": {
+    "px": 25838.62,
+    "chg": 1.24,
+    "prev": 25521.37,
+    "open": 25560.2,
+    "high": 25871.9,
+    "low": 25533.1,
+    "vol": 184.2
+  },
+  "kpis": {
+    "hstech": {
+      "px": 5672.4,
+      "chg": 1.86
+    },
+    "hscei": {
+      "px": 9156.33,
+      "chg": 0.92
+    },
+    "turnover": 2134,
+    "south": 92.4,
+    "southDays": 9
+  },
+  "breadth": {
+    "up": 34,
+    "flat": 13,
+    "down": 21
+  },
+  "highlights": {
+    "zh": [
+      "恒指企穩 50 天線上方,科技股領漲。",
+      "成交額連續第五日突破二千億。",
+      "北水連續九日淨流入,今日 +92 億。",
+      "沽空比率 16.8%,短線注意回補。"
+    ],
+    "en": [
+      "HSI holds above its 50-day line, led by tech.",
+      "Turnover exceeds HK$200B for a fifth straight session.",
+      "Ninth straight day of southbound net buying (+HK$9.2B today).",
+      "Short-selling at 16.8% — watch for covering."
+    ]
+  }
+}

@@ -15,7 +15,7 @@ var store = {
 var state = { lang: ((navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en'), tab: 'overview' };
 function L() { return state.lang; }
 function fmt(n, d) { if (d == null) d = 2; return Number(n).toLocaleString(L() === 'zh' ? 'zh-HK' : 'en-US', { minimumFractionDigits: d, maximumFractionDigits: d }); }
-function fmtB(n) { return L() === 'zh' ? fmt(n, 1) + ' 億' : 'HK$' + fmt(n, 1) + 'B'; }
+function fmtB(n) { return L() === 'zh' ? fmt(n, 1) + ' 億' : 'HK$' + fmt(n / 10, 1) + 'B'; }
 function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
 function pick(o) { return (o && typeof o === 'object') ? (o[L()] != null ? o[L()] : '') : (o || ''); }
 function isDark() { return document.documentElement.dataset.theme === 'dark'; }
@@ -35,8 +35,10 @@ zh:{'skip':'跳到主要内容','brand.tag':'雙語港股數據研究站','commo
 's3.kick':'AI 研究','s3.title':'AI 港股分析','s3.sub':'由大型語言模型生成、經編輯校閱的研究摘要與市場情緒量度。','s3.sent':'AI 綜合情緒指數','s3.oneliner':'今日 AI 觀點','s3.regen':'換一句','s3.read':'閱讀全文','s3.bull':'偏多','s3.bear':'偏淡','s3.neutral':'中性','s3.caut':'審慎','s3.conf':'模型信心','s3.stat1':'訊號命中率(回測)','s3.stat2':'覆蓋成份股','s3.stat3':'更新頻率','s3.daily':'每日','s3.min':'分鐘',
 's4.kick':'市場數據','s4.title':'利率、匯率與資金流','s4.sub':'宏觀與市場結構一覽:拆息、聯繫匯率、商品、沽空與集資。','g.rates':'港美利率','g.fx':'匯率','g.global':'環球商品與風險','g.struct':'港股結構','g.perf':'指數階段表現','g.sector':'行業熱力圖(1日)','d.hO':'隔夜','d.h1':'1個月','d.h3':'3個月','d.pegb':'強方保證 7.75','d.pegs':'弱方保證 7.85','d.usdhkd':'美元兌港元','d.usdcnh':'美元兌離岸人民幣','d.us10':'美債 10 年期','d.gold':'倫敦金 (US$/oz)','d.brent':'布蘭特原油 (US$)','d.vix':'VIX 波動指數','d.dxy':'美元指數','d.short':'沽空比率','d.margin':'孖展結餘','d.sbT':'北水今日','d.sbY':'北水年初至今','d.ipo':'IPO 集資 (YTD)','d.w':'比重','d.m1':'1個月','d.m3':'3個月','d.ytd':'年初至今','d.yoy':'按年',
 's5.kick':'投資格言','s5.title':'前輩智慧,簡短記取','s5.sub':'從經典投資格言中提煉的簡短智慧,中英對照。','s5.seal':'格言',
-'f.about':'關於我們','f.aboutBody':'hkstock.observer 以開源網頁技術打造免費、雙語、清晰的港股資訊平台。我們相信:數據要坦白,觀點要清楚。','f.links':'快速連結','f.contact':'聯絡我們','f.ctBtn':'發送訊息','f.disc':'免責聲明','f.discShort':'本網站內容僅供參考,不構成任何投資建議。投資涉及風險。','f.discLink':'閱讀完整免責聲明 →','f.dataNote':'數據於每個交易日收市後由自動化流程生成並更新。','f.discLong':'本網站所載一切內容僅供參考及教育用途,並不構成任何投資建議、要約、招攬或推薦。證券及衍生工具價格可升可跌,投資者或會損失全部本金。過往表現並非未來表現的指標。閣下應按本身的投資目標、財務狀況及風險承受能力,尋求獨立專業意見。本網站概不就因使用本網站內容而引致的任何損失承擔責任。','f.visits':'累計訪客','f.today':'今日到訪','f.riskShort':'投資涉及風險,證券價格可升可跌,過往表現並非未來表現的指標。','f.dataUpdate':'數據於每個交易日收市後由自動化流程更新。','f.rights':'保留所有權利','f.made':'以 Vanilla JS 建構 · Built with vanilla JS',
-'m.disc.title':'免責聲明及風險警告','m.ct.title':'聯絡我們','m.ct.note':'歡迎提供意見或查詢;亦可直接電郵 hello@hkstock.observer。','form.name':'姓名','form.email':'電郵','form.msg':'內容','form.send':'發送訊息','form.nameErr':'請輸入姓名','form.emailErr':'請輸入有效電郵','form.msgErr':'請輸入內容','form.ok':'感謝來訊,我們會於兩個工作天內回覆。','toast.reload':'已重新載入數據','toast.report':'完整版報告將於正式上線時提供','err.fallback':'未能載入 data/market.json,現顯示內置示範數據','err.fatal':'頁面腳本出現錯誤'},
+'f.about':'關於我們','f.aboutBody':'hkstock.observer 以開源網頁技術打造免費、雙語、清晰的港股資訊平台。我們相信:數據要坦白,觀點要清楚。','f.links':'快速連結','f.contact':'聯絡我們','f.ctBtn':'發送訊息','f.disc':'免責聲明','f.discShort':'本網站內容僅供參考,不構成任何投資建議。投資涉及風險。','f.discLink':'閱讀完整免責聲明 →','f.dataNote':'數據於每個交易日收市後由自動化流程生成並更新。','f.discLong':'本網站所載一切內容僅供參考及教育用途,並不構成任何投資建議、要約、招攬或推薦。證券及衍生工具價格可升可跌,投資者或會損失全部本金。過往表現並非未來表現的指標。閣下應按本身的投資目標、財務狀況及風險承受能力,尋求獨立專業意見。本網站概不就因使用本網站內容而引致的任何損失承擔責任。','f.visits':'累計訪客','f.today':'今日到訪','f.riskShort':'投資涉及風險,證券價格可升可跌,過往表現並非未來表現的指標。','f.dataUpdate':'數據於每個交易日收市後由自動化流程更新。','f.rights':'保留所有權利','f.made':'以 Vanilla JS 建構 · Built with vanilla JS',f.cf':'資金流向','f.bq':'經紀掛單','f.fn':'基本面','f.tc':'技術面','f.vp':'量價形態',
+'flt.cf':'資金之選','flt.bq':'機構支撐','flt.fn':'價值首選','flt.tc':'趨勢突破','flt.vp':'量價異動','common.wip':'網站建設中，尚未正式開放，數據僅供測試',
+'s2.signals':'觸發信號',
+'m.disc.title':'免責聲明及風險警告','m.ct.title':'聯絡我們','m.ct.note':'歡迎提供意見或查詢;亦可直接電郵 hello@hkstock.observer。','form.name':'姓名','form.email':'電郵','form.msg':'內容','form.send':'發送訊息','form.nameErr':'請輸入姓名','form.emailErr':'請輸入有效電郵','form.msgErr':'請輸入內容','form.ok':'感謝來訊,我們會於兩個工作天內回覆。','toast.reload':'已重新載入數據','toast.report':'完整版報告將於正式上線時提供','err.fallback':'未能載入 data/market.json,現顯示內置示範數據','err.fatal':'頁面腳本出現錯誤'},'
 en:{'skip':'Skip to content','brand.tag':'Bilingual HK Equities Research','common.afterhours':'After-close data','common.asOf':'Data as of','common.reload':'Reload data',
 'nav.overview':'Market Overview','nav.overview.cap':'大市總覽','nav.factors':'Blue-chip Factor Matrix','nav.factors.cap':'藍籌四層因子','nav.ai':'AI Insights','nav.ai.cap':'AI 港股分析','nav.data':'Market Data','nav.data.cap':'市場數據','nav.quotes':'Investment Wisdom','nav.quotes.cap':'投資格言',
 's1.kick':'MARKET OVERVIEW','s1.title':'HSI Trend & Core Indicators','s1.sub':'Track the broad market: index trend, turnover, southbound flows and breadth.','s1.hsi':'Hang Seng Index','s1.prev':'Prev Close','s1.open':'Open','s1.high':'High','s1.low':'Low','s1.vol':'Volume','s1.volUnit':'B shs','s1.dashNote':'Dashed line = previous close','s1.breadth':'Market Breadth (Main Board)','s1.up':'Advancers','s1.down':'Decliners','s1.flat':'Unchanged','s1.today':"Today's Highlights",'s1.note1t':'Data updates','s1.note2t':'Short-selling Ratio','s1.note2b':'Above the 5-year median; watch for short covering.','s1.ttT':'Time','s1.ttP':'Index','s1.ttC':'vs Prev',
@@ -48,7 +50,9 @@ en:{'skip':'Skip to content','brand.tag':'Bilingual HK Equities Research','commo
 's3.kick':'AI RESEARCH','s3.title':'AI-powered HK Insights','s3.sub':'Model-generated, editor-reviewed research briefs and sentiment gauges.','s3.sent':'AI Composite Sentiment','s3.oneliner':"Today's AI take",'s3.regen':'Another take','s3.read':'Read report','s3.bull':'Bullish','s3.bear':'Bearish','s3.neutral':'Neutral','s3.caut':'Cautious','s3.conf':'Model confidence','s3.stat1':'Signal hit rate (backtest)','s3.stat2':'Constituents covered','s3.stat3':'Update cadence','s3.daily':'Daily','s3.min':'min',
 's4.kick':'MARKET DATA','s4.title':'Rates, FX & Flows','s4.sub':'Macro and market structure at a glance: HIBOR, the peg, commodities, shorting and IPOs.','g.rates':'HK & US Rates','g.fx':'Foreign Exchange','g.global':'Global & Risk','g.struct':'HK Market Structure','g.perf':'Index Performance','g.sector':'Sector Heatmap (1D)','d.hO':'Overnight','d.h1':'1 Month','d.h3':'3 Months','d.pegb':'Strong-side 7.75','d.pegs':'Weak-side 7.85','d.usdhkd':'USD/HKD','d.usdcnh':'USD/CNH','d.us10':'US 10-Year','d.gold':'Gold (US$/oz)','d.brent':'Brent Crude (US$)','d.vix':'VIX','d.dxy':'Dollar Index','d.short':'Short-selling ratio','d.margin':'Margin balance','d.sbT':'Southbound today','d.sbY':'Southbound YTD','d.ipo':'IPO proceeds (YTD)','d.w':'Weight','d.m1':'1M','d.m3':'3M','d.ytd':'YTD','d.yoy':'YoY',
 's5.kick':'INVESTMENT WISDOM','s5.title':'Timeless lessons, briefly kept','s5.sub':'Bite-size wisdom from classic investing maxims, side by side in Chinese and English.','s5.seal':'格言',
-'f.about':'About Us','f.aboutBody':'hkstock.observer is a free, bilingual, clear window into HK equities, built with open web technology. Honest data, clear views.','f.links':'Quick Links','f.contact':'Contact Us','f.ctBtn':'Send message','f.disc':'Disclaimer','f.discShort':'Content is for reference only and is not investment advice. Investment involves risks.','f.discLink':'Read full disclaimer →','f.dataNote':'Data is generated and updated automatically after each trading day closes.','f.discLong':'All content on this website is provided for reference and educational purposes only and does not constitute investment advice, an offer, solicitation or recommendation. Prices of securities and derivatives may go up or down; investors may lose their entire capital. Past performance is not indicative of future results. You should seek independent professional advice suited to your objectives, financial situation and risk tolerance. The website and its operators accept no liability for any loss arising from the use of its content.','f.visits':'Total visitors','f.today':'Visitors today','f.riskShort':'Investment involves risks. Prices may go up or down; past performance is not indicative of future results.','f.dataUpdate':'Data is refreshed automatically after each trading day closes.','f.rights':'All rights reserved','f.made':'Built with vanilla JS',
+'f.about':'About Us','f.aboutBody':'hkstock.observer is a free, bilingual, clear window into HK equities, built with open web technology. Honest data, clear views.','f.links':'Quick Links','f.contact':'Contact Us','f.ctBtn':'Send message','f.disc':'Disclaimer','f.discShort':'Content is for reference only and is not investment advice. Investment involves risks.','f.discLink':'Read full disclaimer →','f.dataNote':'Data is generated and updated automatically after each trading day closes.','f.discLong':'All content on this website is provided for reference and educational purposes only and does not constitute investment advice, an offer, solicitation or recommendation. Prices of securities and derivatives may go up or down; investors may lose their entire capital. Past performance is not indicative of future results. You should seek independent professional advice suited to your objectives, financial situation and risk tolerance. The website and its operators accept no liability for any loss arising from the use of its content.','f.visits':'Total visitors','f.today':'Visitors today','f.riskShort':'Investment involves risks. Prices may go up or down; past performance is not indicative of future results.','f.dataUpdate':'Data is refreshed automatically after each trading day closes.','f.rights':'All rights reserved','f.made':'Built with vanilla JS','f.cf':'Capital Flow','f.bq':'Broker Queue','f.fn':'Fundamentals','f.tc':'Technicals','f.vp':'Volume-Price',
+'flt.cf':'Capital Picks','flt.bq':'Inst. Support','flt.fn':'Value Picks','flt.tc':'Trend Breakouts','flt.vp':'Vol-Price Anomaly','common.wip':'Under construction — not yet launched. Data for testing only.',
+'s2.signals':'Triggered Signals',
 'm.disc.title':'Disclaimer & Risk Warning','m.ct.title':'Contact Us','m.ct.note':'Questions and feedback welcome — or email hello@hkstock.observer directly.','form.name':'Name','form.email':'Email','form.msg':'Message','form.send':'Send message','form.nameErr':'Please enter your name','form.emailErr':'Please enter a valid email','form.msgErr':'Please enter a message','form.ok':'Thanks! We will reply within two business days.','toast.reload':'Data reloaded','toast.report':'Full reports will be available at launch','err.fallback':'Could not load data/market.json — showing built-in demo data','err.fatal':'Script error'}
 };
 
@@ -94,14 +98,23 @@ function normalize(j) {
   });
   return d;
 }
+var DATA_FILES = { overview: 'data/overview.json', factors: 'data/factors.json', ai: 'data/ai.json', macro: 'data/macro.json' };
 function loadData() {
-  return fetch('data/market.json', { cache: 'no-cache' })
-    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-    .then(function (j) { DATA = normalize(j); usingFallback = false; })
-    .catch(function (e) {
-      console.warn('market.json unavailable, using fallback:', e);
-      DATA = normalize(FALLBACK); usingFallback = true;
-    });
+  return Promise.all(Object.keys(DATA_FILES).map(function (k) {
+    return fetch(DATA_FILES[k], { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .catch(function (e) { console.warn('[data] ' + k + ' unavailable, using built-in slice:', e); return null; });
+  })).then(function (res) {
+    var ov = res[0], fa = res[1], ai = res[2], ma = res[3];
+    var merged = Object.assign({}, FALLBACK);
+    if (ov) Object.assign(merged, ov);
+    if (fa && fa.stocks) merged.stocks = fa.stocks;
+    if (ai) merged.ai = ai;
+    if (ma) merged.macro = ma;
+    merged.asOf = (ov && ov.asOf) || merged.asOf || null;
+    DATA = normalize(merged);
+    usingFallback = !ov && !fa && !ai && !ma;
+  });
 }
 
 /* ---------- theme / language ---------- */
@@ -298,78 +311,139 @@ function animateChart() {
   (function f(now) { var p = clamp((now - t0) / dur, 0, 1); drawChart(1 - Math.pow(1 - p, 3)); if (p < 1) requestAnimationFrame(f); })(t0);
 }
 
-/* ---------- factor matrix ---------- */
-var FK = [['v','f.v','f.vd'],['m','f.m','f.md'],['q','f.q','f.qd'],['t','f.t','f.td']];
+/* ---------- factor matrix (Tab 2) ---------- */
+var FACTOR_KEYS = ['cf', 'bq', 'fn', 'tc', 'vp'];
 var fSort = { k:'comp', dir:1 }, fFilter = 'all', fSel = '';
+
+function renderFactors() {
+  var dec = DATA.decision || 'neutral', emoji = DATA.decision_emoji || '🟡';
+  var labelZh = DATA.decision_label || '中性', labelEn = DATA.decision_label_en || 'Neutral';
+  var score = DATA.hsi_score || 0, overall = DATA.overall || '';
+  
+  $('#fVerdict').innerHTML = 
+    '<div class="v-emoji">' + emoji + '</div>' +
+    '<div class="v-text"><h2>' + (L()==='zh' ? '大市判決：' + labelZh : 'Market Verdict: ' + labelEn) + '</h2>' +
+    '<p>' + overall + '</p></div>' +
+    '<div class="v-score"><div class="num ' + (score>=0?'up':'down') + '">' + (score>=0?'+':'') + fmt(score, 2) + '</div>' +
+    '<div class="lbl">HSI Score</div></div>';
+
+  $('#fLegend').innerHTML = FACTOR_KEYS.map(function(k) {
+    return '<span class="f-chip"><b>' + t('f.'+k) + '</b></span>';
+  }).join('');
+  renderFactorRows();
+}
+
+function renderFactorHead() {
+  var h = '<th>' + t('s2.stock') + '</th><th>' + t('s2.px') + '</th>';
+  FACTOR_KEYS.forEach(function(k) {
+    h += '<th data-k="' + k + '">' + t('f.'+k) + (fSort.k === k ? '<span class="arr">' + (fSort.dir === 1 ? '▼' : '▲') + '</span>' : '') + '</th>';
+  });
+  h += '<th data-k="comp" style="color:var(--gold)">' + t('s2.comp') + (fSort.k === 'comp' ? '<span class="arr">' + (fSort.dir === 1 ? '▼' : '▲') + '</span>' : '') + '</th>';
+  $('#fHead').innerHTML = h;
+}
+
+function filteredStocks() {
+  var list = (DATA.stocks || []).slice();
+  if (fFilter !== 'all') {
+    list.sort(function(a,b) { return (b[fFilter]||0) - (a[fFilter]||0); });
+    list = list.slice(0, 10);
+  }
+  var k = fSort.k, dir = fSort.dir;
+  list.sort(function(a,b) { return ((b[k]||0) - (a[k]||0)) * dir; });
+  return list;
+}
+
+function renderFactorRows() {
+  renderFactorHead();
+  $('#fBody').innerHTML = filteredStocks().map(function(s) {
+    var up = s.chg >= 0;
+    return '<tr data-c="' + s.c + '" class="' + (s.c === fSel ? 'sel' : '') + '">' +
+      '<td class="nm"><b>' + pick(s) + '</b><i>' + s.c + '.HK</i></td>' +
+      '<td><span class="num">' + fmt(s.px) + '</span> <span class="chg ' + (up?'up':'down') + '">' + (up?'▲':'▼') + fmt(Math.abs(s.chg),2) + '%</span></td>' +
+      FACTOR_KEYS.map(function(k) { return '<td><span class="heat" style="' + heat(s[k]||5) + '">' + fmt(s[k]||5, 1) + '</span></td>'; }).join('') +
+      '<td><span class="comp-badge" style="color:var(--gold)">' + fmt(s.comp, 2) + '</span></td></tr>';
+  }).join('');
+}
+
 function heat(score) {
   var tt = score / 10, hue = 145 - 137 * tt;
   return isDark()
     ? 'background:hsl(' + hue + ' 75% 52% / .2);color:hsl(' + hue + ' 90% 72%)'
     : 'background:hsl(' + hue + ' 72% 45% / .15);color:hsl(' + hue + ' 72% 30%)';
 }
-function filteredStocks() {
-  var list = DATA.stocks.slice();
-  if (fFilter !== 'all') {
-    list.sort(function (a, b) { return b[fFilter] - a[fFilter]; });
-    list = list.slice(0, 8);
+
+/* ---------- Radar Chart Canvas ---------- */
+function drawRadar(canvas, scores, labels) {
+  var ctx = canvas.getContext('2d');
+  var dpr = window.devicePixelRatio || 1;
+  var rect = canvas.getBoundingClientRect();
+  canvas.width = rect.width * dpr; canvas.height = rect.height * dpr;
+  ctx.scale(dpr, dpr);
+  
+  var w = rect.width, h = rect.height, cx = w / 2, cy = h / 2;
+  var r = Math.min(w, h) / 2 - 40;
+  ctx.clearRect(0, 0, w, h);
+  
+  var n = 5, angleStep = (Math.PI * 2) / n, startAngle = -Math.PI / 2;
+  function getPoint(i, val) {
+    var angle = startAngle + i * angleStep, dist = (val / 10) * r;
+    return { x: cx + dist * Math.cos(angle), y: cy + dist * Math.sin(angle) };
   }
-  var k = fSort.k, dir = fSort.dir;
-  list.sort(function (a, b) { return ((b[k] || 0) - (a[k] || 0)) * dir; });
-  return list;
-}
-function renderFactors() {
-  $('#fLegend').innerHTML = FK.map(function (f, i) {
-    var cols = ['var(--accent)', 'var(--gold)', 'var(--up)', 'var(--down)'];
-    return '<span class="f-chip"><i class="sq" style="background:' + cols[i] + '"></i><span><b>' + t(f[1]) + '</b><br><i>' + t(f[2]) + '</i></span></span>';
-  }).join('');
-  renderFactorRows(); renderFactorDetail();
-}
-function renderFactorHead() {
-  var h = '<th>' + t('s2.stock') + '</th><th>' + t('s2.px') + '</th>';
-  FK.forEach(function (f) {
-    h += '<th data-k="' + f[0] + '">' + t(f[1]) + (fSort.k === f[0] ? '<span class="arr">' + (fSort.dir === 1 ? '▼' : '▲') + '</span>' : '') + '</th>';
-  });
-  h += '<th data-k="comp" style="color:var(--gold)">' + t('s2.comp') + (fSort.k === 'comp' ? '<span class="arr">' + (fSort.dir === 1 ? '▼' : '▲') + '</span>' : '') + '</th>';
-  $('#fHead').innerHTML = h;
-}
-function renderFactorRows() {
-  renderFactorHead();
-  $('#fBody').innerHTML = filteredStocks().map(function (s) {
-    var up = s.chg >= 0;
-    return '<tr data-c="' + s.c + '" class="' + (s.c === fSel ? 'sel' : '') + '">' +
-      '<td class="nm"><b>' + pick(s) + '</b><i>' + s.c + '.HK</i></td>' +
-      '<td><span class="num">' + fmt(s.px) + '</span> <span class="chg ' + (up ? 'up' : 'down') + '">' + (up ? '▲' : '▼') + fmt(Math.abs(s.chg), 2) + '%</span></td>' +
-      FK.map(function (f) { return '<td><span class="heat" style="' + heat(s[f[0]]) + '">' + s[f[0]] + '</span></td>'; }).join('') +
-      '<td><span class="comp-badge" style="color:var(--gold)">' + fmt(s.comp, 1) + '</span></td></tr>';
-  }).join('');
-  renderFactorDetail();
-}
-function renderFactorDetail() {
-  var s = null;
-  DATA.stocks.forEach(function (x) { if (x.c === fSel) s = x; });
-  if (!s) s = DATA.stocks[0];
-  if (!s) { $('#fDetail').innerHTML = ''; return; }
-  fSel = s.c;
-  var up = s.chg >= 0, cols = ['var(--accent)', 'var(--gold)', 'var(--up)', 'var(--down)'];
-  $('#fDetail').innerHTML =
-    '<div class="id"><span class="pill">' + s.c + '.HK</span>' +
-    '<div style="margin-top:8px"><b>' + pick(s) + '</b></div>' +
-    '<div class="num" style="margin-top:4px">' + fmt(s.px) + ' <span class="chg ' + (up ? 'up' : 'down') + '">' + (up ? '▲' : '▼') + fmt(Math.abs(s.chg), 2) + '%</span></div>' +
-    '<div class="tagrow">' + (pick(s.tags) || []).map(function (g) { return '<span class="pill">' + g + '</span>'; }).join('') + '</div>' +
-    '<div style="margin-top:14px;font-size:12px;color:var(--muted)">' + t('s2.score') + '</div>' +
-    '<div class="comp">' + fmt(s.comp, 1) + '<small> / 10</small></div></div>' +
-    '<div>' + FK.map(function (f, i) {
-      return '<div class="fbar"><span>' + t(f[1]) + '</span><span class="track"><i class="fill" data-w="' + (s[f[0]] * 10) + '" style="background:' + cols[i] + '"></i></span><span class="sc">' + s[f[0]] + '</span></div>';
-    }).join('') +
-    '<div class="f-note"><b>' + t('s2.note') + ':</b> ' + pick(s.note) + '</div></div>';
-  animateFactorBars();
-}
-function animateFactorBars() {
-  requestAnimationFrame(function () {
-    $$('#fDetail .fill').forEach(function (f) { f.style.width = f.dataset.w + '%'; });
-  });
+  
+  ctx.strokeStyle = css('--line'); ctx.lineWidth = 1;
+  for (var level = 1; level <= 3; level++) {
+    ctx.beginPath();
+    for (var i = 0; i < n; i++) {
+      var p = getPoint(i, level * (10/3));
+      if (i === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y);
+    }
+    ctx.closePath(); ctx.stroke();
+  }
+  for (var i = 0; i < n; i++) {
+    var p = getPoint(i, 10);
+    ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(p.x, p.y); ctx.stroke();
+  }
+  
+  ctx.beginPath();
+  for (var i = 0; i < n; i++) {
+    var p = getPoint(i, scores[i]);
+    if (i === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y);
+  }
+  ctx.closePath();
+  ctx.fillStyle = css('--gold') + '33'; ctx.fill();
+  ctx.strokeStyle = css('--gold'); ctx.lineWidth = 2.5; ctx.stroke();
+  
+  ctx.font = 'bold 13px ' + css('--body');
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  for (var i = 0; i < n; i++) {
+    var p = getPoint(i, scores[i]);
+    ctx.beginPath(); ctx.arc(p.x, p.y, 4, 0, Math.PI * 2);
+    ctx.fillStyle = css('--gold'); ctx.fill();
+    var lp = getPoint(i, 11.5);
+    ctx.fillStyle = css('--ink'); ctx.fillText(labels[i], lp.x, lp.y);
+  }
 }
 
+function openRadarModal(stock) {
+  $('#radarTitle').textContent = pick(stock) + ' (' + stock.c + '.HK)';
+  openModal('#modalRadar');
+  var scores = FACTOR_KEYS.map(function(k) { return stock[k] || 5; });
+  var labels = FACTOR_KEYS.map(function(k) { return t('f.'+k); });
+  setTimeout(function() { drawRadar($('#radarCv'), scores, labels); }, 50);
+  
+  var sigs = stock.signals || [];
+  if (sigs.length) {
+    $('#radarSignals').innerHTML = '<h4>' + t('s2.signals') + '</h4><ul>' + 
+      sigs.map(function(s) { 
+        var parts = s.match(/(.*) \(([+-]?\d+\.\d+)\)/);
+        var msg = parts ? parts[1] : s, pts = parts ? parts[2] : '';
+        var cls = parseFloat(pts) > 0 ? 'up' : (parseFloat(pts) < 0 ? 'down' : '');
+        return '<li><span class="sig-msg">' + msg + '</span><span class="sig-pts ' + cls + '">' + (pts ? (pts>0?'+':'') + pts : '') + '</span></li>'; 
+      }).join('') + '</ul>';
+  } else {
+    $('#radarSignals').innerHTML = '<p style="color:var(--muted)">' + (L()==='zh'?'暫無明顯信號':'No significant signals') + '</p>';
+  }
+}
 /* ---------- AI ---------- */
 var aiIdx = 0, typeTimer = null;
 function renderAI() {
@@ -600,9 +674,11 @@ function bindEvents() {
     if (fSort.k === k) fSort.dir *= -1; else { fSort.k = k; fSort.dir = 1; }
     renderFactorRows();
   });
-  $('#fBody').addEventListener('click', function (e) {
+  $('#fBody').addEventListener('click', function(e) {
     var tr = e.target.closest('tr[data-c]'); if (!tr) return;
-    fSel = tr.dataset.c; renderFactorRows();
+    var c = tr.dataset.c;
+    var stock = (DATA.stocks || []).find(function(s) { return s.c === c; });
+    if (stock) openRadarModal(stock);
   });
   $('#fFilters').addEventListener('click', function (e) {
     var b = e.target.closest('.fbtn'); if (!b) return;

@@ -1,0 +1,207 @@
+{
+  "as_of": "Not found",
+  "constituents": [
+    {
+      "code": "HK.00005",
+      "weighting": 8.75
+    },
+    {
+      "code": "HK.09988",
+      "weighting": 7.34
+    },
+    {
+      "code": "HK.00700",
+      "weighting": 6.85
+    },
+    {
+      "code": "HK.01299",
+      "weighting": 5.45
+    },
+    {
+      "code": "HK.00939",
+      "weighting": 5.15
+    },
+    {
+      "code": "HK.01398",
+      "weighting": 3.45
+    },
+    {
+      "code": "HK.00941",
+      "weighting": 3.34
+    },
+    {
+      "code": "HK.01810",
+      "weighting": 3.22
+    },
+    {
+      "code": "HK.00388",
+      "weighting": 3.04
+    },
+    {
+      "code": "HK.00883",
+      "weighting": 2.6
+    },
+    {
+      "code": "HK.03690",
+      "weighting": 2.55
+    },
+    {
+      "code": "HK.02318",
+      "weighting": 2.54
+    },
+    {
+      "code": "HK.03988",
+      "weighting": 2.34
+    },
+    {
+      "code": "HK.00981",
+      "weighting": 2.16
+    },
+    {
+      "code": "HK.01211",
+      "weighting": 2.12
+    },
+    {
+      "code": "HK.09999",
+      "weighting": 1.75
+    },
+    {
+      "code": "HK.00857",
+      "weighting": 1.45
+    },
+    {
+      "code": "HK.02628",
+      "weighting": 1.36
+    },
+    {
+      "code": "HK.02899",
+      "weighting": 1.24
+    },
+    {
+      "code": "HK.00016",
+      "weighting": 1.2
+    },
+    {
+      "code": "HK.00001",
+      "weighting": 1.19
+    },
+    {
+      "code": "HK.03968",
+      "weighting": 1.16
+    },
+    {
+      "code": "HK.09618",
+      "weighting": 1.14
+    },
+    {
+      "code": "HK.02388",
+      "weighting": 1.12
+    },
+    {
+      "code": "HK.00669",
+      "weighting": 1.07
+    },
+    {
+      "code": "HK.00992",
+      "weighting": 1.03
+    },
+    {
+      "code": "HK.09888",
+      "weighting": 1.01
+    },
+    {
+      "code": "HK.01088",
+      "weighting": 0.91
+    },
+    {
+      "code": "HK.01024",
+      "weighting": 0.87
+    },
+    {
+      "code": "HK.01801",
+      "weighting": 0.87
+    },
+    {
+      "code": "HK.09992",
+      "weighting": 0.81
+    },
+    {
+      "code": "HK.00002",
+      "weighting": 0.79
+    },
+    {
+      "code": "HK.00175",
+      "weighting": 0.78
+    },
+    {
+      "code": "HK.02269",
+      "weighting": 0.78
+    },
+    {
+      "code": "HK.01109",
+      "weighting": 0.71
+    },
+    {
+      "code": "HK.02020",
+      "weighting": 0.67
+    },
+    {
+      "code": "HK.00823",
+      "weighting": 0.66
+    },
+    {
+      "code": "HK.00386",
+      "weighting": 0.62
+    },
+    {
+      "code": "HK.03750",
+      "weighting": 0.62
+    },
+    {
+      "code": "HK.01378",
+      "weighting": 0.61
+    },
+    {
+      "code": "HK.01113",
+      "weighting": 0.57
+    },
+    {
+      "code": "HK.09961",
+      "weighting": 0.56
+    },
+    {
+      "code": "HK.09633",
+      "weighting": 0.54
+    },
+    {
+      "code": "HK.00006",
+      "weighting": 0.53
+    },
+    {
+      "code": "HK.00003",
+      "weighting": 0.51
+    },
+    {
+      "code": "HK.02015",
+      "weighting": 0.51
+    },
+    {
+      "code": "HK.00267",
+      "weighting": 0.48
+    },
+    {
+      "code": "HK.00288",
+      "weighting": 0.48
+    },
+    {
+      "code": "HK.02057",
+      "weighting": 0.48
+    },
+    {
+      "code": "HK.00728",
+      "weighting": 0.43
+    }
+  ],
+  "count": 50,
+  "note": "Extracted top constituents from Hang Seng Index factsheet (usually top 50)"
+}
