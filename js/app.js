@@ -59,8 +59,8 @@ zh:{
 'form.name':'姓名','form.email':'電郵','form.msg':'內容','form.send':'發送訊息','form.nameErr':'請輸入姓名','form.emailErr':'請輸入有效電郵',
 'form.msgErr':'請輸入內容','form.ok':'感謝來訊,我們會於兩個工作天內回覆。','toast.reload':'已重新載入數據',
 'toast.report':'完整版報告將於正式上線時提供','err.fallback':'未能載入 data/market.json,現顯示內置示範數據','err.fatal':'頁面腳本出現錯誤',
-'nav.dugu':'獨孤十三式','nav.dugu.cap':'Dugu 13 Forms',
-'s6.kick':'心法秘籍','s6.title':'獨孤十三式','s6.sub':'中長線投資真經:四大心法、十三招式,中英對照,銘記於心。',
+'nav.dugu':'揸沽十三式','nav.dugu.cap':'Dugu 13 Forms',
+'s6.kick':'心法秘籍','s6.title':'揸沽十三式','s6.sub':'中長線投資真經:四大心法、十三招式,中英對照,銘記於心。',
 'm.disc.p1':'本網站所有內容(包括但不限於圖表、因子評分、AI 生成摘要及市場數據)僅供參考及教育用途,並不構成任何投資建議、要約、招攬、推薦或認購任何證券的邀請。',
 'm.disc.p2':'投資涉及風險。證券及衍生工具的價格可升可跌,投資者可能損失全部本金。過往表現並非未來表現的指標。本網站數據於收市後更新,並非即時報價,可能存在延遲、錯誤或遺漏。',
 'm.disc.p3':'閣下在作出任何投資決定前,應細閱有關產品的銷售文件,並按本身的投資目標、財務狀況及風險承受能力,徵詢獨立專業意見。本網站及其營運者概不就因使用或依賴本網站內容而直接或間接引致的任何損失或損害承擔責任。'
@@ -104,7 +104,7 @@ en:{
 'form.email':'Email','form.msg':'Message','form.send':'Send message','form.nameErr':'Please enter your name',
 'form.emailErr':'Please enter a valid email','form.msgErr':'Please enter a message','form.ok':'Thanks! We will reply within two business days.',
 'toast.reload':'Data reloaded','toast.report':'Full reports will be available at launch',
-'nav.dugu':'Dugu Thirteen Forms','nav.dugu.cap':'獨孤十三式',
+'nav.dugu':'Dugu Thirteen Forms','nav.dugu.cap':'揸沽十三式',
 's6.kick':'THE CODEX','s6.title':'The Dugu Thirteen Forms','s6.sub':'The mid-to-long-term investing codex: four heart-methods, thirteen forms, bilingual, to be刻 in the heart.',
 'err.fallback':'Could not load data/market.json — showing built-in demo data','err.fatal':'Script error',
 'm.disc.p1':'All content on this website (including but not limited to charts, factor scores, AI-generated summaries and market data) is for reference and educational purposes only and does not constitute investment advice, an offer, solicitation, recommendation or invitation to subscribe for any securities.',
@@ -658,7 +658,7 @@ var DUGU = {
 
 function renderDugu() {
   var zh = L() === 'zh', P = zh ? 0 : 1, S = zh ? 1 : 0, n = 0;
-  var h = '<div class="card dg-poem rv"><div class="seal">獨孤</div><h3>' + DUGU.creed[P] + ' · ' + DUGU.creed[S] + '</h3>' +
+  var h = '<div class="card dg-poem rv"><div class="seal">揸沽</div><h3>' + DUGU.creed[P] + ' · ' + DUGU.creed[S] + '</h3>' +
     '<div class="dg-lines">' + DUGU.poem[P].map(function (l) { return '<p>' + l + '</p>'; }).join('') + '</div>' +
     '<div class="dg-lines alt">' + DUGU.poem[S].map(function (l) { return '<p>' + l + '</p>'; }).join('') + '</div></div>';
   h += '<div class="dg-nav rv">' + DUGU.chapters.map(function (c, i) {
