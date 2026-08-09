@@ -209,7 +209,7 @@ function runCount(el) {
 }
 
 /* ---------- tabs ---------- */
-var TABS = ['overview', 'factors', 'ai', 'data', 'quotes'];
+var TABS = ['overview', 'factors', 'ai', 'data', 'quotes', 'dugu'];
 function setTab(id, push) {
   if (TABS.indexOf(id) < 0) id = 'overview';
   state.tab = id;
