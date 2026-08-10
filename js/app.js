@@ -346,77 +346,43 @@ function applyI18nBadge() {
     }
 }
 
-/* Point 10: render options strike wall & OI data */
-function oiCls(v){ return v > 0 ? 'up' : v < 0 ? 'down' : 'flat'; }
-function oiTxt(v){ return v == null ? '—' : (v > 0 ? '+' + v : String(v)); }
+/* Point 10: options strike wall (rev2: centred HSI, compact neutral labels) */
 function renderOptions() {
-    var card = $('#optCard'); if (!card) return;
-    var o = DATA.options;
-    if (!o) { card.style.display = 'none'; return; }
-    card.style.display = '';
-    
-    var h = DATA.hsi;
-    $('#optHsiPx').textContent = fmt(h.px);
-    var tri = $('#optHsiTri');
-    tri.textContent = h.chg >= 0 ? '▲' : '▼';
-    tri.className = h.chg >= 0 ? 'up' : 'down';
-    
-    var months = [t('s1.opts.m0'), t('s1.opts.m1'), t('s1.opts.m2')];
-    
-    // 1. 收集所有行使價以計算 X 軸比例尺 (Scale)
-    var strikes = [h.px];
-    for (var i = 0; i < 3; i++) {
-        if (o['call_strike_' + i] != null) strikes.push(o['call_strike_' + i]);
-        if (o['put_strike_' + i] != null) strikes.push(o['put_strike_' + i]);
-    }
-    var minS = Math.min.apply(null, strikes);
-    var maxS = Math.max.apply(null, strikes);
-    var pad = (maxS - minS) * 0.15 || 500; // 兩側留 15% 空白
-    minS -= pad; maxS += pad;
-    var range = maxS - minS;
-    
-    // 2. 計算當前 HSI 在圖表中的百分比位置 (用於漸變轉折點 & 中心虛線)
-    var hsiPos = ((h.px - minS) / range) * 100;
-    
-    var html = '<div class="opt-chart">';
-    // 貫穿三個月的 HSI 中心虛線
-    html += '<div class="opt-center-line" style="left:' + hsiPos + '%" data-hsi="HSI ' + fmt(h.px, 0) + '"></div>';
-    
-    // 3. 繪製三個月份的橫條
-    for (var i = 0; i < 3; i++) {
-        var cs = o['call_strike_' + i], ps = o['put_strike_' + i];
-        var cOi = o['call_oi_chg_' + i], pOi = o['put_oi_chg_' + i];
-        
-        html += '<div class="opt-row">';
-        html += '<div class="opt-month-label">' + months[i] + '</div>';
-        // 將 --hsi-pos 傳入 CSS 變數，控制綠紅漸變的中心點
-        html += '<div class="opt-bar-wrap" style="--hsi-pos: ' + hsiPos + '%">';
-        html += '<div class="opt-bar-bg"></div>';
-        
-        // Put Wall (左側 / 綠區)
-        if (ps != null) {
-            var pPos = ((ps - minS) / range) * 100;
-            var pOiCls = pOi > 0 ? 'up' : (pOi < 0 ? 'down' : '');
-            var pOiTxt = pOi > 0 ? '▲' : (pOi < 0 ? '▼' : '—');
-            html += '<div class="opt-wall" style="left:' + pPos + '%">';
-            html += '<div class="opt-wall-label">' + fmt(ps, 0) + ' <span class="oi ' + pOiCls + '">' + pOiTxt + ' ' + Math.abs(pOi || 0) + '</span></div>';
-            html += '</div>';
-        }
-        
-        // Call Wall (右側 / 紅區)
-        if (cs != null) {
-            var cPos = ((cs - minS) / range) * 100;
-            var cOiCls = cOi > 0 ? 'up' : (cOi < 0 ? 'down' : '');
-            var cOiTxt = cOi > 0 ? '▲' : (cOi < 0 ? '▼' : '—');
-            html += '<div class="opt-wall" style="left:' + cPos + '%">';
-            html += '<div class="opt-wall-label">' + fmt(cs, 0) + ' <span class="oi ' + cOiCls + '">' + cOiTxt + ' ' + Math.abs(cOi || 0) + '</span></div>';
-            html += '</div>';
-        }
-        
-        html += '</div></div>';
-    }
-    html += '</div>';
-    $('#optRows').innerHTML = html;
+  var card = $('#optCard'); if (!card) return;
+  var o = DATA.options;
+  if (!o) { card.style.display = 'none'; return; }
+  card.style.display = '';
+
+  var h = DATA.hsi;
+  var months = [t('s1.opts.m0'), t('s1.opts.m1'), t('s1.opts.m2')];
+
+  /* Symmetric scale: farthest strike on either side → HSI line at exactly 50% */
+  var dev = 0, i;
+  for (i = 0; i < 3; i++) {
+    if (o['call_strike_' + i] != null) dev = Math.max(dev, Math.abs(o['call_strike_' + i] - h.px));
+    if (o['put_strike_' + i] != null)  dev = Math.max(dev, Math.abs(o['put_strike_' + i] - h.px));
+  }
+  dev = (dev || 500) * 1.15;                       /* 15% breathing room each side */
+  var minS = h.px - dev, range = dev * 2;
+  function pos(v)  { return (v - minS) / range * 100; }
+  function lpos(v) { return Math.max(15, Math.min(85, pos(v))); }  /* keep labels inside card */
+  function arrow(v){ return v > 0 ? '↑' : (v < 0 ? '↓' : '—'); }
+
+  var html = '<div class="opt-hsi"><span>HSI ' + fmt(h.px, 0) + '</span></div>';
+
+  for (i = 0; i < 3; i++) {
+    var cs = o['call_strike_' + i], ps = o['put_strike_' + i];
+    var cOi = o['call_oi_chg_' + i], pOi = o['put_oi_chg_' + i];
+    html += '<div class="opt-row"><div class="opt-month">' + months[i] + '</div><div class="opt-bar">';
+    if (ps != null) html += '<span class="opt-wall" style="left:' + pos(ps).toFixed(2) + '%"></span>' +
+      '<span class="opt-lbl" style="left:' + lpos(ps).toFixed(2) + '%">' + fmt(ps, 0) +
+      ' <i>' + arrow(pOi) + ' ' + Math.abs(pOi || 0) + '</i></span>';
+    if (cs != null) html += '<span class="opt-wall" style="left:' + pos(cs).toFixed(2) + '%"></span>' +
+      '<span class="opt-lbl" style="left:' + lpos(cs).toFixed(2) + '%">' + fmt(cs, 0) +
+      ' <i>' + arrow(cOi) + ' ' + Math.abs(cOi || 0) + '</i></span>';
+    html += '</div></div>';
+  }
+  $('#optRows').innerHTML = html;
 }
 
 /* ---------- canvas chart (Point 6, 8: candlestick + futures line + turnover histogram, daily only) ---------- */

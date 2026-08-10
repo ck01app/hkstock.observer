@@ -405,93 +405,24 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
     margin-bottom: 8px;
 }
 
-/* --- 期權行使價牆 (Options Strike Wall) 視覺化圖表 --- */
-.opt-chart { 
-    position: relative; 
-    display: flex; 
-    flex-direction: column; 
-    gap: 28px; 
-    margin-top: 20px; 
-    padding-top: 16px; 
-}
-.opt-row { position: relative; }
-.opt-month-label { 
-    font-size: 12px; 
-    font-weight: 700; 
-    color: var(--muted); 
-    margin-bottom: 6px; 
-    letter-spacing: 0.5px;
-}
-.opt-bar-wrap { 
-    position: relative; 
-    height: 24px; 
-    background: var(--panel2); 
-    border: 1px solid var(--line); 
-    border-radius: 6px; 
-    overflow: visible; 
-}
-.opt-bar-bg {
-    position: absolute; 
-    inset: 0;
-    /* 綠到紅的漸變，中間轉折點由 JS 傳入的 --hsi-pos 控制 */
-    background: linear-gradient(90deg,
-        rgba(14,159,99,.25) 0%,
-        rgba(14,159,99,.02) var(--hsi-pos),
-        rgba(213,56,47,.02) var(--hsi-pos),
-        rgba(213,56,47,.25) 100%
-    );
-    border-radius: 5px;
-}
-/* 貫穿三個月的 HSI 中心虛線 */
-.opt-center-line { 
-    position: absolute; 
-    top: 0; 
-    bottom: 0; 
-    width: 2px; 
-    background: transparent;
-    border-left: 2px dashed var(--accent);
-    z-index: 2; 
-    pointer-events: none;
-}
-.opt-center-line::before { 
-    content: attr(data-hsi); 
-    position: absolute; 
-    top: -18px; 
-    left: 50%; 
-    transform: translateX(-50%); 
-    font-size: 11px; 
-    font-weight: 800; 
-    color: var(--accent); 
-    white-space: nowrap;
-    background: var(--panel);
-    padding: 0 4px;
-}
-/* 行使價牆 (Wall) 標記線 */
-.opt-wall { 
-    position: absolute; 
-    top: -4px; 
-    bottom: -20px; 
-    width: 2px; 
-    background: #555; 
-    z-index: 3; 
-    box-shadow: 0 0 4px rgba(0,0,0,.3);
-}
-.opt-wall-label { 
-    position: absolute; 
-    top: 100%; 
-    margin-top: 4px; 
-    left: 50%; 
-    transform: translateX(-50%); 
-    font-size: 11.5px; 
-    font-family: var(--mono); 
-    white-space: nowrap; 
-    color: var(--ink2); 
-    text-align: center; 
-    font-weight: 600;
-}
-.opt-wall-label .oi { 
-    font-weight: 800; 
-    margin-left: 4px; 
-}
-.opt-wall-label .oi.up { color: var(--up); }
-.opt-wall-label .oi.down { color: var(--down); }
+/* ---------- options strike wall (rev2) ---------- */
+#optRows{position:relative;padding-top:28px}
+.opt-hsi{position:absolute;top:6px;bottom:24px;left:50%;width:0;border-left:2px dashed var(--accent);z-index:2}
+.opt-hsi span{position:absolute;top:-24px;left:0;transform:translateX(-50%);white-space:nowrap;
+  color:var(--accent);font-weight:700;font-size:11.5px}
+.opt-row{position:relative;margin-bottom:12px;padding-bottom:22px}   /* room for labels → last row never clips */
+.opt-month{font-size:12px;color:var(--muted);margin-bottom:6px;letter-spacing:.4px}
+.opt-bar{position:relative;height:16px;border-radius:9px;
+  background:linear-gradient(90deg,
+    color-mix(in srgb, var(--up) 15%, transparent) 0%,
+    color-mix(in srgb, var(--up) 55%, transparent) 50%,
+    color-mix(in srgb, var(--down) 55%, transparent) 50%,
+    color-mix(in srgb, var(--down) 13%, transparent) 100%)}
+.opt-wall{position:absolute;top:-3px;bottom:-3px;width:3px;margin-left:-1.5px;border-radius:2px;
+  background:var(--ink);opacity:.85}
+.opt-lbl{position:absolute;top:calc(100% + 5px);transform:translateX(-50%);white-space:nowrap;
+  font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;font-weight:600;
+  letter-spacing:-.2px;color:var(--ink)}
+.opt-lbl i{font-style:normal;font-weight:500;color:var(--muted)}
+
+
