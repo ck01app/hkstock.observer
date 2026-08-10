@@ -1,146 +1,237 @@
 {
-  "asOf": "2026-08-07T16:10:00+08:00",
+  "asOf": "2026-08-10T12:57:52+08:00",
   "ticker": [
     {
       "code": "HSI",
       "zh": "恒生指數",
       "en": "HSI",
-      "px": 25838.62,
-      "chg": 1.24
+      "px": 25853.69,
+      "chg": 0.72,
+      "d": 2
     },
     {
       "code": "HSTECH",
       "zh": "恒生科技",
       "en": "HSTECH",
-      "px": 5672.4,
-      "chg": 1.86
+      "px": 4876.2,
+      "chg": 0.37,
+      "d": 2
     },
     {
       "code": "HSCEI",
       "zh": "國企指數",
       "en": "HSCEI",
-      "px": 9156.33,
-      "chg": 0.92
-    },
-    {
-      "code": "0700",
-      "zh": "騰訊",
-      "en": "Tencent",
-      "px": 458.2,
-      "chg": 2.15
-    },
-    {
-      "code": "9988",
-      "zh": "阿里巴巴",
-      "en": "Alibaba",
-      "px": 118.4,
-      "chg": 3.05
-    },
-    {
-      "code": "0005",
-      "zh": "滙控",
-      "en": "HSBC",
-      "px": 71.35,
-      "chg": -0.28
-    },
-    {
-      "code": "1299",
-      "zh": "友邦",
-      "en": "AIA",
-      "px": 62.85,
-      "chg": 0.88
-    },
-    {
-      "code": "1810",
-      "zh": "小米",
-      "en": "Xiaomi",
-      "px": 54.65,
-      "chg": 2.44
-    },
-    {
-      "code": "0941",
-      "zh": "中移動",
-      "en": "China Mobile",
-      "px": 82.1,
-      "chg": 0.31
-    },
-    {
-      "code": "0939",
-      "zh": "建行",
-      "en": "CCB",
-      "px": 7.21,
-      "chg": -0.55
-    },
-    {
-      "code": "0388",
-      "zh": "港交所",
-      "en": "HKEX",
-      "px": 372.4,
-      "chg": 1.62
-    },
-    {
-      "code": "3690",
-      "zh": "美團",
-      "en": "Meituan",
-      "px": 143.7,
-      "chg": 2.87
-    },
-    {
-      "code": "USDHKD",
-      "zh": "美元兌港元",
-      "en": "USD/HKD",
-      "px": 7.812,
-      "chg": -0.02,
-      "d": 3
+      "px": 8587.73,
+      "chg": 0.66,
+      "d": 2
     },
     {
       "code": "XAU",
       "zh": "倫敦金",
       "en": "Gold",
-      "px": 2412.5,
-      "chg": 0.35,
+      "px": 4271.09,
+      "chg": 0.0,
       "d": 1
+    },
+    {
+      "code": "USDHKD",
+      "zh": "美元兌港元",
+      "en": "USD/HKD",
+      "px": 7.8521,
+      "chg": 0.0,
+      "d": 3
+    },
+    {
+      "code": "USDCNH",
+      "zh": "美元兌離岸人民幣",
+      "en": "USD/CNH",
+      "px": 6.7408,
+      "chg": 0.0,
+      "d": 3
+    },
+    {
+      "code": "USDJPY",
+      "zh": "美元兌日圓",
+      "en": "USD/JPY",
+      "px": 158.18,
+      "chg": 0.0,
+      "d": 2
+    },
+    {
+      "code": "09988",
+      "zh": "阿里巴巴",
+      "en": "Alibaba",
+      "px": 123.8,
+      "chg": -0.48,
+      "d": 2
+    },
+    {
+      "code": "03690",
+      "zh": "美團",
+      "en": "Meituan",
+      "px": 92.2,
+      "chg": 0.0,
+      "d": 2
+    },
+    {
+      "code": "00006",
+      "zh": "電能實業",
+      "en": "Power Assets",
+      "px": 57.7,
+      "chg": 0.17,
+      "d": 2
+    },
+    {
+      "code": "02057",
+      "zh": "中通快遞",
+      "en": "ZTO Express",
+      "px": 186.5,
+      "chg": -1.53,
+      "d": 2
+    },
+    {
+      "code": "01810",
+      "zh": "小米集團",
+      "en": "Xiaomi",
+      "px": 27.06,
+      "chg": 0.74,
+      "d": 2
+    },
+    {
+      "code": "01801",
+      "zh": "信達生物",
+      "en": "Innovent",
+      "px": 94.85,
+      "chg": 4.29,
+      "d": 2
+    },
+    {
+      "code": "09633",
+      "zh": "農夫山泉",
+      "en": "Nongfu Spring",
+      "px": 42.3,
+      "chg": -0.38,
+      "d": 2
+    },
+    {
+      "code": "02899",
+      "zh": "紫金礦業",
+      "en": "Zijin Mining",
+      "px": 36.4,
+      "chg": 3.12,
+      "d": 2
+    },
+    {
+      "code": "02388",
+      "zh": "中銀香港",
+      "en": "BOC Hong Kong",
+      "px": 50.2,
+      "chg": -0.4,
+      "d": 2
+    },
+    {
+      "code": "00005",
+      "zh": "匯豐控股",
+      "en": "HSBC",
+      "px": 161.2,
+      "chg": 0.69,
+      "d": 2
     }
   ],
   "hsi": {
-    "px": 25838.62,
-    "chg": 1.24,
-    "prev": 25521.37,
-    "open": 25560.2,
-    "high": 25871.9,
-    "low": 25533.1,
-    "vol": 184.2
+    "px": 25853.69,
+    "chg": 0.72,
+    "prev": 25668.03,
+    "open": 25805.18,
+    "high": 25899.81,
+    "low": 25720.46,
+    "vol": 0.0,
+    "turnover": 140799246053.749,
+    "up": 74,
+    "flat": 1,
+    "down": 18
+  },
+  "hstech": {
+    "px": 4876.2,
+    "chg": 0.37,
+    "prev": 4858.29,
+    "open": 4899.51,
+    "high": 4906.62,
+    "low": 4858.49,
+    "vol": 0.0,
+    "turnover": 28752523040.0,
+    "up": 21,
+    "flat": 0,
+    "down": 9
+  },
+  "hscei": {
+    "px": 8587.73,
+    "chg": 0.66,
+    "prev": 8531.58,
+    "open": 8583.82,
+    "high": 8613.5,
+    "low": 8539.19,
+    "vol": 0.0,
+    "turnover": 29678394836.0,
+    "up": 39,
+    "flat": 0,
+    "down": 11
+  },
+  "hsi_fut": {
+    "px": 25836.0,
+    "chg": 0.67,
+    "prev": 25663.0,
+    "open": 25671.0,
+    "high": 25907.0,
+    "low": 25661.0,
+    "vol": 0.0,
+    "turnover": 1270235899.0,
+    "up": 0,
+    "flat": 0,
+    "down": 0
   },
   "kpis": {
     "hstech": {
-      "px": 5672.4,
-      "chg": 1.86
+      "px": 4876.2,
+      "chg": 0.37
     },
     "hscei": {
-      "px": 9156.33,
-      "chg": 0.92
+      "px": 8587.73,
+      "chg": 0.66
     },
-    "turnover": 2134,
+    "turnover": 62.0,
     "south": 92.4,
     "southDays": 9
   },
   "breadth": {
-    "up": 34,
-    "flat": 13,
-    "down": 21
+    "up": 74,
+    "flat": 1,
+    "down": 18
   },
   "highlights": {
     "zh": [
-      "恒指企穩 50 天線上方,科技股領漲。",
-      "成交額連續第五日突破二千億。",
-      "北水連續九日淨流入,今日 +92 億。",
-      "沽空比率 16.8%,短線注意回補。"
+      "市場廣度偏多，上漲家數領先。"
     ],
     "en": [
-      "HSI holds above its 50-day line, led by tech.",
-      "Turnover exceeds HK$200B for a fifth straight session.",
-      "Ninth straight day of southbound net buying (+HK$9.2B today).",
-      "Short-selling at 16.8% — watch for covering."
+      "Market breadth is bullish, advancers lead."
     ]
+  },
+  "options": {
+    "call_strike_0": 26200.0,
+    "put_strike_0": 23400.0,
+    "call_oi_chg_0": 4.0,
+    "put_oi_chg_0": -7.0,
+    "pcr_oi_ratio_0": 1.5674693311043881,
+    "call_strike_1": 28000.0,
+    "put_strike_1": 17600.0,
+    "call_oi_chg_1": 8.0,
+    "put_oi_chg_1": 13.0,
+    "pcr_oi_ratio_1": 1.2631215458709242,
+    "call_strike_2": 26400.0,
+    "put_strike_2": 22000.0,
+    "call_oi_chg_2": 0.0,
+    "put_oi_chg_2": 11.0,
+    "pcr_oi_ratio_2": 2.156901666763638,
+    "date_key": "2026-08-07"
   }
 }
