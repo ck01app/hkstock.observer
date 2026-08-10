@@ -292,8 +292,12 @@ function renderOverview() {
     chgPill($('#kHstechChg'), k.hstech.chg, k.hstech.px, DATA.hstech ? DATA.hstech.prev : null);
     txt('#kHscei', fmt(k.hscei.px));
     chgPill($('#kHsceiChg'), k.hscei.chg, k.hscei.px, DATA.hscei ? DATA.hscei.prev : null);
-    txt('#kTurn', fmtB(k.turnover));
-    txt('#kSouth', '+' + fmtB(k.south));
+    // 北水連續 (Northbound Water) i18n 修復
+    var southTitleEl = $('#kSouthTitle');
+    if (southTitleEl) {
+        southTitleEl.textContent = t('kpi.south.title').replace('{0}', k.southDays || 0);
+    }
+    txt('#kSouth', '+' + fmtB(k.south));    txt('#kTurn', fmtB(k.turnover));
     txt('#kSouthDays', String(k.southDays || 0));
 
     var tot = b.up + b.flat + b.down || 1;
@@ -344,20 +348,68 @@ function renderOptions() {
     var o = DATA.options;
     if (!o) { card.style.display = 'none'; return; }
     card.style.display = '';
+    
     var h = DATA.hsi;
     $('#optHsiPx').textContent = fmt(h.px);
     var tri = $('#optHsiTri');
     tri.textContent = h.chg >= 0 ? '▲' : '▼';
     tri.className = h.chg >= 0 ? 'up' : 'down';
-    var months = L() === 'zh' ? ['當月','下月','下下月'] : ['M0','M1','M2'];
-    var html = '';
+    
+    var months = [t('s1.opts.m0'), t('s1.opts.m1'), t('s1.opts.m2')];
+    
+    // 1. 收集所有行使價以計算 X 軸比例尺 (Scale)
+    var strikes = [h.px];
+    for (var i = 0; i < 3; i++) {
+        if (o['call_strike_' + i] != null) strikes.push(o['call_strike_' + i]);
+        if (o['put_strike_' + i] != null) strikes.push(o['put_strike_' + i]);
+    }
+    var minS = Math.min.apply(null, strikes);
+    var maxS = Math.max.apply(null, strikes);
+    var pad = (maxS - minS) * 0.15 || 500; // 兩側留 15% 空白
+    minS -= pad; maxS += pad;
+    var range = maxS - minS;
+    
+    // 2. 計算當前 HSI 在圖表中的百分比位置 (用於漸變轉折點 & 中心虛線)
+    var hsiPos = ((h.px - minS) / range) * 100;
+    
+    var html = '<div class="opt-chart">';
+    // 貫穿三個月的 HSI 中心虛線
+    html += '<div class="opt-center-line" style="left:' + hsiPos + '%" data-hsi="HSI ' + fmt(h.px, 0) + '"></div>';
+    
+    // 3. 繪製三個月份的橫條
     for (var i = 0; i < 3; i++) {
         var cs = o['call_strike_' + i], ps = o['put_strike_' + i];
-        if (cs == null && ps == null) continue;
-        html += '<div class="opt-line"><span class="m">' + months[i] + '</span>' +
-            '<span class="c">C ' + fmt(cs, 0) + ' <i class="' + oiCls(o['call_oi_chg_' + i]) + '">' + oiTxt(o['call_oi_chg_' + i]) + '</i></span>' +
-            '<span class="p">P ' + fmt(ps, 0) + ' <i class="' + oiCls(o['put_oi_chg_' + i]) + '">' + oiTxt(o['put_oi_chg_' + i]) + '</i></span></div>';
+        var cOi = o['call_oi_chg_' + i], pOi = o['put_oi_chg_' + i];
+        
+        html += '<div class="opt-row">';
+        html += '<div class="opt-month-label">' + months[i] + '</div>';
+        // 將 --hsi-pos 傳入 CSS 變數，控制綠紅漸變的中心點
+        html += '<div class="opt-bar-wrap" style="--hsi-pos: ' + hsiPos + '%">';
+        html += '<div class="opt-bar-bg"></div>';
+        
+        // Put Wall (左側 / 綠區)
+        if (ps != null) {
+            var pPos = ((ps - minS) / range) * 100;
+            var pOiCls = pOi > 0 ? 'up' : (pOi < 0 ? 'down' : '');
+            var pOiTxt = pOi > 0 ? '▲' : (pOi < 0 ? '▼' : '—');
+            html += '<div class="opt-wall" style="left:' + pPos + '%">';
+            html += '<div class="opt-wall-label">' + fmt(ps, 0) + ' <span class="oi ' + pOiCls + '">' + pOiTxt + ' ' + Math.abs(pOi || 0) + '</span></div>';
+            html += '</div>';
+        }
+        
+        // Call Wall (右側 / 紅區)
+        if (cs != null) {
+            var cPos = ((cs - minS) / range) * 100;
+            var cOiCls = cOi > 0 ? 'up' : (cOi < 0 ? 'down' : '');
+            var cOiTxt = cOi > 0 ? '▲' : (cOi < 0 ? '▼' : '—');
+            html += '<div class="opt-wall" style="left:' + cPos + '%">';
+            html += '<div class="opt-wall-label">' + fmt(cs, 0) + ' <span class="oi ' + cOiCls + '">' + cOiTxt + ' ' + Math.abs(cOi || 0) + '</span></div>';
+            html += '</div>';
+        }
+        
+        html += '</div></div>';
     }
+    html += '</div>';
     $('#optRows').innerHTML = html;
 }
 
