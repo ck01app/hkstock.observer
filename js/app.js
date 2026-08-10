@@ -262,6 +262,7 @@ function fmtAsOf() {
 
 /* Point 1: chgPill now shows absolute value + % */
 function chgPill(el, c, px, prev) {
+    if (!el) return;
     el.className = 'chg ' + (c >= 0 ? 'up' : 'down');
     var diffStr = '';
     if (px != null && prev != null) {
@@ -274,35 +275,42 @@ function chgPill(el, c, px, prev) {
 
 function renderOverview() {
     var h = DATA.hsi, k = DATA.kpis, b = DATA.breadth;
-    $('#hsiName').textContent = t('s1.hsi');
-    $('#hsiPx').textContent = fmt(h.px);
+    function txt(sel, v) { var el = $(sel); if (el) el.textContent = v; }
+
+    txt('#hsiName', t('s1.hsi'));
+    txt('#hsiPx', fmt(h.px));
     chgPill($('#hsiChg'), h.chg, h.px, h.prev);
-    $('#mPrev').textContent = fmt(h.prev); $('#mOpen').textContent = fmt(h.open);
-    $('#mHigh').textContent = fmt(h.high); $('#mLow').textContent = fmt(h.low);
-    /* Point 4: volume row removed — no longer rendered */
-    $('#kHstech').textContent = fmt(k.hstech.px);
+    txt('#mPrev', fmt(h.prev)); txt('#mOpen', fmt(h.open));
+    txt('#mHigh', fmt(h.high)); txt('#mLow', fmt(h.low));
+    /* #mVol 已自 HTML 移除，不再寫入 */
+
+    txt('#kHstech', fmt(k.hstech.px));
     chgPill($('#kHstechChg'), k.hstech.chg, k.hstech.px, DATA.hstech ? DATA.hstech.prev : null);
-    $('#kHscei').textContent = fmt(k.hscei.px);
+    txt('#kHscei', fmt(k.hscei.px));
     chgPill($('#kHsceiChg'), k.hscei.chg, k.hscei.px, DATA.hscei ? DATA.hscei.prev : null);
-    $('#kTurn').textContent = fmtB(k.turnover);
-    /* Point 7: southbound card shows streak in title, today value as main number */
-    $('#kSouth').textContent = '+' + fmtB(k.south);
-    var sdEl = $('#kSouthDays');
-    if (sdEl) sdEl.textContent = (k.southDays || 0);
+    txt('#kTurn', fmtB(k.turnover));
+    txt('#kSouth', '+' + fmtB(k.south));
+    txt('#kSouthDays', String(k.southDays || 0));
+
     var tot = b.up + b.flat + b.down || 1;
-    $('#bUpBar').style.width = (b.up / tot * 100) + '%';
-    $('#bFlatBar').style.width = (b.flat / tot * 100) + '%';
-    $('#bDownBar').style.width = (b.down / tot * 100) + '%';
-    $('#bUp').textContent = b.up; $('#bFlat').textContent = b.flat; $('#bDown').textContent = b.down;
-    $('#hlList').innerHTML = (pick(DATA.highlights) || []).map(function (s) { return '<li>' + s + '</li>'; }).join('');
-    $('#mnShort').textContent = fmt(DATA.macro.short, 1) + '%';
-    $('#rangeLabel').textContent = chart.range;
+    var bu = $('#bUpBar'), bf = $('#bFlatBar'), bd = $('#bDownBar');
+    if (bu) bu.style.width = (b.up / tot * 100) + '%';
+    if (bf) bf.style.width = (b.flat / tot * 100) + '%';
+    if (bd) bd.style.width = (b.down / tot * 100) + '%';
+    txt('#bUp', b.up); txt('#bFlat', b.flat); txt('#bDown', b.down);
+
+    var hl = $('#hlList');
+    if (hl) hl.innerHTML = (pick(DATA.highlights) || []).map(function (s) { return '<li>' + s + '</li>'; }).join('');
+    txt('#mnShort', fmt(DATA.macro.short, 1) + '%');
+    txt('#rangeLabel', chart.range);
     fmtAsOf();
+
     var badge = $('#dataBadge');
-    badge.classList.toggle('warn', usingFallback);
-    if (usingFallback) badge.textContent = t('err.fallback'); else applyI18nBadge();
-    /* Point 10: render options data */
-    renderOptions();
+    if (badge) {
+        badge.classList.toggle('warn', usingFallback);
+        if (usingFallback) badge.textContent = t('err.fallback'); else applyI18nBadge();
+    }
+    if (typeof renderOptions === 'function') renderOptions();
 }
 
 /* Point 2: show "last update: yyyy-mm-dd hh:mm" behind badge */
