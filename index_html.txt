@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-HK" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>hkstock.observer — 港股數據研究站</title>
+<meta name="description" content="hkstock.observer — 雙語港股資訊站:恒指走勢、藍籌四層因子分析、AI 研究摘要、市場數據與投資格言。Bilingual HK equities research.">
+<link rel="canonical" href="https://hkstock.observer/">
+<meta property="og:site_name" content="hkstock.observer">
+<meta property="og:url" content="https://hkstock.observer/">
+<meta property="og:title" content="hkstock.observer — 港股數據研究站">
+<meta property="og:description" content="恒指走勢、藍籌四層因子分析、AI 港股研究、市場數據。Data refreshed after each market close.">
+<meta name="theme-color" content="#0c1424">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c1424'/%3E%3Cpath d='M4 20h5l3-9 4 13 3-7 3 3h6' stroke='%23d9a441' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('hkp-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+HK:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">跳到主要内容</a>
+<div class="wip" role="alert">
+  <span class="wip-tape" aria-hidden="true"></span>
+  <span class="wip-msg">🚧 <span data-i18n="common.wip">網站建設中，尚未正式開放，數據僅供測試</span> 🚧</span>
+  <span class="wip-tape" aria-hidden="true"></span>
+</div>
+<div class="bgfx" aria-hidden="true"></div>
+<div id="errBanner" class="err-banner" hidden></div>
+
+<!-- TICKER TAPE -->
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
+
+<!-- MASTHEAD -->
+<div class="wrap">
+  <header class="masthead">
+    <a class="brand" href="#overview" data-goto="overview">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <rect x="7" y="14" width="6" height="18" rx="1.5" fill="var(--up)" opacity=".85"/><line x1="10" y1="8" x2="10" y2="38" stroke="var(--up)" stroke-width="2"/>
+        <rect x="21" y="10" width="6" height="16" rx="1.5" fill="var(--down)" opacity=".85"/><line x1="24" y1="6" x2="24" y2="30" stroke="var(--down)" stroke-width="2"/>
+        <rect x="35" y="18" width="6" height="16" rx="1.5" fill="var(--up)" opacity=".85"/><line x1="38" y1="12" x2="38" y2="40" stroke="var(--up)" stroke-width="2"/>
+        <path d="M2 34 L14 26 L24 30 L34 16 L46 22" stroke="var(--gold)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span><span class="brand-name">hkstock.observer</span><span class="brand-tag" data-i18n="brand.tag">雙語港股數據研究站</span></span>
+    </a>
+    <div class="controls">
+      <span class="pill"><i class="dot"></i><span id="dataBadge" data-i18n="common.afterhours">收市數據</span></span>
+      <button class="seg-btn" id="langBtn" aria-label="Switch language / 切換語言">EN</button>
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+        <svg class="ic-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M19.4 4.6l-1.8 1.8M6.4 17.6l-1.8 1.8"/></svg>
+        <svg class="ic-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13.5A8.5 8.5 0 0 1 10.5 4 7.5 7.5 0 1 0 20 13.5Z"/></svg>
+      </button>
+    </div>
+  </header>
+</div>
+
+<!-- NAV -->
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-tab="overview" aria-selected="true"><svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 3 6-8 3 4"/></svg><span class="lbl"><b data-i18n="nav.overview">大市總覽</b><i data-i18n="nav.overview.cap">Market Overview</i></span></button>
+      <button class="tab" role="tab" data-tab="factors" aria-selected="false"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg><span class="lbl"><b data-i18n="nav.factors">藍籌五層因子分析</b><i data-i18n="nav.factors.cap">Factor Matrix</i></span></button>
+      <button class="tab" role="tab" data-tab="ai" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9l-4.7 1.3L12 15l-1.8-4.7L5.5 9l4.7-1.3z"/><path d="M19 15l.9 2.3L22 18l-2.1.7L19 21l-.9-2.3L16 18l2.1-.7z"/></svg><span class="lbl"><b data-i18n="nav.ai">AI 港股分析</b><i data-i18n="nav.ai.cap">AI Insights</i></span></button>
+      <button class="tab" role="tab" data-tab="data" aria-selected="false"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6M4 11.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg><span class="lbl"><b data-i18n="nav.data">市場數據</b><i data-i18n="nav.data.cap">Market Data</i></span></button>
+      <button class="tab" role="tab" data-tab="quotes" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M8 6C5.5 7.5 4 9.8 4 13v5h6v-6H6.8c.2-2 1.3-3.6 3.2-4.6zM19 6c-2.5 1.5-4 3.8-4 7v5h6v-6h-3.2c.2-2 1.3-3.6 3.2-4.6z"/></svg><span class="lbl"><b data-i18n="nav.quotes">投資格言</b><i data-i18n="nav.quotes.cap">Investment Wisdom</i></span></button>
+      <button class="tab" role="tab" data-tab="dugu" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/><path d="M19 21l2-2"/></svg><span class="lbl"><b data-i18n="nav.dugu">揸沽十三式</b><i data-i18n="nav.dugu.cap">Long Short 13 Forms</i></span></button>
+    </div>
+  </div>
+</nav>
+
+<main id="main" class="wrap">
+
+  <!-- TAB 1 · 大市總覽 -->
+  <section class="panel active" id="panel-overview" role="tabpanel">
+    <div class="sec-head">
+      <div><div class="kicker" data-i18n="s1.kick">大市總覽</div>
+        <h1 data-i18n="s1.title">恒指走勢與核心指標</h1>
+        <p data-i18n="s1.sub">即時掌握大市脈搏:指數走勢、成交、北水與市場廣度。</p></div>
+    </div>
+
+    <div class="grid ov-grid">
+      <div class="card chart-card rv">
+          <div class="chart-top">
+              <div>
+                  <div class="chart-title">
+                      <h3 id="hsiName">恒生指數</h3>
+                      <span class="pill">HSI</span>
+                      <span class="chg up" id="hsiChg">▲ —</span>
+                  </div>
+                  <div class="hsi-price" id="hsiPx">—</div>
+                  <div class="hsi-meta">
+                      <span><span data-i18n="s1.prev">前收</span> <b id="mPrev">—</b></span>
+                      <span><span data-i18n="s1.open">開市</span> <b id="mOpen">—</b></span>
+                      <span><span data-i18n="s1.high">最高</span> <b id="mHigh">—</b></span>
+                      <span><span data-i18n="s1.low">最低</span> <b id="mLow">—</b></span>
+                  </div>
+              </div>
+              <div class="chart-top-right">
+                  <div class="chart-legend">
+                      <span><i class="lg-candle" aria-hidden="true"></i><span data-i18n="s1.hsiShort">恒指</span></span>
+                      <span><i class="lg-line" aria-hidden="true"></i><span data-i18n="s1.hsiFut">恒指期貨</span></span>
+                  </div>
+                  <div id="rangeGroup" class="ranges">
+                      <button data-r="1M">1M</button>
+                      <button data-r="3M">3M</button>
+                      <button data-r="6M">6M</button>
+                      <button data-r="1Y" class="on">1Y</button>
+                      <button data-r="2Y">2Y</button>
+                  </div>
+              </div>
+          </div>
+          <div class="chart-wrap" id="chartWrap">
+              <canvas id="chartCv"></canvas>
+              <div class="ctip" id="chartTip"></div>
+          </div>
+          <div class="chart-foot">
+              <span data-i18n="s1.dashNote">虛線為前收市價</span>
+              <span id="rangeLabel">1Y</span>
+          </div>
+      </div>
+
+      <div class="kpi">
+        <div class="card rv">
+            <div class="kpi-label" id="kSouthTitle">北水連續 0 日淨流入</div>
+            <div class="kpi-val up" id="kSouth">—</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px" data-i18n="kpi.south.note">今日淨流入</div>
+        </div>
+        <div class="card rv" id="optCard" style="display:none">
+          <h3 data-i18n="s1.opts">期權行使價牆 (HSI)</h3>
+          <div class="opt-head"><b id="optHsiPx">—</b> <span id="optHsiTri" class="down">▼</span></div>
+          <div id="optRows" class="opt-rows"></div>
+        </div>
+        <div class="card rv">
+            <div class="kpi-label" data-i18n="s1.breadth">市場廣度(恆指成分股)</div>
+            <div class="breadth-bar">
+                <span class="bd" id="bDownBar"></span>
+                <span class="bf" id="bFlatBar"></span>
+                <span class="bu" id="bUpBar"></span>
+            </div>
+            <div class="b-legend">
+                <span><i style="background:var(--down)"></i><span data-i18n="s1.down">下跌</span> <b id="bDown" class="num">0</b></span>
+                <span><i style="background:var(--line2)"></i><span data-i18n="s1.flat">平盤</span> <b id="bFlat" class="num">0</b></span>
+                <span><i style="background:var(--up)"></i><span data-i18n="s1.up">上升</span> <b id="bUp" class="num">0</b></span>
+            </div>
+        </div>
+      </div>
+      
+    </div>
+
+    <div class="grid mini-notes">
+      <div class="card rv"><div class="kpi-label" data-i18n="kpi.hstech">恒生科技指數</div>
+        <div class="kpi-row"><span class="kpi-val num" id="kHstech">—</span><span class="chg up" id="kHstechChg"></span></div></div>
+      <div class="card rv"><div class="kpi-label" data-i18n="kpi.hscei">國企指數</div>
+        <div class="kpi-row"><span class="kpi-val num" id="kHscei">—</span><span class="chg up" id="kHsceiChg"></span></div></div>
+      <div class="card rv"><div class="kpi-label" data-i18n="kpi.turnover">大市成交額</div>
+        <div class="kpi-row"><span class="kpi-val num" id="kTurn">—</span><span class="pill" data-i18n="kpi.turnoverNote">全日</span></div></div>
+      <div class="card rv"><h4 data-i18n="s1.today">今日要點</h4><ul class="hl-list" id="hlList" style="margin-top:10px"></ul></div>
+      <div class="card rv"><h4 data-i18n="s1.note2t">沽空比率</h4><div class="v num down" id="mnShort">—</div><p data-i18n="s1.note2b">高於五年中位數,短線留意淡倉回補。</p></div>
+      <div class="card rv"><h4 data-i18n="s1.note1t">數據更新</h4><div class="v" style="font-size:16px;line-height:1.4" data-i18n="f.dataUpdate">數據於每個交易日收市後由自動化流程更新。</div></div>
+    </div>
+  </section>
+
+  <!-- TAB 2 · 藍籌五因子 -->
+  <section class="panel" id="panel-factors" role="tabpanel">
+    <div class="sec-head">
+      <div><div class="kicker" data-i18n="s2.kick">藍籌分析</div>
+        <h1 data-i18n="s2.title">五因子五角雷達</h1>
+        <p data-i18n="s2.sub">以資金流向、經紀掛單、基本面、技術面、量價形態五個維度掃描恒指成份股。</p></div>
+    </div>
+
+    <div class="card verdict-banner rv" id="fVerdict"></div>
+
+    <div class="f-legend rv" id="fLegend"></div>
+    <div class="filters rv" id="fFilters">
+      <button class="fbtn on" data-f="all" data-i18n="flt.all">全部</button>
+      <button class="fbtn" data-f="cf" data-i18n="flt.cf">資金之選</button>
+      <button class="fbtn" data-f="bq" data-i18n="flt.bq">機構支撐</button>
+      <button class="fbtn" data-f="fn" data-i18n="flt.fn">價值首選</button>
+      <button class="fbtn" data-f="tc" data-i18n="flt.tc">趨勢突破</button>
+      <button class="fbtn" data-f="vp" data-i18n="flt.vp">量價異動</button>
+    </div>
+    
+    <div class="card tbl-card rv">
+      <div class="tbl-scroll">
+        <table class="tbl"><thead><tr id="fHead"></tr></thead><tbody id="fBody"></tbody></table>
+      </div>
+      <div class="method-note" data-i18n="s2.method">方法: 五因子加權評分 (30/20/20/20/10)；點擊個股查看五角雷達圖及觸發信號。</div>
+    </div>
+  </section>
+  
+  <!-- TAB 3 · AI 港股分析 -->
+  <section class="panel" id="panel-ai" role="tabpanel">
+    <div class="sec-head">
+      <div><div class="kicker" data-i18n="s3.kick">AI 研究</div>
+        <h1 data-i18n="s3.title">AI 港股分析</h1>
+        <p data-i18n="s3.sub">由大型語言模型生成、經編輯校閱的研究摘要與市場情緒量度。</p></div>
+    </div>
+    <div class="grid ai-grid">
+      <div class="card gauge-card rv">
+        <h3 data-i18n="s3.sent">AI 綜合情緒指數</h3>
+        <svg class="gauge" viewBox="0 0 200 118" aria-hidden="true">
+          <defs><linearGradient id="ggrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="var(--down)"/><stop offset=".5" stop-color="var(--gold)"/><stop offset="1" stop-color="var(--up)"/>
+          </linearGradient></defs>
+          <path class="track" d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke-width="13" stroke-linecap="round"/>
+          <path class="fillArc" id="gFill" d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke-width="13" stroke-linecap="round" stroke-dasharray="251.3" stroke-dashoffset="251.3"/>
+          <g class="needle" id="gNeedle"><line x1="100" y1="100" x2="100" y2="34" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="var(--gold)"/></g>
+        </svg>
+        <div class="g-score num" id="gScore">—</div>
+        <div class="g-word up" id="gWord"></div>
+        <div class="ai-line"><span data-i18n="s3.oneliner" style="font-weight:800">今日 AI 觀點</span><br><span id="aiLine"></span><span class="cursor"></span></div>
+        <button class="btn" id="regenBtn" style="margin-top:12px">✦ <span data-i18n="s3.regen">換一句</span></button>
+      </div>
+      <div class="grid ai-reports" id="aiCards"></div>
+    </div>
+    <div class="grid ai-stats">
+      <div class="card rv"><div class="v num"><span class="count" data-to="58.3" data-dec="1">0</span>%</div><div class="l" data-i18n="s3.stat1">訊號命中率(回測)</div></div>
+      <div class="card rv"><div class="v num"><span class="count" data-to="82" data-dec="0">0</span></div><div class="l" data-i18n="s3.stat2">覆蓋成份股</div></div>
+      <div class="card rv"><div class="v" data-i18n="s3.daily">每日</div><div class="l" data-i18n="s3.stat3">更新頻率</div></div>
+    </div>
+  </section>
+
+  <!-- TAB 4 · 市場數據 -->
+  <section class="panel" id="panel-data" role="tabpanel">
+    <div class="sec-head">
+      <div><div class="kicker" data-i18n="s4.kick">市場數據</div>
+        <h1 data-i18n="s4.title">利率、匯率與資金流</h1>
+        <p data-i18n="s4.sub">宏觀與市場結構一覽:拆息、聯繫匯率、商品、沽空與集資。</p></div>
+    </div>
+    <div class="grid md-grid" id="mdGrid"></div>
+  </section>
+
+  <!-- TAB 5 · 投資格言 -->
+  <section class="panel" id="panel-quotes" role="tabpanel">
+    <div class="sec-head">
+      <div><div class="kicker" data-i18n="s5.kick">投資格言</div>
+        <h1 data-i18n="s5.title">前輩智慧,簡短記取</h1>
+        <p data-i18n="s5.sub">從經典投資格言中提煉的簡短智慧,中英對照。</p></div>
+    </div>
+    <div class="card quote-card rv">
+      <div>
+        <div class="q-mark">”</div>
+        <div class="q-text" id="qText"></div>
+        <div class="q-en" id="qEn"></div>
+        <div class="q-src" id="qSrc"></div>
+        <div class="q-ctl">
+          <button class="btn" id="qPrev" aria-label="Previous">←</button>
+          <button class="btn" id="qNext" aria-label="Next">→</button>
+          <div class="q-prog"><i id="qProg"></i></div>
+        </div>
+      </div>
+      <div class="seal" data-i18n="s5.seal">格言</div>
+    </div>
+    <div class="grid quote-chips" id="quoteChips"></div>
+  </section>
+  
+  <!-- TAB 6 · 揸沽十三式 -->
+  <section class="panel" id="panel-dugu" role="tabpanel">
+    <div class="sec-head">
+      <div><div class="kicker" data-i18n="s6.kick">心法秘籍</div>
+        <h1 data-i18n="s6.title">揸沽十三式</h1>
+        <p data-i18n="s6.sub">中長線投資真經:四大心法、十三招式,中英對照,銘記於心。</p></div>
+    </div>
+    <div id="duguBody"></div>
+  </section>
+</main>
+
+<div class="risk-strip"><div class="wrap" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+  ⚠️ <span data-i18n="f.riskShort">投資涉及風險,證券價格可升可跌,過往表現並非未來表現的指標。</span>
+  <button id="btnDisc" data-i18n="f.discLink">閱讀完整免責聲明 →</button>
+</div></div>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <h4 data-i18n="f.about">關於我們</h4>
+        <p data-i18n="f.aboutBody">hkstock.observer 以開源網頁和AI技術打造免費、雙語、清晰的港股資訊平台。我們相信:數據要坦白, 觀點要清楚。</p>
+        <p style="margin-top:12px"><span data-i18n="f.visits">累計訪客</span></p>
+        <div class="odo" id="odoTotal" aria-live="polite"></div>
+        <p style="margin-top:6px;font-size:12px;color:var(--muted)"><span data-i18n="f.today">今日到訪</span>:<b class="num" id="odoToday"> —</b></p>
+      </div>
+      <div>
+        <h4 data-i18n="f.links">快速連結</h4>
+        <ul id="fLinks"></ul>
+      </div>
+      <div>
+        <h4 data-i18n="f.contact">聯絡我們</h4>
+        <ul>
+          <li>✉ hello@hkstock.observer</li>
+          <li><button class="btn" id="btnCt" style="margin-top:6px" data-i18n="f.ctBtn">發送訊息</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="f.disc">免責聲明</h4>
+        <p data-i18n="f.discShort">本網站內容僅供參考, 不構成任何投資建議。投資涉及風險。</p>
+        <p style="margin-top:12px;font-size:11.5px" data-i18n="f.dataNote">數據於每個交易日收市後由自動化流程生成並更新。</p>
+      </div>
+    </div>
+    <div class="disc-box" data-i18n="f.discLong">本網站所載一切內容僅供參考及教育用途,並不構成任何投資建議、要約、招攬或推薦。證券及衍生工具價格可升可跌,投資者或會損失全部本金。過往表現並非未來表現的指標。閣下應按本身的投資目標、財務狀況及風險承受能力,尋求獨立專業意見。</div>
+    <div class="f-bottom">
+      <span>© 2026 hkstock.observer · <span data-i18n="f.rights">保留所有權利</span></span>
+      <span data-i18n="f.made">以 Vanilla JS 建構 · Built with vanilla JS</span>
+    </div>
+  </div>
+</footer>
+
+<button class="toTop" id="toTop" aria-label="Back to top">↑</button>
+
+<div class="mback" id="modalDisc" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="x" data-close aria-label="Close">✕</button>
+    <h3 data-i18n="m.disc.title">免責聲明及風險警告</h3>
+    <p data-i18n="m.disc.p1">本網站所有內容(包括但不限於圖表、因子評分、AI 生成摘要及市場數據)僅供參考及教育用途,並不構成任何投資建議、要約、招攬、推薦或認購任何證券的邀請。</p>
+    <p data-i18n="m.disc.p2">投資涉及風險。證券及衍生工具的價格可升可跌,投資者可能損失全部本金。過往表現並非未來表現的指標。本網站數據於收市後更新,並非即時報價,可能存在延遲、錯誤或遺漏。</p>
+    <p data-i18n="m.disc.p3">閣下在作出任何投資決定前,應細閱有關產品的銷售文件,並按本身的投資目標、財務狀況及風險承受能力,徵詢獨立專業意見。本網站及其營運者概不就因使用或依賴本網站內容而直接或間接引致的任何損失或損害承擔責任。</p>
+  </div>
+</div>
+<div class="mback" id="modalCt" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="x" data-close aria-label="Close">✕</button>
+    <h3 data-i18n="m.ct.title">聯絡我們</h3>
+    <p data-i18n="m.ct.note">歡迎提供意見或查詢;亦可直接電郵 hello@hkstock.observer。</p>
+    <form id="ctForm" novalidate>
+      <div class="field"><label for="cName" data-i18n="form.name">姓名</label><input id="cName" required><span class="err" data-i18n="form.nameErr">請輸入姓名</span></div>
+      <div class="field"><label for="cMail" data-i18n="form.email">電郵</label><input id="cMail" type="email" required><span class="err" data-i18n="form.emailErr">請輸入有效電郵</span></div>
+      <div class="field"><label for="cMsg" data-i18n="form.msg">內容</label><textarea id="cMsg" rows="4" required></textarea><span class="err" data-i18n="form.msgErr">請輸入內容</span></div>
+      <button class="btn gold" type="submit" data-i18n="form.send">發送訊息</button>
+    </form>
+  </div>
+</div>
+<div class="mback" id="modalRadar" role="dialog" aria-modal="true">
+  <div class="modal radar-modal">
+    <button class="x" data-close aria-label="Close">✕</button>
+    <h3 id="radarTitle"></h3>
+    <div class="radar-wrap"><canvas id="radarCv"></canvas></div>
+    <div class="radar-signals" id="radarSignals"></div>
+  </div>
+</div>
+<div id="toastWrap" aria-live="polite"></div>
+<noscript><div style="padding:20px;text-align:center">請啟用 JavaScript 以瀏覽本網站。Please enable JavaScript.</div></noscript>
+<script src="js/app.js"></script>
+</body>
+</html>
