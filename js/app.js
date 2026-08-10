@@ -31,7 +31,7 @@ zh:{
 's1.kick':'大市總覽','s1.title':'恒指走勢與核心指標','s1.sub':'即時掌握大市脈搏:指數走勢、成交、北水與市場廣度。','s1.hsi':'恒生指數','s1.prev':'前收',
 's1.open':'開市','s1.high':'最高','s1.low':'最低','s1.dashNote':'虛線為前收市價','s1.breadth':'市場廣度(恆指成分股)',
 's1.up':'上升','s1.down':'下跌','s1.flat':'平盤','s1.today':'今日要點','s1.note1t':'數據更新','s1.note2t':'沽空比率',
-'s1.note2b':'高於五年中位數,短線留意淡倉回補。','s1.ttT':'時間','s1.ttP':'指數','s1.ttC':'較前收',
+'s1.note2b':'高於五年中位數,短線留意淡倉回補。','s1.ttT':'時間','s1.ttP':'指數','s1.ttC':'較前收','s1.ttF':'期指','s1.ttV':'成交額',
 's1.opts':'期權行使價牆 (HSI)',
 's1.hsiShort':'恒指','s1.hsiFut':'恒指期貨',
 'kpi.south.title': '北水連續 {0} 日淨流入','kpi.south.note': '今日淨流入',
@@ -77,7 +77,7 @@ en:{
 's1.open':'Open','s1.high':'High','s1.low':'Low','s1.dashNote':'Dashed line = previous close',
 's1.breadth':'Market Breadth (HSI Const.)','s1.up':'Advancers','s1.down':'Decliners','s1.flat':'Unchanged','s1.today': "Today's Highlights",
 's1.note1t':'Data updates','s1.note2t':'Short-selling Ratio','s1.note2b':'Above the 5-year median; watch for short covering.',
-'s1.ttT':'Time','s1.ttP':'Index','s1.ttC':'vs Prev',
+'s1.ttT':'Time','s1.ttP':'Index','s1.ttC':'vs Prev','s1.ttF':'HSI Fut','s1.ttV':'Turnover',
 's1.opts':'HSI Options Strike Wall & OI',
 's1.hsiShort':'HSI','s1.hsiFut':'HSI Futures',
 'kpi.south.title': 'Southbound Net Streak ({0} Days)','kpi.south.note': "Today's net inflow",
@@ -421,7 +421,7 @@ function renderOptions() {
 
 /* ---------- canvas chart (Point 6, 8: candlestick + futures line + turnover histogram, daily only) ---------- */
 var cvs = $('#chartCv'), ctx = cvs ? cvs.getContext('2d') : null, wrapEl = $('#chartWrap'), tip = $('#chartTip');
-var chart = { range: '1Y', data: [], ohlc: [], futData: [], labels: [], vols: [], prev: 25521.37 };
+var chart = { range: '1Y', data: [], ohlc: [], futData: [], labels: [], dates: [], vols: [], prev: 25521.37 };
 /* Point 8: range buttons are now 1M, 3M, 6M, 1Y, 2Y */
 var RCFG = { '1M':{n:22}, '3M':{n:66}, '6M':{n:132}, '1Y':{n:252}, '2Y':{n:504} };
 
@@ -439,7 +439,8 @@ function genSeries() {
         chart.data = hist.map(function (d) { return d.c; });
         chart.futData = fut.map(function (d) { return d.c; });
         chart.vols = hist.map(function (d) { return d.v || 0; });
-        chart.labels = hist.map(function (d) { return d.t.slice(5); }); /* MM-DD */
+        chart.dates = hist.map(function (d) { return d.t; });           /* yyyy-mm-dd (tooltip) */
+        chart.labels = hist.map(function (d) { return d.t.slice(5); }); /* MM-DD (axis only) */
         chart.prev = DATA.hsi.prev;
         return;
     }
@@ -454,12 +455,15 @@ function genSeries() {
     });
     chart.futData = [];
     chart.vols = Array.from({ length: n }, function () { return Math.random(); });
-    var lbl = [], now = new Date();
+
+    var lbl = [], dts = [], now = new Date();
     for (i = 0; i < n; i++) {
-        var d = new Date(now);
-        d.setDate(d.getDate() - Math.round(n - 1 - i));
-        lbl.push((d.getMonth() + 1) + '/' + d.getDate());
+      var d = new Date(now);
+      d.setDate(d.getDate() - Math.round(n - 1 - i));
+      dts.push(d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'));
+      lbl.push((d.getMonth() + 1) + '/' + d.getDate());
     }
+    chart.dates = dts;
     chart.labels = lbl;
     chart.prev = DATA.hsi.prev;
 }
@@ -579,10 +583,10 @@ function drawChart(prog, hov) {
         var chg = (d[hov] - chart.prev) / chart.prev * 100;
         tip.style.display = 'block';
         var fv = chart.futData[hov], tv = chart.vols[hov];
-        tip.innerHTML = '<div>' + t('s1.ttT') + ' <b>' + (chart.labels[hov] || '') + '</b></div>' +
-                        '<div>恒指 <b>' + fmt(d[hov]) + '</b></div>' +
-                        (fv != null ? '<div style="color:#4da6ff">期指 <b>' + fmt(fv) + '</b></div>' : '') +
-                        (tv ? '<div>成交額 <b>' + fmt(tv / 1e8, 0) + ' 億</b></div>' : '');
+        tip.innerHTML = '<div class="tr"><span>' + t('s1.ttT') + '</span><b>' + (chart.dates[hov] || chart.labels[hov] || '') + '</b></div>' +
+          '<div class="tr"><span>' + t('s1.hsiShort') + '</span><b>' + fmt(d[hov]) + '</b></div>' +
+          (fv != null ? '<div class="tr"><span>' + t('s1.ttF') + '</span><b>' + fmt(fv) + '</b></div>' : '') +
+          (tv ? '<div class="tr"><span>' + t('s1.ttV') + '</span><b>' + fmtB(tv / 1e8) + '</b></div>' : '');
         tip.style.left = clamp(hx + 14, 4, w - tip.offsetWidth - 8) + 'px';
         tip.style.top = Math.max(6, hy - 70) + 'px';
     } else tip.style.display = 'none';
