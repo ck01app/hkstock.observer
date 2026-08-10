@@ -365,7 +365,7 @@ function renderOptions() {
   dev = (dev || 500) * 1.15;                       /* 15% breathing room each side */
   var minS = h.px - dev, range = dev * 2;
   function pos(v)  { return (v - minS) / range * 100; }
-  function lpos(v) { return Math.max(15, Math.min(85, pos(v))); }  /* keep labels inside card */
+  function lpos(v) { return Math.max(16, Math.min(84, pos(v))); }  /* keep labels inside card */
   function arrow(v){ return v > 0 ? '↑' : (v < 0 ? '↓' : '—'); }
 
   var html = '<div class="opt-hsi"><span>HSI ' + fmt(h.px, 0) + '</span></div>';
@@ -375,12 +375,11 @@ function renderOptions() {
     var cOi = o['call_oi_chg_' + i], pOi = o['put_oi_chg_' + i];
     html += '<div class="opt-row"><div class="opt-month">' + months[i] + '</div><div class="opt-bar">';
     if (ps != null) html += '<span class="opt-wall" style="left:' + pos(ps).toFixed(2) + '%"></span>' +
-      '<span class="opt-lbl" style="left:' + lpos(ps).toFixed(2) + '%">' + fmt(ps, 0) +
-      ' <i>' + arrow(pOi) + ' ' + Math.abs(pOi || 0) + '</i></span>';
+      '<span class="opt-lbl put" style="left:' + lpos(ps).toFixed(2) + '%">' + Math.round(ps) +
+      '<i>' + arrow(pOi) + Math.abs(pOi || 0) + '</i></span>';
     if (cs != null) html += '<span class="opt-wall" style="left:' + pos(cs).toFixed(2) + '%"></span>' +
-      '<span class="opt-lbl" style="left:' + lpos(cs).toFixed(2) + '%">' + fmt(cs, 0) +
-      ' <i>' + arrow(cOi) + ' ' + Math.abs(cOi || 0) + '</i></span>';
-    html += '</div></div>';
+      '<span class="opt-lbl call" style="left:' + lpos(cs).toFixed(2) + '%">' + Math.round(cs) +
+      '<i>' + arrow(cOi) + Math.abs(cOi || 0) + '</i></span>';
   }
   $('#optRows').innerHTML = html;
 }
