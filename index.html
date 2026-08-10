@@ -80,42 +80,50 @@
 
     <div class="grid ov-grid">
       <div class="card chart-card rv">
-        <div class="chart-top">
-            <div>
-                <div class="chart-title">
-                    <h3 id="hsiName">恒生指數</h3>
-                    <span class="pill">HSI</span>
-                    <span class="chg up" id="hsiChg">▲ —</span>
-                </div>
-                <div class="hsi-price" id="hsiPx">—</div>
-                <div class="hsi-meta">
-                    <span><span data-i18n="s1.prev">前收</span> <b id="mPrev">—</b></span>
-                    <span><span data-i18n="s1.open">開市</span> <b id="mOpen">—</b></span>
-                    <span><span data-i18n="s1.high">最高</span> <b id="mHigh">—</b></span>
-                    <span><span data-i18n="s1.low">最低</span> <b id="mLow">—</b></span>
-                </div>
-            </div>
-            <div class="chart-top-right">
-                <div class="chart-legend">
-                    <span><i class="lg-candle" aria-hidden="true"></i><span data-i18n="s1.hsiShort">恒指</span></span>
-                    <span><i class="lg-line" aria-hidden="true"></i><span data-i18n="s1.hsiFut">恒指期貨</span></span>
-                </div>
-                <div id="rangeGroup" class="ranges">
-                    <button data-r="1M">1M</button>
-                    <button data-r="3M">3M</button>
-                    <button data-r="6M">6M</button>
-                    <button data-r="1Y" class="on">1Y</button>
-                    <button data-r="2Y">2Y</button>
-                </div>
-            </div>
-        </div>
+          <div class="chart-top">
+              <div>
+                  <div class="chart-title">
+                      <h3 id="hsiName">恒生指數</h3>
+                      <span class="pill">HSI</span>
+                      <span class="chg up" id="hsiChg">▲ —</span>
+                  </div>
+                  <div class="hsi-price" id="hsiPx">—</div>
+                  <div class="hsi-meta">
+                      <span><span data-i18n="s1.prev">前收</span> <b id="mPrev">—</b></span>
+                      <span><span data-i18n="s1.open">開市</span> <b id="mOpen">—</b></span>
+                      <span><span data-i18n="s1.high">最高</span> <b id="mHigh">—</b></span>
+                      <span><span data-i18n="s1.low">最低</span> <b id="mLow">—</b></span>
+                  </div>
+              </div>
+              <div class="chart-top-right">
+                  <div class="chart-legend">
+                      <span><i class="lg-candle" aria-hidden="true"></i><span data-i18n="s1.hsiShort">恒指</span></span>
+                      <span><i class="lg-line" aria-hidden="true"></i><span data-i18n="s1.hsiFut">恒指期貨</span></span>
+                  </div>
+                  <div id="rangeGroup" class="ranges">
+                      <button data-r="1M">1M</button>
+                      <button data-r="3M">3M</button>
+                      <button data-r="6M">6M</button>
+                      <button data-r="1Y" class="on">1Y</button>
+                      <button data-r="2Y">2Y</button>
+                  </div>
+              </div>
+          </div>
+          <div class="chart-wrap" id="chartWrap">
+              <canvas id="chartCv"></canvas>
+              <div class="ctip" id="chartTip"></div>
+          </div>
+          <div class="chart-foot">
+              <span data-i18n="s1.dashNote">虛線為前收市價</span>
+              <span id="rangeLabel">1Y</span>
+          </div>
       </div>
 
       <div class="kpi">
         <div class="card rv">
             <div class="kpi-label" id="kSouthTitle">北水連續 0 日淨流入</div>
-            <div class="kpi-val up">+<span id="kSouth" class="num">0</span> <small style="font-size:16px; color:var(--muted)">億</small></div>
-            <div class="kpi-sub" style="font-size:12px; color:var(--muted); margin-top:4px;" data-i18n="kpi.turnoverNote">今日淨流入</div>
+            <div class="kpi-val up" id="kSouth">—</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px" data-i18n="kpi.south.note">今日淨流入</div>
         </div>
         <div class="card rv" id="optCard" style="display:none">
           <h3 data-i18n="s1.opts">期權行使價牆 (HSI)</h3>
@@ -125,15 +133,14 @@
         <div class="card rv">
             <div class="kpi-label" data-i18n="s1.breadth">市場廣度(恆指成分股)</div>
             <div class="breadth-bar">
-                <!-- 順序：下跌(左) -> 平盤(中) -> 上升(右) -->
                 <span class="bd" id="bDownBar"></span>
                 <span class="bf" id="bFlatBar"></span>
                 <span class="bu" id="bUpBar"></span>
             </div>
             <div class="b-legend">
-                <span><i style="background:var(--down)"></i> <span data-i18n="s1.down">下跌</span> <b id="bDown" class="num">0</b></span>
-                <span><i style="background:var(--line2)"></i> <span data-i18n="s1.flat">平盤</span> <b id="bFlat" class="num">0</b></span>
-                <span><i style="background:var(--up)"></i> <span data-i18n="s1.up">上升</span> <b id="bUp" class="num">0</b></span>
+                <span><i style="background:var(--down)"></i><span data-i18n="s1.down">下跌</span> <b id="bDown" class="num">0</b></span>
+                <span><i style="background:var(--line2)"></i><span data-i18n="s1.flat">平盤</span> <b id="bFlat" class="num">0</b></span>
+                <span><i style="background:var(--up)"></i><span data-i18n="s1.up">上升</span> <b id="bUp" class="num">0</b></span>
             </div>
         </div>
       </div>
