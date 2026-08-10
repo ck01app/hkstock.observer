@@ -97,15 +97,14 @@
               <span><span data-i18n="s1.open">開市</span> <b id="mOpen">—</b></span>
               <span><span data-i18n="s1.high">最高</span> <b class="up" id="mHigh">—</b></span>
               <span><span data-i18n="s1.low">最低</span> <b class="down" id="mLow">—</b></span>
-              <span><span data-i18n="s1.vol">成交量</span> <b id="mVol">—</b></span>
             </div>
           </div>
-          <div class="ranges" id="rangeGroup" role="group" aria-label="Chart range">
-            <button data-r="1D" class="on" data-i18n="r.1d">1日</button>
-            <button data-r="5D" data-i18n="r.5d">5日</button>
-            <button data-r="1M" data-i18n="r.1m">1月</button>
-            <button data-r="3M" data-i18n="r.3m">3月</button>
-            <button data-r="1Y" data-i18n="r.1y">1年</button>
+          <div id="rangeGroup" class="btn-group">
+              <button data-r="1M">1M</button>
+              <button data-r="3M">3M</button>
+              <button data-r="6M">6M</button>
+              <button data-r="1Y" class="on">1Y</button>
+              <button data-r="2Y">2Y</button>
           </div>
         </div>
         <div class="chart-wrap" id="chartWrap">
@@ -125,8 +124,11 @@
           <div class="kpi-row"><span class="kpi-val num" id="kHscei">—</span><span class="chg up" id="kHsceiChg"></span></div></div>
         <div class="card rv"><div class="kpi-label" data-i18n="kpi.turnover">大市成交額</div>
           <div class="kpi-row"><span class="kpi-val num" id="kTurn">—</span><span class="pill" data-i18n="kpi.turnoverNote">全日</span></div></div>
-        <div class="card rv"><div class="kpi-label" data-i18n="kpi.south">北水淨流入(今日)</div>
-          <div class="kpi-row"><span class="kpi-val num up" id="kSouth">—</span><span class="pill" id="kSouthDays"></span></div></div>
+        <div class="card rv">
+            <h3 id="southTitle">北水連續 <span id="kSouthDays">9</span> 日淨流入</h3>
+            <div class="big-num up" id="kSouth">+92.4 億</div>
+            <div class="sub-label">今日淨流入</div>
+        </div>
         <div class="card rv">
           <div class="kpi-label" data-i18n="s1.breadth">市場廣度(主板)</div>
           <div class="breadth-bar"><span class="bu" id="bUpBar"></span><span class="bf" id="bFlatBar"></span><span class="bd" id="bDownBar"></span></div>
@@ -135,6 +137,10 @@
             <span><i style="background:var(--line2)"></i><span data-i18n="s1.flat">平盤</span> <b class="num" id="bFlat">0</b></span>
             <span><i style="background:var(--down)"></i><span data-i18n="s1.down">下跌</span> <b class="num" id="bDown">0</b></span>
           </div>
+        </div>
+        <div class="card rv" id="optCard" style="display:none;">
+            <h3 data-i18n="s1.opts">期權引伸波幅與倉位 (HSI)</h3>
+            <div id="optGrid" class="opt-grid"></div>
         </div>
       </div>
     </div>

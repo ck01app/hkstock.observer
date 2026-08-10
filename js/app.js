@@ -1,7 +1,7 @@
 'use strict';
 /* hkstock.observer — vanilla JS app
-   Data flow: Docker job → data/market.json (committed to GitHub) → Cloudflare Pages rebuild.
-   Counter:   /api/counter (functions/api/counter.js + KV binding COUNTER).            */
+Data flow: Docker job → data/*.json (committed to GitHub) → Cloudflare Pages rebuild.
+Counter:   /api/counter (functions/api/counter.js + KV binding COUNTER).            */
 (function () {
 
 /* ---------- helpers ---------- */
@@ -9,8 +9,8 @@ function $(s, r) { return (r || document).querySelector(s); }
 function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
 var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 var store = {
-  get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
-  set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+    get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 };
 var state = { lang: ((navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en'), tab: 'overview' };
 function L() { return state.lang; }
@@ -25,15 +25,15 @@ function t(k) { return (I18N[L()] && I18N[L()][k]) || k; }
 /* ---------- i18n ---------- */
 var I18N = {
 zh:{
-'skip':'跳到主要内容','brand.tag':'雙語港股數據研究站','common.afterhours':'收市數據','common.asOf':'數據截至','common.reload':'重新載入數據',
-'nav.overview':'大市總覽','nav.overview.cap':'Market Overview','nav.factors':'藍籌五層因子分析','nav.factors.cap':'Factor Matrix',
+'skip':'跳到主要内容','brand.tag':'港股數據研究站','common.afterhours':'收市數據','common.asOf':'數據截至','common.reload':'重新載入數據',
+'nav.overview': '大市總覽','nav.overview.cap':'Market Overview','nav.factors':'藍籌五層因子分析','nav.factors.cap':'Factor Matrix',
 'nav.ai':'AI 港股分析','nav.ai.cap':'AI Insights','nav.data':'市場數據','nav.data.cap':'Market Data','nav.quotes':'投資格言','nav.quotes.cap':'Investment Wisdom',
 's1.kick':'大市總覽','s1.title':'恒指走勢與核心指標','s1.sub':'即時掌握大市脈搏:指數走勢、成交、北水與市場廣度。','s1.hsi':'恒生指數','s1.prev':'前收',
-'s1.open':'開市','s1.high':'最高','s1.low':'最低','s1.vol':'成交量','s1.volUnit':'億股','s1.dashNote':'虛線為前收市價','s1.breadth':'市場廣度(主板)',
+'s1.open':'開市','s1.high':'最高','s1.low':'最低','s1.dashNote':'虛線為前收市價','s1.breadth':'市場廣度(恆指成分股)',
 's1.up':'上升','s1.down':'下跌','s1.flat':'平盤','s1.today':'今日要點','s1.note1t':'數據更新','s1.note2t':'沽空比率',
 's1.note2b':'高於五年中位數,短線留意淡倉回補。','s1.ttT':'時間','s1.ttP':'指數','s1.ttC':'較前收',
-'r.1d':'1日','r.5d':'5日','r.1m':'1月','r.3m':'3月','r.1y':'1年',
-'kpi.hstech':'恒生科技指數','kpi.hscei':'國企指數','kpi.turnover':'大市成交額','kpi.turnoverNote':'全日','kpi.south':'北水淨流入(今日)',
+'s1.opts':'期權引伸波幅與倉位 (HSI)',
+'kpi.hstech':'恒生科技指數','kpi.hscei':'國企指數','kpi.turnover':'大市成交額','kpi.turnoverNote':'全日','kpi.south':'北水連續淨流入',
 's2.kick':'藍籌分析','s2.title':'五因子五角雷達',
 's2.sub':'以資金流向、經紀掛單、基本面、技術面、量價形態五個維度掃描恒指成份股。點擊欄位排序，點擊個股查看五角雷達與觸發信號。',
 's2.method':'方法：五因子加權評分（資金 30%・經紀 20%・基本面 20%・技術面 20%・量價 10%），評分 0–10；數據於收市後更新。',
@@ -59,30 +59,31 @@ zh:{
 'form.name':'姓名','form.email':'電郵','form.msg':'內容','form.send':'發送訊息','form.nameErr':'請輸入姓名','form.emailErr':'請輸入有效電郵',
 'form.msgErr':'請輸入內容','form.ok':'感謝來訊,我們會於兩個工作天內回覆。','toast.reload':'已重新載入數據',
 'toast.report':'完整版報告將於正式上線時提供','err.fallback':'未能載入 data/market.json,現顯示內置示範數據','err.fatal':'頁面腳本出現錯誤',
-'nav.dugu':'揸沽十三式','nav.dugu.cap':'Dugu 13 Forms',
+'nav.dugu':'揸沽十三式','nav.dugu.cap':'Long Short 13 Forms',
 's6.kick':'心法秘籍','s6.title':'揸沽十三式','s6.sub':'中長線投資真經:四大心法、十三招式,中英對照,銘記於心。',
 'm.disc.p1':'本網站所有內容(包括但不限於圖表、因子評分、AI 生成摘要及市場數據)僅供參考及教育用途,並不構成任何投資建議、要約、招攬、推薦或認購任何證券的邀請。',
 'm.disc.p2':'投資涉及風險。證券及衍生工具的價格可升可跌,投資者可能損失全部本金。過往表現並非未來表現的指標。本網站數據於收市後更新,並非即時報價,可能存在延遲、錯誤或遺漏。',
 'm.disc.p3':'閣下在作出任何投資決定前,應細閱有關產品的銷售文件,並按本身的投資目標、財務狀況及風險承受能力,徵詢獨立專業意見。本網站及其營運者概不就因使用或依賴本網站內容而直接或間接引致的任何損失或損害承擔責任。'
 },
 en:{
-'skip':'Skip to content','brand.tag':'Bilingual HK Equities Research','common.afterhours':'After-close data','common.asOf':'Data as of',
+'skip':'Skip to content','brand.tag':'Hong Kong Equities Research','common.afterhours':'After-close data','common.asOf':'Data as of',
 'common.reload':'Reload data','nav.overview':'Market Overview','nav.overview.cap':'大市總覽','nav.factors':'Blue-chip Factor Matrix',
 'nav.factors.cap':'藍籌五層因子','nav.ai':'AI Insights','nav.ai.cap':'AI 港股分析','nav.data':'Market Data','nav.data.cap':'市場數據',
 'nav.quotes':'Investment Wisdom','nav.quotes.cap':'投資格言','s1.kick':'MARKET OVERVIEW','s1.title':'HSI Trend & Core Indicators',
 's1.sub':'Track the broad market: index trend, turnover, southbound flows and breadth.','s1.hsi':'Hang Seng Index','s1.prev':'Prev Close',
-'s1.open':'Open','s1.high':'High','s1.low':'Low','s1.vol':'Volume','s1.volUnit':'B shs','s1.dashNote':'Dashed line = previous close',
-'s1.breadth':'Market Breadth (Main Board)','s1.up':'Advancers','s1.down':'Decliners','s1.flat':'Unchanged','s1.today':"Today's Highlights",
+'s1.open':'Open','s1.high':'High','s1.low':'Low','s1.dashNote':'Dashed line = previous close',
+'s1.breadth':'Market Breadth (HSI Const.)','s1.up':'Advancers','s1.down':'Decliners','s1.flat':'Unchanged','s1.today': "Today's Highlights",
 's1.note1t':'Data updates','s1.note2t':'Short-selling Ratio','s1.note2b':'Above the 5-year median; watch for short covering.',
-'s1.ttT':'Time','s1.ttP':'Index','s1.ttC':'vs Prev','r.1d':'1D','r.5d':'5D','r.1m':'1M','r.3m':'3M','r.1y':'1Y',
+'s1.ttT':'Time','s1.ttP':'Index','s1.ttC':'vs Prev',
+'s1.opts': 'Options IV & OI (HSI)',
 'kpi.hstech':'HSTECH Index','kpi.hscei':'HSCEI (China Enterprises)','kpi.turnover':'Market Turnover','kpi.turnoverNote':'Full day',
-'kpi.south':'Southbound Net (Today)','s2.kick':'BLUE-CHIP FACTORS','s2.title':'Five-layer Factor Matrix',
+'kpi.south':'Southbound Net Streak','s2.kick':'BLUE-CHIP FACTORS','s2.title':'Five-layer Factor Matrix',
 's2.sub':'Scan HSI constituents across five dimensions — capital flow, broker queue, fundamentals, technicals and volume-price. Click headers to sort; click a stock for its pentagon radar and triggered signals.',
 's2.method':'Method: five-factor weighted score (Flow 30% · Broker 20% · Fundamentals 20% · Technicals 20% · Vol-Price 10%), scaled 0–10; refreshed after market close.',
 's2.stock':'Stock','s2.px':'Price · Chg','s2.comp':'Composite','s2.score':'Composite Score','s2.note':'Signal Summary',
 'flt.all':'All',
 's3.kick':'AI RESEARCH','s3.title':'AI-powered HK Insights','s3.sub':'Model-generated, editor-reviewed research briefs and sentiment gauges.',
-'s3.sent':'AI Composite Sentiment','s3.oneliner':"Today's AI take",'s3.regen':'Another take','s3.read':'Read report','s3.bull':'Bullish',
+'s3.sent':'AI Composite Sentiment','s3.oneliner': "Today's AI take",'s3.regen':'Another take','s3.read':'Read report','s3.bull':'Bullish',
 's3.bear':'Bearish','s3.neutral':'Neutral','s3.caut':'Cautious','s3.conf':'Model confidence','s3.stat1':'Signal hit rate (backtest)',
 's3.stat2':'Constituents covered','s3.stat3':'Update cadence','s3.daily':'Daily','s3.min':'min',
 's4.kick':'MARKET DATA','s4.title':'Rates, FX & Flows','s4.sub':'Macro and market structure at a glance: HIBOR, the peg, commodities, shorting and IPOs.',
@@ -104,8 +105,8 @@ en:{
 'form.email':'Email','form.msg':'Message','form.send':'Send message','form.nameErr':'Please enter your name',
 'form.emailErr':'Please enter a valid email','form.msgErr':'Please enter a message','form.ok':'Thanks! We will reply within two business days.',
 'toast.reload':'Data reloaded','toast.report':'Full reports will be available at launch',
-'nav.dugu':'Dugu Thirteen Forms','nav.dugu.cap':'揸沽十三式',
-'s6.kick':'THE CODEX','s6.title':'The Dugu Thirteen Forms','s6.sub':'The mid-to-long-term investing codex: four heart-methods, thirteen forms, bilingual, to be刻 in the heart.',
+'nav.dugu':'Long Short Thirteen Forms','nav.dugu.cap':'揸沽十三式',
+'s6.kick':'THE CODEX','s6.title':'The Long Short Thirteen Forms','s6.sub':'The mid-to-long-term investing codex: four heart-methods, thirteen forms, bilingual, to be kept in the heart.',
 'err.fallback':'Could not load data/market.json — showing built-in demo data','err.fatal':'Script error',
 'm.disc.p1':'All content on this website (including but not limited to charts, factor scores, AI-generated summaries and market data) is for reference and educational purposes only and does not constitute investment advice, an offer, solicitation, recommendation or invitation to subscribe for any securities.',
 'm.disc.p2':'Investment involves risks. Prices of securities and derivatives may go up or down and investors may lose your entire capital. Past performance is not indicative of future results. Data on this site is refreshed after market close, is not live quotes, and may contain delays, errors or omissions.',
@@ -113,258 +114,421 @@ en:{
 }
 };
 
-/* ---------- built-in fallback (used only if data/market.json is unavailable) ---------- */
+/* ---------- built-in fallback (used only if data/*.json is unavailable) ---------- */
 var FALLBACK = {
-  asOf: null,
-  ticker: [
-    { code:'HSI', zh:'恒生指數', en:'HSI', px:25838.62, chg:1.24 },
-    { code:'HSTECH', zh:'恒生科技', en:'HSTECH', px:5672.40, chg:1.86 },
-    { code:'0700', zh:'騰訊', en:'Tencent', px:458.20, chg:2.15 },
-    { code:'USDHKD', zh:'美元兌港元', en:'USD/HKD', px:7.812, chg:-0.02, d:3 }
-  ],
-  hsi: { px:25838.62, chg:1.24, prev:25521.37, open:25560.20, high:25871.90, low:25533.10, vol:184.2 },
-  kpis: { hstech:{px:5672.40,chg:1.86}, hscei:{px:9156.33,chg:0.92}, turnover:2134, south:92.4, southDays:9 },
-  breadth: { up:34, flat:13, down:21 },
-  highlights: { zh:['內置示範數據:北水連續九日淨流入。','內置示範數據:成交額連續五日突破二千億。'],
-                en:['Built-in demo: nine straight days of southbound net buying.','Built-in demo: turnover above HK$200B for five sessions.'] },
-  stocks: [
-    { c:'0700', zh:'騰訊控股', en:'Tencent', px:458.2, chg:2.15, v:8, m:9, q:9, t:8, tags:{zh:['AI 概念'],en:['AI theme']}, note:{zh:'內置示範數據。',en:'Built-in demo data.'} },
-    { c:'1299', zh:'友邦保險', en:'AIA', px:62.85, chg:0.88, v:6, m:5, q:9, t:5, tags:{zh:['質素之選'],en:['Quality']}, note:{zh:'內置示範數據。',en:'Built-in demo data.'} }
-  ],
-  ai: { score:64,
-    lines:{ zh:['內置示範:模型顯示短線動能轉強,估值仍處十年中位數以下。'], en:['Built-in demo: short-term momentum improving; valuation below its 10-year median.'] },
-    reports:[ { date:'2026-08-05', model:'Qwen3-Max', sent:'bull', conf:62, read:6,
-      zhT:'內置示範報告:恒指情境推演', enT:'Built-in demo report: HSI scenarios',
-      zhA:'未能載入數據檔時顯示的示範內容。', enA:'Placeholder shown when the data file cannot be loaded.',
-      tags:{zh:['示範'],en:['Demo']} } ] },
-  macro: {
-    hibor:{o:3.92,m1:3.86,m3:3.71}, us10:4.28, usdhkd:7.812, usdcnh:7.14,
-    gold:{v:2412.5,c:0.4}, brent:{v:78.4,c:-0.6}, vix:{v:14.2,c:-3.1}, dxy:{v:102.8,c:0.1},
-    short:16.8, margin:2084, sbT:92.4, sbY:6128, ipo:{v:896,yoy:48},
-    perf:{ HSI:{m1:3.2,m3:8.9,ytd:14.6}, HSTECH:{m1:5.1,m3:12.4,ytd:21.3}, HSCEI:{m1:2.8,m3:7.5,ytd:12.9} },
-    sectors:[ {zh:'資訊科技',en:'Info Tech',w:25,c:1.8},{zh:'金融業',en:'Financials',w:28,c:-0.4},{zh:'能源',en:'Energy',w:6,c:0.6},{zh:'地產建築',en:'Properties',w:8,c:-0.8} ]
-  }
+    asOf: null,
+    ticker: [
+        { code:'HSI', zh:'恒生指數', en:'HSI', px:25838.62, chg:1.24, prev:25521.37 },
+        { code:'HSTECH', zh:'恒生科技', en:'HSTECH', px:5672.40, chg:1.86, prev:5568.8 },
+        { code:'0700', zh:'騰訊', en:'Tencent', px:458.20, chg:2.15, prev:448.6 },
+        { code:'USDHKD', zh:'美元兌港元', en:'USD/HKD', px:7.812, chg:-0.02, prev:7.812, d:3 }
+    ],
+    hsi: { px:25838.62, chg:1.24, prev:25521.37, open:25560.20, high:25871.90, low:25533.10 },
+    kpis: { hstech:{px:5672.40,chg:1.86}, hscei:{px:9156.33,chg:0.92}, turnover:2134, south:92.4, southDays:9 },
+    breadth: { up:34, flat:13, down:21 },
+    highlights: { zh:['內置示範數據:北水連續九日淨流入。','內置示範數據:成交額連續五日突破二千億。'],
+        en:['Built-in demo: nine straight days of southbound net buying.','Built-in demo: turnover above HK$200B for five sessions.'] },
+    stocks: [
+        { c:'0700', zh:'騰訊控股', en:'Tencent', px:458.2, chg:2.15, v:8, m:9, q:9, t:8, tags:{zh:['AI 概念'],en:['AI theme']}, note:{zh:'內置示範數據。',en:'Built-in demo data.'} },
+        { c:'1299', zh:'友邦保險', en:'AIA', px:62.85, chg:0.88, v:6, m:5, q:9, t:5, tags:{zh:['質素之選'],en:['Quality']}, note:{zh:'內置示範數據。',en:'Built-in demo data.'} }
+    ],
+    ai: { score:64,
+        lines:{ zh:['內置示範:模型顯示短線動能轉強,估值仍處十年中位數以下。'], en:['Built-in demo: short-term momentum improving; valuation below its 10-year median.'] },
+        reports:[ { date:'2026-08-05', model:'Qwen3-Max', sent:'bull', conf:62, read:6,
+            zhT:'內置示範報告:恒指情境推演', enT:'Built-in demo report: HSI scenarios',
+            zhA:'未能載入數據檔時顯示的示範內容。', enA:'Placeholder shown when the data file cannot be loaded.',
+            tags:{zh:['示範'],en:['Demo']} } ] },
+    macro: {
+        hibor:{o:3.92,m1:3.86,m3:3.71}, us10:4.28, usdhkd:7.812, usdcnh:7.14,
+        gold:{v:2412.5,c:0.4}, brent:{v:78.4,c:-0.6}, vix:{v:14.2,c:-3.1}, dxy:{v:102.8,c:0.1},
+        short:16.8, margin:2084, sbT:92.4, sbY:6128, ipo:{v:896,yoy:48},
+        perf:{ HSI:{m1:3.2,m3:8.9,ytd:14.6}, HSTECH:{m1:5.1,m3:12.4,ytd:21.3}, HSCEI:{m1:2.8,m3:7.5,ytd:12.9} },
+        sectors:[ {zh:'資訊科技',en:'Info Tech',w:25,c:1.8},{zh:'金融業',en:'Financials',w:28,c:-0.4},{zh:'能源',en:'Energy',w:6,c:0.6},{zh:'地產建築',en:'Properties',w:8,c:-0.8} ]
+    },
+    options: null,
+    hsi_hist: null,
+    fut_hist: null
 };
+
 var DATA = FALLBACK, usingFallback = true;
 
 function normalize(j) {
-  var d = Object.assign({}, FALLBACK, j);
-  d.stocks = (d.stocks || []).map(function (s) {
-    s.comp = +(((s.v||0)+(s.m||0)+(s.q||0)+(s.t||0))/4).toFixed(1);
-    return s;
-  });
-  return d;
+    var d = Object.assign({}, FALLBACK, j);
+    d.stocks = (d.stocks || []).map(function (s) {
+        s.comp = +(((s.v||0)+(s.m||0)+(s.q||0)+(s.t||0))/4).toFixed(1);
+        return s;
+    });
+    return d;
 }
+
 var DATA_FILES = { overview: 'data/overview.json', factors: 'data/factors.json', ai: 'data/ai.json', macro: 'data/macro.json' };
+
 function loadData() {
-  return Promise.all(Object.keys(DATA_FILES).map(function (k) {
-    return fetch(DATA_FILES[k], { cache: 'no-cache' })
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .catch(function (e) { console.warn('[data] ' + k + ' unavailable, using built-in slice:', e); return null; });
-  })).then(function (res) {
-    var ov = res[0], fa = res[1], ai = res[2], ma = res[3];
-    var merged = Object.assign({}, FALLBACK);
-    if (ov) Object.assign(merged, ov);
-    if (fa && fa.stocks) merged.stocks = fa.stocks;
-    if (ai) merged.ai = ai;
-    if (ma) merged.macro = ma;
-    merged.asOf = (ov && ov.asOf) || merged.asOf || null;
-    DATA = normalize(merged);
-    usingFallback = !ov && !fa && !ai && !ma;
-  });
+    return Promise.all(Object.keys(DATA_FILES).map(function (k) {
+        return fetch(DATA_FILES[k], { cache: 'no-cache' })
+            .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+            .catch(function (e) { console.warn('[data] ' + k + ' unavailable, using built-in slice:', e); return null; });
+    })).then(function (res) {
+        var ov = res[0], fa = res[1], ai = res[2], ma = res[3];
+        var merged = Object.assign({}, FALLBACK);
+        if (ov) Object.assign(merged, ov);
+        if (fa && fa.stocks) merged.stocks = fa.stocks;
+        if (ai) merged.ai = ai;
+        if (ma) merged.macro = ma;
+        merged.asOf = (ov && ov.asOf) || merged.asOf || null;
+        DATA = normalize(merged);
+        usingFallback = !ov && !fa && !ai && !ma;
+    });
 }
 
 /* ---------- theme / language ---------- */
 function setTheme(th) {
-  document.documentElement.dataset.theme = th;
-  store.set('hkp-theme', th);
-  renderFactorRows(); renderMarket(); drawChart(1);
+    document.documentElement.dataset.theme = th;
+    store.set('hkp-theme', th);
+    renderFactorRows(); renderMarket(); drawChart(1);
 }
+
 function applyI18n() {
-  document.documentElement.lang = L() === 'zh' ? 'zh-HK' : 'en';
-  document.title = L() === 'zh' ? 'hkstock.observer — 港股數據研究站' : 'hkstock.observer — HK Equities Research';
-  $$('[data-i18n]').forEach(function (el) { el.textContent = t(el.dataset.i18n); });
-  $('#langBtn').textContent = L() === 'zh' ? 'EN' : '中文';
+    document.documentElement.lang = L() === 'zh' ? 'zh-HK' : 'en';
+    document.title = L() === 'zh' ? 'hkstock.observer — 港股數據研究站' : 'hkstock.observer — HK Equities Research';
+    $$('[data-i18n]').forEach(function (el) { el.textContent = t(el.dataset.i18n); });
+    $('#langBtn').textContent = L() === 'zh' ? 'EN' : '中文';
 }
 
 /* ---------- reveal + count-up ---------- */
 var io = new IntersectionObserver(function (es) {
-  es.forEach(function (en) {
-    if (!en.isIntersecting) return;
-    en.target.classList.add('in');
-    $$('.count', en.target).forEach(runCount);
-    if (en.target.classList.contains('count')) runCount(en.target);
-    io.unobserve(en.target);
-  });
+    es.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        en.target.classList.add('in');
+        $$('.count', en.target).forEach(runCount);
+        if (en.target.classList.contains('count')) runCount(en.target);
+        io.unobserve(en.target);
+    });
 }, { threshold: .12 });
 function observe(root) { $$('.rv,.count', root).forEach(function (el) { if (!el.classList.contains('in')) io.observe(el); }); }
 function runCount(el) {
-  if (el.dataset.done) return; el.dataset.done = '1';
-  var to = parseFloat(el.dataset.to), dec = +(el.dataset.dec || 0), t0 = performance.now(), dur = RM ? 1 : 950;
-  (function step(now) {
-    var p = clamp((now - t0) / dur, 0, 1), e = 1 - Math.pow(1 - p, 3);
-    el.textContent = fmt(to * e, dec);
-    if (p < 1) requestAnimationFrame(step);
-  })(t0);
+    if (el.dataset.done) return; el.dataset.done = '1';
+    var to = parseFloat(el.dataset.to), dec = +(el.dataset.dec || 0), t0 = performance.now(), dur = RM ? 1 : 950;
+    (function step(now) {
+        var p = clamp((now - t0) / dur, 0, 1), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = fmt(to * e, dec);
+        if (p < 1) requestAnimationFrame(step);
+    })(t0);
 }
 
 /* ---------- tabs ---------- */
 var TABS = ['overview', 'factors', 'ai', 'data', 'quotes', 'dugu'];
 function setTab(id, push) {
-  if (TABS.indexOf(id) < 0) id = 'overview';
-  state.tab = id;
-  $$('.tab').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.tab === id ? 'true' : 'false'); });
-  $$('.panel').forEach(function (p) { p.classList.toggle('active', p.id === 'panel-' + id); });
-  if (push !== false) { try { history.replaceState(null, '', '#' + id); } catch (e) {} }
-  observe($('#panel-' + id));
-  if (id === 'overview') requestAnimationFrame(function () { fitCanvas(); animateChart(); });
-  if (id === 'ai') requestAnimationFrame(function () { animateGauge(); animateConf(); });
-  if (id === 'data') requestAnimationFrame(animateMdBars);
-  window.scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' });
+    if (TABS.indexOf(id) < 0) id = 'overview';
+    state.tab = id;
+    $$('.tab').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.tab === id ? 'true' : 'false'); });
+    $$('.panel').forEach(function (p) { p.classList.toggle('active', p.id === 'panel-' + id); });
+    if (push !== false) { try { history.replaceState(null, '', '#' + id); } catch (e) {} }
+    observe($('#panel-' + id));
+    if (id === 'overview') requestAnimationFrame(function () { fitCanvas(); animateChart(); });
+    if (id === 'ai') requestAnimationFrame(function () { animateGauge(); animateConf(); });
+    if (id === 'data') requestAnimationFrame(animateMdBars);
+    window.scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' });
 }
 
-/* ---------- ticker ---------- */
+/* ---------- ticker (Point 1: show absolute value + %) ---------- */
 function renderTicker() {
-  var one = (DATA.ticker || []).map(function (d) {
-    var up = d.chg >= 0;
-    return '<span class="titem"><span class="nm">' + pick(d) + '</span><b>' + fmt(d.px, d.d != null ? d.d : 2) + '</b>' +
-           '<span style="color:' + (up ? '#ff8a80' : '#5ee6a8') + '">' + (up ? '▲ ' : '▼ ') + fmt(Math.abs(d.chg), 2) + '%</span></span>';
-  }).join('');
-  $('#tickerTrack').innerHTML = one + one;
+    var one = (DATA.ticker || []).map(function (d) {
+        var up = d.chg >= 0;
+        var diffStr = '';
+        if (d.prev != null && d.px != null && d.px !== d.prev) {
+            var diff = d.px - d.prev;
+            var sign = diff >= 0 ? '+' : '';
+            diffStr = ' ' + sign + fmt(diff, d.d != null ? d.d : 2);
+        }
+        return '<span class="titem"><span class="nm">' + pick(d) + '</span> <b>' + fmt(d.px, d.d != null ? d.d : 2) + '</b>' +
+               ' <span style="color:' + (up ? 'var(--up)' : 'var(--down)') + '">' +
+               (up ? '▲' : '▼') + diffStr + ' (' + (up ? '+' : '') + fmt(d.chg, 2) + '%)' +
+               '</span></span>';
+    }).join('');
+    $('#tickerTrack').innerHTML = one + one;
 }
 
 /* ---------- overview ---------- */
 function fmtAsOf() {
-  var el = $('#asOf');
-  if (!DATA.asOf) { el.textContent = '—'; return; }
-  var d = new Date(DATA.asOf);
-  el.textContent = isNaN(d.getTime()) ? DATA.asOf :
-    d.toLocaleString(L() === 'zh' ? 'zh-HK' : 'en-GB', { year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit' });
+    var el = $('#asOf');
+    if (!DATA.asOf) { el.textContent = '—'; return; }
+    var d = new Date(DATA.asOf);
+    el.textContent = isNaN(d.getTime()) ? DATA.asOf :
+        d.toLocaleString(L() === 'zh' ? 'zh-HK' : 'en-GB', { year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit' });
 }
-function chgPill(el, c) {
-  el.className = 'chg ' + (c >= 0 ? 'up' : 'down');
-  el.textContent = (c >= 0 ? '▲ ' : '▼ ') + fmt(Math.abs(c), 2) + '%';
-}
-function renderOverview() {
-  var h = DATA.hsi, k = DATA.kpis, b = DATA.breadth;
-  $('#hsiName').textContent = t('s1.hsi');
-  $('#hsiPx').textContent = fmt(h.px);
-  chgPill($('#hsiChg'), h.chg);
-  $('#mPrev').textContent = fmt(h.prev); $('#mOpen').textContent = fmt(h.open);
-  $('#mHigh').textContent = fmt(h.high); $('#mLow').textContent = fmt(h.low);
-  $('#mVol').textContent = fmt(h.vol, 1) + ' ' + t('s1.volUnit');
-  $('#kHstech').textContent = fmt(k.hstech.px); chgPill($('#kHstechChg'), k.hstech.chg);
-  $('#kHscei').textContent = fmt(k.hscei.px); chgPill($('#kHsceiChg'), k.hscei.chg);
-  $('#kTurn').textContent = fmtB(k.turnover);
-  $('#kSouth').textContent = '+' + fmtB(k.south);
-  $('#kSouthDays').textContent = (k.southDays || 0) + (L() === 'zh' ? ' 日連續淨流入' : ' day streak');
-  var tot = b.up + b.flat + b.down || 1;
-  $('#bUpBar').style.width = (b.up / tot * 100) + '%';
-  $('#bFlatBar').style.width = (b.flat / tot * 100) + '%';
-  $('#bDownBar').style.width = (b.down / tot * 100) + '%';
-  $('#bUp').textContent = b.up; $('#bFlat').textContent = b.flat; $('#bDown').textContent = b.down;
-  $('#hlList').innerHTML = (pick(DATA.highlights) || []).map(function (s) { return '<li>' + s + '</li>'; }).join('');
-  $('#mnShort').textContent = fmt(DATA.macro.short, 1) + '%';
-  $('#rangeLabel').textContent = chart.range;
-  fmtAsOf();
-  var badge = $('#dataBadge');
-  badge.classList.toggle('warn', usingFallback);
-  if (usingFallback) badge.textContent = t('err.fallback'); else applyI18nBadge();
-}
-function applyI18nBadge() { if (!usingFallback) $('#dataBadge').textContent = t('common.afterhours'); }
 
-/* ---------- canvas chart ---------- */
-var cvs = $('#chartCv'), ctx = cvs.getContext('2d'), wrapEl = $('#chartWrap'), tip = $('#chartTip');
-var chart = { range: '1D', data: [], labels: [], vols: [], prev: 25521.37 };
-var RCFG = { '1D':{n:78,vol:.0013}, '5D':{n:160,vol:.0011}, '1M':{n:22,vol:.008}, '3M':{n:66,vol:.011}, '1Y':{n:252,vol:.016} };
-function genSeries() {
-  var cfg = RCFG[chart.range], n = cfg.n, vol = cfg.vol;
-  var end = DATA.hsi.px, arr = [end], p = end, i;
-  for (i = 1; i < n; i++) { p = p / (1 + (Math.random() - .484) * vol); arr.unshift(p); }
-  chart.data = arr; chart.prev = DATA.hsi.prev;
-  chart.vols = Array.from({ length: n }, function () { return Math.random(); });
-  var lbl = [], now = new Date();
-  for (i = 0; i < n; i++) {
-    if (chart.range === '1D') {
-      var mins = Math.round(i / (n - 1) * 390), hh = 9 + Math.floor((30 + mins) / 60), mm = (30 + mins) % 60;
-      lbl.push(String(hh).padStart(2, '0') + ':' + String(mm).padStart(2, '0'));
-    } else {
-      var d = new Date(now), perDay = chart.range === '5D' ? n / 5 : 1;
-      d.setDate(d.getDate() - Math.round((n - 1 - i) * perDay));
-      lbl.push((d.getMonth() + 1) + '/' + d.getDate());
+/* Point 1: chgPill now shows absolute value + % */
+function chgPill(el, c, px, prev) {
+    el.className = 'chg ' + (c >= 0 ? 'up' : 'down');
+    var diffStr = '';
+    if (px != null && prev != null) {
+        var diff = px - prev;
+        var sign = diff >= 0 ? '+' : '';
+        diffStr = sign + fmt(diff, 2) + ' ';
     }
-  }
-  chart.labels = lbl;
+    el.textContent = (c >= 0 ? '▲ ' : '▼ ') + diffStr + '(' + (c >= 0 ? '+' : '') + fmt(Math.abs(c), 2) + '%)';
 }
+
+function renderOverview() {
+    var h = DATA.hsi, k = DATA.kpis, b = DATA.breadth;
+    $('#hsiName').textContent = t('s1.hsi');
+    $('#hsiPx').textContent = fmt(h.px);
+    chgPill($('#hsiChg'), h.chg, h.px, h.prev);
+    $('#mPrev').textContent = fmt(h.prev); $('#mOpen').textContent = fmt(h.open);
+    $('#mHigh').textContent = fmt(h.high); $('#mLow').textContent = fmt(h.low);
+    /* Point 4: volume row removed — no longer rendered */
+    $('#kHstech').textContent = fmt(k.hstech.px);
+    chgPill($('#kHstechChg'), k.hstech.chg, k.hstech.px, DATA.hstech ? DATA.hstech.prev : null);
+    $('#kHscei').textContent = fmt(k.hscei.px);
+    chgPill($('#kHsceiChg'), k.hscei.chg, k.hscei.px, DATA.hscei ? DATA.hscei.prev : null);
+    $('#kTurn').textContent = fmtB(k.turnover);
+    /* Point 7: southbound card shows streak in title, today value as main number */
+    $('#kSouth').textContent = '+' + fmtB(k.south);
+    var sdEl = $('#kSouthDays');
+    if (sdEl) sdEl.textContent = (k.southDays || 0);
+    var tot = b.up + b.flat + b.down || 1;
+    $('#bUpBar').style.width = (b.up / tot * 100) + '%';
+    $('#bFlatBar').style.width = (b.flat / tot * 100) + '%';
+    $('#bDownBar').style.width = (b.down / tot * 100) + '%';
+    $('#bUp').textContent = b.up; $('#bFlat').textContent = b.flat; $('#bDown').textContent = b.down;
+    $('#hlList').innerHTML = (pick(DATA.highlights) || []).map(function (s) { return '<li>' + s + '</li>'; }).join('');
+    $('#mnShort').textContent = fmt(DATA.macro.short, 1) + '%';
+    $('#rangeLabel').textContent = chart.range;
+    fmtAsOf();
+    var badge = $('#dataBadge');
+    badge.classList.toggle('warn', usingFallback);
+    if (usingFallback) badge.textContent = t('err.fallback'); else applyI18nBadge();
+    /* Point 10: render options data */
+    renderOptions();
+}
+
+/* Point 2: show "last update: yyyy-mm-dd hh:mm" behind badge */
+function applyI18nBadge() {
+    if (!usingFallback) {
+        var txt = t('common.afterhours');
+        if (DATA.asOf) {
+            var d = new Date(DATA.asOf);
+            if (!isNaN(d.getTime())) {
+                var y = d.getFullYear();
+                var mo = String(d.getMonth() + 1).padStart(2, '0');
+                var day = String(d.getDate()).padStart(2, '0');
+                var hh = String(d.getHours()).padStart(2, '0');
+                var mm = String(d.getMinutes()).padStart(2, '0');
+                txt += ' · ' + y + '-' + mo + '-' + day + ' ' + hh + ':' + mm;
+            }
+        }
+        $('#dataBadge').textContent = txt;
+    }
+}
+
+/* Point 10: render options strike wall & OI data */
+function renderOptions() {
+    var opts = DATA.options;
+    var grid = $('#optGrid');
+    var card = $('#optCard');
+    if (!opts || !grid || !card) return;
+
+    var months = L() === 'zh' ? ['當月', '下月', '下下月'] : ['Current', 'Next', 'Next+1'];
+    var html = '';
+    var hasData = false;
+
+    for (var i = 0; i < 3; i++) {
+        var cs = opts['call_strike_' + i];
+        var ps = opts['put_strike_' + i];
+        if (cs == null && ps == null) continue;
+        hasData = true;
+        var callOi = opts['call_oi_chg_' + i];
+        var putOi = opts['put_oi_chg_' + i];
+        var pcr = opts['pcr_oi_ratio_' + i];
+
+        html += '<div class="opt-month">';
+        html += '<h4>' + months[i] + '</h4>';
+        html += '<div class="opt-row"><span>' + (L()==='zh'?'Call 行使價':'Call Strike') + '</span><b>' + (cs != null ? fmt(cs, 0) : '-') + '</b></div>';
+        html += '<div class="opt-row"><span>' + (L()==='zh'?'Put 行使價':'Put Strike') + '</span><b>' + (ps != null ? fmt(ps, 0) : '-') + '</b></div>';
+        html += '<div class="opt-row"><span>' + (L()==='zh'?'Call OI 變動':'Call OI Chg') + '</span><b class="' + (callOi > 0 ? 'up' : callOi < 0 ? 'down' : '') + '">' + (callOi != null ? (callOi > 0 ? '+' : '') + fmt(callOi, 0) : '-') + '</b></div>';
+        html += '<div class="opt-row"><span>' + (L()==='zh'?'Put OI 變動':'Put OI Chg') + '</span><b class="' + (putOi > 0 ? 'up' : putOi < 0 ? 'down' : '') + '">' + (putOi != null ? (putOi > 0 ? '+' : '') + fmt(putOi, 0) : '-') + '</b></div>';
+        html += '<div class="opt-row"><span>PCR</span><b>' + (pcr != null ? fmt(pcr, 2) : '-') + '</b></div>';
+        html += '</div>';
+    }
+
+    if (hasData) {
+        card.style.display = '';
+        grid.innerHTML = html;
+    } else {
+        card.style.display = 'none';
+    }
+}
+
+/* ---------- canvas chart (Point 6, 8: candlestick + futures line + turnover histogram, daily only) ---------- */
+var cvs = $('#chartCv'), ctx = cvs.getContext('2d'), wrapEl = $('#chartWrap'), tip = $('#chartTip');
+var chart = { range: '1Y', data: [], ohlc: [], futData: [], labels: [], vols: [], prev: 25521.37 };
+/* Point 8: range buttons are now 1M, 3M, 6M, 1Y, 2Y */
+var RCFG = { '1M':{n:22}, '3M':{n:66}, '6M':{n:132}, '1Y':{n:252}, '2Y':{n:504} };
+
+function genSeries() {
+    var cfg = RCFG[chart.range] || RCFG['1Y'];
+    var n = cfg.n;
+    var fullHist = DATA.hsi_hist || [];
+    var fullFut = DATA.fut_hist || [];
+
+    /* If real history data is available, use it */
+    if (fullHist.length >= 2) {
+        var hist = fullHist.slice(-n);
+        var fut = fullFut.slice(-n);
+        chart.ohlc = hist;
+        chart.data = hist.map(function (d) { return d.c; });
+        chart.futData = fut.map(function (d) { return d.c; });
+        chart.vols = hist.map(function (d) { return d.v || 0; });
+        chart.labels = hist.map(function (d) { return d.t.slice(5); }); /* MM-DD */
+        chart.prev = DATA.hsi.prev;
+        return;
+    }
+
+    /* Fallback: generate random walk (demo mode only) */
+    var end = DATA.hsi.px, arr = [end], p = end, i;
+    for (i = 1; i < n; i++) { p = p / (1 + (Math.random() - .484) * .016); arr.unshift(p); }
+    chart.data = arr;
+    chart.ohlc = arr.map(function (c, idx) {
+        var o = idx > 0 ? arr[idx - 1] : c;
+        return { o: o, h: Math.max(o, c) * 1.003, l: Math.min(o, c) * 0.997, c: c };
+    });
+    chart.futData = arr.map(function (v) { return v + (Math.random() - 0.5) * 80; });
+    chart.vols = Array.from({ length: n }, function () { return Math.random(); });
+    var lbl = [], now = new Date();
+    for (i = 0; i < n; i++) {
+        var d = new Date(now);
+        d.setDate(d.getDate() - Math.round(n - 1 - i));
+        lbl.push((d.getMonth() + 1) + '/' + d.getDate());
+    }
+    chart.labels = lbl;
+    chart.prev = DATA.hsi.prev;
+}
+
 function fitCanvas() {
-  var d = devicePixelRatio || 1, w = wrapEl.clientWidth, h = wrapEl.clientHeight;
-  cvs.width = w * d; cvs.height = h * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+    var d = devicePixelRatio || 1, w = wrapEl.clientWidth, h = wrapEl.clientHeight;
+    cvs.width = w * d; cvs.height = h * d; ctx.setTransform(d, 0, 0, d, 0, 0);
 }
+
 function drawChart(prog, hov) {
-  if (prog == null) prog = 1; if (hov == null) hov = -1;
-  var w = wrapEl.clientWidth, h = wrapEl.clientHeight; if (w < 10) return;
-  ctx.clearRect(0, 0, w, h);
-  var d = chart.data, n = d.length, vis = Math.max(2, Math.ceil(n * prog));
-  var padL = 6, padR = 58, padT = 14, volH = h * .14, xlabH = 20, plotH = h - padT - volH - xlabH - 8;
-  var mn = Math.min.apply(null, d.concat([chart.prev])), mx = Math.max.apply(null, d.concat([chart.prev]));
-  var pad = (mx - mn) * .08 || 1; mn -= pad; mx += pad;
-  var X = function (i) { return padL + i * (w - padL - padR) / (n - 1); };
-  var Y = function (v) { return padT + (mx - v) / (mx - mn) * plotH; };
-  var cLine = css('--line'), cMut = css('--muted'), cAcc = css('--accent'), cUp = css('--up'), cDn = css('--down');
-  ctx.font = '10.5px IBM Plex Mono'; ctx.textAlign = 'left';
-  for (var g = 0; g <= 4; g++) {
-    var gv = mn + (mx - mn) * g / 4, gy = Y(gv);
-    ctx.strokeStyle = cLine; ctx.globalAlpha = .55; ctx.setLineDash([3, 4]);
-    ctx.beginPath(); ctx.moveTo(padL, gy); ctx.lineTo(w - padR + 8, gy); ctx.stroke();
-    ctx.setLineDash([]); ctx.globalAlpha = 1;
-    ctx.fillStyle = cMut; ctx.fillText(fmt(gv, 0), w - padR + 14, gy + 3);
-  }
-  var yp = Y(chart.prev);
-  ctx.strokeStyle = cMut; ctx.setLineDash([6, 5]);
-  ctx.beginPath(); ctx.moveTo(padL, yp); ctx.lineTo(w - padR + 8, yp); ctx.stroke(); ctx.setLineDash([]);
-  var vb = plotH + padT + 10, i;
-  for (i = 0; i < vis; i++) {
-    var bw = Math.max(1, (w - padL - padR) / n * .62);
-    ctx.fillStyle = (d[i] >= (d[i - 1] != null ? d[i - 1] : d[i])) ? cUp : cDn;
-    ctx.globalAlpha = .45;
-    ctx.fillRect(X(i) - bw / 2, vb + volH * (1 - chart.vols[i]), bw, volH * chart.vols[i]);
-    ctx.globalAlpha = 1;
-  }
-  ctx.beginPath(); ctx.moveTo(X(0), Y(d[0]));
-  for (i = 1; i < vis; i++) ctx.lineTo(X(i), Y(d[i]));
-  ctx.lineTo(X(vis - 1), padT + plotH); ctx.lineTo(X(0), padT + plotH); ctx.closePath();
-  ctx.globalAlpha = .16; ctx.fillStyle = cAcc; ctx.fill(); ctx.globalAlpha = 1;
-  ctx.beginPath(); ctx.moveTo(X(0), Y(d[0]));
-  for (i = 1; i < vis; i++) ctx.lineTo(X(i), Y(d[i]));
-  ctx.strokeStyle = cAcc; ctx.lineWidth = 2.2; ctx.lineJoin = 'round'; ctx.stroke(); ctx.lineWidth = 1;
-  if (prog >= 1) {
-    var lx = X(vis - 1), ly = Y(d[vis - 1]);
-    ctx.beginPath(); ctx.arc(lx, ly, 4, 0, 7); ctx.fillStyle = cAcc; ctx.fill();
-    ctx.beginPath(); ctx.arc(lx, ly, 9, 0, 7); ctx.strokeStyle = cAcc; ctx.globalAlpha = .35; ctx.stroke(); ctx.globalAlpha = 1;
-  }
-  ctx.fillStyle = cMut; ctx.textAlign = 'center';
-  for (g = 0; g <= 5; g++) {
-    var li = Math.round((n - 1) * g / 5);
-    ctx.fillText(chart.labels[li] || '', padL + li * (w - padL - padR) / (n - 1), h - 6);
-  }
-  if (hov >= 0 && hov < n) {
-    var hx = X(hov), hy = Y(d[hov]);
-    ctx.strokeStyle = cMut; ctx.setLineDash([4, 4]);
-    ctx.beginPath(); ctx.moveTo(hx, padT); ctx.lineTo(hx, padT + plotH + volH + 6); ctx.stroke(); ctx.setLineDash([]);
-    ctx.beginPath(); ctx.arc(hx, hy, 4.5, 0, 7); ctx.fillStyle = css('--gold'); ctx.fill();
-    var chg = (d[hov] - chart.prev) / chart.prev * 100;
-    tip.style.display = 'block';
-    tip.innerHTML = '<div>' + t('s1.ttT') + ' <b>' + (chart.labels[hov] || '') + '</b></div>' +
-      '<div>' + t('s1.ttP') + ' <b>' + fmt(d[hov]) + '</b></div>' +
-      '<div>' + t('s1.ttC') + ' <b style="color:' + (chg >= 0 ? '#ff8a80' : '#5ee6a8') + '">' + (chg >= 0 ? '+' : '') + fmt(chg, 2) + '%</b></div>';
-    tip.style.left = clamp(hx + 14, 4, w - tip.offsetWidth - 8) + 'px';
-    tip.style.top = Math.max(6, hy - 70) + 'px';
-  } else tip.style.display = 'none';
+    if (prog == null) prog = 1; if (hov == null) hov = -1;
+    var w = wrapEl.clientWidth, h = wrapEl.clientHeight; if (w < 10) return;
+    ctx.clearRect(0, 0, w, h);
+
+    var d = chart.data, ohlc = chart.ohlc, n = d.length;
+    if (n < 2) return;
+    var vis = Math.max(2, Math.ceil(n * prog));
+    var padL = 6, padR = 58, padT = 14, volH = h * .14, xlabH = 20, plotH = h - padT - volH - xlabH - 8;
+
+    /* Y-range from OHLC + futures + prev close */
+    var allP = [];
+    for (var i = 0; i < vis; i++) {
+        if (ohlc[i]) { allP.push(ohlc[i].h, ohlc[i].l); } else { allP.push(d[i]); }
+        if (chart.futData[i] != null) allP.push(chart.futData[i]);
+    }
+    allP.push(chart.prev);
+    var mn = Math.min.apply(null, allP), mx = Math.max.apply(null, allP);
+    var pad = (mx - mn) * .08 || 1; mn -= pad; mx += pad;
+
+    var X = function (i) { return padL + i * (w - padL - padR) / (n - 1); };
+    var Y = function (v) { return padT + (mx - v) / (mx - mn) * plotH; };
+    var cLine = css('--line'), cMut = css('--muted'), cUp = css('--up'), cDn = css('--down'), cAcc = css('--accent');
+
+    /* Grid lines */
+    ctx.font = '10.5px IBM Plex Mono'; ctx.textAlign = 'left';
+    for (var g = 0; g <= 4; g++) {
+        var gv = mn + (mx - mn) * g / 4, gy = Y(gv);
+        ctx.strokeStyle = cLine; ctx.globalAlpha = .55; ctx.setLineDash([3, 4]);
+        ctx.beginPath(); ctx.moveTo(padL, gy); ctx.lineTo(w - padR + 8, gy); ctx.stroke();
+        ctx.setLineDash([]); ctx.globalAlpha = 1;
+        ctx.fillStyle = cMut; ctx.fillText(fmt(gv, 0), w - padR + 14, gy + 3);
+    }
+
+    /* Previous close dashed line */
+    var yp = Y(chart.prev);
+    ctx.strokeStyle = cMut; ctx.setLineDash([6, 5]);
+    ctx.beginPath(); ctx.moveTo(padL, yp); ctx.lineTo(w - padR + 8, yp); ctx.stroke(); ctx.setLineDash([]);
+
+    /* Turnover histogram (bottom) */
+    var vb = plotH + padT + 10;
+    var maxVol = Math.max.apply(null, chart.vols) || 1;
+    for (i = 0; i < vis; i++) {
+        var bw = Math.max(1, (w - padL - padR) / n * .62);
+        var isUp = ohlc[i] ? ohlc[i].c >= ohlc[i].o : (d[i] >= (d[i - 1] != null ? d[i - 1] : d[i]));
+        ctx.fillStyle = isUp ? cUp : cDn;
+        ctx.globalAlpha = .45;
+        var vh = (chart.vols[i] / maxVol) * volH;
+        ctx.fillRect(X(i) - bw / 2, vb + volH - vh, bw, vh);
+        ctx.globalAlpha = 1;
+    }
+
+    /* Candlesticks for HSI */
+    bw = Math.max(2, (w - padL - padR) / n * .62);
+    for (i = 0; i < vis; i++) {
+        var bar = ohlc[i];
+        if (!bar) continue;
+        var x = X(i);
+        var up = bar.c >= bar.o;
+        ctx.strokeStyle = ctx.fillStyle = up ? cUp : cDn;
+        /* Wick */
+        ctx.beginPath(); ctx.moveTo(x, Y(bar.h)); ctx.lineTo(x, Y(bar.l)); ctx.lineWidth = 1; ctx.stroke();
+        /* Body */
+        var yO = Y(bar.o), yC = Y(bar.c);
+        var bodyH = Math.max(1, Math.abs(yC - yO));
+        ctx.fillRect(x - bw / 2, Math.min(yO, yC), bw, bodyH);
+    }
+
+    /* Blue line for HSI Futures */
+    if (chart.futData && chart.futData.length >= vis) {
+        ctx.beginPath();
+        ctx.strokeStyle = '#4da6ff';
+        ctx.lineWidth = 1.5;
+        var started = false;
+        for (i = 0; i < vis; i++) {
+            if (chart.futData[i] != null) {
+                var fx = X(i), fy = Y(chart.futData[i]);
+                if (!started) { ctx.moveTo(fx, fy); started = true; }
+                else ctx.lineTo(fx, fy);
+            }
+        }
+        ctx.stroke();
+        ctx.lineWidth = 1;
+    }
+
+    /* Last point glow */
+    if (prog >= 1) {
+        var lx = X(vis - 1), ly = Y(d[vis - 1]);
+        ctx.beginPath(); ctx.arc(lx, ly, 4, 0, 7); ctx.fillStyle = cAcc; ctx.fill();
+        ctx.beginPath(); ctx.arc(lx, ly, 9, 0, 7); ctx.strokeStyle = cAcc; ctx.globalAlpha = .35; ctx.stroke(); ctx.globalAlpha = 1;
+    }
+
+    /* X-axis labels */
+    ctx.fillStyle = cMut; ctx.textAlign = 'center';
+    for (g = 0; g <= 5; g++) {
+        var li = Math.round((n - 1) * g / 5);
+        ctx.fillText(chart.labels[li] || '', padL + li * (w - padL - padR) / (n - 1), h - 6);
+    }
+
+    /* Hover tooltip */
+    if (hov >= 0 && hov < n) {
+        var hx = X(hov), hy = Y(d[hov]);
+        ctx.strokeStyle = cMut; ctx.setLineDash([4, 4]);
+        ctx.beginPath(); ctx.moveTo(hx, padT); ctx.lineTo(hx, padT + plotH + volH + 6); ctx.stroke(); ctx.setLineDash([]);
+        ctx.beginPath(); ctx.arc(hx, hy, 4.5, 0, 7); ctx.fillStyle = css('--gold'); ctx.fill();
+        var chg = (d[hov] - chart.prev) / chart.prev * 100;
+        tip.style.display = 'block';
+        tip.innerHTML = '<div>' + t('s1.ttT') + ' <b>' + (chart.labels[hov] || '') + '</b></div>' +
+                        '<div>' + t('s1.ttP') + ' <b>' + fmt(d[hov]) + '</b></div>' +
+                        '<div>' + t('s1.ttC') + ' <b style="color:' + (chg >= 0 ? 'var(--up)' : 'var(--down)') + '">' + (chg >= 0 ? '+' : '') + fmt(chg, 2) + '%</b></div>';
+        tip.style.left = clamp(hx + 14, 4, w - tip.offsetWidth - 8) + 'px';
+        tip.style.top = Math.max(6, hy - 70) + 'px';
+    } else tip.style.display = 'none';
 }
+
 function animateChart() {
-  if (RM) { drawChart(1); return; }
-  var t0 = performance.now(), dur = 680;
-  (function f(now) { var p = clamp((now - t0) / dur, 0, 1); drawChart(1 - Math.pow(1 - p, 3)); if (p < 1) requestAnimationFrame(f); })(t0);
+    if (RM) { drawChart(1); return; }
+    var t0 = performance.now(), dur = 680;
+    (function f(now) { var p = clamp((now - t0) / dur, 0, 1); drawChart(1 - Math.pow(1 - p, 3)); if (p < 1) requestAnimationFrame(f); })(t0);
 }
 
 /* ---------- factor matrix (Tab 2) ---------- */
@@ -372,487 +536,485 @@ var FACTOR_KEYS = ['cf', 'bq', 'fn', 'tc', 'vp'];
 var fSort = { k:'comp', dir:1 }, fFilter = 'all', fSel = '';
 
 function renderFactors() {
-  var dec = DATA.decision || 'neutral', emoji = DATA.decision_emoji || '🟡';
-  var labelZh = DATA.decision_label || '中性', labelEn = DATA.decision_label_en || 'Neutral';
-  var score = DATA.hsi_score || 0, overall = DATA.overall || '';
-  
-  $('#fVerdict').innerHTML = 
-    '<div class="v-emoji">' + emoji + '</div>' +
-    '<div class="v-text"><h2>' + (L()==='zh' ? '大市判決：' + labelZh : 'Market Verdict: ' + labelEn) + '</h2>' +
-    '<p>' + overall + '</p></div>' +
-    '<div class="v-score"><div class="num ' + (score>=0?'up':'down') + '">' + (score>=0?'+':'') + fmt(score, 2) + '</div>' +
-    '<div class="lbl">HSI Score</div></div>';
-
-  $('#fLegend').innerHTML = FACTOR_KEYS.map(function(k) {
-    return '<span class="f-chip"><b>' + t('f.'+k) + '</b></span>';
-  }).join('');
-  renderFactorRows();
+    var dec = DATA.decision || 'neutral', emoji = DATA.decision_emoji || '🟡';
+    var labelZh = DATA.decision_label || '中性', labelEn = DATA.decision_label_en || 'Neutral';
+    var score = DATA.hsi_score || 0, overall = DATA.overall || '';
+    $('#fVerdict').innerHTML =
+        '<div class="v-emoji">' + emoji + '</div>' +
+        '<div class="v-text"><h2>' + (L()==='zh' ? '大市判決：' + labelZh : 'Market Verdict: ' + labelEn) + '</h2>' +
+        '<p>' + overall + '</p></div>' +
+        '<div class="v-score"><div class="num ' + (score >= 0 ? 'up' : 'down') + '">' + (score >= 0 ? '+' : '') + fmt(score, 2) + '</div>' +
+        '<div class="lbl">HSI Score</div></div>';
+    $('#fLegend').innerHTML = FACTOR_KEYS.map(function (k) {
+        return '<span class="f-chip"><b>' + t('f.' + k) + '</b></span>';
+    }).join('');
+    renderFactorRows();
 }
 
 function renderFactorHead() {
-  var h = '<th>' + t('s2.stock') + '</th><th>' + t('s2.px') + '</th>';
-  FACTOR_KEYS.forEach(function(k) {
-    h += '<th data-k="' + k + '">' + t('f.'+k) + (fSort.k === k ? '<span class="arr">' + (fSort.dir === 1 ? '▼' : '▲') + '</span>' : '') + '</th>';
-  });
-  h += '<th data-k="comp" style="color:var(--gold)">' + t('s2.comp') + (fSort.k === 'comp' ? '<span class="arr">' + (fSort.dir === 1 ? '▼' : '▲') + '</span>' : '') + '</th>';
-  $('#fHead').innerHTML = h;
+    var h = '<th>' + t('s2.stock') + '</th><th>' + t('s2.px') + '</th>';
+    FACTOR_KEYS.forEach(function (k) {
+        h += '<th data-k="' + k + '">' + t('f.' + k) + (fSort.k === k ? ' <span class="arr">' + (fSort.dir === 1 ? '▼' : '▲') + '</span>' : '') + '</th>';
+    });
+    h += '<th data-k="comp" style="color:var(--gold)">' + t('s2.comp') + (fSort.k === 'comp' ? ' <span class="arr">' + (fSort.dir === 1 ? '▼' : '▲') + '</span>' : '') + '</th>';
+    $('#fHead').innerHTML = h;
 }
 
 function filteredStocks() {
-  var list = (DATA.stocks || []).slice();
-  if (fFilter !== 'all') {
-    list.sort(function(a,b) { return (b[fFilter]||0) - (a[fFilter]||0); });
-    list = list.slice(0, 10);
-  }
-  var k = fSort.k, dir = fSort.dir;
-  list.sort(function(a,b) { return ((b[k]||0) - (a[k]||0)) * dir; });
-  return list;
+    var list = (DATA.stocks || []).slice();
+    if (fFilter !== 'all') {
+        list.sort(function (a, b) { return (b[fFilter] || 0) - (a[fFilter] || 0); });
+        list = list.slice(0, 10);
+    }
+    var k = fSort.k, dir = fSort.dir;
+    list.sort(function (a, b) { return ((b[k] || 0) - (a[k] || 0)) * dir; });
+    return list;
 }
 
 function renderFactorRows() {
-  renderFactorHead();
-  $('#fBody').innerHTML = filteredStocks().map(function(s) {
-    var up = s.chg >= 0;
-    return '<tr data-c="' + s.c + '" class="' + (s.c === fSel ? 'sel' : '') + '">' +
-      '<td class="nm"><b>' + pick(s) + '</b><i>' + s.c + '.HK</i></td>' +
-      '<td><span class="num">' + fmt(s.px) + '</span> <span class="chg ' + (up?'up':'down') + '">' + (up?'▲':'▼') + fmt(Math.abs(s.chg),2) + '%</span></td>' +
-      FACTOR_KEYS.map(function(k) { return '<td><span class="heat" style="' + heat(s[k]||5) + '">' + fmt(s[k]||5, 1) + '</span></td>'; }).join('') +
-      '<td><span class="comp-badge" style="color:var(--gold)">' + fmt(s.comp, 2) + '</span></td></tr>';
-  }).join('');
+    renderFactorHead();
+    $('#fBody').innerHTML = filteredStocks().map(function (s) {
+        var up = s.chg >= 0;
+        return '<tr data-c="' + s.c + '" class="' + (s.c === fSel ? 'sel' : '') + '">' +
+            '<td class="nm"><b>' + pick(s) + '</b> <i>' + s.c + '.HK</i></td>' +
+            '<td><span class="num">' + fmt(s.px) + '</span> <span class="chg ' + (up ? 'up' : 'down') + '">' + (up ? '▲' : '▼') + fmt(Math.abs(s.chg), 2) + '%</span></td>' +
+            FACTOR_KEYS.map(function (k) { return '<td><span class="heat" style="' + heat(s[k] || 5) + '">' + fmt(s[k] || 5, 1) + '</span></td>'; }).join('') +
+            '<td><span class="comp-badge" style="color:var(--gold)">' + fmt(s.comp, 2) + '</span></td></tr>';
+    }).join('');
 }
 
 function heat(score) {
-  var tt = score / 10, hue = 145 - 137 * tt;
-  return isDark()
-    ? 'background:hsl(' + hue + ' 75% 52% / .2);color:hsl(' + hue + ' 90% 72%)'
-    : 'background:hsl(' + hue + ' 72% 45% / .15);color:hsl(' + hue + ' 72% 30%)';
+    var tt = score / 10, hue = 145 - 137 * tt;
+    return isDark()
+        ? 'background:hsl(' + hue + ' 75% 52% / .2);color:hsl(' + hue + ' 90% 72%)'
+        : 'background:hsl(' + hue + ' 72% 45% / .15);color:hsl(' + hue + ' 72% 30%)';
 }
 
 /* ---------- Radar Chart Canvas ---------- */
 function drawRadar(canvas, scores, labels) {
-  var ctx = canvas.getContext('2d');
-  var dpr = window.devicePixelRatio || 1;
-  var rect = canvas.getBoundingClientRect();
-  canvas.width = rect.width * dpr; canvas.height = rect.height * dpr;
-  ctx.scale(dpr, dpr);
-  
-  var w = rect.width, h = rect.height, cx = w / 2, cy = h / 2;
-  var r = Math.min(w, h) / 2 - 40;
-  ctx.clearRect(0, 0, w, h);
-  
-  var n = 5, angleStep = (Math.PI * 2) / n, startAngle = -Math.PI / 2;
-  function getPoint(i, val) {
-    var angle = startAngle + i * angleStep, dist = (val / 10) * r;
-    return { x: cx + dist * Math.cos(angle), y: cy + dist * Math.sin(angle) };
-  }
-  
-  ctx.strokeStyle = css('--line'); ctx.lineWidth = 1;
-  for (var level = 1; level <= 3; level++) {
-    ctx.beginPath();
-    for (var i = 0; i < n; i++) {
-      var p = getPoint(i, level * (10/3));
-      if (i === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y);
+    var ctx2 = canvas.getContext('2d');
+    var dpr = window.devicePixelRatio || 1;
+    var rect = canvas.getBoundingClientRect();
+    canvas.width = rect.width * dpr; canvas.height = rect.height * dpr;
+    ctx2.scale(dpr, dpr);
+    var w = rect.width, h = rect.height, cx = w / 2, cy = h / 2;
+    var r = Math.min(w, h) / 2 - 40;
+    ctx2.clearRect(0, 0, w, h);
+    var n = 5, angleStep = (Math.PI * 2) / n, startAngle = -Math.PI / 2;
+    function getPoint(i, val) {
+        var angle = startAngle + i * angleStep, dist = (val / 10) * r;
+        return { x: cx + dist * Math.cos(angle), y: cy + dist * Math.sin(angle) };
     }
-    ctx.closePath(); ctx.stroke();
-  }
-  for (var i = 0; i < n; i++) {
-    var p = getPoint(i, 10);
-    ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(p.x, p.y); ctx.stroke();
-  }
-  
-  ctx.beginPath();
-  for (var i = 0; i < n; i++) {
-    var p = getPoint(i, scores[i]);
-    if (i === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y);
-  }
-  ctx.closePath();
-  ctx.fillStyle = css('--gold') + '33'; ctx.fill();
-  ctx.strokeStyle = css('--gold'); ctx.lineWidth = 2.5; ctx.stroke();
-  
-  ctx.font = 'bold 13px ' + css('--body');
-  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  for (var i = 0; i < n; i++) {
-    var p = getPoint(i, scores[i]);
-    ctx.beginPath(); ctx.arc(p.x, p.y, 4, 0, Math.PI * 2);
-    ctx.fillStyle = css('--gold'); ctx.fill();
-    var lp = getPoint(i, 11.5);
-    ctx.fillStyle = css('--ink'); ctx.fillText(labels[i], lp.x, lp.y);
-  }
+    ctx2.strokeStyle = css('--line'); ctx2.lineWidth = 1;
+    for (var level = 1; level <= 3; level++) {
+        ctx2.beginPath();
+        for (var i = 0; i < n; i++) {
+            var p = getPoint(i, level * (10 / 3));
+            if (i === 0) ctx2.moveTo(p.x, p.y); else ctx2.lineTo(p.x, p.y);
+        }
+        ctx2.closePath(); ctx2.stroke();
+    }
+    for (i = 0; i < n; i++) {
+        p = getPoint(i, 10);
+        ctx2.beginPath(); ctx2.moveTo(cx, cy); ctx2.lineTo(p.x, p.y); ctx2.stroke();
+    }
+    ctx2.beginPath();
+    for (i = 0; i < n; i++) {
+        p = getPoint(i, scores[i]);
+        if (i === 0) ctx2.moveTo(p.x, p.y); else ctx2.lineTo(p.x, p.y);
+    }
+    ctx2.closePath();
+    ctx2.fillStyle = css('--gold') + '33'; ctx2.fill();
+    ctx2.strokeStyle = css('--gold'); ctx2.lineWidth = 2.5; ctx2.stroke();
+    ctx2.font = 'bold 13px ' + css('--body');
+    ctx2.textAlign = 'center'; ctx2.textBaseline = 'middle';
+    for (i = 0; i < n; i++) {
+        p = getPoint(i, scores[i]);
+        ctx2.beginPath(); ctx2.arc(p.x, p.y, 4, 0, Math.PI * 2);
+        ctx2.fillStyle = css('--gold'); ctx2.fill();
+        var lp = getPoint(i, 11.5);
+        ctx2.fillStyle = css('--ink'); ctx2.fillText(labels[i], lp.x, lp.y);
+    }
 }
 
 function openRadarModal(stock) {
-  if (!$('#modalRadar')) return;  
-  $('#radarTitle').textContent = pick(stock) + ' (' + stock.c + '.HK)';
-  openModal('#modalRadar');
-  var scores = FACTOR_KEYS.map(function(k) { return stock[k] || 5; });
-  var labels = FACTOR_KEYS.map(function(k) { return t('f.'+k); });
-  setTimeout(function() { drawRadar($('#radarCv'), scores, labels); }, 50);
-  
-  var sigs = stock.signals || [];
-  if (sigs.length) {
-    $('#radarSignals').innerHTML = '<h4>' + t('s2.signals') + '</h4><ul>' + 
-      sigs.map(function(s) { 
-        var parts = s.match(/(.*) \(([+-]?\d+\.\d+)\)/);
-        var msg = parts ? parts[1] : s, pts = parts ? parts[2] : '';
-        var cls = parseFloat(pts) > 0 ? 'up' : (parseFloat(pts) < 0 ? 'down' : '');
-        return '<li><span class="sig-msg">' + msg + '</span><span class="sig-pts ' + cls + '">' + (pts ? (pts>0?'+':'') + pts : '') + '</span></li>'; 
-      }).join('') + '</ul>';
-  } else {
-    $('#radarSignals').innerHTML = '<p style="color:var(--muted)">' + (L()==='zh'?'暫無明顯信號':'No significant signals') + '</p>';
-  }
+    if (!$('#modalRadar')) return;
+    $('#radarTitle').textContent = pick(stock) + ' (' + stock.c + '.HK)';
+    openModal('#modalRadar');
+    var scores = FACTOR_KEYS.map(function (k) { return stock[k] || 5; });
+    var labels = FACTOR_KEYS.map(function (k) { return t('f.' + k); });
+    setTimeout(function () { drawRadar($('#radarCv'), scores, labels); }, 50);
+    var sigs = stock.signals || [];
+    if (sigs.length) {
+        $('#radarSignals').innerHTML = '<h4>' + t('s2.signals') + '</h4><ul>' +
+            sigs.map(function (s) {
+                var parts = s.match(/(.+) \(([+-]?\d+\.\d+)\)/);
+                var msg = parts ? parts[1] : s, pts = parts ? parts[2] : '';
+                var cls = parseFloat(pts) > 0 ? 'up' : (parseFloat(pts) < 0 ? 'down' : '');
+                return '<li><span class="sig-msg">' + msg + '</span> <span class="sig-pts ' + cls + '">' + (pts ? (pts > 0 ? '+' : '') + pts : '') + '</span></li>';
+            }).join('') + '</ul>';
+    } else {
+        $('#radarSignals').innerHTML = '<p style="color:var(--muted)">' + (L() === 'zh' ? '暫無明顯信號' : 'No significant signals') + '</p>';
+    }
 }
+
 /* ---------- AI ---------- */
 var aiIdx = 0, typeTimer = null;
 function renderAI() {
-  var ai = DATA.ai || FALLBACK.ai, sc = ai.score || 50;
-  $('#gWord').textContent = sc >= 60 ? t('s3.bull') : (sc >= 45 ? t('s3.neutral') : t('s3.bear'));
-  $('#aiCards').innerHTML = (ai.reports || []).map(function (r) {
-    var sk = r.sent === 'bull' ? 's3.bull' : r.sent === 'bear' ? 's3.bear' : r.sent === 'caut' ? 's3.caut' : 's3.neutral';
-    var cls = r.sent === 'bull' ? 'bull' : r.sent === 'bear' ? 'bear' : 'neutral';
-    return '<div class="card report rv">' +
-      '<div class="top"><span class="sent ' + cls + '">' + t(sk) + '</span><span class="model-badge">' + r.model + '</span></div>' +
-      '<h4>' + pick({ zh: r.zhT, en: r.enT }) + '</h4>' +
-      '<p>' + pick({ zh: r.zhA, en: r.enA }) + '</p>' +
-      '<div><div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-bottom:4px"><span>' + t('s3.conf') + '</span><b class="num">' + r.conf + '%</b></div><div class="conf"><i data-w="' + r.conf + '"></i></div></div>' +
-      '<div class="meta"><span>📅 ' + r.date + '</span><span>⏱ ' + r.read + ' ' + t('s3.min') + '</span>' + (pick(r.tags) || []).map(function (g) { return '<span>#' + g + '</span>'; }).join('') + '</div>' +
-      '<div class="foot"><a href="#" data-demo>' + t('s3.read') + ' →</a></div></div>';
-  }).join('');
-  observe($('#panel-ai'));
-  typeLine();
+    var ai = DATA.ai || FALLBACK.ai, sc = ai.score || 50;
+    $('#gWord').textContent = sc >= 60 ? t('s3.bull') : (sc >= 45 ? t('s3.neutral') : t('s3.bear'));
+    $('#aiCards').innerHTML = (ai.reports || []).map(function (r) {
+        var sk = r.sent === 'bull' ? 's3.bull' : r.sent === 'bear' ? 's3.bear' : r.sent === 'caut' ? 's3.caut' : 's3.neutral';
+        var cls = r.sent === 'bull' ? 'bull' : r.sent === 'bear' ? 'bear' : 'neutral';
+        return '<div class="card report rv">' +
+            '<div class="top"><span class="sent ' + cls + '">' + t(sk) + '</span> <span class="model-badge">' + r.model + '</span></div>' +
+            '<h4>' + pick({ zh: r.zhT, en: r.enT }) + '</h4>' +
+            '<p>' + pick({ zh: r.zhA, en: r.enA }) + '</p>' +
+            '<div><div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-bottom:4px"><span>' + t('s3.conf') + '</span> <b class="num">' + r.conf + '%</b></div><div class="conf"><i data-w="' + r.conf + '"></i></div></div>' +
+            '<div class="meta"><span>📅 ' + r.date + '</span> <span>⏱ ' + r.read + ' ' + t('s3.min') + '</span>' + (pick(r.tags) || []).map(function (g) { return ' <span>#' + g + '</span>'; }).join('') + '</div>' +
+            '<div class="foot"><a href="#" data-demo>' + t('s3.read') + ' →</a></div></div>';
+    }).join('');
+    observe($('#panel-ai'));
+    typeLine();
 }
+
 function animateGauge() {
-  var sc = (DATA.ai || FALLBACK.ai).score || 50;
-  $('#gFill').style.strokeDashoffset = 251.3 * (1 - sc / 100);
-  $('#gNeedle').style.transform = 'rotate(' + (-90 + sc * 1.8) + 'deg)';
-  $('#gScore').textContent = sc;
+    var sc = (DATA.ai || FALLBACK.ai).score || 50;
+    $('#gFill').style.strokeDashoffset = 251.3 * (1 - sc / 100);
+    $('#gNeedle').style.transform = 'rotate(' + (-90 + sc * 1.8) + 'deg)';
+    $('#gScore').textContent = sc;
 }
+
 function animateConf() {
-  requestAnimationFrame(function () {
-    $$('#aiCards .conf i').forEach(function (i) { i.style.width = i.dataset.w + '%'; });
-  });
+    requestAnimationFrame(function () {
+        $$('#aiCards .conf i').forEach(function (i) { i.style.width = i.dataset.w + '%'; });
+    });
 }
+
 function typeLine() {
-  clearInterval(typeTimer);
-  var lines = (DATA.ai || FALLBACK.ai).lines[L()] || [];
-  var line = lines[aiIdx % lines.length] || '';
-  var el = $('#aiLine');
-  if (RM) { el.textContent = line; return; }
-  el.textContent = ''; var i = 0;
-  typeTimer = setInterval(function () {
-    el.textContent = line.slice(0, ++i);
-    if (i >= line.length) clearInterval(typeTimer);
-  }, 18);
+    clearInterval(typeTimer);
+    var lines = (DATA.ai || FALLBACK.ai).lines[L()] || [];
+    var line = lines[aiIdx % lines.length] || '';
+    var el = $('#aiLine');
+    if (RM) { el.textContent = line; return; }
+    el.textContent = ''; var i = 0;
+    typeTimer = setInterval(function () {
+        el.textContent = line.slice(0, ++i);
+        if (i >= line.length) clearInterval(typeTimer);
+    }, 18);
 }
 
 /* ---------- market data ---------- */
 function renderMarket() {
-  var m = DATA.macro, g = $('#mdGrid');
-  function srow(l, v, extra) { return '<div class="stat-row"><span class="l">' + l + '</span><span class="v">' + v + (extra || '') + '</span></div>'; }
-  function pill(c) { return '<span class="chg ' + (c >= 0 ? 'up' : 'down') + '" style="font-size:11px">' + (c >= 0 ? '▲' : '▼') + fmt(Math.abs(c), 1) + '%</span>'; }
-  var dark = isDark(), pegPos = clamp((m.usdhkd - 7.75) / (0.1) * 100, 0, 100);
-  g.innerHTML =
-  '<div class="card rv"><h3>' + t('g.rates') + '</h3>' +
-    [['d.hO', m.hibor.o], ['d.h1', m.hibor.m1], ['d.h3', m.hibor.m3]].map(function (r) {
-      return '<div class="hrow"><span>' + t(r[0]) + '</span><span class="track"><i class="fill" data-w="' + (r[1] / 5 * 100) + '"></i></span><span class="v">' + fmt(r[1], 2) + '%</span></div>';
-    }).join('') +
-    srow(t('d.us10'), fmt(m.us10, 2) + '%') + '</div>' +
-  '<div class="card rv"><h3>' + t('g.fx') + '</h3>' +
-    srow(t('d.usdhkd'), fmt(m.usdhkd, 3)) +
-    '<div class="peg"><div class="peg-scale"><span class="peg-dot" style="left:' + pegPos + '%"></span></div>' +
-    '<div class="peg-lb"><span>' + t('d.pegb') + '</span><span>' + t('d.pegs') + '</span></div></div>' +
-    srow(t('d.usdcnh'), fmt(m.usdcnh, 2)) + '</div>' +
-  '<div class="card rv"><h3>' + t('g.global') + '</h3>' +
-    srow(t('d.gold'), fmt(m.gold.v, 1), pill(m.gold.c)) +
-    srow(t('d.brent'), fmt(m.brent.v, 1), pill(m.brent.c)) +
-    srow(t('d.vix'), fmt(m.vix.v, 1), pill(m.vix.c)) +
-    srow(t('d.dxy'), fmt(m.dxy.v, 1), pill(m.dxy.c)) + '</div>' +
-  '<div class="card rv"><h3>' + t('g.struct') + '</h3>' +
-    '<div class="donut-wrap"><div class="donut" style="background:conic-gradient(var(--down) ' + m.short + '%,var(--line) 0)"><b class="num">' + fmt(m.short, 1) + '%</b></div>' +
-    '<div style="flex:1"><div class="stat-row" style="border:none;padding:2px 0"><span class="l">' + t('d.short') + '</span></div>' +
-    '<div style="font-size:11.5px;color:var(--muted)">' + t('s1.note2b') + '</div></div></div>' +
-    '<div class="tiles" style="margin-top:12px">' +
-      '<div class="tile"><div class="l">' + t('d.margin') + '</div><div class="v num">' + fmtB(m.margin) + '</div></div>' +
-      '<div class="tile"><div class="l">' + t('d.sbT') + '</div><div class="v num up">+' + fmtB(m.sbT) + '</div></div>' +
-      '<div class="tile"><div class="l">' + t('d.sbY') + '</div><div class="v num up">+' + fmtB(m.sbY) + '</div></div>' +
-      '<div class="tile"><div class="l">' + t('d.ipo') + '</div><div class="v num">' + fmtB(m.ipo.v) + '</div><div class="s up">▲ ' + m.ipo.yoy + '% ' + t('d.yoy') + '</div></div>' +
-    '</div></div>' +
-  '<div class="card wide rv"><h3>' + t('g.perf') + '<small>%</small></h3>' +
-    Object.keys(m.perf).map(function (ix) {
-      var p = m.perf[ix];
-      return '<div class="perf-row"><b>' + ix + '</b><div class="bars">' +
-        [['d.m1', p.m1], ['d.m3', p.m3], ['d.ytd', p.ytd]].map(function (r) {
-          return '<div class="pbar"><span>' + t(r[0]) + '</span><span class="track"><i class="fill" data-w="' + clamp(Math.abs(r[1]) / 25 * 100, 2, 100) + '" style="background:' + (r[1] >= 0 ? 'var(--up)' : 'var(--down)') + '"></i></span><span class="v ' + (r[1] >= 0 ? 'up' : 'down') + '">' + (r[1] >= 0 ? '+' : '') + fmt(r[1], 1) + '%</span></div>';
+    var m = DATA.macro, g = $('#mdGrid');
+    function srow(l, v, extra) { return '<div class="stat-row"><span class="l">' + l + '</span> <span class="v">' + v + (extra || '') + '</span></div>'; }
+    function pill(c) { return '<span class="chg ' + (c >= 0 ? 'up' : 'down') + '" style="font-size:11px">' + (c >= 0 ? '▲' : '▼') + fmt(Math.abs(c), 1) + '%</span>'; }
+    var dark = isDark(), pegPos = clamp((m.usdhkd - 7.75) / (0.1) * 100, 0, 100);
+    g.innerHTML =
+        '<div class="card rv"><h3>' + t('g.rates') + '</h3>' +
+        [['d.hO', m.hibor.o], ['d.h1', m.hibor.m1], ['d.h3', m.hibor.m3]].map(function (r) {
+            return '<div class="hrow"><span>' + t(r[0]) + '</span> <span class="track"><i class="fill" data-w="' + (r[1] / 5 * 100) + '"></i></span> <span class="v">' + fmt(r[1], 2) + '%</span></div>';
+        }).join('') +
+        srow(t('d.us10'), fmt(m.us10, 2) + '%') + '</div>' +
+        '<div class="card rv"><h3>' + t('g.fx') + '</h3>' +
+        srow(t('d.usdhkd'), fmt(m.usdhkd, 3)) +
+        '<div class="peg"><div class="peg-scale"><span class="peg-dot" style="left:' + pegPos + '%"></span></div>' +
+        '<div class="peg-lb"><span>' + t('d.pegb') + '</span> <span>' + t('d.pegs') + '</span></div></div>' +
+        srow(t('d.usdcnh'), fmt(m.usdcnh, 2)) + '</div>' +
+        '<div class="card rv"><h3>' + t('g.global') + '</h3>' +
+        srow(t('d.gold'), fmt(m.gold.v, 1), pill(m.gold.c)) +
+        srow(t('d.brent'), fmt(m.brent.v, 1), pill(m.brent.c)) +
+        srow(t('d.vix'), fmt(m.vix.v, 1), pill(m.vix.c)) +
+        srow(t('d.dxy'), fmt(m.dxy.v, 1), pill(m.dxy.c)) + '</div>' +
+        '<div class="card rv"><h3>' + t('g.struct') + '</h3>' +
+        '<div class="donut-wrap"><div class="donut" style="background:conic-gradient(var(--down) ' + m.short + '%,var(--line) 0)"><b class="num">' + fmt(m.short, 1) + '%</b></div>' +
+        '<div style="flex:1"><div class="stat-row" style="border:none;padding:2px 0"><span class="l">' + t('d.short') + '</span></div>' +
+        '<div style="font-size:11.5px;color:var(--muted)">' + t('s1.note2b') + '</div></div></div>' +
+        '<div class="tiles" style="margin-top:12px">' +
+        '<div class="tile"><div class="l">' + t('d.margin') + '</div><div class="v num">' + fmtB(m.margin) + '</div></div>' +
+        '<div class="tile"><div class="l">' + t('d.sbT') + '</div><div class="v num up">+' + fmtB(m.sbT) + '</div></div>' +
+        '<div class="tile"><div class="l">' + t('d.sbY') + '</div><div class="v num up">+' + fmtB(m.sbY) + '</div></div>' +
+        '<div class="tile"><div class="l">' + t('d.ipo') + '</div><div class="v num">' + fmtB(m.ipo.v) + '</div><div class="s up">▲ ' + m.ipo.yoy + '% ' + t('d.yoy') + '</div></div>' +
+        '</div></div>' +
+        '<div class="card wide rv"><h3>' + t('g.perf') + ' <small>%</small></h3>' +
+        Object.keys(m.perf).map(function (ix) {
+            var p = m.perf[ix];
+            return '<div class="perf-row"><b>' + ix + '</b><div class="bars">' +
+                [['d.m1', p.m1], ['d.m3', p.m3], ['d.ytd', p.ytd]].map(function (r) {
+                    return '<div class="pbar"><span>' + t(r[0]) + '</span> <span class="track"><i class="fill" data-w="' + clamp(Math.abs(r[1]) / 25 * 100, 2, 100) + '" style="background:' + (r[1] >= 0 ? 'var(--up)' : 'var(--down)') + '"></i></span> <span class="v ' + (r[1] >= 0 ? 'up' : 'down') + '">' + (r[1] >= 0 ? '+' : '') + fmt(r[1], 1) + '%</span></div>';
+                }).join('') + '</div></div>';
+        }).join('') + '</div>' +
+        '<div class="card full rv"><h3>' + t('g.sector') + '</h3><div class="sector-heat">' +
+        m.sectors.map(function (s) {
+            var tt = clamp((s.c + 2) / 4, 0, 1), hue = 145 - 137 * tt;
+            var alpha = dark ? 0.2 : 0.15;
+            var fg = dark ? 'hsl(' + hue + ' 85% 74%)' : 'hsl(' + hue + ' 70% 30%)';
+            return '<div class="scell" style="background:hsl(' + hue + ' 72% 46% / ' + alpha + ');color:' + fg + ';flex-grow:' + s.w + '" title="' + t('d.w') + ' ' + s.w + '%">' +
+                '<b>' + pick(s) + '</b> <span class="c">' + (s.c >= 0 ? '+' : '') + fmt(s.c, 1) + '%</span> <span class="w">' + t('d.w') + ' ' + s.w + '%</span></div>';
         }).join('') + '</div></div>';
-    }).join('') + '</div>' +
-  '<div class="card full rv"><h3>' + t('g.sector') + '</h3><div class="sector-heat">' +
-    m.sectors.map(function (s) {
-      var tt = clamp((s.c + 2) / 4, 0, 1), hue = 145 - 137 * tt;
-      var alpha = dark ? 0.2 : 0.15;
-      var fg = dark ? 'hsl(' + hue + ' 85% 74%)' : 'hsl(' + hue + ' 70% 30%)';
-      return '<div class="scell" style="background:hsl(' + hue + ' 72% 46% / ' + alpha + ');color:' + fg + ';flex-grow:' + s.w + '" title="' + t('d.w') + ' ' + s.w + '%">' +
-        '<b>' + pick(s) + '</b><span class="c">' + (s.c >= 0 ? '+' : '') + fmt(s.c, 1) + '%</span><span class="w">' + t('d.w') + ' ' + s.w + '%</span></div>';
-    }).join('') + '</div></div>';
-  observe($('#panel-data'));
+    observe($('#panel-data'));
 }
+
 function animateMdBars() {
-  requestAnimationFrame(function () {
-    $$('#mdGrid .fill').forEach(function (f) { f.style.width = f.dataset.w + '%'; });
-  });
+    requestAnimationFrame(function () {
+        $$('#mdGrid .fill').forEach(function (f) { f.style.width = f.dataset.w + '%'; });
+    });
 }
 
 /* ---------- quotes ---------- */
 var QUOTES = [
-  { zh:'人棄我取,人取我予。', en:'Buy what others discard; sell what others chase.', zs:'司馬遷・《史記・貨殖列傳》', es:'Sima Qian · Records of the Grand Historian' },
-  { zh:'別人恐懼時我貪婪,別人貪婪時我恐懼。', en:'Be fearful when others are greedy, and greedy when others are fearful.', zs:'華倫・巴菲特', es:'Warren Buffett' },
-  { zh:'時間在市場中,勝過預測市場進出。', en:'Time in the market beats timing the market.', zs:'華爾街格言', es:'Wall Street maxim' },
-  { zh:'牛市在悲觀中誕生,在懷疑中成長,在樂觀中成熟,在狂熱中死亡。', en:'Bull markets are born on pessimism, grow on skepticism, mature on optimism, and die on euphoria.', zs:'鄧普頓爵士', es:'Sir John Templeton' },
-  { zh:'截斷虧損,讓利潤奔跑。', en:'Cut your losses short and let your profits run.', zs:'交易第一課', es:'Trading 101' },
-  { zh:'不要把所有雞蛋放在同一個籃子裡。', en:'Don\u2019t put all your eggs in one basket.', zs:'分散風險原則', es:'The diversification principle' },
-  { zh:'風險來自你不知道自己在做什麼。', en:'Risk comes from not knowing what you are doing.', zs:'華倫・巴菲特', es:'Warren Buffett' },
-  { zh:'市場保持非理性的時間,可以比你保持償付能力的時間更長。', en:'The market can stay irrational longer than you can stay solvent.', zs:'凱恩斯', es:'J. M. Keynes' }
+    { zh:'人棄我取,人取我予。', en:'Buy what others discard; sell what others chase.', zs:'司馬遷・《史記・貨殖列傳》', es:'Sima Qian · Records of the Grand Historian' },
+    { zh:'別人恐懼時我貪婪,別人貪婪時我恐懼。', en:'Be fearful when others are greedy, and greedy when others are fearful.', zs:'華倫・巴菲特', es:'Warren Buffett' },
+    { zh:'時間在市場中,勝過預測市場進出。', en:'Time in the market beats timing the market.', zs:'華爾街格言', es:'Wall Street maxim' },
+    { zh:'牛市在悲觀中誕生,在懷疑中成長,在樂觀中成熟,在狂熱中死亡。', en:'Bull markets are born on pessimism, grow on skepticism, mature on optimism, and die on euphoria.', zs:'鄧普頓爵士', es:'Sir John Templeton' },
+    { zh:'截斷虧損,讓利潤奔跑。', en:'Cut your losses short and let your profits run.', zs:'交易第一課', es:'Trading 101' },
+    { zh:'不要把所有雞蛋放在同一個籃子裡。', en:'Don\u2019t put all your eggs in one basket.', zs:'分散風險原則', es:'The diversification principle' },
+    { zh:'風險來自你不知道自己在做什麼。', en:'Risk comes from not knowing what you are doing.', zs:'華倫・巴菲特', es:'Warren Buffett' },
+    { zh:'市場保持非理性的時間,可以比你保持償付能力的時間更長。', en:'The market can stay irrational longer than you can stay solvent.', zs:'凱恩斯', es:'J. M. Keynes' }
 ];
 var qIdx = 0, qTimer = null, QD = 7000;
 function showQuote(i) {
-  qIdx = ((i % QUOTES.length) + QUOTES.length) % QUOTES.length;
-  var q = QUOTES[qIdx];
-  $('#qText').textContent = '「' + q[L() === 'zh' ? 'zh' : 'en'] + '」';
-  $('#qEn').textContent = L() === 'zh' ? q.en : '「' + q.zh + '」';
-  $('#qSrc').textContent = '— ' + (L() === 'zh' ? q.zs : q.es);
-  var p = $('#qProg');
-  p.classList.remove('run'); void p.offsetWidth; p.style.setProperty('--qd', QD + 'ms');
-  if (!RM) { p.classList.add('run'); clearTimeout(qTimer); qTimer = setTimeout(function () { showQuote(qIdx + 1); }, QD); }
+    qIdx = ((i % QUOTES.length) + QUOTES.length) % QUOTES.length;
+    var q = QUOTES[qIdx];
+    $('#qText').textContent = '「' + q[L() === 'zh' ? 'zh' : 'en'] + '」';
+    $('#qEn').textContent = L() === 'zh' ? q.en : '「' + q.zh + '」';
+    $('#qSrc').textContent = '— ' + (L() === 'zh' ? q.zs : q.es);
+    var p = $('#qProg');
+    p.classList.remove('run'); void p.offsetWidth; p.style.setProperty('--qd', QD + 'ms');
+    if (!RM) { p.classList.add('run'); clearTimeout(qTimer); qTimer = setTimeout(function () { showQuote(qIdx + 1); }, QD); }
 }
 function renderQuotes() {
-  showQuote(qIdx);
-  $('#quoteChips').innerHTML = QUOTES.map(function (q, i) {
-    return '<div class="card qchip rv" data-i="' + i + '"><p>「' + q.zh + '」</p><span>' + q.zs + '</span></div>';
-  }).join('');
-  observe($('#panel-quotes'));
+    showQuote(qIdx);
+    $('#quoteChips').innerHTML = QUOTES.map(function (q, i) {
+        return '<div class="card qchip rv" data-i="' + i + '"><p>「' + q.zh + '」</p><span>' + q.zs + '</span></div>';
+    }).join('');
+    observe($('#panel-quotes'));
 }
+
 /* ---------- 揸沽十三式 (Tab 6) ---------- */
 var CN = ['一','二','三','四','五','六','七','八','九','十','十一','十二','十三'];
 var DUGU = {
-  creed: ['總綱','The Grand Creed'],
-  poem: [['揸沽天下勢為先, 龍頭一出萬劍偏。','九層築台分批入, 古井無波勝神仙。'],
-         ['First, the tide that rules the realm; when the true leader draws, ten thousand swords turn.','Raise your tower in nine tiers, enter tranche by tranche; a heart like an ancient well, unrippled, outshines the immortals.']],
-  chapters: [
-    { ic:'🌌', nz:'觀天象', ne:'Reading the Heavens', cz:'第一心法:觀天象(大勢篇)', ce:'Heart Method I · Reading the Heavens (The Great Tide)', forms: [
-      ['乾坤定鼎','The Sovereign Tripod','大盤不活不出手','No living market, no drawn blade.','觀股海之牛熊交替。熊市末期萬籟俱寂時暗中播種,牛市高潮人聲鼎沸時拂袖收割。','Watch the bull-and-bear tides of the sea of stocks. When the bear\u2019s end falls utterly silent, sow seeds in secret; when the bull\u2019s climax roars with crowds, sweep your sleeve and reap.'],
-      ['御風隨行','Ride the Wind','順應天道不對抗','Follow the Way of Heaven; never defy it.','熊市末期萬籟俱寂時暗中播種,牛市高潮人聲鼎沸時拂袖收割。不與天爭,只與時偕。','Sow in secret when the bear\u2019s end is hushed; reap with a sweep of your sleeve at the bull\u2019s roaring peak. Never wrestle with heaven — move with time.'],
-      ['滄海尋蹤','Sound the Sea','量水深淺知行情','Measure the water\u2019s depth to know the tide.','水大魚大,水乾魚亡。無量之市(缺乏資金關注)絕不落子,在市場最寂靜無聲處尋找長線良機。','Deep water breeds big fish; dry water kills them. Never place a piece in a volume-less market starved of capital\u2019s attention; hunt long-term chances where the market is at its most silent.'] ]},
-    { ic:'🔍', nz:'擇優劣', ne:'Weighing the Worthy', cz:'第二心法:擇優劣(選股篇)', ce:'Heart Method II · Weighing the Worthy (Stock Selection)', forms: [
-      ['擒王斬旗','Seize the King','炒股必炒龍頭股','To trade stocks, trade only the great leaders.','天下武功,唯尊至強。龍頭企業擁有金剛不壞的「護城河」,抗風險能力最強,統領江湖。','Among all arts under heaven, only the strongest is honoured. Champion firms possess an indestructible moat and the greatest shield against risk — they command the jianghu.'],
-      ['照妖顯形','The Demon Mirror','業績為骨看真金','Earnings are the bone; look for true gold.','莫聽市井故事之誘惑。以營收增長、高ROE、健康現金流為內功根基,骨骼精奇者方可入選。','Heed not the tavern storytellers. Take revenue growth, high ROE and healthy cash flow as the inner-gong foundation; only the marvellous-boned may be chosen.'],
-      ['避凶除殘','Flee the Ominous','垃圾爛股不沾手','Touch not rotten garbage stocks.','邪魔歪道,避之唯恐不及。基本面有問題的垃圾股多拿一日,便是自廢武功一步。','Crooked evils are to be fled, not courted. Each extra day held in a fundamentally rotten stock is one step of self-crippled kung fu.'] ]},
-    { ic:'♟️', nz:'佈陣盤', ne:'Laying the Formation', cz:'第三心法:佈陣盤(策略篇)', ce:'Heart Method III · Laying the Formation (Strategy)', forms: [
-      ['神龍探水','The Dragon Tests the Water','好價不來耐心等','No good price? Wait with patience.','頂尖高手過招,靜待對方露出破綻。好公司遇到估值過高之時,寧可錯過,也絕不盲目追高。','When grandmasters duel, they wait for a flaw to appear. When a fine company\u2019s valuation runs too high, rather miss the move than blindly chase the height.'],
-      ['九層築台','The Nine-Tier Tower','建倉分批金字塔','Build positions in tranches, pyramid-wise.','不求一劍封喉。逢低分段將好股納入囊中,跌越深買越穩,拉低平均成本,攻守兼備。','Seek not to end it with one thrust. Gather fine stocks in segments as they fall; the deeper the drop the steadier the buy — lowering average cost, armed for attack and defence alike.'],
-      ['借水推舟','Borrow the Water','紅利滾動利疊利','Let dividends roll, profit upon profit.','此乃長線複利之最高內功。將收到的股息紅利化為內力再投入,讓財富雪球越滾越大。','The supreme inner-gong of long-term compounding: turn every dividend into inner strength and reinvest it; let the snowball of wealth roll ever larger.'] ]},
-    { ic:'🧘', nz:'修內力', ne:'Cultivating Inner Power', cz:'第四心法:修內力(心態篇)', ce:'Heart Method IV · Cultivating Inner Power (Mindset)', forms: [
-      ['強弩留弦','Leave the Bow Unbent','空倉三成備不虞','Keep three-tenths cash against the unforeseen.','拉得太滿的弓弦最易折斷。手中永遠留有三分現金和保守投資,遇市場暴跌方能從容抄底。','A bow drawn too full snaps soonest. Keep ever three parts of cash and conservative holdings in hand; only then can you calmly scoop the bottom when the market crashes.'],
-      ['金蟬脫殼','The Cicada Sheds Its Shell','基本變壞果斷離','Fundamentals turn bad? Depart at once.','長線非頑固死扛,此非盲目信仰。若企業根基(基本面)已壞,當使此式,斷然割愛,保全真氣。','Long-term holding is not stubborn clinging; it is no blind faith. If the company\u2019s foundation is broken, unleash this form — cut the love decisively, preserve your true qi.'],
-      ['古井無波','The Ancient Well','屏蔽雜音心如水','Shut out the noise; heart like still water.','任憑耳邊風浪起,我自端坐泰山頂。屏蔽市場日常波動與小道消息,拿得住好股,耐得住寂寞。','Let winds and waves rage at your ears; you sit enthroned atop Mount Tai. Screen out daily tremors and alley rumours — hold the good stock, endure the loneliness.'],
-      ['閉關思過','The Closed-Door Reckoning','月月追蹤排陣盤','Track monthly; re-arrange the formation.','一日三省吾身。每月細查核心持股之財報,若企業戰略或競爭力有變,隨時調整陣法。','Thrice daily examine yourself. Each month scrutinise the financials of your core holdings; should strategy or competitiveness shift, adjust the formation at once.'] ]}
-  ]
+    creed: ['總綱','The Grand Creed'],
+    poem: [['揸沽天下勢為先, 龍頭一出萬劍偏。','九層築台分批入, 古井無波勝神仙。'],
+           ['First, the tide that rules the realm; when the true leader draws, ten thousand swords turn.','Raise your tower in nine tiers, enter tranche by tranche; a heart like an ancient well, unrippled, outshines the immortals.']],
+    chapters: [
+        { ic:'🌌', nz:'觀天象', ne:'Reading the Heavens', cz:'第一心法:觀天象(大勢篇)', ce:'Heart Method I · Reading the Heavens (The Great Tide)', forms: [
+            ['乾坤定鼎','The Sovereign Tripod','大盤不活不出手','No living market, no drawn blade.','觀股海之牛熊交替。熊市末期萬籟俱寂時暗中播種,牛市高潮人聲鼎沸時拂袖收割。','Watch the bull-and-bear tides of the sea of stocks. When the bear\u2019s end falls utterly silent, sow seeds in secret; when the bull\u2019s climax roars with crowds, sweep your sleeve and reap.'],
+            ['御風隨行','Ride the Wind','順應天道不對抗','Follow the Way of Heaven; never defy it.','熊市末期萬籟俱寂時暗中播種,牛市高潮人聲鼎沸時拂袖收割。不與天爭,只與時偕。','Sow in secret when the bear\u2019s end is hushed; reap with a sweep of your sleeve at the bull\u2019s roaring peak. Never wrestle with heaven — move with time.'],
+            ['滄海尋蹤','Sound the Sea','量水深淺知行情','Measure the water\u2019s depth to know the tide.','水大魚大,水乾魚亡。無量之市(缺乏資金關注)絕不落子,在市場最寂靜無聲處尋找長線良機。','Deep water breeds big fish; dry water kills them. Never place a piece in a volume-less market starved of capital\u2019s attention; hunt long-term chances where the market is at its most silent.'] ]},
+        { ic:'🔍', nz:'擇優劣', ne:'Weighing the Worthy', cz:'第二心法:擇優劣(選股篇)', ce:'Heart Method II · Weighing the Worthy (Stock Selection)', forms: [
+            ['擒王斬旗','Seize the King','炒股必炒龍頭股','To trade stocks, trade only the great leaders.','天下武功,唯尊至強。龍頭企業擁有金剛不壞的「護城河」,抗風險能力最強,統領江湖。','Among all arts under heaven, only the strongest is honoured. Champion firms possess an indestructible moat and the greatest shield against risk — they command the jianghu.'],
+            ['照妖顯形','The Demon Mirror','業績為骨看真金','Earnings are the bone; look for true gold.','莫聽市井故事之誘惑。以營收增長、高ROE、健康現金流為內功根基,骨骼精奇者方可入選。','Heed not the tavern storytellers. Take revenue growth, high ROE and healthy cash flow as the inner-gong foundation; only the marvellous-boned may be chosen.'],
+            ['避凶除殘','Flee the Ominous','垃圾爛股不沾手','Touch not rotten garbage stocks.','邪魔歪道,避之唯恐不及。基本面有問題的垃圾股多拿一日,便是自廢武功一步。','Crooked evils are to be fled, not courted. Each extra day held in a fundamentally rotten stock is one step of self-crippled kung fu.'] ]},
+        { ic:'♟️', nz:'佈陣盤', ne:'Laying the Formation', cz:'第三心法:佈陣盤(策略篇)', ce:'Heart Method III · Laying the Formation (Strategy)', forms: [
+            ['神龍探水','The Dragon Tests the Water','好價不來耐心等','No good price? Wait with patience.','頂尖高手過招,靜待對方露出破綻。好公司遇到估值過高之時,寧可錯過,也絕不盲目追高。','When grandmasters duel, they wait for a flaw to appear. When a fine company\u2019s valuation runs too high, rather miss the move than blindly chase the height.'],
+            ['九層築台','The Nine-Tier Tower','建倉分批金字塔','Build positions in tranches, pyramid-wise.','不求一劍封喉。逢低分段將好股納入囊中,跌越深買越穩,拉低平均成本,攻守兼備。','Seek not to end it with one thrust. Gather fine stocks in segments as they fall; the deeper the drop the steadier the buy — lowering average cost, armed for attack and defence alike.'],
+            ['借水推舟','Borrow the Water','紅利滾動利疊利','Let dividends roll, profit upon profit.','此乃長線複利之最高內功。將收到的股息紅利化為內力再投入,讓財富雪球越滾越大。','The supreme inner-gong of long-term compounding: turn every dividend into inner strength and reinvest it; let the snowball of wealth roll ever larger.'] ]},
+        { ic:'🧘', nz:'修內力', ne:'Cultivating Inner Power', cz:'第四心法:修內力(心態篇)', ce:'Heart Method IV · Cultivating Inner Power (Mindset)', forms: [
+            ['強弩留弦','Leave the Bow Unbent','空倉三成備不虞','Keep three-tenths cash against the unforeseen.','拉得太滿的弓弦最易折斷。手中永遠留有三分現金和保守投資,遇市場暴跌方能從容抄底。','A bow drawn too full snaps soonest. Keep ever three parts of cash and conservative holdings in hand; only then can you calmly scoop the bottom when the market crashes.'],
+            ['金蟬脫殼','The Cicada Sheds Its Shell','基本變壞果斷離','Fundamentals turn bad? Depart at once.','長線非頑固死扛,此非盲目信仰。若企業根基(基本面)已壞,當使此式,斷然割愛,保全真氣。','Long-term holding is not stubborn clinging; it is no blind faith. If the company\u2019s foundation is broken, unleash this form — cut the love decisively, preserve your true qi.'],
+            ['古井無波','The Ancient Well','屏蔽雜音心如水','Shut out the noise; heart like still water.','任憑耳邊風浪起,我自端坐泰山頂。屏蔽市場日常波動與小道消息,拿得住好股,耐得住寂寞。','Let winds and waves rage at your ears; you sit enthroned atop Mount Tai. Screen out daily tremors and alley rumours — hold the good stock, endure the loneliness.'],
+            ['閉關思過','The Closed-Door Reckoning','月月追蹤排陣盤','Track monthly; re-arrange the formation.','一日三省吾身。每月細查核心持股之財報,若企業戰略或競爭力有變,隨時調整陣法。','Thrice daily examine yourself. Each month scrutinise the financials of your core holdings; should strategy or competitiveness shift, adjust the formation at once.'] ]}
+    ]
 };
 
 function renderDugu() {
-  var zh = L() === 'zh', P = zh ? 0 : 1, S = zh ? 1 : 0, n = 0;
-  var h = '<div class="card dg-poem rv"><div class="seal">揸沽</div><h3>' + DUGU.creed[P] + ' · ' + DUGU.creed[S] + '</h3>' +
-    '<div class="dg-lines">' + DUGU.poem[P].map(function (l) { return '<p>' + l + '</p>'; }).join('') + '</div>' +
-    '<div class="dg-lines alt">' + DUGU.poem[S].map(function (l) { return '<p>' + l + '</p>'; }).join('') + '</div></div>';
-  h += '<div class="dg-nav rv">' + DUGU.chapters.map(function (c, i) {
-    return '<button class="fbtn" data-dg="' + i + '">' + c.ic + ' ' + (zh ? c.nz : c.ne) + '</button>'; }).join('') + '</div>';
-  DUGU.chapters.forEach(function (c, ci) {
-    h += '<div class="dg-chapter rv" id="dg-' + ci + '"><h3><span>' + c.ic + '</span>' + (zh ? c.cz : c.ce) + '</h3><div class="dg-grid">';
-    c.forms.forEach(function (f) {
-      h += '<div class="card dg-form rv"><div class="dg-med">' + CN[n] + '</div>' +
-        '<h4>' + f[0] + '<i>' + f[1] + '</i></h4>' +
-        '<div class="dg-mantra"><b>' + (zh ? '口訣' : 'MANTRA') + '</b>' + (zh ? f[2] : f[3]) + '</div>' +
-        '<p class="dg-secret">' + (zh ? f[4] : f[5]) + '</p>' +
-        '<div class="dg-alt"><div class="dg-mantra"><b>' + (zh ? 'MANTRA' : '口訣') + '</b>' + (zh ? f[3] : f[2]) + '</div>' +
-        '<p class="dg-secret">' + (zh ? f[5] : f[4]) + '</p></div></div>';
-      n++;
+    var zh = L() === 'zh', P = zh ? 0 : 1, S = zh ? 1 : 0, n = 0;
+    var h = '<div class="card dg-poem rv"><div class="seal">揸沽</div><h3>' + DUGU.creed[P] + ' · ' + DUGU.creed[S] + '</h3>' +
+        '<div class="dg-lines">' + DUGU.poem[P].map(function (l) { return '<p>' + l + '</p>'; }).join('') + '</div>' +
+        '<div class="dg-lines alt">' + DUGU.poem[S].map(function (l) { return '<p>' + l + '</p>'; }).join('') + '</div></div>';
+    h += '<div class="dg-nav rv">' + DUGU.chapters.map(function (c, i) {
+        return '<button class="fbtn" data-dg="' + i + '">' + c.ic + ' ' + (zh ? c.nz : c.ne) + '</button>'; }).join('') + '</div>';
+    DUGU.chapters.forEach(function (c, ci) {
+        h += '<div class="dg-chapter rv" id="dg-' + ci + '"><h3><span>' + c.ic + '</span>' + (zh ? c.cz : c.ce) + '</h3><div class="dg-grid">';
+        c.forms.forEach(function (f) {
+            h += '<div class="card dg-form rv"><div class="dg-med">' + CN[n] + '</div>' +
+                '<h4>' + f[0] + ' <i>' + f[1] + '</i></h4>' +
+                '<div class="dg-mantra"><b>' + (zh ? '口訣' : 'MANTRA') + '</b>' + (zh ? f[2] : f[3]) + '</div>' +
+                '<p class="dg-secret">' + (zh ? f[4] : f[5]) + '</p>' +
+                '<div class="dg-alt"><div class="dg-mantra"><b>' + (zh ? 'MANTRA' : '口訣') + '</b>' + (zh ? f[3] : f[2]) + '</div>' +
+                '<p class="dg-secret">' + (zh ? f[5] : f[4]) + '</p></div></div>';
+            n++;
+        });
+        h += '</div></div>';
     });
-    h += '</div></div>';
-  });
-  $('#duguBody').innerHTML = h;
-  observe($('#panel-dugu'));
+    $('#duguBody').innerHTML = h;
+    observe($('#panel-dugu'));
 }
+
 /* ---------- footer / counter / modals / toast ---------- */
 function renderFooterLinks() {
-  $('#fLinks').innerHTML = TABS.map(function (id) {
-    return '<li><a href="#' + id + '" data-goto="' + id + '">' + t('nav.' + id) + '</a></li>';
-  }).join('') +
-  '<li><a href="#" id="lnDisc">' + t('f.disc') + '</a></li>' +
-  '<li><a href="#" id="lnCt">' + t('f.ctBtn') + '</a></li>';
-  $('#lnDisc').onclick = function (e) { e.preventDefault(); openModal('#modalDisc'); };
-  $('#lnCt').onclick = function (e) { e.preventDefault(); openModal('#modalCt'); };
+    $('#fLinks').innerHTML = TABS.map(function (id) {
+        return '<li><a href="#' + id + '" data-goto="' + id + '">' + t('nav.' + id) + '</a></li>';
+    }).join('') +
+    '<li><a href="#" id="lnDisc">' + t('f.disc') + '</a></li>' +
+    '<li><a href="#" id="lnCt">' + t('f.ctBtn') + '</a></li>';
+    $('#lnDisc').onclick = function (e) { e.preventDefault(); openModal('#modalDisc'); };
+    $('#lnCt').onclick = function (e) { e.preventDefault(); openModal('#modalCt'); };
 }
+
 function odo(el, val) {
-  var s = String(val).padStart(6, '0');
-  el.innerHTML = s.split('').map(function (d) { return '<span>' + d + '</span>'; }).join('');
-  if (RM) return;
-  $$('.odo span', el.parentElement).forEach(function (sp, i) {
-    sp.animate([{ transform: 'translateY(-60%)', opacity: 0 }, { transform: 'none', opacity: 1 }],
-      { duration: 420 + i * 90, easing: 'cubic-bezier(.3,1.2,.4,1)' });
-  });
-}
-function loadCounter() {
-  fetch('/api/counter', { cache: 'no-store' })
-    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-    .then(function (j) {
-      // 確保傳入 odo 的是 DOM 節點
-      const elTotal = document.getElementById('odoTotal');
-      const elToday = document.getElementById('odoToday');
-      
-      if (elTotal) odo(elTotal, j.total || 0);
-      if (elToday) elToday.textContent = ' ' + (j.today != null ? j.today : '—');
-    })
-    .catch(function (err) {
-      console.warn('Counter API fallback:', err);
-      /* Local fallback for dev / when the Function is not deployed yet */
-      var v = (+store.get('hkp-visits') || 0) + 1; store.set('hkp-visits', String(v));
-      
-      const elTotal = document.getElementById('odoTotal');
-      const elToday = document.getElementById('odoToday');
-      
-      if (elTotal) odo(elTotal, 86512 + v * 3);
-      if (elToday) elToday.textContent = ' —';
+    var s = String(val).padStart(6, '0');
+    el.innerHTML = s.split('').map(function (d) { return '<span>' + d + '</span>'; }).join('');
+    if (RM) return;
+    $$('.odo span', el.parentElement).forEach(function (sp, i) {
+        sp.animate([{ transform: 'translateY(-60%)', opacity: 0 }, { transform: 'none', opacity: 1 }],
+            { duration: 420 + i * 90, easing: 'cubic-bezier(.3,1.2,.4,1)' });
     });
 }
+
+function loadCounter() {
+    fetch('/api/counter', { cache: 'no-store' })
+        .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .then(function (j) {
+            var elTotal = document.getElementById('odoTotal');
+            var elToday = document.getElementById('odoToday');
+            if (elTotal) odo(elTotal, j.total || 0);
+            if (elToday) elToday.textContent = ' ' + (j.today != null ? j.today : '—');
+        })
+        .catch(function (err) {
+            console.warn('Counter API fallback:', err);
+            var v = (+store.get('hkp-visits') || 0) + 1; store.set('hkp-visits', String(v));
+            var elTotal = document.getElementById('odoTotal');
+            var elToday = document.getElementById('odoToday');
+            if (elTotal) odo(elTotal, 86512 + v * 3);
+            if (elToday) elToday.textContent = ' —';
+        });
+}
+
 function openModal(sel) { var m = $(sel); m.classList.add('open'); $('.x', m).focus(); document.body.style.overflow = 'hidden'; }
 function closeModal(m) { m.classList.remove('open'); document.body.style.overflow = ''; }
 function toast(msg) {
-  if (!msg) return;
-  var d = document.createElement('div'); d.className = 'toast'; d.textContent = msg;
-  $('#toastWrap').appendChild(d);
-  setTimeout(function () { d.style.opacity = '0'; d.style.transition = 'opacity .4s'; setTimeout(function () { d.remove(); }, 400); }, 2600);
+    if (!msg) return;
+    var d = document.createElement('div'); d.className = 'toast'; d.textContent = msg;
+    $('#toastWrap').appendChild(d);
+    setTimeout(function () { d.style.opacity = '0'; d.style.transition = 'opacity .4s'; setTimeout(function () { d.remove(); }, 400); }, 2600);
 }
 function showFatal(msg) {
-  var b = $('#errBanner');
-  if (b) { b.hidden = false; b.textContent = '⚠ ' + t('err.fatal') + ': ' + msg + ' (F12 → Console)'; }
+    var b = $('#errBanner');
+    if (b) { b.hidden = false; b.textContent = '⚠ ' + t('err.fatal') + ': ' + msg + ' (F12 → Console)'; }
 }
 
 /* ---------- render all ---------- */
 function renderAll() {
-  renderTicker(); renderOverview(); renderFactors(); renderAI(); renderMarket(); renderQuotes(); renderDugu(); renderFooterLinks();
+    renderTicker(); renderOverview(); renderFactors(); renderAI(); renderMarket(); renderQuotes(); renderDugu(); renderFooterLinks();
 }
 
-/* ---------- events (bound once; re-rendered content uses delegation) ---------- */
+/* ---------- events ---------- */
 function bindEvents() {
-  $$('.tab').forEach(function (b) { b.onclick = function () { setTab(b.dataset.tab); }; });
-  addEventListener('hashchange', function () { setTab(location.hash.slice(1), false); });
-  document.addEventListener('click', function (e) {
-    var g = e.target.closest('[data-goto]');
-    if (g) { e.preventDefault(); setTab(g.dataset.goto); }
-  });
-  $('#themeBtn').onclick = function () { setTheme(isDark() ? 'light' : 'dark'); };
-  $('#langBtn').onclick = function () {
-    state.lang = L() === 'zh' ? 'en' : 'zh';
-    applyI18n(); renderAll();
-  };
-  $('#reloadBtn').onclick = function () {
-    var b = $('#reloadBtn'); b.disabled = true;
-    loadData().then(function () {
-      chart.prev = DATA.hsi.prev; genSeries(); fitCanvas(); animateChart();
-      renderAll(); toast(t('toast.reload')); b.disabled = false;
+    $$('.tab').forEach(function (b) { b.onclick = function () { setTab(b.dataset.tab); }; });
+    addEventListener('hashchange', function () { setTab(location.hash.slice(1), false); });
+    document.addEventListener('click', function (e) {
+        var g = e.target.closest('[data-goto]');
+        if (g) { e.preventDefault(); setTab(g.dataset.goto); }
     });
-  };
-  /* chart */
-  $('#rangeGroup').addEventListener('click', function (e) {
-    var b = e.target.closest('button[data-r]'); if (!b) return;
-    $$('#rangeGroup button').forEach(function (x) { x.classList.toggle('on', x === b); });
-    chart.range = b.dataset.r; $('#rangeLabel').textContent = chart.range;
-    genSeries(); fitCanvas(); animateChart();
-  });
-  cvs.addEventListener('pointermove', function (e) {
-    var r = cvs.getBoundingClientRect(), n = chart.data.length;
-    var i = Math.round(clamp((e.clientX - r.left - 6) / (r.width - 64), 0, 1) * (n - 1));
-    drawChart(1, i);
-  });
-  cvs.addEventListener('pointerleave', function () { drawChart(1); });
-  addEventListener('resize', function () { fitCanvas(); drawChart(1); });
-  /* factor table (delegated) */
-  $('#fHead').addEventListener('click', function (e) {
-    var th = e.target.closest('th[data-k]'); if (!th) return;
-    var k = th.dataset.k;
-    if (fSort.k === k) fSort.dir *= -1; else { fSort.k = k; fSort.dir = 1; }
-    renderFactorRows();
-  });
-  $('#fBody').addEventListener('click', function(e) {
-    var tr = e.target.closest('tr[data-c]'); if (!tr) return;
-    var c = tr.dataset.c;
-    var stock = (DATA.stocks || []).find(function(s) { return s.c === c; });
-    if (stock) openRadarModal(stock);
-  });
-  $('#fFilters').addEventListener('click', function (e) {
-    var b = e.target.closest('.fbtn'); if (!b) return;
-    $$('.fbtn').forEach(function (x) { x.classList.toggle('on', x === b); });
-    fFilter = b.dataset.f;
-    fSort = { k: fFilter === 'all' ? 'comp' : fFilter, dir: 1 };
-    renderFactorRows();
-  });
-  /* AI (delegated) */
-  $('#regenBtn').onclick = function () { aiIdx++; typeLine(); };
-  $('#aiCards').addEventListener('click', function (e) {
-    var a = e.target.closest('[data-demo]'); if (!a) return;
-    e.preventDefault(); toast(t('toast.report'));
-  });
-  /* quotes */
-  $('#qPrev').onclick = function () { showQuote(qIdx - 1); };
-  $('#qNext').onclick = function () { showQuote(qIdx + 1); };
-  $('#quoteChips').addEventListener('click', function (e) {
-    var c = e.target.closest('.qchip'); if (!c) return;
-    showQuote(+c.dataset.i);
-  });
-  $('#duguBody').addEventListener('click', function (e) {
-    var b = e.target.closest('[data-dg]'); if (!b) return;
-    var el = $('#dg-' + b.dataset.dg);
-    if (el) el.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'start' });
-  });
-  /* modals */
-  $$('.mback').forEach(function (m) {
-    m.addEventListener('click', function (e) {
-      if (e.target === m || e.target.closest('[data-close]')) closeModal(m);
+    $('#themeBtn').onclick = function () { setTheme(isDark() ? 'light' : 'dark'); };
+    $('#langBtn').onclick = function () {
+        state.lang = L() === 'zh' ? 'en' : 'zh';
+        applyI18n(); renderAll();
+    };
+    $('#reloadBtn').onclick = function () {
+        var b = $('#reloadBtn'); b.disabled = true;
+        loadData().then(function () {
+            chart.prev = DATA.hsi.prev; genSeries(); fitCanvas(); animateChart();
+            renderAll(); toast(t('toast.reload')); b.disabled = false;
+        });
+    };
+    /* chart range */
+    $('#rangeGroup').addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-r]'); if (!b) return;
+        $$('#rangeGroup button').forEach(function (x) { x.classList.toggle('on', x === b); });
+        chart.range = b.dataset.r; $('#rangeLabel').textContent = chart.range;
+        genSeries(); fitCanvas(); animateChart();
     });
-  });
-  addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') $$('.mback.open').forEach(closeModal);
-  });
-  $('#btnDisc').onclick = function () { openModal('#modalDisc'); };
-  $('#btnCt').onclick = function () { openModal('#modalCt'); };
-  /* contact form */
-  $('#ctForm').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var ok = true;
-    function chk(sel, fn) {
-      var inp = $(sel), f = inp.closest('.field'), bad = !fn(inp.value.trim());
-      f.classList.toggle('bad', bad); if (bad) ok = false;
-    }
-    chk('#cName', function (v) { return v.length > 0; });
-    chk('#cMail', function (v) { return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v); });
-    chk('#cMsg', function (v) { return v.length > 0; });
-    if (ok) { closeModal($('#modalCt')); e.target.reset(); toast(t('form.ok')); }
-  });
-  /* back to top */
-  addEventListener('scroll', function () { $('#toTop').classList.toggle('show', scrollY > 600); }, { passive: true });
-  $('#toTop').onclick = function () { scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' }); };
+    cvs.addEventListener('pointermove', function (e) {
+        var r = cvs.getBoundingClientRect(), n = chart.data.length;
+        var i = Math.round(clamp((e.clientX - r.left - 6) / (r.width - 64), 0, 1) * (n - 1));
+        drawChart(1, i);
+    });
+    cvs.addEventListener('pointerleave', function () { drawChart(1); });
+    addEventListener('resize', function () { fitCanvas(); drawChart(1); });
+    /* factor table */
+    $('#fHead').addEventListener('click', function (e) {
+        var th = e.target.closest('th[data-k]'); if (!th) return;
+        var k = th.dataset.k;
+        if (fSort.k === k) fSort.dir *= -1; else { fSort.k = k; fSort.dir = 1; }
+        renderFactorRows();
+    });
+    $('#fBody').addEventListener('click', function (e) {
+        var tr = e.target.closest('tr[data-c]'); if (!tr) return;
+        var c = tr.dataset.c;
+        var stock = (DATA.stocks || []).find(function (s) { return s.c === c; });
+        if (stock) openRadarModal(stock);
+    });
+    $('#fFilters').addEventListener('click', function (e) {
+        var b = e.target.closest('.fbtn'); if (!b) return;
+        $$('.fbtn').forEach(function (x) { x.classList.toggle('on', x === b); });
+        fFilter = b.dataset.f;
+        fSort = { k: fFilter === 'all' ? 'comp' : fFilter, dir: 1 };
+        renderFactorRows();
+    });
+    /* AI */
+    $('#regenBtn').onclick = function () { aiIdx++; typeLine(); };
+    $('#aiCards').addEventListener('click', function (e) {
+        var a = e.target.closest('[data-demo]'); if (!a) return;
+        e.preventDefault(); toast(t('toast.report'));
+    });
+    /* quotes */
+    $('#qPrev').onclick = function () { showQuote(qIdx - 1); };
+    $('#qNext').onclick = function () { showQuote(qIdx + 1); };
+    $('#quoteChips').addEventListener('click', function (e) {
+        var c = e.target.closest('.qchip'); if (!c) return;
+        showQuote(+c.dataset.i);
+    });
+    $('#duguBody').addEventListener('click', function (e) {
+        var b = e.target.closest('[data-dg]'); if (!b) return;
+        var el = $('#dg-' + b.dataset.dg);
+        if (el) el.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'start' });
+    });
+    /* modals */
+    $$('.mback').forEach(function (m) {
+        m.addEventListener('click', function (e) {
+            if (e.target === m || e.target.closest('[data-close]')) closeModal(m);
+        });
+    });
+    addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') $$('.mback.open').forEach(closeModal);
+    });
+    $('#btnDisc').onclick = function () { openModal('#modalDisc'); };
+    $('#btnCt').onclick = function () { openModal('#modalCt'); };
+    /* contact form */
+    $('#ctForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var ok = true;
+        function chk(sel, fn) {
+            var inp = $(sel), f = inp.closest('.field'), bad = !fn(inp.value.trim());
+            f.classList.toggle('bad', bad); if (bad) ok = false;
+        }
+        chk('#cName', function (v) { return v.length > 0; });
+        chk('#cMail', function (v) { return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v); });
+        chk('#cMsg', function (v) { return v.length > 0; });
+        if (ok) { closeModal($('#modalCt')); e.target.reset(); toast(t('form.ok')); }
+    });
+    /* back to top */
+    addEventListener('scroll', function () { $('#toTop').classList.toggle('show', scrollY > 600); }, { passive: true });
+    $('#toTop').onclick = function () { scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' }); };
 }
 
 /* ---------- init ---------- */
 function init() {
-  applyI18n();
-  bindEvents();
-  loadData().then(function () {
-    if (!DATA.stocks.some(function (s) { return s.c === fSel; })) fSel = (DATA.stocks[0] || {}).c || '';
-    chart.prev = DATA.hsi.prev;
-    genSeries(); fitCanvas();
-    renderAll();
-    setTab(location.hash.slice(1) || 'overview', false);
-  });
-  loadCounter();
+    applyI18n();
+    bindEvents();
+    loadData().then(function () {
+        if (!DATA.stocks.some(function (s) { return s.c === fSel; })) fSel = (DATA.stocks[0] || {}).c || '';
+        chart.prev = DATA.hsi.prev;
+        genSeries(); fitCanvas();
+        renderAll();
+        setTab(location.hash.slice(1) || 'overview', false);
+    });
+    loadCounter();
 }
+
 addEventListener('error', function (e) { showFatal(e.message || 'unknown'); });
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
 else init();
