@@ -420,7 +420,7 @@ function renderOptions() {
 }
 
 /* ---------- canvas chart (Point 6, 8: candlestick + futures line + turnover histogram, daily only) ---------- */
-var cvs = $('#chartCv'), ctx = cvs.getContext('2d'), wrapEl = $('#chartWrap'), tip = $('#chartTip');
+var cvs = $('#chartCv'), ctx = cvs ? cvs.getContext('2d') : null, wrapEl = $('#chartWrap'), tip = $('#chartTip');
 var chart = { range: '1Y', data: [], ohlc: [], futData: [], labels: [], vols: [], prev: 25521.37 };
 /* Point 8: range buttons are now 1M, 3M, 6M, 1Y, 2Y */
 var RCFG = { '1M':{n:22}, '3M':{n:66}, '6M':{n:132}, '1Y':{n:252}, '2Y':{n:504} };
@@ -465,11 +465,13 @@ function genSeries() {
 }
 
 function fitCanvas() {
+    if (!cvs || !ctx || !wrapEl) return;
     var d = devicePixelRatio || 1, w = wrapEl.clientWidth, h = wrapEl.clientHeight;
     cvs.width = w * d; cvs.height = h * d; ctx.setTransform(d, 0, 0, d, 0, 0);
 }
 
 function drawChart(prog, hov) {
+    if (!ctx || !wrapEl || !tip) return;
     if (prog == null) prog = 1; if (hov == null) hov = -1;
     var w = wrapEl.clientWidth, h = wrapEl.clientHeight; if (w < 10) return;
     ctx.clearRect(0, 0, w, h);
@@ -989,12 +991,14 @@ function bindEvents() {
         chart.range = b.dataset.r; $('#rangeLabel').textContent = chart.range;
         genSeries(); fitCanvas(); animateChart();
     });
-    cvs.addEventListener('pointermove', function (e) {
-        var r = cvs.getBoundingClientRect(), n = chart.data.length;
-        var i = Math.round(clamp((e.clientX - r.left - 6) / (r.width - 64), 0, 1) * (n - 1));
-        drawChart(1, i);
-    });
-    cvs.addEventListener('pointerleave', function () { drawChart(1); });
+    if (cvs) {
+      cvs.addEventListener('pointermove', function (e) {
+          var r = cvs.getBoundingClientRect(), n = chart.data.length;
+          var i = Math.round(clamp((e.clientX - r.left - 6) / (r.width - 64), 0, 1) * (n - 1));
+          drawChart(1, i);
+      });
+      cvs.addEventListener('pointerleave', function () { drawChart(1); });
+    }
     addEventListener('resize', function () { fitCanvas(); drawChart(1); });
     /* factor table */
     $('#fHead').addEventListener('click', function (e) {
