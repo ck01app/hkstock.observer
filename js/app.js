@@ -241,16 +241,22 @@ function setTab(id, push) {
 function renderTicker() {
     var one = (DATA.ticker || []).map(function (d) {
         var up = d.chg >= 0;
-        var diffStr = '';
-        if (d.prev != null && d.px != null && d.px !== d.prev) {
-            var diff = d.px - d.prev;
-            var sign = diff >= 0 ? '+' : '';
-            diffStr = ' ' + sign + fmt(diff, d.d != null ? d.d : 2);
+        /* XAU & FX rates: chg is always 0 → hide the ▲/▼ (+x.xx%) part */
+        var cd = String(d.code || ''), en = String(d.en || '');
+        var isStatic = cd === 'XAU' || cd.indexOf('USD') === 0 || en.indexOf('USD') === 0 || /gold/i.test(en);
+        var chgHtml = '';
+        if (!isStatic) {
+            var diffStr = '';
+            if (d.prev != null && d.px != null && d.px !== d.prev) {
+                var diff = d.px - d.prev;
+                var sign = diff >= 0 ? '+' : '';
+                diffStr = ' ' + sign + fmt(diff, d.d != null ? d.d : 2);
+            }
+            chgHtml = ' <span style="color:' + (up ? 'var(--up)' : 'var(--down)') + '">' +
+                (up ? '▲' : '▼') + diffStr + ' (' + (up ? '+' : '') + fmt(d.chg, 2) + '%)' +
+                '</span>';
         }
-        return '<span class="titem"><span class="nm">' + pick(d) + '</span> <b>' + fmt(d.px, d.d != null ? d.d : 2) + '</b>' +
-               ' <span style="color:' + (up ? 'var(--up)' : 'var(--down)') + '">' +
-               (up ? '▲' : '▼') + diffStr + ' (' + (up ? '+' : '') + fmt(d.chg, 2) + '%)' +
-               '</span></span>';
+        return '<span class="titem"><span class="nm">' + pick(d) + '</span> <b>' + fmt(d.px, d.d != null ? d.d : 2) + '</b>' + chgHtml + '</span>';
     }).join('');
     $('#tickerTrack').innerHTML = one + one;
 }

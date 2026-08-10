@@ -109,14 +109,21 @@ main{position:relative;z-index:2;padding:26px 0 60px}
 .hsi-price{font-family:var(--disp);font-weight:800;font-size:clamp(38px,5vw,54px);line-height:1;letter-spacing:.5px}
 .hsi-meta{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:12.5px;margin-top:8px}
 .hsi-meta b{color:var(--ink);font-family:var(--mono);font-weight:600}
-.ranges{display:flex;gap:4px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:4px}
-.ranges button{border:none;background:transparent;border-radius:7px;padding:5px 11px;font-family:var(--disp);font-weight:700;font-size:13px;letter-spacing:1px;color:var(--muted);transition:.2s}
+.ranges{display:flex;gap:4px;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:4px}
+.ranges button{border:none;background:transparent;border-radius:50%;width:36px;height:36px;padding:0;display:grid;place-items:center;font-family:var(--disp);font-weight:700;font-size:12px;letter-spacing:.5px;color:var(--muted);transition:.2s}
 .ranges button:hover{color:var(--ink)}
 .ranges button.on{background:var(--accent);color:#fff}
 .chart-wrap{position:relative;height:340px;margin:6px 8px 8px}
 .chart-wrap canvas{width:100%;height:100%;display:block;touch-action:pan-y}
 .ctip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:9px;padding:8px 11px;font-size:12px;line-height:1.5;box-shadow:var(--shadow);display:none;z-index:3;white-space:nowrap}
 .ctip b{font-family:var(--mono)}
+.chart-legend{display:flex;gap:16px;align-items:center;font-size:12px;color:var(--muted)}
+.chart-legend>span{display:inline-flex;align-items:center;gap:6px}
+/* candlestick icon = HSI */
+.lg-candle{position:relative;display:inline-block;width:7px;height:11px;background:var(--up);border-radius:1.5px}
+.lg-candle::before{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;width:1.5px;transform:translateX(-50%);background:var(--up)}
+/* blue line = HSI Futures */
+.lg-line{display:inline-block;width:18px;border-top:3px solid #4da6ff;border-radius:2px}
 .chart-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px dashed var(--line);padding:10px 22px;font-size:12px;color:var(--muted)}
 .kpi{display:flex;flex-direction:column;gap:12px}
 .kpi .card{padding:16px 18px}
