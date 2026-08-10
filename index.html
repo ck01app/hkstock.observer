@@ -76,10 +76,6 @@
       <div><div class="kicker" data-i18n="s1.kick">大市總覽</div>
         <h1 data-i18n="s1.title">恒指走勢與核心指標</h1>
         <p data-i18n="s1.sub">即時掌握大市脈搏:指數走勢、成交、北水與市場廣度。</p></div>
-      <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
-        <span class="asof"><span data-i18n="common.asOf">數據截至</span> <b class="num" id="asOf">—</b></span>
-        <button class="btn" id="reloadBtn">↻ <span data-i18n="common.reload">重新載入數據</span></button>
-      </div>
     </div>
 
     <div class="grid ov-grid">
@@ -99,6 +95,10 @@
               <span><span data-i18n="s1.low">最低</span> <b class="down" id="mLow">—</b></span>
             </div>
           </div>
+          <span class="chart-legend"><i class="lg lg-c"></i>
+          <span data-i18n="s1.hsiShort">恒指</span> 
+          <i class="lg lg-f"></i>
+          <span data-i18n="s1.hsiFut">恒指期貨</span></span>
           <div id="rangeGroup" class="btn-group">
               <button data-r="1M">1M</button>
               <button data-r="3M">3M</button>
@@ -118,25 +118,15 @@
       </div>
 
       <div class="kpi">
-        <div class="card rv"><div class="kpi-label" data-i18n="kpi.hstech">恒生科技指數</div>
-          <div class="kpi-row"><span class="kpi-val num" id="kHstech">—</span><span class="chg up" id="kHstechChg"></span></div></div>
-        <div class="card rv"><div class="kpi-label" data-i18n="kpi.hscei">國企指數</div>
-          <div class="kpi-row"><span class="kpi-val num" id="kHscei">—</span><span class="chg up" id="kHsceiChg"></span></div></div>
-        <div class="card rv"><div class="kpi-label" data-i18n="kpi.turnover">大市成交額</div>
-          <div class="kpi-row"><span class="kpi-val num" id="kTurn">—</span><span class="pill" data-i18n="kpi.turnoverNote">全日</span></div></div>
         <div class="card rv">
             <h3 id="southTitle">北水連續 <span id="kSouthDays">9</span> 日淨流入</h3>
             <div class="big-num up" id="kSouth">+92.4 億</div>
             <div class="sub-label">今日淨流入</div>
         </div>
-        <div class="card rv">
-          <div class="kpi-label" data-i18n="s1.breadth">市場廣度(主板)</div>
-          <div class="breadth-bar"><span class="bu" id="bUpBar"></span><span class="bf" id="bFlatBar"></span><span class="bd" id="bDownBar"></span></div>
-          <div class="b-legend">
-            <span><i style="background:var(--up)"></i><span data-i18n="s1.up">上升</span> <b class="num" id="bUp">0</b></span>
-            <span><i style="background:var(--line2)"></i><span data-i18n="s1.flat">平盤</span> <b class="num" id="bFlat">0</b></span>
-            <span><i style="background:var(--down)"></i><span data-i18n="s1.down">下跌</span> <b class="num" id="bDown">0</b></span>
-          </div>
+        <div class="card rv" id="optCard" style="display:none">
+          <h3 data-i18n="s1.opts">期權行使價牆 (HSI)</h3>
+          <div class="opt-head"><b id="optHsiPx">—</b> <span id="optHsiTri" class="down">▼</span></div>
+          <div id="optRows" class="opt-rows"></div>
         </div>
         <div class="card rv" id="optCard" style="display:none;">
             <h3 data-i18n="s1.opts">期權引伸波幅與倉位 (HSI)</h3>
@@ -146,6 +136,12 @@
     </div>
 
     <div class="grid mini-notes">
+      <div class="card rv"><div class="kpi-label" data-i18n="kpi.hstech">恒生科技指數</div>
+        <div class="kpi-row"><span class="kpi-val num" id="kHstech">—</span><span class="chg up" id="kHstechChg"></span></div></div>
+      <div class="card rv"><div class="kpi-label" data-i18n="kpi.hscei">國企指數</div>
+        <div class="kpi-row"><span class="kpi-val num" id="kHscei">—</span><span class="chg up" id="kHsceiChg"></span></div></div>
+      <div class="card rv"><div class="kpi-label" data-i18n="kpi.turnover">大市成交額</div>
+        <div class="kpi-row"><span class="kpi-val num" id="kTurn">—</span><span class="pill" data-i18n="kpi.turnoverNote">全日</span></div></div>
       <div class="card rv"><h4 data-i18n="s1.today">今日要點</h4><ul class="hl-list" id="hlList" style="margin-top:10px"></ul></div>
       <div class="card rv"><h4 data-i18n="s1.note2t">沽空比率</h4><div class="v num down" id="mnShort">—</div><p data-i18n="s1.note2b">高於五年中位數,短線留意淡倉回補。</p></div>
       <div class="card rv"><h4 data-i18n="s1.note1t">數據更新</h4><div class="v" style="font-size:16px;line-height:1.4" data-i18n="f.dataUpdate">數據於每個交易日收市後由自動化流程更新。</div></div>

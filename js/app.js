@@ -32,7 +32,8 @@ zh:{
 's1.open':'開市','s1.high':'最高','s1.low':'最低','s1.dashNote':'虛線為前收市價','s1.breadth':'市場廣度(恆指成分股)',
 's1.up':'上升','s1.down':'下跌','s1.flat':'平盤','s1.today':'今日要點','s1.note1t':'數據更新','s1.note2t':'沽空比率',
 's1.note2b':'高於五年中位數,短線留意淡倉回補。','s1.ttT':'時間','s1.ttP':'指數','s1.ttC':'較前收',
-'s1.opts':'期權引伸波幅與倉位 (HSI)',
+'s1.opts':'期權行使價牆 (HSI)',
+'s1.hsiShort':'恒指','s1.hsiFut':'恒指期貨',
 'kpi.hstech':'恒生科技指數','kpi.hscei':'國企指數','kpi.turnover':'大市成交額','kpi.turnoverNote':'全日','kpi.south':'北水連續淨流入',
 's2.kick':'藍籌分析','s2.title':'五因子五角雷達',
 's2.sub':'以資金流向、經紀掛單、基本面、技術面、量價形態五個維度掃描恒指成份股。點擊欄位排序，點擊個股查看五角雷達與觸發信號。',
@@ -75,7 +76,8 @@ en:{
 's1.breadth':'Market Breadth (HSI Const.)','s1.up':'Advancers','s1.down':'Decliners','s1.flat':'Unchanged','s1.today': "Today's Highlights",
 's1.note1t':'Data updates','s1.note2t':'Short-selling Ratio','s1.note2b':'Above the 5-year median; watch for short covering.',
 's1.ttT':'Time','s1.ttP':'Index','s1.ttC':'vs Prev',
-'s1.opts': 'Options IV & OI (HSI)',
+'s1.opts':'HSI Options Strike Wall & OI',
+'s1.hsiShort':'HSI','s1.hsiFut':'HSI Futures',
 'kpi.hstech':'HSTECH Index','kpi.hscei':'HSCEI (China Enterprises)','kpi.turnover':'Market Turnover','kpi.turnoverNote':'Full day',
 'kpi.south':'Southbound Net Streak','s2.kick':'BLUE-CHIP FACTORS','s2.title':'Five-layer Factor Matrix',
 's2.sub':'Scan HSI constituents across five dimensions — capital flow, broker queue, fundamentals, technicals and volume-price. Click headers to sort; click a stock for its pentagon radar and triggered signals.',
@@ -251,7 +253,7 @@ function renderTicker() {
 
 /* ---------- overview ---------- */
 function fmtAsOf() {
-    var el = $('#asOf');
+    var el = $('#asOf'); if (!el) return;
     if (!DATA.asOf) { el.textContent = '—'; return; }
     var d = new Date(DATA.asOf);
     el.textContent = isNaN(d.getTime()) ? DATA.asOf :
@@ -323,41 +325,28 @@ function applyI18nBadge() {
 }
 
 /* Point 10: render options strike wall & OI data */
+function oiCls(v){ return v > 0 ? 'up' : v < 0 ? 'down' : 'flat'; }
+function oiTxt(v){ return v == null ? '—' : (v > 0 ? '+' + v : String(v)); }
 function renderOptions() {
-    var opts = DATA.options;
-    var grid = $('#optGrid');
-    var card = $('#optCard');
-    if (!opts || !grid || !card) return;
-
-    var months = L() === 'zh' ? ['當月', '下月', '下下月'] : ['Current', 'Next', 'Next+1'];
+    var card = $('#optCard'); if (!card) return;
+    var o = DATA.options;
+    if (!o) { card.style.display = 'none'; return; }
+    card.style.display = '';
+    var h = DATA.hsi;
+    $('#optHsiPx').textContent = fmt(h.px);
+    var tri = $('#optHsiTri');
+    tri.textContent = h.chg >= 0 ? '▲' : '▼';
+    tri.className = h.chg >= 0 ? 'up' : 'down';
+    var months = L() === 'zh' ? ['當月','下月','下下月'] : ['M0','M1','M2'];
     var html = '';
-    var hasData = false;
-
     for (var i = 0; i < 3; i++) {
-        var cs = opts['call_strike_' + i];
-        var ps = opts['put_strike_' + i];
+        var cs = o['call_strike_' + i], ps = o['put_strike_' + i];
         if (cs == null && ps == null) continue;
-        hasData = true;
-        var callOi = opts['call_oi_chg_' + i];
-        var putOi = opts['put_oi_chg_' + i];
-        var pcr = opts['pcr_oi_ratio_' + i];
-
-        html += '<div class="opt-month">';
-        html += '<h4>' + months[i] + '</h4>';
-        html += '<div class="opt-row"><span>' + (L()==='zh'?'Call 行使價':'Call Strike') + '</span><b>' + (cs != null ? fmt(cs, 0) : '-') + '</b></div>';
-        html += '<div class="opt-row"><span>' + (L()==='zh'?'Put 行使價':'Put Strike') + '</span><b>' + (ps != null ? fmt(ps, 0) : '-') + '</b></div>';
-        html += '<div class="opt-row"><span>' + (L()==='zh'?'Call OI 變動':'Call OI Chg') + '</span><b class="' + (callOi > 0 ? 'up' : callOi < 0 ? 'down' : '') + '">' + (callOi != null ? (callOi > 0 ? '+' : '') + fmt(callOi, 0) : '-') + '</b></div>';
-        html += '<div class="opt-row"><span>' + (L()==='zh'?'Put OI 變動':'Put OI Chg') + '</span><b class="' + (putOi > 0 ? 'up' : putOi < 0 ? 'down' : '') + '">' + (putOi != null ? (putOi > 0 ? '+' : '') + fmt(putOi, 0) : '-') + '</b></div>';
-        html += '<div class="opt-row"><span>PCR</span><b>' + (pcr != null ? fmt(pcr, 2) : '-') + '</b></div>';
-        html += '</div>';
+        html += '<div class="opt-line"><span class="m">' + months[i] + '</span>' +
+            '<span class="c">C ' + fmt(cs, 0) + ' <i class="' + oiCls(o['call_oi_chg_' + i]) + '">' + oiTxt(o['call_oi_chg_' + i]) + '</i></span>' +
+            '<span class="p">P ' + fmt(ps, 0) + ' <i class="' + oiCls(o['put_oi_chg_' + i]) + '">' + oiTxt(o['put_oi_chg_' + i]) + '</i></span></div>';
     }
-
-    if (hasData) {
-        card.style.display = '';
-        grid.innerHTML = html;
-    } else {
-        card.style.display = 'none';
-    }
+    $('#optRows').innerHTML = html;
 }
 
 /* ---------- canvas chart (Point 6, 8: candlestick + futures line + turnover histogram, daily only) ---------- */
@@ -393,7 +382,7 @@ function genSeries() {
         var o = idx > 0 ? arr[idx - 1] : c;
         return { o: o, h: Math.max(o, c) * 1.003, l: Math.min(o, c) * 0.997, c: c };
     });
-    chart.futData = arr.map(function (v) { return v + (Math.random() - 0.5) * 80; });
+    chart.futData = [];
     chart.vols = Array.from({ length: n }, function () { return Math.random(); });
     var lbl = [], now = new Date();
     for (i = 0; i < n; i++) {
@@ -517,9 +506,11 @@ function drawChart(prog, hov) {
         ctx.beginPath(); ctx.arc(hx, hy, 4.5, 0, 7); ctx.fillStyle = css('--gold'); ctx.fill();
         var chg = (d[hov] - chart.prev) / chart.prev * 100;
         tip.style.display = 'block';
+        var fv = chart.futData[hov], tv = chart.vols[hov];
         tip.innerHTML = '<div>' + t('s1.ttT') + ' <b>' + (chart.labels[hov] || '') + '</b></div>' +
-                        '<div>' + t('s1.ttP') + ' <b>' + fmt(d[hov]) + '</b></div>' +
-                        '<div>' + t('s1.ttC') + ' <b style="color:' + (chg >= 0 ? 'var(--up)' : 'var(--down)') + '">' + (chg >= 0 ? '+' : '') + fmt(chg, 2) + '%</b></div>';
+                        '<div>恒指 <b>' + fmt(d[hov]) + '</b></div>' +
+                        (fv != null ? '<div style="color:#4da6ff">期指 <b>' + fmt(fv) + '</b></div>' : '') +
+                        (tv ? '<div>成交額 <b>' + fmt(tv / 1e8, 0) + ' 億</b></div>' : '');
         tip.style.left = clamp(hx + 14, 4, w - tip.offsetWidth - 8) + 'px';
         tip.style.top = Math.max(6, hy - 70) + 'px';
     } else tip.style.display = 'none';
@@ -913,11 +904,12 @@ function bindEvents() {
         state.lang = L() === 'zh' ? 'en' : 'zh';
         applyI18n(); renderAll();
     };
-    $('#reloadBtn').onclick = function () {
-        var b = $('#reloadBtn'); b.disabled = true;
+    var rb = $('#reloadBtn');
+    if (rb) rb.onclick = function () {
+        rb.disabled = true;
         loadData().then(function () {
             chart.prev = DATA.hsi.prev; genSeries(); fitCanvas(); animateChart();
-            renderAll(); toast(t('toast.reload')); b.disabled = false;
+            renderAll(); toast(t('toast.reload')); rb.disabled = false;
         });
     };
     /* chart range */

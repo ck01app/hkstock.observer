@@ -340,6 +340,9 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
   .verdict-banner .v-score { margin-left: 0; margin-top: 12px; }
 }
 
+.ov-bottom { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+@media (max-width:900px){ .ov-bottom { grid-template-columns:1fr; } }
+
 /* Radar Modal */
 .radar-modal { max-width: 560px; text-align: center; }
 .radar-wrap { width: 100%; max-width: 400px; margin: 0 auto; aspect-ratio: 1; position: relative; }
@@ -382,26 +385,21 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
 @media(max-width:1080px){.dg-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:720px){.dg-grid{grid-template-columns:1fr}.dg-nav{top:48px}}
 
-/* 11. 免責聲明與上方卡片的間距 */
-.footer-links, .disclaimer-bar, #lnDisc {
-    margin-top: 3rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--line);
-}
+/* Disclaimer bar: spacing ABOVE only, none below */
+*:has(> #btnDisc) { margin-top: 3rem; margin-bottom: 0; }
 
 /* 10. 期權數據網格 */
-.opt-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 12px;
-    font-size: 13px;
-}
-.opt-month {
-    background: var(--bg-alt);
-    padding: 10px;
-    border-radius: 8px;
-}
-.opt-month h4 { margin: 0 0 8px 0; font-size: 14px; color: var(--accent); }
-.opt-row { display: flex; justify-content: space-between; padding: 4px 0; border-bottom: 1px dashed var(--line); }
-.opt-row:last-child { border-bottom: none; }
+.opt-head{display:flex;align-items:baseline;gap:8px;margin:2px 0 10px}
+.opt-head b{font-size:26px;font-family:var(--mono)}
+.opt-head .up{color:var(--up)} .opt-head .down{color:var(--down)}
+.opt-rows{display:flex;flex-direction:column;gap:8px}
+.opt-line{display:grid;grid-template-columns:48px 1fr 1fr;gap:8px;align-items:center;
+  background:var(--card2,rgba(128,128,128,.08));border-radius:8px;padding:8px 10px;font-size:12.5px}
+.opt-line .m{color:var(--muted);font-weight:600}
+.opt-line .c,.opt-line .p{display:flex;justify-content:space-between;font-family:var(--mono)}
+.opt-line i{font-style:normal}.opt-line i.up{color:var(--up)}.opt-line i.down{color:var(--down)}.opt-line i.flat{color:var(--muted)}
+
+.chart-legend{display:flex;gap:14px;align-items:center;font-size:12px;color:var(--muted)}
+.lg{display:inline-block;width:16px;border-top:3px solid;margin-right:4px;vertical-align:middle}
+.lg-c{border-color:var(--up)} .lg-f{border-color:#4da6ff}
 
