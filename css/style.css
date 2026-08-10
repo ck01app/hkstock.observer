@@ -405,27 +405,28 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
     margin-bottom: 8px;
 }
 
-/* ---------- options strike wall (rev3) ---------- */
-#optRows{position:relative;padding-top:20px}
-.opt-hsi{position:absolute;top:18px;bottom:24px;left:50%;width:0;border-left:2px dashed var(--accent);z-index:2}
-.opt-hsi span{position:absolute;top:-18px;left:0;transform:translateX(-50%);white-space:nowrap;
-  color:var(--accent);font-weight:700;font-size:11.5px}
-.opt-row{position:relative;margin-bottom:12px;padding-bottom:22px}
-.opt-month{font-size:12px;color:var(--muted);margin-bottom:6px;letter-spacing:.4px}
-/* HK convention: --down is GREEN, --up is RED → green on low-strike side, red on high-strike side */
-.opt-bar{position:relative;height:16px;border-radius:9px;
+/* ---------- options strike wall (rev4 · final) ---------- */
+#optCard{height:auto;min-height:0;overflow:visible}
+#optRows{position:relative;display:flex;flex-direction:column;gap:38px;padding-top:26px;padding-bottom:4px}
+#optRows .opt-hsi{position:absolute;top:22px;bottom:6px;left:50%;width:0;
+  border-left:2px dashed var(--accent);z-index:2;pointer-events:none}
+#optRows .opt-hsi span{position:absolute;top:-20px;left:0;transform:translateX(-50%);
+  white-space:nowrap;color:var(--accent);font-weight:700;font-size:11.5px}
+#optRows .opt-row{position:relative;margin:0;padding:0}
+#optRows .opt-month{position:static;margin:0 0 8px;font-size:12px;color:var(--muted);letter-spacing:.4px}
+#optRows .opt-bar{position:relative;height:16px;border-radius:9px;
   background:linear-gradient(90deg,
-    color-mix(in srgb, var(--down) 15%, transparent) 0%,
+    color-mix(in srgb, var(--down) 16%, transparent) 0%,
     color-mix(in srgb, var(--down) 55%, transparent) 50%,
     color-mix(in srgb, var(--up) 55%, transparent) 50%,
-    color-mix(in srgb, var(--up) 13%, transparent) 100%)}
-.opt-wall{position:absolute;top:-3px;bottom:-3px;width:3px;margin-left:-1.5px;border-radius:2px;
-  background:var(--ink);opacity:.85}
-.opt-lbl{position:absolute;top:calc(100% + 5px);white-space:nowrap;
+    color-mix(in srgb, var(--up) 14%, transparent) 100%)}
+#optRows .opt-wall{position:absolute;top:-3px;bottom:-3px;width:3px;margin-left:-1.5px;
+  border-radius:2px;background:var(--ink);opacity:.85}
+#optRows .opt-lbl{position:absolute;top:calc(100% + 6px);white-space:nowrap;
   font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:10.5px;font-weight:600;
-  letter-spacing:-.3px;color:var(--ink)}
-.opt-lbl.put{transform:translateX(calc(-100% - 5px))}   /* put label grows LEFT away from call label */
-.opt-lbl.call{transform:translateX(5px)}                /* call label grows RIGHT */
-.opt-lbl i{font-style:normal;font-weight:500;color:var(--muted)}
+  letter-spacing:-.2px;color:var(--ink)}
+#optRows .opt-lbl.put{transform:translateX(calc(-100% - 5px))}
+#optRows .opt-lbl.call{transform:translateX(5px)}
+#optRows .opt-lbl i{font-style:normal;font-weight:500;color:var(--muted)}
 
 

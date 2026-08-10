@@ -376,10 +376,10 @@ function renderOptions() {
     html += '<div class="opt-row"><div class="opt-month">' + months[i] + '</div><div class="opt-bar">';
     if (ps != null) html += '<span class="opt-wall" style="left:' + pos(ps).toFixed(2) + '%"></span>' +
       '<span class="opt-lbl put" style="left:' + lpos(ps).toFixed(2) + '%">' + Math.round(ps) +
-      '<i>' + arrow(pOi) + Math.abs(pOi || 0) + '</i></span>';
+      ' <i>' + arrow(pOi) + Math.abs(pOi || 0) + '</i></span>';
     if (cs != null) html += '<span class="opt-wall" style="left:' + pos(cs).toFixed(2) + '%"></span>' +
       '<span class="opt-lbl call" style="left:' + lpos(cs).toFixed(2) + '%">' + Math.round(cs) +
-      '<i>' + arrow(cOi) + Math.abs(cOi || 0) + '</i></span>';
+      ' <i>' + arrow(cOi) + Math.abs(cOi || 0) + '</i></span>';
   }
   $('#optRows').innerHTML = html;
 }
