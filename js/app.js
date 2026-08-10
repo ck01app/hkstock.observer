@@ -583,10 +583,10 @@ function drawChart(prog, hov) {
         var chg = (d[hov] - chart.prev) / chart.prev * 100;
         tip.style.display = 'block';
         var fv = chart.futData[hov], tv = chart.vols[hov];
-        tip.innerHTML = '<div class="tr"><span>' + t('s1.ttT') + '</span><b>' + (chart.dates[hov] || chart.labels[hov] || '') + '</b></div>' +
-          '<div class="tr"><span>' + t('s1.hsiShort') + '</span><b>' + fmt(d[hov]) + '</b></div>' +
-          (fv != null ? '<div class="tr"><span>' + t('s1.ttF') + '</span><b>' + fmt(fv) + '</b></div>' : '') +
-          (tv ? '<div class="tr"><span>' + t('s1.ttV') + '</span><b>' + fmtB(tv / 1e8) + '</b></div>' : '');
+        tip.innerHTML = '<div class="tr"><span>' + t('s1.ttT') + '</span> <b>' + (chart.dates[hov] || chart.labels[hov] || '') + '</b></div>' +
+          '<div class="tr"><span>' + t('s1.hsiShort') + '</span> <b>' + fmt(d[hov]) + '</b></div>' +
+          (fv != null ? '<div class="tr"><span>' + t('s1.ttF') + '</span> <b>' + fmt(fv) + '</b></div>' : '') +
+          (tv ? '<div class="tr"><span>' + t('s1.ttV') + '</span> <b>' + fmtB(tv / 1e8) + '</b></div>' : '');
         tip.style.left = clamp(hx + 14, 4, w - tip.offsetWidth - 8) + 'px';
         tip.style.top = Math.max(6, hy - 70) + 'px';
     } else tip.style.display = 'none';
