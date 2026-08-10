@@ -121,7 +121,6 @@ main{position:relative;z-index:2;padding:26px 0 60px}
 .kpi{display:flex;flex-direction:column;gap:12px}
 .kpi .card{padding:16px 18px}
 .kpi .card:hover{transform:translateY(-3px)}
-.kpi-label{font-size:12.5px;color:var(--muted);font-weight:700}
 .kpi-val{font-family:var(--disp);font-weight:800;font-size:31px;line-height:1.1;margin-top:2px}
 .kpi-row{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
 .breadth-bar{height:12px;border-radius:7px;overflow:hidden;display:flex;background:var(--panel2);border:1px solid var(--line);margin:10px 0 8px}
@@ -386,20 +385,104 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
 @media(max-width:720px){.dg-grid{grid-template-columns:1fr}.dg-nav{top:48px}}
 
 /* Disclaimer bar: spacing ABOVE only, none below */
-*:has(> #btnDisc) { margin-top: 3rem; margin-bottom: 0; }
+*:has(> #btnDisc) { margin-top: 0rem; margin-bottom: 0; }
 
-/* 10. 期權數據網格 */
-.opt-head{display:flex;align-items:baseline;gap:8px;margin:2px 0 10px}
-.opt-head b{font-size:26px;font-family:var(--mono)}
-.opt-head .up{color:var(--up)} .opt-head .down{color:var(--down)}
-.opt-rows{display:flex;flex-direction:column;gap:8px}
-.opt-line{display:grid;grid-template-columns:48px 1fr 1fr;gap:8px;align-items:center;
-  background:var(--card2,rgba(128,128,128,.08));border-radius:8px;padding:8px 10px;font-size:12.5px}
-.opt-line .m{color:var(--muted);font-weight:600}
-.opt-line .c,.opt-line .p{display:flex;justify-content:space-between;font-family:var(--mono)}
-.opt-line i{font-style:normal}.opt-line i.up{color:var(--up)}.opt-line i.down{color:var(--down)}.opt-line i.flat{color:var(--muted)}
+/* --- 修復 KPI 標籤顯示問題 --- */
+.kpi-label {
+    display: block;
+    font-size: 12.5px;
+    color: var(--muted);
+    font-weight: 700;
+    margin-bottom: 8px;
+}
 
-.chart-legend{display:flex;gap:14px;align-items:center;font-size:12px;color:var(--muted)}
-.lg{display:inline-block;width:16px;border-top:3px solid;margin-right:4px;vertical-align:middle}
-.lg-c{border-color:var(--up)} .lg-f{border-color:#4da6ff}
-
+/* --- 期權行使價牆 (Options Strike Wall) 視覺化圖表 --- */
+.opt-chart { 
+    position: relative; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 28px; 
+    margin-top: 20px; 
+    padding-top: 16px; 
+}
+.opt-row { position: relative; }
+.opt-month-label { 
+    font-size: 12px; 
+    font-weight: 700; 
+    color: var(--muted); 
+    margin-bottom: 6px; 
+    letter-spacing: 0.5px;
+}
+.opt-bar-wrap { 
+    position: relative; 
+    height: 24px; 
+    background: var(--panel2); 
+    border: 1px solid var(--line); 
+    border-radius: 6px; 
+    overflow: visible; 
+}
+.opt-bar-bg {
+    position: absolute; 
+    inset: 0;
+    /* 綠到紅的漸變，中間轉折點由 JS 傳入的 --hsi-pos 控制 */
+    background: linear-gradient(90deg,
+        rgba(14,159,99,.25) 0%,
+        rgba(14,159,99,.02) var(--hsi-pos),
+        rgba(213,56,47,.02) var(--hsi-pos),
+        rgba(213,56,47,.25) 100%
+    );
+    border-radius: 5px;
+}
+/* 貫穿三個月的 HSI 中心虛線 */
+.opt-center-line { 
+    position: absolute; 
+    top: 0; 
+    bottom: 0; 
+    width: 2px; 
+    background: transparent;
+    border-left: 2px dashed var(--accent);
+    z-index: 2; 
+    pointer-events: none;
+}
+.opt-center-line::before { 
+    content: attr(data-hsi); 
+    position: absolute; 
+    top: -18px; 
+    left: 50%; 
+    transform: translateX(-50%); 
+    font-size: 11px; 
+    font-weight: 800; 
+    color: var(--accent); 
+    white-space: nowrap;
+    background: var(--panel);
+    padding: 0 4px;
+}
+/* 行使價牆 (Wall) 標記線 */
+.opt-wall { 
+    position: absolute; 
+    top: -4px; 
+    bottom: -20px; 
+    width: 2px; 
+    background: #555; 
+    z-index: 3; 
+    box-shadow: 0 0 4px rgba(0,0,0,.3);
+}
+.opt-wall-label { 
+    position: absolute; 
+    top: 100%; 
+    margin-top: 4px; 
+    left: 50%; 
+    transform: translateX(-50%); 
+    font-size: 11.5px; 
+    font-family: var(--mono); 
+    white-space: nowrap; 
+    color: var(--ink2); 
+    text-align: center; 
+    font-weight: 600;
+}
+.opt-wall-label .oi { 
+    font-weight: 800; 
+    margin-left: 4px; 
+}
+.opt-wall-label .oi.up { color: var(--up); }
+.opt-wall-label .oi.down { color: var(--down); }

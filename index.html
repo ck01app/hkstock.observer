@@ -119,20 +119,31 @@
 
       <div class="kpi">
         <div class="card rv">
-            <h3 id="southTitle">北水連續 <span id="kSouthDays">9</span> 日淨流入</h3>
-            <div class="big-num up" id="kSouth">+92.4 億</div>
-            <div class="sub-label">今日淨流入</div>
+            <div class="kpi-label" id="kSouthTitle">北水連續 0 日淨流入</div>
+            <div class="kpi-val up">+<span id="kSouth" class="num">0</span> <small style="font-size:16px; color:var(--muted)">億</small></div>
+            <div class="kpi-sub" style="font-size:12px; color:var(--muted); margin-top:4px;" data-i18n="kpi.turnoverNote">今日淨流入</div>
         </div>
         <div class="card rv" id="optCard" style="display:none">
           <h3 data-i18n="s1.opts">期權行使價牆 (HSI)</h3>
           <div class="opt-head"><b id="optHsiPx">—</b> <span id="optHsiTri" class="down">▼</span></div>
           <div id="optRows" class="opt-rows"></div>
         </div>
-        <div class="card rv" id="optCard" style="display:none;">
-            <h3 data-i18n="s1.opts">期權引伸波幅與倉位 (HSI)</h3>
-            <div id="optGrid" class="opt-grid"></div>
+        <div class="card rv">
+            <div class="kpi-label" data-i18n="s1.breadth">市場廣度(恆指成分股)</div>
+            <div class="breadth-bar">
+                <!-- 順序：下跌(左) -> 平盤(中) -> 上升(右) -->
+                <span class="bd" id="bDownBar"></span>
+                <span class="bf" id="bFlatBar"></span>
+                <span class="bu" id="bUpBar"></span>
+            </div>
+            <div class="b-legend">
+                <span><i style="background:var(--down)"></i> <span data-i18n="s1.down">下跌</span> <b id="bDown" class="num">0</b></span>
+                <span><i style="background:var(--line2)"></i> <span data-i18n="s1.flat">平盤</span> <b id="bFlat" class="num">0</b></span>
+                <span><i style="background:var(--up)"></i> <span data-i18n="s1.up">上升</span> <b id="bUp" class="num">0</b></span>
+            </div>
         </div>
       </div>
+      
     </div>
 
     <div class="grid mini-notes">
