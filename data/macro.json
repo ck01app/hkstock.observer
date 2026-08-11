@@ -11,20 +11,20 @@
   "usdhkd": 7.8453,
   "usdcnh": 6.7444,
   "gold": {
-    "v": 4432.3,
-    "c": 1.6
+    "v": 4437.6,
+    "c": 1.7
   },
   "brent": {
-    "v": 89.57,
-    "c": 2.1
+    "v": 89.34,
+    "c": 1.8
   },
   "vix": {
-    "v": 15.5,
-    "c": 0.3
+    "v": 15.48,
+    "c": 0.1
   },
   "dxy": {
-    "v": 99.87,
-    "c": 0.1
+    "v": 99.85,
+    "c": 0.0
   },
   "short": 11.0,
   "sbT": 92.4,
@@ -48,115 +48,115 @@
   },
   "sectors": [
     {
-      "zh": "Biotechnology",
+      "zh": "生物技術",
       "en": "Biotechnology",
       "w": 43.1,
       "c": 1.11
     },
     {
-      "zh": "Pharmaceuticals",
+      "zh": "藥品",
       "en": "Pharmaceuticals",
       "w": 18.4,
       "c": -0.04
     },
     {
-      "zh": "Oil & Gas Producers",
+      "zh": "油氣生產商",
       "en": "Oil & Gas Producers",
       "w": 10.1,
       "c": 2.45
     },
     {
-      "zh": "Energy Storage Systems",
+      "zh": "能源儲存裝置",
       "en": "Energy Storage Systems",
       "w": 5.9,
       "c": 1.64
     },
     {
-      "zh": "Application Software",
+      "zh": "應用軟件",
       "en": "Application Software",
       "w": 3.7,
       "c": 0.0
     },
     {
-      "zh": "Engineering & Construction",
+      "zh": "樓宇建造",
       "en": "Engineering & Construction",
       "w": 2.7,
       "c": 1.54
     },
     {
-      "zh": "Apparel Manufacturing",
+      "zh": "服裝",
       "en": "Apparel Manufacturing",
       "w": 1.9,
       "c": 0.85
     },
     {
-      "zh": "Oil & Gas Services",
+      "zh": "油氣設備與服務",
       "en": "Oil & Gas Services",
       "w": 1.7,
       "c": 0.56
     },
     {
-      "zh": "Catering",
+      "zh": "餐飲",
       "en": "Catering",
       "w": 1.6,
       "c": 0.14
     },
     {
-      "zh": "Entertainment",
+      "zh": "影視娛樂",
       "en": "Entertainment",
       "w": 1.5,
       "c": 1.16
     },
     {
-      "zh": "Gas Utilities",
+      "zh": "燃氣供應",
       "en": "Gas Utilities",
       "w": 1.5,
       "c": 0.11
     },
     {
-      "zh": "packaged food",
+      "zh": "包裝食品",
       "en": "packaged food",
       "w": 1.4,
       "c": -0.13
     },
     {
-      "zh": "Resorts & Casinos",
+      "zh": "賭場及博彩",
       "en": "Resorts & Casinos",
       "w": 1.3,
       "c": -0.05
     },
     {
-      "zh": "Skincare and cosmetics",
+      "zh": "護膚與化妝品",
       "en": "Skincare and cosmetics",
       "w": 1.1,
       "c": 0.01
     },
     {
-      "zh": "Consumer Electronics",
+      "zh": "消費電子產品",
       "en": "Consumer Electronics",
       "w": 0.8,
       "c": -0.13
     },
     {
-      "zh": "Meat & Poultry",
+      "zh": "禽畜肉類",
       "en": "Meat & Poultry",
       "w": 0.7,
       "c": 2.02
     },
     {
-      "zh": "Procurement & Supply Chain Management",
+      "zh": "採購及供應鏈管理",
       "en": "Procurement & Supply Chain Management",
       "w": 0.7,
       "c": 0.74
     },
     {
-      "zh": "Alternative/Renewable Energy",
+      "zh": "非傳統/可再生能源",
       "en": "Alternative/Renewable Energy",
       "w": 0.7,
       "c": 0.22
     },
     {
-      "zh": "Credit Services",
+      "zh": "信貸",
       "en": "Credit Services",
       "w": 0.5,
       "c": 0.02
