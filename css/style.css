@@ -469,3 +469,10 @@ footer{padding-top:20px;padding-bottom:20px}
 .f-grid{grid-template-columns:repeat(4,1fr);gap:32px}
 @media (max-width:960px){.f-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.f-grid{grid-template-columns:1fr}}
+
+/* ---------- AI tab alignment ---------- */
+.ai-reports, .ai-stats { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.ai-reports { margin-bottom: 32px; }
+@media (max-width: 960px) {
+  .ai-reports, .ai-stats { grid-template-columns: 1fr; }
+}
