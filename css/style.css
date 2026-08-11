@@ -475,3 +475,9 @@ footer{padding-top:20px;padding-bottom:20px}
 @media (max-width: 960px) {
   .ai-reports { grid-template-columns: 1fr; }
 }
+/* ----------------------- stat-row: right-aligned values ---------- */
+.stat-row .v{margin-left:auto;text-align:right}
+.stat-row .spill{flex:none;min-width:56px;text-align:right}
+
+/* ----------------------- md-grid: 2x2 main cards ---------- */
+.md-grid>.card.half{grid-column:span 6}

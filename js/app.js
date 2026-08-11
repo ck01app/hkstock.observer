@@ -48,9 +48,11 @@ zh:{
 's3.stat3':'更新頻率','s3.daily':'每日','s3.min':'分鐘',
 's4.kick':'市場數據','s4.title':'利率、匯率與資金流','s4.sub':'宏觀與市場結構一覽:拆息、聯繫匯率、商品、沽空與集資。','g.rates':'港美利率',
 'g.fx':'匯率','g.global':'環球商品與風險','g.struct':'港股結構','g.perf':'指數階段表現','g.sector':'行業熱力圖(1日)','d.hO':'隔夜','d.h1':'1個月',
-'d.h3':'3個月','d.pegb':'強方保證 7.75','d.pegs':'弱方保證 7.85','d.usdhkd':'美元兌港元','d.usdcnh':'美元兌離岸人民幣','d.us10':'美債 10 年期',
-'d.gold':'倫敦金 (US$/oz)','d.brent':'布蘭特原油 (US$)','d.vix':'VIX 波動指數','d.dxy':'美元指數','d.short':'沽空比率','d.margin':'孖展結餘',
-'d.sbT':'北水今日','d.sbY':'北水年初至今','d.ipo':'IPO 集資 (YTD)','d.w':'比重','d.m1':'1個月','d.m3':'3個月','d.ytd':'年初至今','d.yoy':'按年',
+'d.h3':'3個月','d.pegb':'強方保證 7.75','d.pegs':'弱方保證 7.85','d.usdhkd':'美元兌港元','d.usdcnh':'美元兌離岸人民幣',
+'d.us3':'美債 3 個月','d.us2':'美債 2 年期','d.us10':'美債 10 年期',
+'d.gold':'紐約期金 (US$/oz)','d.brent':'布蘭特期油 (US$)','d.vix':'VIX 波動指數','d.dxy':'美元指數','d.short':'沽空比率','d.margin':'孖展結餘',
+'d.sbT':'北水今日','d.sbY':'北水年初至今','d.sb':'北水淨流入',
+'d.ipo':'IPO 集資 (YTD)','d.w':'比重','d.m1':'1個月','d.m3':'3個月','d.ytd':'年初至今','d.yoy':'按年',
 's5.kick':'投資格言','s5.title':'前輩智慧,簡短記取','s5.sub':'從經典投資格言中提煉的簡短智慧,中英對照。','s5.seal':'格言',
 'f.about':'關於我們','f.aboutBody':'hkstock.observer 以開源網頁技術打造免費、雙語、清晰的港股資訊平台。我們相信:數據要坦白,觀點要清楚。',
 'f.apps':'開發者應用','f.appsBadge':'安卓版免費','f.appsBody':'同一團隊打造的實用手機應用, 歡迎體驗 (安卓版免費)。','f.appsSup':'應用支援頁','f.appsSupSub':'全部應用一覽',
@@ -97,9 +99,11 @@ en:{
 's4.kick':'MARKET DATA','s4.title':'Rates, FX & Flows','s4.sub':'Macro and market structure at a glance: HIBOR, the peg, commodities, shorting and IPOs.',
 'g.rates':'HK & US Rates','g.fx':'Foreign Exchange','g.global':'Global & Risk','g.struct':'HK Market Structure',
 'g.perf':'Index Performance','g.sector':'Sector Heatmap (1D)','d.hO':'Overnight','d.h1':'1 Month','d.h3':'3 Months',
-'d.pegb':'Strong-side 7.75','d.pegs':'Weak-side 7.85','d.usdhkd':'USD/HKD','d.usdcnh':'USD/CNH','d.us10':'US 10-Year',
-'d.gold':'Gold (US$/oz)','d.brent':'Brent Crude (US$)','d.vix':'VIX','d.dxy':'Dollar Index','d.short':'Short-selling ratio',
-'d.margin':'Margin balance','d.sbT':'Southbound today','d.sbY':'Southbound YTD','d.ipo':'IPO proceeds (YTD)','d.w':'Weight',
+'d.pegb':'Strong-side 7.75','d.pegs':'Weak-side 7.85','d.usdhkd':'USD/HKD','d.usdcnh':'USD/CNH',
+'d.us3':'US 3-Month','d.us2':'US 2-Year','d.us10':'US 10-Year',
+'d.gold':'Gold Futures (US$/oz)','d.brent':'Brent Futures (US$)','d.vix':'VIX','d.dxy':'Dollar Index','d.short':'Short-selling ratio',
+'d.margin':'Margin balance','d.sbT':'Southbound today','d.sbY':'Southbound YTD','d.sb':'Southbound Net Inflow',
+'d.ipo':'IPO proceeds (YTD)','d.w':'Weight',
 'd.m1':'1M','d.m3':'3M','d.ytd':'YTD','d.yoy':'YoY',
 's5.kick':'INVESTMENT WISDOM','s5.title':'Timeless lessons, briefly kept',
 's5.sub':'Bite-size wisdom from classic investing maxims, side by side in Chinese and English.','s5.seal':'格言',
@@ -149,7 +153,7 @@ var FALLBACK = {
             zhA:'未能載入數據檔時顯示的示範內容。', enA:'Placeholder shown when the data file cannot be loaded.',
             tags:{zh:['示範'],en:['Demo']} } ] },
     macro: {
-    hibor:{o:3.92,m1:3.86,m3:3.71}, us10:4.28, usdhkd:7.812, usdcnh:7.14,
+    hibor:{o:3.92,m1:3.86,m3:3.71}, us3:{v:4.05,c:0.0}, us2:{v:3.92,c:-0.1}, us10:{v:4.28,c:-0.4}, usdhkd:7.812, usdcnh:7.14,
     gold:{v:2412.5,c:0.4}, brent:{v:78.4,c:-0.6}, vix:{v:14.2,c:-3.1}, dxy:{v:102.8,c:0.1},
     short:16.8, sbT:92.4, sbY:6128,
     perf:{ HSI:{m1:3.2,m3:8.9,ytd:14.6}, HSTECH:{m1:5.1,m3:12.4,ytd:21.3}, HSCEI:{m1:2.8,m3:7.5,ytd:12.9} },
@@ -302,13 +306,17 @@ function renderOverview() {
     chgPill($('#kHstechChg'), k.hstech.chg, k.hstech.px, DATA.hstech ? DATA.hstech.prev : null);
     txt('#kHscei', fmt(k.hscei.px));
     chgPill($('#kHsceiChg'), k.hscei.chg, k.hscei.px, DATA.hscei ? DATA.hscei.prev : null);
-    // 北水連續 (Northbound Water) i18n 修復
+    // 北水 (Southbound) — single source: macro.json (fetch_south_from_feather)
+    var sb = DATA.macro || {};
+    var sbT = (sb.sbT != null) ? sb.sbT : k.south;
+    var sbDays = (sb.sbDays != null) ? sb.sbDays : (k.southDays || 0);
     var southTitleEl = $('#kSouthTitle');
     if (southTitleEl) {
-        southTitleEl.textContent = t('kpi.south.title').replace('{0}', k.southDays || 0);
+    southTitleEl.textContent = t('kpi.south.title').replace('{0}', sbDays);
     }
-    txt('#kSouth', '+' + fmtB(k.south));    txt('#kTurn', fmtB(k.turnover));
-    txt('#kSouthDays', String(k.southDays || 0));
+    txt('#kSouth', '+' + fmtB(sbT)); txt('#kTurn', fmtB(k.turnover));
+    txt('#kSouthYtd', t('d.sbY') + ' +' + fmtB(sb.sbY != null ? sb.sbY : 0));
+    txt('#kSouthDays', String(sbDays));
 
     var tot = b.up + b.flat + b.down || 1;
     var bu = $('#bUpBar'), bf = $('#bFlatBar'), bd = $('#bDownBar');
@@ -768,36 +776,38 @@ function typeLine() {
 /* ---------- market data ---------- */
 /* REPLACE renderMarket in app.js */
 function renderMarket() {
-    var m = DATA.macro, g = $('#mdGrid');
+    var m = DATA.macro, k = DATA.kpis, g = $('#mdGrid');
     function srow(l, v, extra) { return '<div class="stat-row"><span class="l">' + l + '</span><span class="v">' + v + '</span>' + (extra || '') + '</div>'; }
-    function pill(c) { return '<span style="color:' + (c >= 0 ? 'var(--up)' : 'var(--down)') + '">' + (c >= 0 ? '▲' : '▼') + fmt(Math.abs(c), 1) + '%</span>'; }
+    function pill(c) { return '<span class="spill" style="color:' + (c >= 0 ? 'var(--up)' : 'var(--down)') + '">' + (c >= 0 ? '▲' : '▼') + fmt(Math.abs(c), 1) + '%</span>'; }
+    function yr(x) { return (x && typeof x === 'object') ? x : { v: x || 0, c: 0 }; }
     var dark = isDark(), pegPos = clamp((m.usdhkd - 7.75) / (0.1) * 100, 0, 100);
    
     g.innerHTML =
-    '<div class="card"><h3>' + t('g.rates') + '</h3>' +
+    '<div class="card half"><h3>' + t('g.rates') + '</h3>' +
     [['d.hO', m.hibor.o], ['d.h1', m.hibor.m1], ['d.h3', m.hibor.m3]].map(function (r) {
     return '<div class="hrow"><span>' + t(r[0]) + '</span><div class="track"><div class="fill" data-w="' + clamp(r[1] / 6 * 100, 0, 100) + '"></div></div><span class="v">' + fmt(r[1], 2) + '%</span></div>';
     }).join('') +
-    srow(t('d.us10'), fmt(m.us10, 2) + '%') + '</div>' +
+    srow(t('d.us3'), fmt(yr(m.us3).v, 2) + '%', pill(yr(m.us3).c)) +
+    srow(t('d.us2'), fmt(yr(m.us2).v, 2) + '%', pill(yr(m.us2).c)) +
+    srow(t('d.us10'), fmt(yr(m.us10).v, 2) + '%', pill(yr(m.us10).c)) + '</div>' +
 
-     '<div class="card"><h3>' + t('g.fx') + '</h3>' +
+    '<div class="card half"><h3>' + t('g.fx') + '</h3>' +
     srow(t('d.usdhkd'), fmt(m.usdhkd, 3)) +
     '<div class="peg"><div class="peg-scale"><div class="peg-dot" style="left:' + pegPos + '%"></div></div><div class="peg-lb"><span>' + t('d.pegb') + '</span><span>' + t('d.pegs') + '</span></div></div>' +
     srow(t('d.usdcnh'), fmt(m.usdcnh, 2)) + '</div>' +
 
-     '<div class="card"><h3>' + t('g.global') + '</h3>' +
+    '<div class="card half"><h3>' + t('g.global') + '</h3>' +
     srow(t('d.gold'), fmt(m.gold.v, 1), pill(m.gold.c)) +
     srow(t('d.brent'), fmt(m.brent.v, 1), pill(m.brent.c)) +
     srow(t('d.vix'), fmt(m.vix.v, 1), pill(m.vix.c)) +
     srow(t('d.dxy'), fmt(m.dxy.v, 1), pill(m.dxy.c)) + '</div>' +
 
-    '<div class="card wide"><h3>' + t('g.struct') + '</h3><div class="tiles">' +
+    '<div class="card half"><h3>' + t('g.struct') + '</h3><div class="tiles">' +
     '<div class="tile"><div class="l">' + t('d.short') + '</div><div class="v">' + fmt(m.short, 1) + '%</div><div class="s">' + t('s1.note2b') + '</div></div>' +
-    '<div class="tile"><div class="l">' + t('d.sbT') + '</div><div class="v">+' + fmtB(m.sbT) + '</div></div>' +
-    '<div class="tile"><div class="l">' + t('d.sbY') + '</div><div class="v">+' + fmtB(m.sbY) + '</div></div>' +
+    '<div class="tile"><div class="l">' + t('d.sb') + '</div><div class="v">+' + fmtB(m.sbT != null ? m.sbT : k.south) + '</div><div class="s">' + t('d.sbY') + ' +' + fmtB(m.sbY) + '</div></div>' +
     '</div></div>' +
 
-     '<div class="card full"><h3>' + t('g.perf') + ' %</h3>' +
+    '<div class="card full"><h3>' + t('g.perf') + ' %</h3>' +
     Object.keys(m.perf).map(function (ix) {
     var p = m.perf[ix];
     return '<div class="perf-row"><b>' + ix + '</b><div class="bars">' +
@@ -806,7 +816,7 @@ function renderMarket() {
     }).join('') + '</div></div>';
     }).join('') + '</div>' +
 
-     '<div class="card full"><h3>' + t('g.sector') + '</h3><div class="sector-heat">' +
+    '<div class="card full"><h3>' + t('g.sector') + '</h3><div class="sector-heat">' +
     m.sectors.map(function (s) {
     var tt = clamp((s.c + 2) / 4, 0, 1), hue = 145 - 137 * tt;
     var alpha = dark ? 0.2 : 0.15;
