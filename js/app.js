@@ -140,7 +140,7 @@ var FALLBACK = {
         { c:'0700', zh:'騰訊控股', en:'Tencent', px:458.2, chg:2.15, v:8, m:9, q:9, t:8, tags:{zh:['AI 概念'],en:['AI theme']}, note:{zh:'內置示範數據。',en:'Built-in demo data.'} },
         { c:'1299', zh:'友邦保險', en:'AIA', px:62.85, chg:0.88, v:6, m:5, q:9, t:5, tags:{zh:['質素之選'],en:['Quality']}, note:{zh:'內置示範數據。',en:'Built-in demo data.'} }
     ],
-    ai: { score:64,
+    ai: { score:64, stats:{ hit:58.3, covered:82 },
         lines:{ zh:['內置示範:模型顯示短線動能轉強,估值仍處十年中位數以下。'], en:['Built-in demo: short-term momentum improving; valuation below its 10-year median.'] },
         reports:[ { date:'2026-08-05', model:'Qwen3-Max', sent:'bull', conf:62, read:6,
             zhT:'內置示範報告:恒指情境推演', enT:'Built-in demo report: HSI scenarios',
@@ -719,6 +719,11 @@ function openRadarModal(stock) {
 var aiIdx = 0, typeTimer = null;
 function renderAI() {
     var ai = DATA.ai || FALLBACK.ai, sc = ai.score || 50;
+    var st = ai.stats || {};
+    var elHit = $('#stHit');
+    if (elHit) { elHit.dataset.to = st.hit != null ? st.hit : 0; if (st.hit == null) { elHit.textContent = '—'; elHit.dataset.done = '1'; } }
+    var elCov = $('#stCov');
+    if (elCov) { elCov.dataset.to = st.covered != null ? st.covered : 0; if (st.covered == null) { elCov.textContent = '—'; elCov.dataset.done = '1'; } }
     $('#gWord').textContent = sc >= 60 ? t('s3.bull') : (sc >= 45 ? t('s3.neutral') : t('s3.bear'));
     $('#aiCards').innerHTML = (ai.reports || []).map(function (r) {
         var sk = r.sent === 'bull' ? 's3.bull' : r.sent === 'bear' ? 's3.bear' : r.sent === 'caut' ? 's3.caut' : 's3.neutral';
