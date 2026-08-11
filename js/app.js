@@ -766,53 +766,57 @@ function typeLine() {
 }
 
 /* ---------- market data ---------- */
+/* REPLACE renderMarket in app.js */
 function renderMarket() {
     var m = DATA.macro, g = $('#mdGrid');
-    function srow(l, v, extra) { return '<div class="stat-row"><span class="l">' + l + '</span> <span class="v">' + v + (extra || '') + '</span></div>'; }
-    function pill(c) { return '<span class="chg ' + (c >= 0 ? 'up' : 'down') + '" style="font-size:11px">' + (c >= 0 ? '▲' : '▼') + fmt(Math.abs(c), 1) + '%</span>'; }
+    function srow(l, v, extra) { return '<div class="stat-row"><span class="l">' + l + '</span><span class="v">' + v + '</span>' + (extra || '') + '</div>'; }
+    function pill(c) { return '<span style="color:' + (c >= 0 ? 'var(--up)' : 'var(--down)') + '">' + (c >= 0 ? '▲' : '▼') + fmt(Math.abs(c), 1) + '%</span>'; }
     var dark = isDark(), pegPos = clamp((m.usdhkd - 7.75) / (0.1) * 100, 0, 100);
+   
     g.innerHTML =
-        '<div class="card rv"><h3>' + t('g.rates') + '</h3>' +
-        [['d.hO', m.hibor.o], ['d.h1', m.hibor.m1], ['d.h3', m.hibor.m3]].map(function (r) {
-            return '<div class="hrow"><span>' + t(r[0]) + '</span> <span class="track"><i class="fill" data-w="' + (r[1] / 5 * 100) + '"></i></span> <span class="v">' + fmt(r[1], 2) + '%</span></div>';
-        }).join('') +
-        srow(t('d.us10'), fmt(m.us10, 2) + '%') + '</div>' +
-        '<div class="card rv"><h3>' + t('g.fx') + '</h3>' +
-        srow(t('d.usdhkd'), fmt(m.usdhkd, 3)) +
-        '<div class="peg"><div class="peg-scale"><span class="peg-dot" style="left:' + pegPos + '%"></span></div>' +
-        '<div class="peg-lb"><span>' + t('d.pegb') + '</span> <span>' + t('d.pegs') + '</span></div></div>' +
-        srow(t('d.usdcnh'), fmt(m.usdcnh, 2)) + '</div>' +
-        '<div class="card rv"><h3>' + t('g.global') + '</h3>' +
-        srow(t('d.gold'), fmt(m.gold.v, 1), pill(m.gold.c)) +
-        srow(t('d.brent'), fmt(m.brent.v, 1), pill(m.brent.c)) +
-        srow(t('d.vix'), fmt(m.vix.v, 1), pill(m.vix.c)) +
-        srow(t('d.dxy'), fmt(m.dxy.v, 1), pill(m.dxy.c)) + '</div>' +
-        '<div class="card rv"><h3>' + t('g.struct') + '</h3>' +
-        '<div class="donut-wrap"><div class="donut" style="background:conic-gradient(var(--down) ' + m.short + '%,var(--line) 0)"><b class="num">' + fmt(m.short, 1) + '%</b></div>' +
-        '<div style="flex:1"><div class="stat-row" style="border:none;padding:2px 0"><span class="l">' + t('d.short') + '</span></div>' +
-        '<div style="font-size:11.5px;color:var(--muted)">' + t('s1.note2b') + '</div></div></div>' +
-        '<div class="tiles" style="margin-top:12px">' +
-        '<div class="tile"><div class="l">' + t('d.margin') + '</div><div class="v num">' + fmtB(m.margin) + '</div></div>' +
-        '<div class="tile"><div class="l">' + t('d.sbT') + '</div><div class="v num up">+' + fmtB(m.sbT) + '</div></div>' +
-        '<div class="tile"><div class="l">' + t('d.sbY') + '</div><div class="v num up">+' + fmtB(m.sbY) + '</div></div>' +
-        '<div class="tile"><div class="l">' + t('d.ipo') + '</div><div class="v num">' + fmtB(m.ipo.v) + '</div><div class="s up">▲ ' + m.ipo.yoy + '% ' + t('d.yoy') + '</div></div>' +
-        '</div></div>' +
-        '<div class="card wide rv"><h3>' + t('g.perf') + ' <small>%</small></h3>' +
-        Object.keys(m.perf).map(function (ix) {
-            var p = m.perf[ix];
-            return '<div class="perf-row"><b>' + ix + '</b><div class="bars">' +
-                [['d.m1', p.m1], ['d.m3', p.m3], ['d.ytd', p.ytd]].map(function (r) {
-                    return '<div class="pbar"><span>' + t(r[0]) + '</span> <span class="track"><i class="fill" data-w="' + clamp(Math.abs(r[1]) / 25 * 100, 2, 100) + '" style="background:' + (r[1] >= 0 ? 'var(--up)' : 'var(--down)') + '"></i></span> <span class="v ' + (r[1] >= 0 ? 'up' : 'down') + '">' + (r[1] >= 0 ? '+' : '') + fmt(r[1], 1) + '%</span></div>';
-                }).join('') + '</div></div>';
-        }).join('') + '</div>' +
-        '<div class="card full rv"><h3>' + t('g.sector') + '</h3><div class="sector-heat">' +
-        m.sectors.map(function (s) {
-            var tt = clamp((s.c + 2) / 4, 0, 1), hue = 145 - 137 * tt;
-            var alpha = dark ? 0.2 : 0.15;
-            var fg = dark ? 'hsl(' + hue + ' 85% 74%)' : 'hsl(' + hue + ' 70% 30%)';
-            return '<div class="scell" style="background:hsl(' + hue + ' 72% 46% / ' + alpha + ');color:' + fg + ';flex-grow:' + s.w + '" title="' + t('d.w') + ' ' + s.w + '%">' +
-                '<b>' + pick(s) + '</b> <span class="c">' + (s.c >= 0 ? '+' : '') + fmt(s.c, 1) + '%</span> <span class="w">' + t('d.w') + ' ' + s.w + '%</span></div>';
-        }).join('') + '</div></div>';
+    '<div class="card"><h3>' + t('g.rates') + '</h3>' +
+    [['d.hO', m.hibor.o], ['d.h1', m.hibor.m1], ['d.h3', m.hibor.m3]].map(function (r) {
+    return '<div class="hrow"><span>' + t(r[0]) + '</span><div class="track"><div class="fill" data-w="' + clamp(r[1] / 6 * 100, 0, 100) + '"></div></div><span class="v">' + fmt(r[1], 2) + '%</span></div>';
+    }).join('') +
+    srow(t('d.us10'), fmt(m.us10, 2) + '%') + '</div>' +
+
+     '<div class="card"><h3>' + t('g.fx') + '</h3>' +
+    srow(t('d.usdhkd'), fmt(m.usdhkd, 3)) +
+    '<div class="peg"><div class="peg-scale"><div class="peg-dot" style="left:' + pegPos + '%"></div></div><div class="peg-lb"><span>' + t('d.pegb') + '</span><span>' + t('d.pegs') + '</span></div></div>' +
+    srow(t('d.usdcnh'), fmt(m.usdcnh, 2)) + '</div>' +
+
+     '<div class="card"><h3>' + t('g.global') + '</h3>' +
+    srow(t('d.gold'), fmt(m.gold.v, 1), pill(m.gold.c)) +
+    srow(t('d.brent'), fmt(m.brent.v, 1), pill(m.brent.c)) +
+    srow(t('d.vix'), fmt(m.vix.v, 1), pill(m.vix.c)) +
+    srow(t('d.dxy'), fmt(m.dxy.v, 1), pill(m.dxy.c)) + '</div>' +
+
+     '<div class="card wide"><h3>' + t('g.struct') + '</h3><div class="tiles">' +
+      '<div class="tile"><div class="l">' + t('d.short') + '</div><div class="v">' + fmt(m.short, 1) + '%</div><div class="s">' + t('s1.note2b') + '</div></div>' +
+      '<div class="tile"><div class="l">' + t('d.margin') + '</div><div class="v">' + fmtB(m.margin) + '</div></div>' +
+      '<div class="tile"><div class="l">' + t('d.sbT') + '</div><div class="v">+' + fmtB(m.sbT) + '</div></div>' +
+      '<div class="tile"><div class="l">' + t('d.sbY') + '</div><div class="v">+' + fmtB(m.sbY) + '</div></div>' +
+      '<div class="tile"><div class="l">' + t('d.ipo') + '</div><div class="v">' + fmtB(m.ipo.v) + '</div><div class="s">▲ ' + m.ipo.yoy + '% ' + t('d.yoy') + '</div></div>' +
+     '</div></div>' +
+
+     '<div class="card full"><h3>' + t('g.perf') + ' %</h3>' +
+    Object.keys(m.perf).map(function (ix) {
+    var p = m.perf[ix];
+    return '<div class="perf-row"><b>' + ix + '</b><div class="bars">' +
+    [['d.m1', p.m1], ['d.m3', p.m3], ['d.ytd', p.ytd]].map(function (r) {
+    return '<div class="pbar"><span>' + t(r[0]) + '</span><div class="track"><div class="fill" data-w="' + clamp((r[1] + 20) / 40 * 100, 0, 100) + '" style="background:' + (r[1] >= 0 ? 'var(--up)' : 'var(--down)') + '"></div></div><span class="v">' + (r[1] >= 0 ? '+' : '') + fmt(r[1], 1) + '%</span></div>';
+    }).join('') + '</div></div>';
+    }).join('') + '</div>' +
+
+     '<div class="card full"><h3>' + t('g.sector') + '</h3><div class="sector-heat">' +
+    m.sectors.map(function (s) {
+    var tt = clamp((s.c + 2) / 4, 0, 1), hue = 145 - 137 * tt;
+    var alpha = dark ? 0.2 : 0.15;
+    var fg = dark ? 'hsl(' + hue + ' 85% 74%)' : 'hsl(' + hue + ' 70% 30%)';
+    return '<div class="scell" style="background:hsla(' + hue + ',75%,50%,' + alpha + ');color:' + fg + '">' +
+    '<b>' + pick(s) + '</b><span class="c">' + (s.c >= 0 ? '+' : '') + fmt(s.c, 1) + '%</span><span class="w">' + t('d.w') + ' ' + s.w + '%</span></div>';
+    }).join('') + '</div></div>';
+
     observe($('#panel-data'));
 }
 

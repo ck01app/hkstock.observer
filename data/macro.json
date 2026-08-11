@@ -11,19 +11,19 @@
   "usdhkd": 7.8453,
   "usdcnh": 6.7444,
   "gold": {
-    "v": 4431.0,
-    "c": 1.6
+    "v": 4433.8,
+    "c": 1.7
   },
   "brent": {
-    "v": 89.75,
+    "v": 89.7,
     "c": 2.3
   },
   "vix": {
-    "v": 15.49,
-    "c": 0.2
+    "v": 15.51,
+    "c": 0.3
   },
   "dxy": {
-    "v": 99.86,
+    "v": 99.88,
     "c": 0.1
   },
   "short": 11.0,
@@ -53,64 +53,118 @@
   },
   "sectors": [
     {
-      "zh": "資訊科技",
-      "en": "Info Tech",
-      "w": 25,
-      "c": 1.8
+      "zh": "Biotechnology",
+      "en": "Biotechnology",
+      "w": 43.1,
+      "c": 1.11
     },
     {
-      "zh": "金融業",
-      "en": "Financials",
-      "w": 28,
-      "c": -0.4
+      "zh": "Pharmaceuticals",
+      "en": "Pharmaceuticals",
+      "w": 18.4,
+      "c": -0.04
     },
     {
-      "zh": "非必需消費",
-      "en": "Cons. Discret.",
-      "w": 10,
-      "c": 1.2
+      "zh": "Oil & Gas Producers",
+      "en": "Oil & Gas Producers",
+      "w": 10.1,
+      "c": 2.45
     },
     {
-      "zh": "必需消費",
-      "en": "Cons. Staples",
-      "w": 6,
-      "c": -0.3
+      "zh": "Energy Storage Systems",
+      "en": "Energy Storage Systems",
+      "w": 5.9,
+      "c": 1.64
     },
     {
-      "zh": "地產建築",
-      "en": "Properties",
-      "w": 8,
-      "c": -0.8
+      "zh": "Application Software",
+      "en": "Application Software",
+      "w": 3.7,
+      "c": 0.0
     },
     {
-      "zh": "能源",
-      "en": "Energy",
-      "w": 6,
-      "c": 0.6
+      "zh": "Engineering & Construction",
+      "en": "Engineering & Construction",
+      "w": 2.7,
+      "c": 1.54
     },
     {
-      "zh": "電訊",
-      "en": "Telecom",
-      "w": 6,
-      "c": 0.2
+      "zh": "Apparel Manufacturing",
+      "en": "Apparel Manufacturing",
+      "w": 1.9,
+      "c": 0.85
     },
     {
-      "zh": "醫療保健",
-      "en": "Healthcare",
-      "w": 5,
-      "c": -0.5
+      "zh": "Oil & Gas Services",
+      "en": "Oil & Gas Services",
+      "w": 1.7,
+      "c": 0.56
     },
     {
-      "zh": "公用事業",
-      "en": "Utilities",
-      "w": 4,
-      "c": 0.1
+      "zh": "Catering",
+      "en": "Catering",
+      "w": 1.6,
+      "c": 0.14
     },
     {
-      "zh": "綜合企業",
-      "en": "Conglomerates",
-      "w": 2,
-      "c": -0.2
+      "zh": "Entertainment",
+      "en": "Entertainment",
+      "w": 1.5,
+      "c": 1.16
+    },
+    {
+      "zh": "Gas Utilities",
+      "en": "Gas Utilities",
+      "w": 1.5,
+      "c": 0.11
+    },
+    {
+      "zh": "packaged food",
+      "en": "packaged food",
+      "w": 1.4,
+      "c": -0.13
+    },
+    {
+      "zh": "Resorts & Casinos",
+      "en": "Resorts & Casinos",
+      "w": 1.3,
+      "c": -0.05
+    },
+    {
+      "zh": "Skincare and cosmetics",
+      "en": "Skincare and cosmetics",
+      "w": 1.1,
+      "c": 0.01
+    },
+    {
+      "zh": "Consumer Electronics",
+      "en": "Consumer Electronics",
+      "w": 0.8,
+      "c": -0.13
+    },
+    {
+      "zh": "Meat & Poultry",
+      "en": "Meat & Poultry",
+      "w": 0.7,
+      "c": 2.02
+    },
+    {
+      "zh": "Procurement & Supply Chain Management",
+      "en": "Procurement & Supply Chain Management",
+      "w": 0.7,
+      "c": 0.74
+    },
+    {
+      "zh": "Alternative/Renewable Energy",
+      "en": "Alternative/Renewable Energy",
+      "w": 0.7,
+      "c": 0.22
+    },
+    {
+      "zh": "Credit Services",
+      "en": "Credit Services",
+      "w": 0.5,
+      "c": 0.02
     }
   ]
 }
