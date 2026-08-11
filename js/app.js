@@ -346,42 +346,65 @@ function applyI18nBadge() {
     }
 }
 
-/* Point 10: options strike wall (rev2: centred HSI, compact neutral labels) */
+/* Point 10: options strike wall (rev5: inline styles = cascade-proof) */
 function renderOptions() {
   var card = $('#optCard'); if (!card) return;
   var o = DATA.options;
   if (!o) { card.style.display = 'none'; return; }
   card.style.display = '';
+  card.style.height = 'auto'; card.style.overflow = 'visible';
 
   var h = DATA.hsi;
   var months = [t('s1.opts.m0'), t('s1.opts.m1'), t('s1.opts.m2')];
 
-  /* Symmetric scale: farthest strike on either side → HSI line at exactly 50% */
+  /* symmetric scale → HSI line at exactly 50% */
   var dev = 0, i;
   for (i = 0; i < 3; i++) {
     if (o['call_strike_' + i] != null) dev = Math.max(dev, Math.abs(o['call_strike_' + i] - h.px));
     if (o['put_strike_' + i] != null)  dev = Math.max(dev, Math.abs(o['put_strike_' + i] - h.px));
   }
-  dev = (dev || 500) * 1.15;                       /* 15% breathing room each side */
+  dev = (dev || 500) * 1.15;
   var minS = h.px - dev, range = dev * 2;
   function pos(v)  { return (v - minS) / range * 100; }
-  function lpos(v) { return Math.max(16, Math.min(84, pos(v))); }  /* keep labels inside card */
+  function lpos(v) { return Math.max(16, Math.min(84, pos(v))); }
   function arrow(v){ return v > 0 ? '↑' : (v < 0 ? '↓' : '—'); }
 
-  var html = '<div class="opt-hsi"><span>HSI ' + fmt(h.px, 0) + '</span></div>';
+  var MONO = 'font-family:IBM Plex Mono,ui-monospace,monospace;font-size:10.5px;font-weight:600;letter-spacing:-.2px;color:var(--ink)';
+  var WALL = 'position:absolute;top:-3px;bottom:-3px;width:3px;margin-left:-1.5px;border-radius:2px;background:var(--ink);opacity:.85';
+  var GRAD = 'linear-gradient(90deg,' +
+    'color-mix(in srgb, var(--down) 16%, transparent) 0%,' +
+    'color-mix(in srgb, var(--down) 55%, transparent) 50%,' +
+    'color-mix(in srgb, var(--up) 55%, transparent) 50%,' +
+    'color-mix(in srgb, var(--up) 14%, transparent) 100%)';
+
+  var rows = $('#optRows');
+  rows.style.cssText = 'position:relative;display:flex;flex-direction:column;gap:44px;padding:26px 0 4px;height:auto;overflow:visible';
+
+  var html = '<div style="position:absolute;top:22px;bottom:6px;left:50%;width:0;border-left:2px dashed var(--accent);z-index:2;pointer-events:none">' +
+    '<span style="position:absolute;top:-20px;left:0;transform:translateX(-50%);white-space:nowrap;color:var(--accent);font-weight:700;font-size:11.5px">HSI ' + fmt(h.px, 0) + '</span></div>';
 
   for (i = 0; i < 3; i++) {
     var cs = o['call_strike_' + i], ps = o['put_strike_' + i];
     var cOi = o['call_oi_chg_' + i], pOi = o['put_oi_chg_' + i];
-    html += '<div class="opt-row"><div class="opt-month">' + months[i] + '</div><div class="opt-bar">';
-    if (ps != null) html += '<span class="opt-wall" style="left:' + pos(ps).toFixed(2) + '%"></span>' +
-      '<span class="opt-lbl put" style="left:' + lpos(ps).toFixed(2) + '%">' + Math.round(ps) +
-      ' <i>' + arrow(pOi) + Math.abs(pOi || 0) + '</i></span>';
-    if (cs != null) html += '<span class="opt-wall" style="left:' + pos(cs).toFixed(2) + '%"></span>' +
-      '<span class="opt-lbl call" style="left:' + lpos(cs).toFixed(2) + '%">' + Math.round(cs) +
-      ' <i>' + arrow(cOi) + Math.abs(cOi || 0) + '</i></span>';
+
+    html += '<div style="position:relative;height:auto;overflow:visible">';
+    html += '<div style="position:static;margin:0 0 8px;font-size:12px;color:var(--muted);letter-spacing:.4px">' + months[i] + '</div>';
+    html += '<div style="position:relative;height:16px;border-radius:9px;background:' + GRAD + '">';
+
+    if (ps != null) {
+      html += '<span style="' + WALL + ';left:' + pos(ps).toFixed(2) + '%"></span>';
+      html += '<span style="position:absolute;top:calc(100% + 6px);left:' + lpos(ps).toFixed(2) + '%;transform:translateX(calc(-100% - 5px));white-space:nowrap;' + MONO + '">' +
+        Math.round(ps) + ' <i style="font-style:normal;font-weight:500;color:var(--muted)">' + arrow(pOi) + Math.abs(pOi || 0) + '</i></span>';
+    }
+    if (cs != null) {
+      html += '<span style="' + WALL + ';left:' + pos(cs).toFixed(2) + '%"></span>';
+      html += '<span style="position:absolute;top:calc(100% + 6px);left:' + lpos(cs).toFixed(2) + '%;transform:translateX(5px);white-space:nowrap;' + MONO + '">' +
+        Math.round(cs) + ' <i style="font-style:normal;font-weight:500;color:var(--muted)">' + arrow(cOi) + Math.abs(cOi || 0) + '</i></span>';
+    }
+
+    html += '</div></div>';
   }
-  $('#optRows').innerHTML = html;
+  rows.innerHTML = html;
 }
 
 /* ---------- canvas chart (Point 6, 8: candlestick + futures line + turnover histogram, daily only) ---------- */
