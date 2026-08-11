@@ -149,11 +149,11 @@ var FALLBACK = {
             zhA:'未能載入數據檔時顯示的示範內容。', enA:'Placeholder shown when the data file cannot be loaded.',
             tags:{zh:['示範'],en:['Demo']} } ] },
     macro: {
-        hibor:{o:3.92,m1:3.86,m3:3.71}, us10:4.28, usdhkd:7.812, usdcnh:7.14,
-        gold:{v:2412.5,c:0.4}, brent:{v:78.4,c:-0.6}, vix:{v:14.2,c:-3.1}, dxy:{v:102.8,c:0.1},
-        short:16.8, margin:2084, sbT:92.4, sbY:6128, ipo:{v:896,yoy:48},
-        perf:{ HSI:{m1:3.2,m3:8.9,ytd:14.6}, HSTECH:{m1:5.1,m3:12.4,ytd:21.3}, HSCEI:{m1:2.8,m3:7.5,ytd:12.9} },
-        sectors:[ {zh:'資訊科技',en:'Info Tech',w:25,c:1.8},{zh:'金融業',en:'Financials',w:28,c:-0.4},{zh:'能源',en:'Energy',w:6,c:0.6},{zh:'地產建築',en:'Properties',w:8,c:-0.8} ]
+    hibor:{o:3.92,m1:3.86,m3:3.71}, us10:4.28, usdhkd:7.812, usdcnh:7.14,
+    gold:{v:2412.5,c:0.4}, brent:{v:78.4,c:-0.6}, vix:{v:14.2,c:-3.1}, dxy:{v:102.8,c:0.1},
+    short:16.8, sbT:92.4, sbY:6128,
+    perf:{ HSI:{m1:3.2,m3:8.9,ytd:14.6}, HSTECH:{m1:5.1,m3:12.4,ytd:21.3}, HSCEI:{m1:2.8,m3:7.5,ytd:12.9} },
+    sectors:[ {zh:'資訊科技',en:'Info Tech',w:25,c:1.8},{zh:'金融業',en:'Financials',w:28,c:-0.4},{zh:'能源',en:'Energy',w:6,c:0.6},{zh:'地產建築',en:'Properties',w:8,c:-0.8} ]
     },
     options: null,
     hsi_hist: null,
@@ -791,13 +791,11 @@ function renderMarket() {
     srow(t('d.vix'), fmt(m.vix.v, 1), pill(m.vix.c)) +
     srow(t('d.dxy'), fmt(m.dxy.v, 1), pill(m.dxy.c)) + '</div>' +
 
-     '<div class="card wide"><h3>' + t('g.struct') + '</h3><div class="tiles">' +
-      '<div class="tile"><div class="l">' + t('d.short') + '</div><div class="v">' + fmt(m.short, 1) + '%</div><div class="s">' + t('s1.note2b') + '</div></div>' +
-      '<div class="tile"><div class="l">' + t('d.margin') + '</div><div class="v">' + fmtB(m.margin) + '</div></div>' +
-      '<div class="tile"><div class="l">' + t('d.sbT') + '</div><div class="v">+' + fmtB(m.sbT) + '</div></div>' +
-      '<div class="tile"><div class="l">' + t('d.sbY') + '</div><div class="v">+' + fmtB(m.sbY) + '</div></div>' +
-      '<div class="tile"><div class="l">' + t('d.ipo') + '</div><div class="v">' + fmtB(m.ipo.v) + '</div><div class="s">▲ ' + m.ipo.yoy + '% ' + t('d.yoy') + '</div></div>' +
-     '</div></div>' +
+    '<div class="card wide"><h3>' + t('g.struct') + '</h3><div class="tiles">' +
+    '<div class="tile"><div class="l">' + t('d.short') + '</div><div class="v">' + fmt(m.short, 1) + '%</div><div class="s">' + t('s1.note2b') + '</div></div>' +
+    '<div class="tile"><div class="l">' + t('d.sbT') + '</div><div class="v">+' + fmtB(m.sbT) + '</div></div>' +
+    '<div class="tile"><div class="l">' + t('d.sbY') + '</div><div class="v">+' + fmtB(m.sbY) + '</div></div>' +
+    '</div></div>' +
 
      '<div class="card full"><h3>' + t('g.perf') + ' %</h3>' +
     Object.keys(m.perf).map(function (ix) {
