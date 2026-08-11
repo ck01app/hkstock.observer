@@ -733,8 +733,10 @@ function renderAI() {
             '<h4>' + pick({ zh: r.zhT, en: r.enT }) + '</h4>' +
             '<p>' + pick({ zh: r.zhA, en: r.enA }) + '</p>' +
             '<div><div style="display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-bottom:4px"><span>' + t('s3.conf') + '</span> <b class="num">' + r.conf + '%</b></div><div class="conf"><i data-w="' + r.conf + '"></i></div></div>' +
-            '<div class="meta"><span>📅 ' + r.date + '</span> <span>⏱ ' + r.read + ' ' + t('s3.min') + '</span>' + (pick(r.tags) || []).map(function (g) { return ' <span>#' + g + '</span>'; }).join('') + '</div>' +
-            '<div class="foot"><a href="#" data-demo>' + t('s3.read') + ' →</a></div></div>';
+            '<div class="meta"><span>📅 ' + r.date + '</span> <span>⏱ ' + r.read + ' ' + t('s3.min') + '</span>' + 
+            (pick(r.tags) || []).map(function (g) { return ' <span>#' + g + '</span>'; }).join('') + 
+            '</div>' +
+            '</div>';
     }).join('');
     observe($('#panel-ai'));
     typeLine();
@@ -1019,10 +1021,6 @@ function bindEvents() {
     });
     /* AI */
     $('#regenBtn').onclick = function () { aiIdx++; typeLine(); };
-    $('#aiCards').addEventListener('click', function (e) {
-        var a = e.target.closest('[data-demo]'); if (!a) return;
-        e.preventDefault(); toast(t('toast.report'));
-    });
     /* quotes */
     $('#qPrev').onclick = function () { showQuote(qIdx - 1); };
     $('#qNext').onclick = function () { showQuote(qIdx + 1); };
