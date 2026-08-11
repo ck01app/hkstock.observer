@@ -2,84 +2,82 @@
   "score": 45,
   "lines": {
     "zh": [
-      "AI 綜合情緒審慎偏淡（45/100）：恒指收報 25,873.84，跌 0.25%。",
-      "市場廣度：上升 33 家、下跌 56 家，拋壓仍待消化。",
-      "大市成交 705 億港元，氣氛觀望，資金入市意欲一般。",
-      "北水連續 9 日淨流入（今日 +92.4 億），南向支撐持續。",
-      "期權牆：23,400 一帶見 Put 支撐，26,200 為短線 Call 牆阻力。",
-      "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
+      "恒生指數微跌 0.25% 收於 25,873.84 点，市場情緒偏向審慎。",
+      "市場廣度呈現弱勢，下跌個股 56 家，多於上升個股 33 家。",
+      "成交額維持在 705 億港元，市場流動性表現平穩。",
+      "北水資金持續強勢，今日淨流入 92 億港元，已連續 9 日增持。",
+      "期權市場顯示下方支撐於 23,400 点，上方阻力位於 26,200 点。"
     ],
     "en": [
-      "AI sentiment Cautiously bearish (45/100): HSI closed at 25,873.84, down 0.25%.",
-      "Breadth: 33 advancers vs 56 decliners — selling pressure still to digest.",
-      "Turnover HK$70.5B — cautious tone, modest participation.",
-      "Southbound funds: 9-day net inflow streak (today +HK$9.2B) — persistent support.",
-      "Options wall: put support near 23,400; call resistance at 26,200.",
-      "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
+      "HSI closed at 25,873.84, down 0.25% amid cautious sentiment.",
+      "Market breadth remains weak with 56 losers against 33 gainers.",
+      "Market turnover recorded at HK$70.5B, showing stable liquidity.",
+      "Southbound flows continue strong with a 9-day net inflow of HK$9.2B.",
+      "Options walls positioned at 23,400 (Put) and 26,200 (Call)."
     ]
   },
   "reports": [
     {
-      "sent": "neutral",
-      "zhT": "恒指區間震盪：等待方向選擇",
-      "enT": "HSI range-bound: awaiting directional cue",
-      "zhA": "指數於支撐與阻力之間徘徊，板塊輪動偏快。突破需見成交與資金共振；未突破前以區間思路操作，聚焦基本面穩健的龍頭。",
-      "enA": "The index oscillates between support and resistance with fast sector rotation. A breakout needs volume and flow confirmation; until then trade the range and focus on fundamentally solid leaders.",
+      "zhT": "趨勢與技術分析",
+      "enT": "Trend and Technical Analysis",
+      "zhA": "恒指小幅回調，市場廣度顯示下跌個股佔優。指數目前在震盪區間內運行。",
+      "enA": "HSI saw a slight pullback with negative breadth as decliners outnumbered gainers. The index is trading within a consolidation range.",
       "tags": {
         "zh": [
-          "大市趨勢",
-          "技術分析"
+          "恒生指數",
+          "市場廣度"
         ],
         "en": [
-          "Market Trend",
-          "Technicals"
+          "HSI",
+          "Market Breadth"
         ]
       },
+      "sent": "neutral",
       "date": "2026-08-11",
-      "model": "HK-Observer-V2",
-      "conf": 83,
+      "model": "Gemma-4-26b-it",
+      "conf": 80,
       "read": 3
     },
     {
+      "zhT": "資金流向與北水動向",
+      "enT": "Capital Flows and Southbound Trends",
+      "zhA": "南向資金展現強勁買盤，今日淨流入 92 億港元。這已是連續第九個交易日淨流入。",
+      "enA": "Southbound capital showed strong buying with a HK$9.2B net inflow today. This marks the 9th consecutive day of net inflows.",
+      "tags": {
+        "zh": [
+          "北水",
+          "資金流向"
+        ],
+        "en": [
+          "Southbound Flows",
+          "Capital Inflow"
+        ]
+      },
       "sent": "bull",
-      "zhT": "資金為王：北水連續淨流入提供底氣",
-      "enT": "Flow is king: southbound streak underpins the market",
-      "zhA": "北水連續 9 日淨流入，為調整提供緩衝。資金之選與機構支撐板塊可望領先；若流入中斷，短線或需回調消化。",
-      "enA": "A 9-day southbound net-inflow streak cushions pullbacks. Capital picks and institutionally supported names should lead; an interruption would invite a short-term digestion.",
-      "tags": {
-        "zh": [
-          "資金流向",
-          "北水"
-        ],
-        "en": [
-          "Capital Flow",
-          "Southbound"
-        ]
-      },
       "date": "2026-08-11",
-      "model": "HK-Observer-V2",
-      "conf": 82,
+      "model": "Gemma-4-26b-it",
+      "conf": 78,
       "read": 3
     },
     {
-      "sent": "neutral",
-      "zhT": "期權牆解讀：26,200 為短線磁石",
-      "enT": "Options read: 26,200 as the near-term magnet",
-      "zhA": "Call 牆集中於 26,200，Put 支撐見於 23,400；指數大概率於兩牆之間運行，關注 OI 變化較快的一側所透露的多空態度。",
-      "enA": "Call wall clustered at 26,200, put support at 23,400. The index is likely to trade between the walls; watch which side's OI builds faster for directional clues.",
+      "zhT": "期權與估值觀察",
+      "enT": "Options and Valuation Observation",
+      "zhA": "期權行使價牆顯示 23,400 為重要支撐，26,200 為上方阻力。市場波動預期受限。",
+      "enA": "Options walls suggest key support at 23,400 and resistance at 26,200. Market volatility remains contained within these levels.",
       "tags": {
         "zh": [
           "期權牆",
-          "技術分析"
+          "阻力與支撐"
         ],
         "en": [
           "Options Wall",
-          "Technicals"
+          "Support and Resistance"
         ]
       },
+      "sent": "caut",
       "date": "2026-08-11",
-      "model": "HK-Observer-V2",
-      "conf": 79,
+      "model": "Gemma-4-26b-it",
+      "conf": 71,
       "read": 5
     }
   ],
