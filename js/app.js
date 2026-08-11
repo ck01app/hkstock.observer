@@ -904,10 +904,8 @@ function renderFooterLinks() {
     $('#fLinks').innerHTML = TABS.map(function (id) {
         return '<li><a href="#' + id + '" data-goto="' + id + '">' + t('nav.' + id) + '</a></li>';
     }).join('') +
-    '<li><a href="#" id="lnDisc">' + t('f.disc') + '</a></li>' +
-    '<li><a href="#" id="lnCt">' + t('f.ctBtn') + '</a></li>';
-    $('#lnDisc').onclick = function (e) { e.preventDefault(); openModal('#modalDisc'); };
-    $('#lnCt').onclick = function (e) { e.preventDefault(); openModal('#modalCt'); };
+   '<a href="#" id="lnDisc">' + t('f.disc') + '</a>\n';
+   $('#lnDisc').onclick = function (e) { e.preventDefault(); openModal('#modalDisc'); };
 }
 
 function odo(el, val) {
@@ -1042,20 +1040,6 @@ function bindEvents() {
         if (e.key === 'Escape') $$('.mback.open').forEach(closeModal);
     });
     $('#btnDisc').onclick = function () { openModal('#modalDisc'); };
-    $('#btnCt').onclick = function () { openModal('#modalCt'); };
-    /* contact form */
-    $('#ctForm').addEventListener('submit', function (e) {
-        e.preventDefault();
-        var ok = true;
-        function chk(sel, fn) {
-            var inp = $(sel), f = inp.closest('.field'), bad = !fn(inp.value.trim());
-            f.classList.toggle('bad', bad); if (bad) ok = false;
-        }
-        chk('#cName', function (v) { return v.length > 0; });
-        chk('#cMail', function (v) { return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v); });
-        chk('#cMsg', function (v) { return v.length > 0; });
-        if (ok) { closeModal($('#modalCt')); e.target.reset(); toast(t('form.ok')); }
-    });
     /* back to top */
     addEventListener('scroll', function () { $('#toTop').classList.toggle('show', scrollY > 600); }, { passive: true });
     $('#toTop').onclick = function () { scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' }); };
