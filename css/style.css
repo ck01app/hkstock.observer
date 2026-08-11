@@ -429,4 +429,43 @@ footer{position:relative;z-index:2;background:var(--panel);border-top:1px solid 
 #optRows .opt-lbl.call{transform:translateX(5px)}
 #optRows .opt-lbl i{font-style:normal;font-weight:500;color:var(--muted)}
 
+/* ---------- final spacing tweaks ---------- */
+/* breathing room between last cards and the disclaimer bar */
+.risk-strip{margin-top:20px}
+/* tighter footer: less air above the columns and below the copyright row */
+footer{padding-top:20px;padding-bottom:20px}
 
+/* ---------- footer app promo ---------- */
+.app-promo{position:relative;border:1px solid color-mix(in srgb, var(--gold) 45%, transparent);
+  border-radius:14px;padding:14px 14px 12px;
+  background:linear-gradient(160deg, color-mix(in srgb, var(--gold) 14%, transparent),
+    color-mix(in srgb, var(--accent) 8%, transparent) 60%, transparent)}
+.app-promo h4{display:flex;align-items:center;gap:8px;margin:0 0 6px}
+.app-promo p{margin:0 0 4px;font-size:12.5px;color:var(--muted)}
+.promo-badge{margin-left:auto;font-size:10px;font-weight:700;letter-spacing:.6px;color:#fff;
+  background:linear-gradient(90deg,var(--gold),var(--accent));padding:2px 9px;border-radius:99px}
+@media (prefers-reduced-motion: no-preference){
+  .promo-badge::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;
+    background:#fff;margin-right:5px;animation:pb 1.6s infinite}
+  @keyframes pb{0%,100%{opacity:1}50%{opacity:.35}}
+}
+.app-cta{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;
+  background:color-mix(in srgb, var(--ink) 6%, transparent);border:1px solid var(--line);
+  text-decoration:none;color:var(--ink);margin-top:8px;
+  transition:transform .18s,border-color .18s,background .18s}
+.app-cta:hover{transform:translateY(-2px);border-color:var(--gold);
+  background:color-mix(in srgb, var(--gold) 12%, transparent)}
+.app-cta .app-ic{flex:0 0 30px;height:30px;display:grid;place-items:center;border-radius:8px;
+  background:linear-gradient(135deg,var(--gold),var(--accent));font-size:14px;color:#fff}
+.app-cta.yt .app-ic{background:linear-gradient(135deg,#ff0000,#b31212)}
+.app-cta-t{display:flex;flex-direction:column;line-height:1.15}
+.app-cta-t b{font-size:13px}
+.app-cta-t i{font-style:normal;font-size:11px;color:var(--muted)}
+.app-cta .app-arrow{margin-left:auto;color:var(--gold);font-weight:700;transition:transform .18s}
+.app-cta:hover .app-arrow{transform:translateX(3px)}
+.f-odo{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+
+/* ---------- footer grid: even 4 columns ---------- */
+.f-grid{grid-template-columns:repeat(4,1fr);gap:32px}
+@media (max-width:960px){.f-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.f-grid{grid-template-columns:1fr}}

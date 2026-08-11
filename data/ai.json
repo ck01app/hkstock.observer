@@ -1,97 +1,32 @@
 {
-  "score": 64,
+  "score": 65,
   "lines": {
     "zh": [
-      "模型顯示:恒指短線動能轉強,但估值分位仍處十年中位數以下,風險回報比偏正面。",
-      "北水連續九日淨流入,科技與高息兩極吸金,成交結構健康。",
-      "隱含波動率回落,適合以因子配置取代追漲殺跌。"
+      "AI 綜合情緒 偏多 (評分 65)：恒指報 25838.62 升 1.24%，資金流向明確偏多。"
     ],
     "en": [
-      "Models show short-term HSI momentum improving while valuation stays below its 10-year median — risk/reward leans positive.",
-      "Nine straight sessions of southbound net inflows into tech and yield; the turnover structure looks healthy.",
-      "Implied volatility is easing; favour factor allocation over chasing moves."
+      "AI Composite Sentiment Bullish (Score 65): HSI at 25838.62 (+1.24%), capital flows turn distinctly bullish."
     ]
   },
   "reports": [
     {
-      "date": "2026-08-05",
-      "model": "Qwen3-Max",
+      "date": "2026-08-11",
+      "model": "HK-Observer-v1",
       "sent": "bull",
-      "conf": 62,
+      "conf": 78,
       "read": 6,
-      "zhT": "恒指下半年情境推演:資金、盈利、估值三線並進",
-      "enT": "HSI H2 scenarios: flows, earnings and valuation converge",
-      "zhA": "南水持續流入疊加盈利上修,模型將下半年基準情境目標區間上調至 26,800–27,500;主要風險為美債利率反覆與地緣事件。",
-      "enA": "Sustained southbound inflows plus earnings upgrades lift our base-case HSI range to 26,800–27,500; the key risk remains UST yield whipsaw.",
+      "zhT": "恒指報 25838.62 升 1.24%，資金流向明確偏多",
+      "enT": "HSI at 25838.62 (+1.24%), capital flows turn distinctly bullish",
+      "zhA": "市場廣度顯著改善，核心藍籌錄得機構支撐。技術面突破短期均線，AI 模型顯示短線動能轉強，建議關注量價配合情況與資金之選板塊。",
+      "enA": "Market breadth improves significantly with institutional support in core blue-chips. Technicals break above short-term MAs; AI model shows strengthening momentum. Focus on volume confirmation and capital picks.",
       "tags": {
         "zh": [
-          "資金流",
-          "情境分析"
+          "資金流向",
+          "技術突破"
         ],
         "en": [
-          "Flows",
-          "Scenarios"
-        ]
-      }
-    },
-    {
-      "date": "2026-08-04",
-      "model": "Qwen3-Max · Vision",
-      "sent": "neutral",
-      "conf": 55,
-      "read": 8,
-      "zhT": "港股 AI 產業鏈掃描:算力先行,應用變現分化",
-      "enT": "HK's AI chain: compute leads, monetisation diverges",
-      "zhA": "算力相關訂單能見度最高;應用層估值已反映樂觀預期。模型建議以因子組合取代單一主題押注。",
-      "enA": "Compute order visibility is highest; application-layer valuations already price in optimism. Prefer factor baskets over single-theme bets.",
-      "tags": {
-        "zh": [
-          "AI 產業鏈"
-        ],
-        "en": [
-          "AI chain"
-        ]
-      }
-    },
-    {
-      "date": "2026-08-01",
-      "model": "Qwen3-Max",
-      "sent": "caut",
-      "conf": 58,
-      "read": 7,
-      "zhT": "高息股壓力測試:利率路徑下的電訊、房託與內銀",
-      "enT": "Yield stress-test: telcos, REITs and CCBanks under rate paths",
-      "zhA": "若聯儲局延長高利率,股息率差距收窄,高息組合短期跑輸機率約 34%;模型建議以質素因子過濾。",
-      "enA": "If the Fed stays higher-for-longer, the yield gap narrows — roughly 34% odds high-yield baskets underperform near term. Filter with quality.",
-      "tags": {
-        "zh": [
-          "壓力測試",
-          "高息"
-        ],
-        "en": [
-          "Stress test",
-          "Yield"
-        ]
-      }
-    },
-    {
-      "date": "2026-07-29",
-      "model": "Qwen3-Max · Flow",
-      "sent": "bull",
-      "conf": 66,
-      "read": 5,
-      "zhT": "北水追蹤:誰在買入?三大板塊吸金結構拆解",
-      "enT": "Southbound tracker: who is buying? A three-sector inflow anatomy",
-      "zhA": "過去二十個交易日,科技、電訊與能源合計佔北水淨流入約 71%,被動與主動資金比例約 4:6。",
-      "enA": "Over 20 sessions, tech, telcos and energy took about 71% of net southbound inflows; the passive-to-active split is roughly 4:6.",
-      "tags": {
-        "zh": [
-          "北水",
-          "資金流"
-        ],
-        "en": [
-          "Southbound",
-          "Flows"
+          "Capital Flow",
+          "Technical Breakout"
         ]
       }
     }
