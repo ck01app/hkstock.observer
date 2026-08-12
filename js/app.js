@@ -63,7 +63,7 @@ zh:{
 'f.ctBtn':'發送訊息','f.disc':'免責聲明','f.discShort':'本網站內容僅供參考,不構成任何投資建議。投資涉及風險。',
 'f.discLink':'閱讀完整免責聲明 →','f.dataNote':'數據於每個交易日收市後由自動化流程生成並更新。',
 'f.discLong':'本網站所載一切內容僅供參考及教育用途,並不構成任何投資建議、要約、招攬或推薦。證券及衍生工具價格可升可跌,投資者或會損失全部本金。過往表現並非未來表現的指標。閣下應按本身的投資目標、財務狀況及風險承受能力,尋求獨立專業意見。本網站概不就因使用本網站內容而引致的任何損失承擔責任。','f.visits':'累計訪客','f.today':'今日到訪','f.riskShort':'投資涉及風險,證券價格可升可跌,過往表現並非未來表現的指標。','f.dataUpdate':'數據於每個交易日收市後由自動化流程更新。','f.rights':'保留所有權利','f.made':'以 Vanilla JS 建構 · Built with vanilla JS','f.cf':'資金流向','f.bq':'經紀掛單','f.fn':'基本面','f.tc':'技術面','f.vp':'量價形態',
-'flt.cf':'資金之選','flt.bq':'機構支撐','flt.fn':'價值首選','flt.tc':'趨勢突破','flt.vp':'量價異動','common.wip':'網站建設中，尚未正式開放，數據僅供測試',
+'flt.cf':'資金之選','flt.bq':'機構支撐','flt.fn':'價值首選','flt.tc':'趨勢突破','flt.vp':'量價異動',
 's2.signals':'觸發信號',
 'm.disc.title':'免責聲明及風險警告','m.ct.title':'聯絡我們','m.ct.note':'歡迎提供意見或查詢;亦可直接電郵 hello@hkstock.observer。',
 'form.name':'姓名','form.email':'電郵','form.msg':'內容','form.send':'發送訊息','form.nameErr':'請輸入姓名','form.emailErr':'請輸入有效電郵',
@@ -117,7 +117,6 @@ en:{
 'f.appsSup':'App Support Page','f.appsSupSub':'Browse all apps','f.appsVid':'YouTube Demo Videos','f.appsVidSub':'Watch demos in action','f.links':'Quick Links','f.contact':'Contact Us',
 'f.ctBtn':'Send message','f.disc':'Disclaimer','f.discShort':'Content is for reference only and is not investment advice. Investment involves risks.','f.discLink':'Read full disclaimer →','f.dataNote':'Data is generated and updated automatically after each trading day closes.','f.discLong':'All content on this website is provided for reference and educational purposes only and does not constitute investment advice, an offer, solicitation or recommendation. Prices of securities and derivatives may go up or down; investors may lose their entire capital. Past performance is not indicative of future results. You should seek independent professional advice suited to your objectives, financial situation and risk tolerance. The website and its operators accept no liability for any loss arising from the use of its content.','f.visits':'Total visitors','f.today':'Visitors today','f.riskShort':'Investment involves risks. Prices may go up or down; past performance is not indicative of future results.','f.dataUpdate':'Data is refreshed automatically after each trading day closes.','f.rights':'All rights reserved','f.made':'Built with vanilla JS','f.cf':'Capital Flow','f.bq':'Broker Queue','f.fn':'Fundamentals','f.tc':'Technicals','f.vp':'Volume-Price',
 'flt.cf':'Capital Picks','flt.bq':'Inst. Support','flt.fn':'Value Picks','flt.tc':'Trend Breakouts','flt.vp':'Vol-Price Anomaly',
-'common.wip':'Under construction — not yet launched. Data for testing only.',
 's2.signals':'Triggered Signals',
 'm.disc.title':'Disclaimer & Risk Warning','m.ct.title':'Contact Us',
 'm.ct.note':'Questions and feedback welcome — or email hello@hkstock.observer directly.','form.name':'Name',
@@ -1099,12 +1098,16 @@ function bindEvents() {
 
 /* ---------------- AdSense slots ---------------- */
 function initAds() {
-    $$('.ad-slot').forEach(function (el) {
-    if (el.dataset.pushed) return;
-    if (el.offsetParent === null) return;
-    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); el.dataset.pushed = '1'; } catch (e) {}
+ requestAnimationFrame(function () {
+ $$('.ad-slot').forEach(function (el) {
+ if (el.dataset.pushed) return;
+ if (el.offsetParent === null) return; /* hidden panel */
+ if ((el.clientWidth || 0) === 0) return; /* not laid out yet */
+ try { (window.adsbygoogle = window.adsbygoogle || []).push({}); el.dataset.pushed = '1'; } catch (e) {}
+ });
  });
 }
+addEventListener('load', function () { initAds(); });
 
 /* ---------- init ---------- */
 function init() {
@@ -1120,7 +1123,11 @@ function init() {
     loadCounter();
 }
 
-addEventListener('error', function (e) { showFatal(e.message || 'unknown'); });
+addEventListener('error', function (e) {
+    var m = String(e.message || ''), f = String(e.filename || '');
+    if (m.indexOf('adsbygoogle') >= 0 || f.indexOf('adsbygoogle') >= 0) return;
+    showFatal(m || 'unknown');
+});
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
 else init();
 

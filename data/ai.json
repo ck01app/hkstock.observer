@@ -2,83 +2,85 @@
   "score": 25,
   "lines": {
     "zh": [
-      "恒生指數下跌1.10%，收報25,652.82點。",
-      "市場情緒偏向悲觀，79隻股票下跌，僅13隻上升。",
-      "成交額錄得210.9億港元，市場流動性維持穩定。",
-      "北水資金強勢，連續9天淨流入，今日流入92億港元。",
-      "期權行使價牆顯示下撐位於23,400，阻力位於26,200。"
+      "恒生指數下跌 1.04%，收報 25,385.81點。",
+      "市場情緒偏向悲觀，70隻股票下跌，僅22隻上升。",
+      "成交額錄得 165.6 億港元，市場流動性顯著下降。",
+      "北向資金表現強勁，連續 9 日淨流入，今日增 92 億。",
+      "期權市場顯示下行支撐位於 23,400，阻力位於 26,200。",
+      "市場廣度極度失衡，大多數個股呈現下跌趨勢。"
     ],
     "en": [
-      "HSI closed at 25,652.82, down 1.10% today.",
-      "Market breadth remains weak with 79 stocks declining and 13 advancing.",
-      "Market turnover recorded at HK$21.09 billion.",
-      "Southbound flows show 9-day net inflow streak, adding HK$9.2B today.",
-      "Options walls set at 23,400 Put and 26,200 Call levels."
+      "HSI closed at 25,385.81, down 1.04% today.",
+      "Market breadth is weak with 70 stocks declining and 22 advancing.",
+      "Total turnover recorded HK$16.56 billion in daily trading.",
+      "Southbound flows remain strong with 9-day net inflow, adding HK$9.2B.",
+      "Options walls positioned at 23,400 Put and 26,200 Call levels.",
+      "Market breadth shows significant imbalance as most stocks decline."
     ]
   },
   "reports": [
     {
       "zhT": "趨勢與技術面分析",
       "enT": "Trend and Technical Analysis",
-      "zhA": "恒指今日下跌1.10%，市場廣度呈現大幅偏空，大多數股票走勢疲弱。指數目前在技術面面臨下行壓力。",
-      "enA": "HSI dropped 1.10% today with weak market breadth, as most stocks declined. The index faces downward technical pressure.",
+      "zhA": "恒生指數今日下跌 1.04%，市場廣度顯示大部分個股走低。技術面上，指數面臨下行壓力，市場情緒顯著轉弱。",
+      "enA": "The HSI dropped 1.04% today, with market breadth indicating most stocks declined. Technically, the index faces downward pressure amid weakening sentiment.",
       "tags": {
         "zh": [
           "恒生指數",
-          "技術面"
+          "市場廣度"
         ],
         "en": [
           "HSI",
-          "Technicals"
+          "Market Breadth"
         ]
       },
       "sent": "bear",
-      "date": "2026-08-11",
+      "date": "2026-08-12",
       "model": "Gemma-4-26b-it",
-      "conf": 80,
-      "read": 3
+      "conf": 65,
+      "read": 6
     },
     {
-      "zhT": "資金流向觀察",
-      "enT": "Capital Flow Observation",
-      "zhA": "南向資金表現強勁，今日淨流入92億港元，已連續9天保持淨流入狀態。資金流入與指數走勢出現背離。",
-      "enA": "Southbound capital remains strong with a HK$9.2B net inflow today, marking a 9-day streak. Capital flows diverge from index movement.",
+      "zhT": "資金流向與北水動向",
+      "enT": "Capital Flows and Southbound Trends",
+      "zhA": "南向資金持續強勁，今日淨流入達 92 億港元，已連續 9 日淨流入。儘管指數下跌，資金流入趨勢依然明顯。",
+      "enA": "Southbound flows remain robust with HK$9.2B net inflow today, marking a 9-day streak. Despite the index decline, the inflow trend remains evident.",
       "tags": {
         "zh": [
-          "北水",
-          "資金流"
+          "北水流入",
+          "南向資金"
         ],
         "en": [
-          "Southbound",
-          "Flows"
+          "Southbound Flow",
+          "Net Inflow"
         ]
       },
       "sent": "bull",
-      "date": "2026-08-11",
+      "date": "2026-08-12",
       "model": "Gemma-4-26b-it",
-      "conf": 78,
-      "read": 3
+      "conf": 69,
+      "read": 4
     },
     {
-      "zhT": "期權與市場風險",
-      "enT": "Options and Market Risk",
-      "zhA": "期權行使價牆顯示下限於23,400，上限於26,200。市場情緒在期權行使價之間呈現震盪格局。",
-      "enA": "Options walls are positioned at 23,400 Put and 26,200 Call. Market sentiment oscillates between these key levels.",
+      "zhT": "期權與市場結構",
+      "enT": "Options and Market Structure",
+      "zhA": "期權行使價牆顯示 Put 支撐位於 23,400，Call 阻力位於 26,200。市場成交額為 165.6 億港元，流動性相對低迷。",
+      "enA": "Options walls are set at 23,400 Put and 26,200 Call. Daily turnover stands at HK$16.56 billion, reflecting relatively low liquidity.",
       "tags": {
         "zh": [
-          "期權",
-          "風險控制"
+          "期權牆",
+          "成交額"
         ],
         "en": [
-          "Options",
-          "Risk"
+          "Options Wall",
+          "Turnover"
         ]
       },
       "sent": "caut",
-      "date": "2026-08-11",
+      "date": "2026-08-12",
       "model": "Gemma-4-26b-it",
-      "conf": 71,
-      "read": 5
+      "conf": 77,
+      "read": 3
     }
   ]
 }
