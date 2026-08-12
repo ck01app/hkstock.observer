@@ -878,7 +878,11 @@ var QUOTES = [
     { zh:'截斷虧損,讓利潤奔跑。', en:'Cut your losses short and let your profits run.', zs:'交易第一課', es:'Trading 101' },
     { zh:'不要把所有雞蛋放在同一個籃子裡。', en:'Don\u2019t put all your eggs in one basket.', zs:'分散風險原則', es:'The diversification principle' },
     { zh:'風險來自你不知道自己在做什麼。', en:'Risk comes from not knowing what you are doing.', zs:'華倫・巴菲特', es:'Warren Buffett' },
-    { zh:'市場保持非理性的時間,可以比你保持償付能力的時間更長。', en:'The market can stay irrational longer than you can stay solvent.', zs:'凱恩斯', es:'J. M. Keynes' }
+    { zh:'市場保持非理性的時間,可以比你保持償付能力的時間更長。', en:'The market can stay irrational longer than you can stay solvent.', zs:'凱恩斯', es:'J. M. Keynes' },
+    { zh:'市場短期是投票機,長期是稱重機。', en:'In the short run, the market is a voting machine but in the long run, it is a weighing machine.', zs:'班傑明・葛拉漢', es:'Benjamin Graham' },
+    { zh:'賺大錢的功夫不在買賣,而在等待。', en:'The big money is not in the buying or the selling, but in the waiting.', zs:'查理・蒙格', es:'Charlie Munger' },
+    { zh:'知道你持有什麼,並且知道為什麼持有。', en:'Know what you own, and know why you own it.', zs:'彼得・林奇', es:'Peter Lynch' },
+    { zh:'投資者最大的問題,甚至最強的敵人,很可能就是他自己。', en:'The investor’s chief problem—and even his worst enemy—is likely to be himself.', zs:'班傑明・葛拉漢', es:'Benjamin Graham' }
 ];
 var qIdx = 0, qTimer = null, QD = 7000;
 function showQuote(i) {
