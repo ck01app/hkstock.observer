@@ -836,15 +836,19 @@ function renderMarket() {
     '<span class="v">' + fmtB((s.tv || 0) / 1e8) + ' ' + pill(s.c || 0) + '</span></div>';
     }).join('');
     })() + '</div></div>';
-
-    '<div class="card full"><h3>' + t('g.sector') + '</h3><div class="sector-heat">' +
-    m.sectors.map(function (s) {
-    var tt = clamp((s.c + 2) / 4, 0, 1), hue = 145 - 137 * tt;
-    var alpha = dark ? 0.2 : 0.15;
-    var fg = dark ? 'hsl(' + hue + ' 85% 74%)' : 'hsl(' + hue + ' 70% 30%)';
-    return '<div class="scell" style="background:hsla(' + hue + ',75%,50%,' + alpha + ');color:' + fg + '">' +
-    '<b>' + pick(s) + '</b><span class="c">' + (s.c >= 0 ? '+' : '') + fmt(s.c, 1) + '%</span><span class="w">' + t('d.w') + ' ' + s.w + '%</span></div>';
-    }).join('') + '</div></div>';
+    
+    '<div class="card full"><h3>' + t('g.sector') + '</h3>' +
+    '<p class="md-note">' + t('d.sectorNote') + '</p><div>' +
+    (function () {
+    var maxTv = 1;
+    m.sectors.forEach(function (s) { if ((s.tv || 0) > maxTv) maxTv = s.tv; });
+    return m.sectors.map(function (s) {
+    var up = (s.c || 0) >= 0;
+    return '<div class="crow"><span class="l">' + pick(s) + '</span>' +
+    '<div class="track"><div class="fill" data-w="' + clamp((s.tv || 0) / maxTv * 100, 4, 100) + '" style="background:' + (up ? 'var(--up)' : 'var(--down)') + '"></div></div>' +
+    '<span class="v">' + fmtB((s.tv || 0) / 1e8) + ' ' + pill(s.c || 0) + '</span></div>';
+    }).join('');
+    })() + '</div></div>';
 
     observe($('#panel-data'));
 }
