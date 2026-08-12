@@ -192,15 +192,15 @@ function loadData() {
         var merged = Object.assign({}, FALLBACK);
         if (ov) Object.assign(merged, ov);
         if (fa) {
-        if (fa.stocks) merged.stocks = fa.stocks;
-        merged.verdict = {
-        score: fa.hsi_score != null ? +fa.hsi_score : 0,
-        decision: fa.decision || 'neutral',
-        emoji: fa.decision_emoji || '🟡',
-        zh: fa.decision_label || '中性',
-        en: fa.decision_label_en || 'Neutral',
-        dir: fa.today_dir || 'neutral'
-        };
+            Object.assign(merged, fa);
+            merged.verdict = {
+            score: fa.hsi_score != null ? +fa.hsi_score : 0,
+            decision: fa.decision || 'neutral',
+            emoji: fa.decision_emoji || '🟡',
+            zh: fa.decision_label || '中性',
+            en: fa.decision_label_en || 'Neutral',
+            dir: fa.today_dir || 'neutral'
+            };
         }
         if (ai) merged.ai = ai;
         if (ma) merged.macro = ma;
@@ -907,7 +907,7 @@ function renderQuotes() {
 var CN = ['一','二','三','四','五','六','七','八','九','十','十一','十二','十三'];
 var DUGU = {
     creed: ['總綱','The Grand Creed'],
-    poem: [['揸沽天下勢為先, 龍頭一出萬劍偏。','九層築台分批入, 古井無波勝神仙。'],
+    poem: [['揸沽天下勢為先 龍頭一出萬劍偏','九層築台分批入 古井無波勝神仙'],
            ['First, the tide that rules the realm; when the true leader draws, ten thousand swords turn.','Raise your tower in nine tiers, enter tranche by tranche; a heart like an ancient well, unrippled, outshines the immortals.']],
     chapters: [
         { ic:'🌌', nz:'觀天象', ne:'Reading the Heavens', cz:'第一心法:觀天象(大勢篇)', ce:'Heart Method I · Reading the Heavens (The Great Tide)', forms: [
