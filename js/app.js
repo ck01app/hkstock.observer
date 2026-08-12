@@ -15,7 +15,8 @@ var store = {
 var state = { lang: ((navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en'), tab: 'overview' };
 function L() { return state.lang; }
 function fmt(n, d) { if (d == null) d = 2; return Number(n).toLocaleString(L() === 'zh' ? 'zh-HK' : 'en-US', { minimumFractionDigits: d, maximumFractionDigits: d }); }
-function fmtB(n) { return L() === 'zh' ? fmt(n, 1) + ' 億' : 'HK$' + fmt(n / 10, 1) + 'B'; }
+function fmtB(n) { var s = n < 0 ? '-' : '', a = Math.abs(n); return L() === 'zh' ? s + fmt(a, 1) + ' 億' : s + 'HK$' + fmt(a / 10, 1) + 'B'; }
+function sgn(n) { return n >= 0 ? '+' : ''; }
 function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
 function pick(o) { return (o && typeof o === 'object') ? (o[L()] != null ? o[L()] : '') : (o || ''); }
 function isDark() { return document.documentElement.dataset.theme === 'dark'; }
@@ -200,6 +201,7 @@ function setTheme(th) {
     document.documentElement.dataset.theme = th;
     store.set('hkp-theme', th);
     renderFactorRows(); renderMarket(); drawChart(1);
+    animateTab(state.tab);
 }
 
 function applyI18n() {
@@ -230,6 +232,11 @@ function runCount(el) {
     })(t0);
 }
 
+function animateTab(id) {
+    if (id === 'overview') requestAnimationFrame(function () { fitCanvas(); animateChart(); });
+    if (id === 'ai') requestAnimationFrame(function () { animateGauge(); animateConf(); });
+    if (id === 'data') requestAnimationFrame(animateMdBars);
+}
 /* ---------- tabs ---------- */
 var TABS = ['overview', 'factors', 'ai', 'data', 'quotes', 'dugu'];
 function setTab(id, push) {
@@ -239,6 +246,8 @@ function setTab(id, push) {
     $$('.panel').forEach(function (p) { p.classList.toggle('active', p.id === 'panel-' + id); });
     if (push !== false) { try { history.replaceState(null, '', '#' + id); } catch (e) {} }
     observe($('#panel-' + id));
+    animateTab(id);
+    window.scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' });
     if (id === 'overview') requestAnimationFrame(function () { fitCanvas(); animateChart(); });
     if (id === 'ai') requestAnimationFrame(function () { animateGauge(); animateConf(); });
     if (id === 'data') requestAnimationFrame(animateMdBars);
@@ -314,8 +323,11 @@ function renderOverview() {
     if (southTitleEl) {
     southTitleEl.textContent = t('kpi.south.title').replace('{0}', sbDays);
     }
-    txt('#kSouth', '+' + fmtB(sbT)); txt('#kTurn', fmtB(k.turnover));
-    txt('#kSouthYtd', t('d.sbY') + ' +' + fmtB(sb.sbY != null ? sb.sbY : 0));
+    txt('#kSouth', sgn(sbT) + fmtB(sbT)); txt('#kTurn', fmtB(k.turnover));
+    var sbY = sb.sbY != null ? sb.sbY : 0;
+    txt('#kSouthYtd', t('d.sbY') + ' ' + sgn(sbY) + fmtB(sbY));
+    var kSouthEl = $('#kSouth');
+    if (kSouthEl) kSouthEl.className = 'kpi-val ' + (sbT >= 0 ? 'up' : 'down');
     txt('#kSouthDays', String(sbDays));
 
     var tot = b.up + b.flat + b.down || 1;
@@ -777,6 +789,7 @@ function typeLine() {
 /* REPLACE renderMarket in app.js */
 function renderMarket() {
     var m = DATA.macro, k = DATA.kpis, g = $('#mdGrid');
+    var sbTv = (m.sbT != null) ? m.sbT : (k.south || 0), sbYv = m.sbY || 0;
     function srow(l, v, extra) { return '<div class="stat-row"><span class="l">' + l + '</span><span class="v">' + v + '</span>' + (extra || '') + '</div>'; }
     function pill(c) { return '<span class="spill" style="color:' + (c >= 0 ? 'var(--up)' : 'var(--down)') + '">' + (c >= 0 ? '▲' : '▼') + fmt(Math.abs(c), 1) + '%</span>'; }
     function yr(x) { return (x && typeof x === 'object') ? x : { v: x || 0, c: 0 }; }
@@ -804,7 +817,7 @@ function renderMarket() {
 
     '<div class="card half"><h3>' + t('g.struct') + '</h3><div class="tiles">' +
     '<div class="tile"><div class="l">' + t('d.short') + '</div><div class="v">' + fmt(m.short, 1) + '%</div><div class="s">' + t('s1.note2b') + '</div></div>' +
-    '<div class="tile"><div class="l">' + t('d.sb') + '</div><div class="v">+' + fmtB(m.sbT != null ? m.sbT : k.south) + '</div><div class="s">' + t('d.sbY') + ' +' + fmtB(m.sbY) + '</div></div>' +
+    '<div class="tile"><div class="l">' + t('d.sb') + '</div><div class="v">' + sgn(sbTv) + fmtB(sbTv) + '</div><div class="s">' + t('d.sbY') + ' ' + sgn(sbYv) + fmtB(sbYv) + '</div></div>' +
     '</div></div>' +
 
     '<div class="card full"><h3>' + t('g.perf') + ' %</h3>' +
@@ -981,8 +994,8 @@ function bindEvents() {
     });
     $('#themeBtn').onclick = function () { setTheme(isDark() ? 'light' : 'dark'); };
     $('#langBtn').onclick = function () {
-        state.lang = L() === 'zh' ? 'en' : 'zh';
-        applyI18n(); renderAll();
+    state.lang = L() === 'zh' ? 'en' : 'zh';
+    applyI18n(); renderAll(); animateTab(state.tab);
     };
     var rb = $('#reloadBtn');
     if (rb) rb.onclick = function () {
