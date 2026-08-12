@@ -191,7 +191,17 @@ function loadData() {
         var ov = res[0], fa = res[1], ai = res[2], ma = res[3];
         var merged = Object.assign({}, FALLBACK);
         if (ov) Object.assign(merged, ov);
-        if (fa && fa.stocks) merged.stocks = fa.stocks;
+        if (fa) {
+        if (fa.stocks) merged.stocks = fa.stocks;
+        merged.verdict = {
+        score: fa.hsi_score != null ? +fa.hsi_score : 0,
+        decision: fa.decision || 'neutral',
+        emoji: fa.decision_emoji || '🟡',
+        zh: fa.decision_label || '中性',
+        en: fa.decision_label_en || 'Neutral',
+        dir: fa.today_dir || 'neutral'
+        };
+        }
         if (ai) merged.ai = ai;
         if (ma) merged.macro = ma;
         merged.asOf = (ov && ov.asOf) || merged.asOf || null;
