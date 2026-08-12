@@ -260,7 +260,7 @@ function setTab(id, push) {
     $$('.panel').forEach(function (p) { p.classList.toggle('active', p.id === 'panel-' + id); });
     if (push !== false) { try { history.replaceState(null, '', '#' + id); } catch (e) {} }
     observe($('#panel-' + id));
-    animateTab(id);
+    animateTab(id); initAds();
     window.scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' });
     if (id === 'overview') requestAnimationFrame(function () { fitCanvas(); animateChart(); });
     if (id === 'ai') requestAnimationFrame(function () { animateGauge(); animateConf(); });
@@ -1091,9 +1091,19 @@ function bindEvents() {
         if (e.key === 'Escape') $$('.mback.open').forEach(closeModal);
     });
     $('#btnDisc').onclick = function () { openModal('#modalDisc'); };
+    $('#lnPriv').onclick = function (e) { e.preventDefault(); openModal('#modalPriv'); };
     /* back to top */
     addEventListener('scroll', function () { $('#toTop').classList.toggle('show', scrollY > 600); }, { passive: true });
     $('#toTop').onclick = function () { scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' }); };
+}
+
+/* ---------------- AdSense slots ---------------- */
+function initAds() {
+    $$('.ad-slot').forEach(function (el) {
+    if (el.dataset.pushed) return;
+    if (el.offsetParent === null) return;
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); el.dataset.pushed = '1'; } catch (e) {}
+ });
 }
 
 /* ---------- init ---------- */
