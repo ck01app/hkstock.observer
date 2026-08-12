@@ -48,7 +48,9 @@ zh:{
 's3.bear':'偏淡','s3.neutral':'中性','s3.caut':'審慎','s3.conf':'模型信心','s3.stat1':'訊號命中率(回測)','s3.stat2':'覆蓋成份股',
 's3.stat3':'更新頻率','s3.daily':'每日','s3.min':'分鐘',
 's4.kick':'市場數據','s4.title':'利率、匯率與資金流','s4.sub':'宏觀與市場結構一覽:拆息、聯繫匯率、商品、沽空與集資。','g.rates':'港美利率',
-'g.fx':'匯率','g.global':'環球商品與風險','g.struct':'港股結構','g.perf':'指數階段表現','g.sector':'行業熱力圖(1日)','d.hO':'隔夜','d.h1':'1個月',
+'g.fx':'匯率','g.global':'環球商品與風險','g.struct':'港股結構','g.perf':'指數階段表現',
+'g.sector':'熱門概念成交排行','d.sectorNote':'橫條長度 = 該概念今日成交額;顏色 = 概念升跌幅。',
+'d.hO':'隔夜','d.h1':'1個月',
 'd.h3':'3個月','d.pegb':'強方保證 7.75','d.pegs':'弱方保證 7.85','d.usdhkd':'美元兌港元','d.usdcnh':'美元兌離岸人民幣',
 'd.us3':'美債 3 個月','d.us2':'美債 2 年期','d.us10':'美債 10 年期',
 'd.gold':'紐約期金 (US$/oz)','d.brent':'布蘭特期油 (US$)','d.vix':'VIX 波動指數','d.dxy':'美元指數','d.short':'沽空比率','d.margin':'孖展結餘',
@@ -99,7 +101,9 @@ en:{
 's3.stat2':'Constituents covered','s3.stat3':'Update cadence','s3.daily':'Daily','s3.min':'min',
 's4.kick':'MARKET DATA','s4.title':'Rates, FX & Flows','s4.sub':'Macro and market structure at a glance: HIBOR, the peg, commodities, shorting and IPOs.',
 'g.rates':'HK & US Rates','g.fx':'Foreign Exchange','g.global':'Global & Risk','g.struct':'HK Market Structure',
-'g.perf':'Index Performance','g.sector':'Sector Heatmap (1D)','d.hO':'Overnight','d.h1':'1 Month','d.h3':'3 Months',
+'g.perf':'Index Performance',
+'g.sector':'Concept Turnover Leaders','d.sectorNote':'Bar length = concept turnover today; colour = change.',
+'d.hO':'Overnight','d.h1':'1 Month','d.h3':'3 Months',
 'd.pegb':'Strong-side 7.75','d.pegs':'Weak-side 7.85','d.usdhkd':'USD/HKD','d.usdcnh':'USD/CNH',
 'd.us3':'US 3-Month','d.us2':'US 2-Year','d.us10':'US 10-Year',
 'd.gold':'Gold Futures (US$/oz)','d.brent':'Brent Futures (US$)','d.vix':'VIX','d.dxy':'Dollar Index','d.short':'Short-selling ratio',
@@ -158,7 +162,7 @@ var FALLBACK = {
     gold:{v:2412.5,c:0.4}, brent:{v:78.4,c:-0.6}, vix:{v:14.2,c:-3.1}, dxy:{v:102.8,c:0.1},
     short:16.8, sbT:92.4, sbY:6128,
     perf:{ HSI:{m1:3.2,m3:8.9,ytd:14.6}, HSTECH:{m1:5.1,m3:12.4,ytd:21.3}, HSCEI:{m1:2.8,m3:7.5,ytd:12.9} },
-    sectors:[ {zh:'資訊科技',en:'Info Tech',w:25,c:1.8},{zh:'金融業',en:'Financials',w:28,c:-0.4},{zh:'能源',en:'Energy',w:6,c:0.6},{zh:'地產建築',en:'Properties',w:8,c:-0.8} ]
+    sectors:[ {zh:'半導體',en:'Semiconductors',c:1.8,tv:4.2e10},{zh:'黃金',en:'Gold',c:0.6,tv:3.1e10},{zh:'加密貨幣',en:'Crypto',c:-0.4,tv:2.2e10},{zh:'鋰電池',en:'Lithium Battery',c:-0.8,tv:1.5e10} ]
     },
     options: null,
     hsi_hist: null,
@@ -793,8 +797,8 @@ function renderMarket() {
     function srow(l, v, extra) { return '<div class="stat-row"><span class="l">' + l + '</span><span class="v">' + v + '</span>' + (extra || '') + '</div>'; }
     function pill(c) { return '<span class="spill" style="color:' + (c >= 0 ? 'var(--up)' : 'var(--down)') + '">' + (c >= 0 ? '▲' : '▼') + fmt(Math.abs(c), 1) + '%</span>'; }
     function yr(x) { return (x && typeof x === 'object') ? x : { v: x || 0, c: 0 }; }
-    var dark = isDark(), pegPos = clamp((m.usdhkd - 7.75) / (0.1) * 100, 0, 100);
-   
+    var pegPos = clamp((m.usdhkd - 7.75) / (0.1) * 100, 0, 100);   
+    
     g.innerHTML =
     '<div class="card half"><h3>' + t('g.rates') + '</h3>' +
     [['d.hO', m.hibor.o], ['d.h1', m.hibor.m1], ['d.h3', m.hibor.m3]].map(function (r) {
@@ -820,14 +824,18 @@ function renderMarket() {
     '<div class="tile"><div class="l">' + t('d.sb') + '</div><div class="v">' + sgn(sbTv) + fmtB(sbTv) + '</div><div class="s">' + t('d.sbY') + ' ' + sgn(sbYv) + fmtB(sbYv) + '</div></div>' +
     '</div></div>' +
 
-    '<div class="card full"><h3>' + t('g.perf') + ' %</h3>' +
-    Object.keys(m.perf).map(function (ix) {
-    var p = m.perf[ix];
-    return '<div class="perf-row"><b>' + ix + '</b><div class="bars">' +
-    [['d.m1', p.m1], ['d.m3', p.m3], ['d.ytd', p.ytd]].map(function (r) {
-    return '<div class="pbar"><span>' + t(r[0]) + '</span><div class="track"><div class="fill" data-w="' + clamp((r[1] + 20) / 40 * 100, 0, 100) + '" style="background:' + (r[1] >= 0 ? 'var(--up)' : 'var(--down)') + '"></div></div><span class="v">' + (r[1] >= 0 ? '+' : '') + fmt(r[1], 1) + '%</span></div>';
-    }).join('') + '</div></div>';
-    }).join('') + '</div>' +
+    '<div class="card full"><h3>' + t('g.sector') + '</h3>' +
+    '<p class="md-note">' + t('d.sectorNote') + '</p><div>' +
+    (function () {
+    var maxTv = 1;
+    m.sectors.forEach(function (s) { if ((s.tv || 0) > maxTv) maxTv = s.tv; });
+    return m.sectors.map(function (s) {
+    var up = (s.c || 0) >= 0;
+    return '<div class="crow"><span class="l">' + pick(s) + '</span>' +
+    '<div class="track"><div class="fill" data-w="' + clamp((s.tv || 0) / maxTv * 100, 4, 100) + '" style="background:' + (up ? 'var(--up)' : 'var(--down)') + '"></div></div>' +
+    '<span class="v">' + fmtB((s.tv || 0) / 1e8) + ' ' + pill(s.c || 0) + '</span></div>';
+    }).join('');
+    })() + '</div></div>';
 
     '<div class="card full"><h3>' + t('g.sector') + '</h3><div class="sector-heat">' +
     m.sectors.map(function (s) {

@@ -5,25 +5,25 @@
     "m3": 3.71
   },
   "us10": {
-    "v": 4.65,
-    "c": -0.9
+    "v": 4.72,
+    "c": 1.5
   },
   "usdhkd": 7.8463,
   "usdcnh": 6.7453,
   "gold": {
-    "v": 4451.9,
-    "c": 2.1
+    "v": 4472.2,
+    "c": 2.5
   },
   "brent": {
-    "v": 88.02,
-    "c": 0.3
+    "v": 89.72,
+    "c": 2.3
   },
   "vix": {
-    "v": 15.3,
-    "c": -1.0
+    "v": 15.28,
+    "c": -1.2
   },
   "dxy": {
-    "v": 99.82,
+    "v": 99.86,
     "c": 0.0
   },
   "short": 14.0,
@@ -31,144 +31,114 @@
   "sbY": 6.5,
   "perf": {
     "HSI": {
-      "m1": 6.1,
-      "m3": -2.1,
-      "ytd": -2.6
+      "m1": 4.7,
+      "m3": -4.8,
+      "ytd": -3.7
     },
     "HSTECH": {
-      "m1": 2.2,
-      "m3": -2.9,
-      "ytd": -15.9
+      "m1": 2.0,
+      "m3": -6.8,
+      "ytd": -16.8
     },
     "HSCEI": {
-      "m1": 6.1,
-      "m3": -3.1,
-      "ytd": -7.0
+      "m1": 4.4,
+      "m3": -5.6,
+      "ytd": -8.1
     }
   },
   "sectors": [
     {
-      "zh": "生物技術",
-      "en": "Biotechnology",
-      "w": 43.1,
-      "c": 1.11
+      "zh": "AI相關新上市股份",
+      "en": "AI-related newly listed stocks",
+      "c": 3.81,
+      "tv": 9639741935.0
     },
     {
-      "zh": "藥品",
-      "en": "Pharmaceuticals",
-      "w": 18.4,
-      "c": -0.04
+      "zh": "手機產業鏈",
+      "en": "Mobile phone industrial chain",
+      "c": 1.2,
+      "tv": 7707141942.0
     },
     {
-      "zh": "油氣生產商",
-      "en": "Oil & Gas Producers",
-      "w": 10.1,
-      "c": 2.45
+      "zh": "半導體",
+      "en": "Semiconductors",
+      "c": 3.42,
+      "tv": 7367283606.0
     },
     {
-      "zh": "能源儲存裝置",
-      "en": "Energy Storage Systems",
-      "w": 5.9,
-      "c": 1.64
+      "zh": "數據儲存概念",
+      "en": "Data storage concept",
+      "c": 5.63,
+      "tv": 5969646453.0
     },
     {
-      "zh": "應用軟件",
-      "en": "Application Software",
-      "w": 3.7,
-      "c": 0.0
+      "zh": "光通訊",
+      "en": "Optical Communications",
+      "c": 7.39,
+      "tv": 5705554266.0
     },
     {
-      "zh": "樓宇建造",
-      "en": "Engineering & Construction",
-      "w": 2.7,
-      "c": 1.54
+      "zh": "有色金屬",
+      "en": "Nonferrous Metals",
+      "c": 1.44,
+      "tv": 3932050918.0
     },
     {
-      "zh": "服裝",
-      "en": "Apparel Manufacturing",
-      "w": 1.9,
-      "c": 0.85
+      "zh": "PCB概念",
+      "en": "PCB concept",
+      "c": 4.09,
+      "tv": 3824972660.0
     },
     {
-      "zh": "油氣設備與服務",
-      "en": "Oil & Gas Services",
-      "w": 1.7,
-      "c": 0.56
+      "zh": "5G",
+      "en": "5G",
+      "c": 0.29,
+      "tv": 3355331360.0
     },
     {
-      "zh": "餐飲",
-      "en": "Catering",
-      "w": 1.6,
-      "c": 0.14
+      "zh": "功率半導體",
+      "en": "Power semiconductor",
+      "c": 4.19,
+      "tv": 2579377232.0
     },
     {
-      "zh": "影視娛樂",
-      "en": "Entertainment",
-      "w": 1.5,
-      "c": 1.16
+      "zh": "近期新股",
+      "en": "Recent IPOs",
+      "c": 1.84,
+      "tv": 2176887152.0
     },
     {
-      "zh": "燃氣供應",
-      "en": "Gas Utilities",
-      "w": 1.5,
-      "c": 0.11
+      "zh": "臨床前CRO",
+      "en": "CRO",
+      "c": 0.08,
+      "tv": 2096563174.0
     },
     {
-      "zh": "包裝食品",
-      "en": "packaged food",
-      "w": 1.4,
-      "c": -0.13
+      "zh": "黃金",
+      "en": "Gold",
+      "c": 1.78,
+      "tv": 1914836065.0
     },
     {
-      "zh": "賭場及博彩",
-      "en": "Resorts & Casinos",
-      "w": 1.3,
-      "c": -0.05
+      "zh": "銅礦股",
+      "en": "Copper mining stocks",
+      "c": 0.88,
+      "tv": 1897914908.0
     },
     {
-      "zh": "護膚與化妝品",
-      "en": "Skincare and cosmetics",
-      "w": 1.1,
-      "c": 0.01
-    },
-    {
-      "zh": "消費電子產品",
-      "en": "Consumer Electronics",
-      "w": 0.8,
-      "c": -0.13
-    },
-    {
-      "zh": "禽畜肉類",
-      "en": "Meat & Poultry",
-      "w": 0.7,
-      "c": 2.02
-    },
-    {
-      "zh": "採購及供應鏈管理",
-      "en": "Procurement & Supply Chain Management",
-      "w": 0.7,
-      "c": 0.74
-    },
-    {
-      "zh": "非傳統/可再生能源",
-      "en": "Alternative/Renewable Energy",
-      "w": 0.7,
-      "c": 0.22
-    },
-    {
-      "zh": "信貸",
-      "en": "Credit Services",
-      "w": 0.5,
-      "c": 0.02
+      "zh": "液冷",
+      "en": "Liquid cooling",
+      "c": -0.04,
+      "tv": 1811789337.0
     }
   ],
   "us3": {
-    "v": 3.87,
-    "c": -0.8
+    "v": 3.89,
+    "c": 0.5
   },
   "us2": {
-    "v": 4.19,
-    "c": -1.4
+    "v": 4.25,
+    "c": 1.4
   },
   "sbDays": 0
 }
