@@ -56,14 +56,16 @@ zh:{
 'd.gold':'紐約期金 (US$/oz)','d.brent':'布蘭特期油 (US$)','d.vix':'VIX 波動指數','d.dxy':'美元指數','d.short':'沽空比率','d.margin':'孖展結餘',
 'd.sbT':'北水今日','d.sbY':'北水年初至今','d.sb':'北水淨流入',
 'd.ipo':'IPO 集資 (YTD)','d.w':'比重','d.m1':'1個月','d.m3':'3個月','d.ytd':'年初至今','d.yoy':'按年',
-'d.nightLag': '南向資金及短倉數據於收市後晚間更新，現顯示上一個交易日收市數據。',
 's5.kick':'投資格言','s5.title':'前輩智慧,簡短記取','s5.sub':'從經典投資格言中提煉的簡短智慧,中英對照。','s5.seal':'格言',
 'f.about':'關於我們','f.aboutBody':'hkstock.observer 以開源網頁技術打造免費、雙語、清晰的港股資訊平台。我們相信:數據要坦白,觀點要清楚。',
 'f.apps':'開發者應用','f.appsBadge':'安卓版免費','f.appsBody':'同一團隊打造的實用手機應用, 歡迎體驗 (安卓版免費)。','f.appsSup':'應用支援頁','f.appsSupSub':'全部應用一覽',
 'f.appsVid':'YouTube 示範影片','f.appsVidSub':'示範影片 · Watch demos','f.links':'快速連結','f.contact':'聯絡我們',
 'f.ctBtn':'發送訊息','f.disc':'免責聲明','f.discShort':'本網站內容僅供參考,不構成任何投資建議。投資涉及風險。',
 'f.discLink':'閱讀完整免責聲明 →','f.dataNote':'數據於每個交易日收市後由自動化流程生成並更新。',
-'f.discLong':'本網站所載一切內容僅供參考及教育用途,並不構成任何投資建議、要約、招攬或推薦。證券及衍生工具價格可升可跌,投資者或會損失全部本金。過往表現並非未來表現的指標。閣下應按本身的投資目標、財務狀況及風險承受能力,尋求獨立專業意見。本網站概不就因使用本網站內容而引致的任何損失承擔責任。','f.visits':'累計訪客','f.today':'今日到訪','f.riskShort':'投資涉及風險,證券價格可升可跌,過往表現並非未來表現的指標。','f.dataUpdate':'數據於每個交易日收市後由自動化流程更新。','f.rights':'保留所有權利','f.made':'以 Vanilla JS 建構 · Built with vanilla JS','f.cf':'資金流向','f.bq':'經紀掛單','f.fn':'基本面','f.tc':'技術面','f.vp':'量價形態',
+'f.discLong':'本網站所載一切內容僅供參考及教育用途,並不構成任何投資建議、要約、招攬或推薦。證券及衍生工具價格可升可跌,投資者或會損失全部本金。過往表現並非未來表現的指標。閣下應按本身的投資目標、財務狀況及風險承受能力,尋求獨立專業意見。本網站概不就因使用本網站內容而引致的任何損失承擔責任。',
+'f.visits':'累計訪客','f.today':'今日到訪','f.riskShort':'投資涉及風險,證券價格可升可跌,過往表現並非未來表現的指標。',
+'f.dataUpdate':'數據於每個交易日收市後由自動化流程更新。',
+'f.rights':'保留所有權利','f.made':'以 Vanilla JS 建構 · Built with vanilla JS','f.cf':'資金流向','f.bq':'經紀掛單','f.fn':'基本面','f.tc':'技術面','f.vp':'量價形態',
 'flt.cf':'資金之選','flt.bq':'機構支撐','flt.fn':'價值首選','flt.tc':'趨勢突破','flt.vp':'量價異動',
 's2.signals':'觸發信號',
 'm.disc.title':'免責聲明及風險警告','m.ct.title':'聯絡我們','m.ct.note':'歡迎提供意見或查詢;亦可直接電郵 hello@hkstock.observer。',
@@ -111,13 +113,18 @@ en:{
 'd.margin':'Margin balance','d.sbT':'Southbound today','d.sbY':'Southbound YTD','d.sb':'Southbound Net Inflow',
 'd.ipo':'IPO proceeds (YTD)','d.w':'Weight',
 'd.m1':'1M','d.m3':'3M','d.ytd':'YTD','d.yoy':'YoY',
-'d.nightLag': 'Southbound flows & short-selling data are updated after market close. Showing last business-day figures.',
 's5.kick':'INVESTMENT WISDOM','s5.title':'Timeless lessons, briefly kept',
 's5.sub':'Bite-size wisdom from classic investing maxims, side by side in Chinese and English.','s5.seal':'格言',
 'f.about':'About Us','f.aboutBody':'hkstock.observer is a free, bilingual, clear window into HK equities, built with open web technology. Honest data, clear views.',
 'f.apps':'Apps by the Developer','f.appsBadge':'Free:Android','f.appsBody':'Practical mobile apps by the same team — try them for free (on Android).',
 'f.appsSup':'App Support Page','f.appsSupSub':'Browse all apps','f.appsVid':'YouTube Demo Videos','f.appsVidSub':'Watch demos in action','f.links':'Quick Links','f.contact':'Contact Us',
-'f.ctBtn':'Send message','f.disc':'Disclaimer','f.discShort':'Content is for reference only and is not investment advice. Investment involves risks.','f.discLink':'Read full disclaimer →','f.dataNote':'Data is generated and updated automatically after each trading day closes.','f.discLong':'All content on this website is provided for reference and educational purposes only and does not constitute investment advice, an offer, solicitation or recommendation. Prices of securities and derivatives may go up or down; investors may lose their entire capital. Past performance is not indicative of future results. You should seek independent professional advice suited to your objectives, financial situation and risk tolerance. The website and its operators accept no liability for any loss arising from the use of its content.','f.visits':'Total visitors','f.today':'Visitors today','f.riskShort':'Investment involves risks. Prices may go up or down; past performance is not indicative of future results.','f.dataUpdate':'Data is refreshed automatically after each trading day closes.','f.rights':'All rights reserved','f.made':'Built with vanilla JS','f.cf':'Capital Flow','f.bq':'Broker Queue','f.fn':'Fundamentals','f.tc':'Technicals','f.vp':'Volume-Price',
+'f.ctBtn':'Send message','f.disc':'Disclaimer','f.discShort':'Content is for reference only and is not investment advice. Investment involves risks.',
+'f.discLink':'Read full disclaimer →','f.dataNote':'Data is generated and updated automatically after each trading day closes.',
+'f.discLong':'All content on this website is provided for reference and educational purposes only and does not constitute investment advice, an offer, solicitation or recommendation. Prices of securities and derivatives may go up or down; investors may lose their entire capital. Past performance is not indicative of future results. You should seek independent professional advice suited to your objectives, financial situation and risk tolerance. The website and its operators accept no liability for any loss arising from the use of its content.',
+'f.visits':'Total visitors','f.today':'Visitors today',
+'f.riskShort':'Investment involves risks. Prices may go up or down; past performance is not indicative of future results.',
+'f.dataUpdate':'Data are refreshed automatically before day open, after lunch closing & day closing. Options data, southbound flows & short-selling data are updated after market close, so they show last business-day figures.',
+'f.rights':'All rights reserved','f.made':'Built with vanilla JS','f.cf':'Capital Flow','f.bq':'Broker Queue','f.fn':'Fundamentals','f.tc':'Technicals','f.vp':'Volume-Price',
 'flt.cf':'Capital Picks','flt.bq':'Inst. Support','flt.fn':'Value Picks','flt.tc':'Trend Breakouts','flt.vp':'Vol-Price Anomaly',
 's2.signals':'Triggered Signals',
 'm.disc.title':'Disclaimer & Risk Warning','m.ct.title':'Contact Us',
@@ -829,9 +836,7 @@ function renderMarket() {
     srow(t('d.vix'), fmt(m.vix.v, 1), pill(m.vix.c)) +
     srow(t('d.dxy'), fmt(m.dxy.v, 1), pill(m.dxy.c)) + '</div>' +
 
-    '<div class="card half"><h3>' + t('g.struct') + '</h3>' +
-    '<p class="md-note night-lag">⏳ ' + t('d.nightLag') + '</p>' +
-    '<div class="tiles">' +
+    '<div class="card half"><h3>' + t('g.struct') + '</h3><div class="tiles">' +
     '<div class="tile"><div class="l">' + t('d.short') + '</div><div class="v">' + fmt(m.short, 1) + '%</div><div class="s">' + t('s1.note2b') + '</div></div>' +
     '<div class="tile"><div class="l">' + t('d.sb') + '</div><div class="v">' + sgn(sbTv) + fmtB(sbTv) + '</div><div class="s">' + t('d.sbY') + ' ' + sgn(sbYv) + fmtB(sbYv) + '</div></div>' +
     '</div></div>' +

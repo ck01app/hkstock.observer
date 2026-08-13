@@ -491,13 +491,3 @@ footer{padding-top:20px;padding-bottom:20px}
 
 .ad-slot{display:block;width:100%;max-width:970px;min-height:90px;margin:22px auto 0}
 
-.night-lag {
-    font-size: 0.78rem;
-    color: var(--dim);
-    background: rgba(217, 164, 65, 0.08);
-    border-left: 3px solid var(--gold, #D9A441);
-    padding: 6px 10px;
-    margin: 8px 0 14px;
-    border-radius: 4px;
-}
-
