@@ -11,19 +11,19 @@
   "usdhkd": 7.847,
   "usdcnh": 6.7432,
   "gold": {
-    "v": 4434.5,
-    "c": 0.6
+    "v": 4424.4,
+    "c": 0.4
   },
   "brent": {
-    "v": 88.91,
-    "c": -0.1
+    "v": 88.03,
+    "c": -1.1
   },
   "vix": {
-    "v": 14.55,
-    "c": -4.8
+    "v": 14.69,
+    "c": 1.0
   },
   "dxy": {
-    "v": 99.98,
+    "v": 100.0,
     "c": -0.0
   },
   "short": 13.0,
@@ -31,111 +31,111 @@
   "sbY": -22.6,
   "perf": {
     "HSI": {
-      "m1": 4.5,
-      "m3": -3.7,
-      "ytd": -3.5
+      "m1": 4.3,
+      "m3": -3.8,
+      "ytd": -3.6
     },
     "HSTECH": {
-      "m1": 2.9,
-      "m3": -5.7,
-      "ytd": -16.1
+      "m1": 2.4,
+      "m3": -6.1,
+      "ytd": -16.5
     },
     "HSCEI": {
-      "m1": 4.2,
-      "m3": -5.0,
-      "ytd": -7.9
+      "m1": 4.0,
+      "m3": -5.2,
+      "ytd": -8.1
     }
   },
   "sectors": [
     {
+      "zh": "Chinese SOEs",
+      "en": "Chinese SOEs",
+      "c": 0.07,
+      "tv": 42934184134.0
+    },
+    {
       "zh": "手機產業鏈",
       "en": "Mobile phone industrial chain",
-      "c": 3.65,
-      "tv": 22652826357.0
+      "c": 2.76,
+      "tv": 30875393642.0
     },
     {
       "zh": "AI相關新上市股份",
       "en": "AI-related newly listed stocks",
-      "c": 4.13,
-      "tv": 19477118791.0
+      "c": 2.75,
+      "tv": 26256511600.0
     },
     {
       "zh": "半導體",
       "en": "Semiconductors",
-      "c": 1.93,
-      "tv": 15401634254.0
-    },
-    {
-      "zh": "光通訊",
-      "en": "Optical Communications",
-      "c": 3.28,
-      "tv": 11072903715.0
-    },
-    {
-      "zh": "Top Gainers Yesterday",
-      "en": "Top Gainers Yesterday",
-      "c": 1.27,
-      "tv": 11029781163.0
-    },
-    {
-      "zh": "液冷",
-      "en": "Liquid cooling",
-      "c": 4.54,
-      "tv": 10557608702.0
+      "c": 0.39,
+      "tv": 20259138086.0
     },
     {
       "zh": "High Dividends",
       "en": "High Dividends",
       "c": 0.23,
-      "tv": 10167166329.0
+      "tv": 16201738667.0
     },
     {
-      "zh": "數據儲存概念",
-      "en": "Data storage concept",
-      "c": 1.76,
-      "tv": 9444950036.0
+      "zh": "光通訊",
+      "en": "Optical Communications",
+      "c": 2.39,
+      "tv": 14582686263.0
+    },
+    {
+      "zh": "液冷",
+      "en": "Liquid cooling",
+      "c": 4.48,
+      "tv": 14422160023.0
+    },
+    {
+      "zh": "Top Gainers Yesterday",
+      "en": "Top Gainers Yesterday",
+      "c": 0.36,
+      "tv": 14227485489.0
     },
     {
       "zh": "Innovative drug",
       "en": "Innovative drug",
-      "c": 1.11,
-      "tv": 9162209724.0
-    },
-    {
-      "zh": "PCB概念",
-      "en": "PCB concept",
-      "c": 0.76,
-      "tv": 7613995657.0
+      "c": 0.49,
+      "tv": 13173849689.0
     },
     {
       "zh": "Stablecoin Stocks",
       "en": "Stablecoin Stocks",
-      "c": 0.67,
-      "tv": 6412051472.0
-    },
-    {
-      "zh": "Biotechnology",
-      "en": "Biotechnology",
-      "c": 1.68,
-      "tv": 5912586902.0
-    },
-    {
-      "zh": "近期新股",
-      "en": "Recent IPOs",
-      "c": 2.08,
-      "tv": 5731333386.0
+      "c": 0.69,
+      "tv": 11014463185.0
     },
     {
       "zh": "Ant Group Ecosystem",
       "en": "Ant Group Ecosystem",
-      "c": 0.59,
-      "tv": 5636163971.0
+      "c": 0.03,
+      "tv": 9346305536.0
+    },
+    {
+      "zh": "Biotechnology",
+      "en": "Biotechnology",
+      "c": 1.22,
+      "tv": 8372914147.0
+    },
+    {
+      "zh": "近期新股",
+      "en": "Recent IPOs",
+      "c": 0.92,
+      "tv": 8177006818.0
     },
     {
       "zh": "功率半導體",
       "en": "Power semiconductor",
-      "c": 3.49,
-      "tv": 5612145280.0
+      "c": 2.69,
+      "tv": 7138270034.0
+    },
+    {
+      "zh": "臨床前CRO",
+      "en": "CRO",
+      "c": 1.56,
+      "tv": 4916031519.0
     }
   ],
   "us3": {

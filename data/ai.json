@@ -2,35 +2,33 @@
   "score": 45,
   "lines": {
     "zh": [
-      "恒生指數微跌 0.25%，收報 25,377.54點，市場情緒偏向審慎。",
-      "市場廣度呈現弱勢，下跌個股達 59 家，明顯多空分歧擴大。",
-      "成交額維持在 2,402 億港元，市場流動性水平保持穩定。",
-      "北向資金呈現明顯流出態勢，淨流出金額達 29 億港元。",
-      "期權市場顯示下方支撐於 23,400，上方阻力位於 26,200。",
-      "整體市場呈現震盪整理格局，多頭動能略顯不足。"
+      "恒生指數微跌 0.17%，收報 25,396.51 點。",
+      "市場情緒偏向悲觀，下跌個股達 57 家。",
+      "大市成交額錄得 263.7 億港元。",
+      "北向資金呈現流出態勢，淨流出 29 億港元。",
+      "期權市場看跌與看漲行使價分別為 23,400 及 26,200。"
     ],
     "en": [
-      "HSI closed at 25,377.54, down 0.25%, reflecting cautious sentiment.",
-      "Market breadth turned weak with 59 stocks declining, widening the gap.",
-      "Total turnover remained stable at HK$240.2 billion.",
-      "Southbound flows showed significant outflow, totaling HK$2.9 billion.",
-      "Options walls identified at Put 23,400 and Call 26,200 levels.",
-      "The market remains in a consolidation phase with weak upward momentum."
+      "HSI closed at 25,396.51, down 0.17% today.",
+      "Market breadth remains weak with 57 stocks declining.",
+      "Total market turnover recorded at HK$26.37 billion.",
+      "Southbound capital saw a net outflow of HK$2.9 billion.",
+      "Options walls set at 23,400 (Put) and 26,200 (Call)."
     ]
   },
   "reports": [
     {
-      "zhT": "趨勢與技術分析",
-      "enT": "Trend and Technical Analysis",
-      "zhA": "恒生指數小幅回調，市場廣度顯示下跌個股多於上升個股。短期內指數呈現橫盤整理態勢。",
-      "enA": "HSI saw a slight pullback, with market breadth indicating more decliners than gainers. The index is currently consolidating.",
+      "zhT": "市場趨勢與技術面",
+      "enT": "Market Trend & Technicals",
+      "zhA": "恒生指數小幅回落，市場廣度顯示下跌個股多於上升個股。整體走勢呈現弱勢震盪。",
+      "enA": "HSI edged lower with negative breadth as decliners outnumbered advancers. The overall trend shows weak consolidation.",
       "tags": {
         "zh": [
-          "恒生指數",
+          "指數走勢",
           "市場廣度"
         ],
         "en": [
-          "HSI",
+          "Index Trend",
           "Market Breadth"
         ]
       },
@@ -41,17 +39,17 @@
       "read": 6
     },
     {
-      "zhT": "資金流向與北向資金",
-      "enT": "Capital Flows and Southbound",
-      "zhA": "北向資金呈現明顯淨流出，流出規模達 29 億港元。資金流向顯示外資情緒偏向保守。",
-      "enA": "Southbound net outflow reached HK$2.9 billion. Capital flows indicate a conservative stance from investors.",
+      "zhT": "資金流向分析",
+      "enT": "Capital Flow Analysis",
+      "zhA": "北向資金呈現明顯流出，淨流出額達 29 億港元。資金流向顯示短期情緒偏向審慎。",
+      "enA": "Southbound net outflow reached HK$2.9 billion. Capital movements indicate a cautious short-term sentiment.",
       "tags": {
         "zh": [
           "北向資金",
           "資金流向"
         ],
         "en": [
-          "Southbound Flows",
+          "Southbound Flow",
           "Capital Outflow"
         ]
       },
@@ -62,18 +60,18 @@
       "read": 6
     },
     {
-      "zhT": "期權與估值分析",
-      "enT": "Options and Valuation",
-      "zhA": "期權行使價顯示下方支撐位於 23,400，上方壓力位於 26,200。市場目前缺乏明顯方向性。",
-      "enA": "Options walls are set at Put 23,400 and Call 26,200. The market lacks a clear directional trend.",
+      "zhT": "期權與風險評估",
+      "enT": "Options & Risk Assessment",
+      "zhA": "期權行使價牆位於 23,400 與 26,200 之間。市場目前處於震盪區間內運行。",
+      "enA": "Options walls are positioned at 23,400 and 26,200. The market is currently trading within this range.",
       "tags": {
         "zh": [
           "期權牆",
-          "市場波動"
+          "風險評估"
         ],
         "en": [
           "Options Wall",
-          "Market Volatility"
+          "Risk Assessment"
         ]
       },
       "sent": "caut",
