@@ -56,6 +56,7 @@ zh:{
 'd.gold':'紐約期金 (US$/oz)','d.brent':'布蘭特期油 (US$)','d.vix':'VIX 波動指數','d.dxy':'美元指數','d.short':'沽空比率','d.margin':'孖展結餘',
 'd.sbT':'北水今日','d.sbY':'北水年初至今','d.sb':'北水淨流入',
 'd.ipo':'IPO 集資 (YTD)','d.w':'比重','d.m1':'1個月','d.m3':'3個月','d.ytd':'年初至今','d.yoy':'按年',
+'d.nightLag': '南向資金及短倉數據於收市後晚間更新，現顯示上一個交易日收市數據。',
 's5.kick':'投資格言','s5.title':'前輩智慧,簡短記取','s5.sub':'從經典投資格言中提煉的簡短智慧,中英對照。','s5.seal':'格言',
 'f.about':'關於我們','f.aboutBody':'hkstock.observer 以開源網頁技術打造免費、雙語、清晰的港股資訊平台。我們相信:數據要坦白,觀點要清楚。',
 'f.apps':'開發者應用','f.appsBadge':'安卓版免費','f.appsBody':'同一團隊打造的實用手機應用, 歡迎體驗 (安卓版免費)。','f.appsSup':'應用支援頁','f.appsSupSub':'全部應用一覽',
@@ -110,6 +111,7 @@ en:{
 'd.margin':'Margin balance','d.sbT':'Southbound today','d.sbY':'Southbound YTD','d.sb':'Southbound Net Inflow',
 'd.ipo':'IPO proceeds (YTD)','d.w':'Weight',
 'd.m1':'1M','d.m3':'3M','d.ytd':'YTD','d.yoy':'YoY',
+'d.nightLag': 'Southbound flows & short-selling data are updated after market close. Showing last business-day figures.',
 's5.kick':'INVESTMENT WISDOM','s5.title':'Timeless lessons, briefly kept',
 's5.sub':'Bite-size wisdom from classic investing maxims, side by side in Chinese and English.','s5.seal':'格言',
 'f.about':'About Us','f.aboutBody':'hkstock.observer is a free, bilingual, clear window into HK equities, built with open web technology. Honest data, clear views.',
@@ -799,19 +801,18 @@ function typeLine() {
 }
 
 /* ---------- market data ---------- */
-/* REPLACE renderMarket in app.js */
 function renderMarket() {
     var m = DATA.macro, k = DATA.kpis, g = $('#mdGrid');
     var sbTv = (m.sbT != null) ? m.sbT : (k.south || 0), sbYv = m.sbY || 0;
     function srow(l, v, extra) { return '<div class="stat-row"><span class="l">' + l + '</span><span class="v">' + v + '</span>' + (extra || '') + '</div>'; }
     function pill(c) { return '<span class="spill" style="color:' + (c >= 0 ? 'var(--up)' : 'var(--down)') + '">' + (c >= 0 ? '▲' : '▼') + fmt(Math.abs(c), 1) + '%</span>'; }
     function yr(x) { return (x && typeof x === 'object') ? x : { v: x || 0, c: 0 }; }
-    var pegPos = clamp((m.usdhkd - 7.75) / (0.1) * 100, 0, 100);   
-    
+    var pegPos = clamp((m.usdhkd - 7.75) / (0.1) * 100, 0, 100);
+
     g.innerHTML =
     '<div class="card half"><h3>' + t('g.rates') + '</h3>' +
     [['d.hO', m.hibor.o], ['d.h1', m.hibor.m1], ['d.h3', m.hibor.m3]].map(function (r) {
-    return '<div class="hrow"><span>' + t(r[0]) + '</span><div class="track"><div class="fill" data-w="' + clamp(r[1] / 6 * 100, 0, 100) + '"></div></div><span class="v">' + fmt(r[1], 2) + '%</span></div>';
+        return '<div class="hrow"><span>' + t(r[0]) + '</span><div class="track"><div class="fill" data-w="' + clamp(r[1] / 6 * 100, 0, 100) + '"></div></div><span class="v">' + fmt(r[1], 2) + '%</span></div>';
     }).join('') +
     srow(t('d.us3'), fmt(yr(m.us3).v, 2) + '%', pill(yr(m.us3).c)) +
     srow(t('d.us2'), fmt(yr(m.us2).v, 2) + '%', pill(yr(m.us2).c)) +
@@ -828,7 +829,9 @@ function renderMarket() {
     srow(t('d.vix'), fmt(m.vix.v, 1), pill(m.vix.c)) +
     srow(t('d.dxy'), fmt(m.dxy.v, 1), pill(m.dxy.c)) + '</div>' +
 
-    '<div class="card half"><h3>' + t('g.struct') + '</h3><div class="tiles">' +
+    '<div class="card half"><h3>' + t('g.struct') + '</h3>' +
+    '<p class="md-note night-lag">⏳ ' + t('d.nightLag') + '</p>' +
+    '<div class="tiles">' +
     '<div class="tile"><div class="l">' + t('d.short') + '</div><div class="v">' + fmt(m.short, 1) + '%</div><div class="s">' + t('s1.note2b') + '</div></div>' +
     '<div class="tile"><div class="l">' + t('d.sb') + '</div><div class="v">' + sgn(sbTv) + fmtB(sbTv) + '</div><div class="s">' + t('d.sbY') + ' ' + sgn(sbYv) + fmtB(sbYv) + '</div></div>' +
     '</div></div>' +
@@ -836,27 +839,14 @@ function renderMarket() {
     '<div class="card full"><h3>' + t('g.sector') + '</h3>' +
     '<p class="md-note">' + t('d.sectorNote') + '</p><div>' +
     (function () {
-    var maxTv = 1;
-    m.sectors.forEach(function (s) { if ((s.tv || 0) > maxTv) maxTv = s.tv; });
-    return m.sectors.map(function (s) {
-    var up = (s.c || 0) >= 0;
-    return '<div class="crow"><span class="l">' + pick(s) + '</span>' +
-    '<div class="track"><div class="fill" data-w="' + clamp((s.tv || 0) / maxTv * 100, 4, 100) + '" style="background:' + (up ? 'var(--up)' : 'var(--down)') + '"></div></div>' +
-    '<span class="v">' + fmtB((s.tv || 0) / 1e8) + ' ' + pill(s.c || 0) + '</span></div>';
-    }).join('');
-    })() + '</div></div>';
-    
-    '<div class="card full"><h3>' + t('g.sector') + '</h3>' +
-    '<p class="md-note">' + t('d.sectorNote') + '</p><div>' +
-    (function () {
-    var maxTv = 1;
-    m.sectors.forEach(function (s) { if ((s.tv || 0) > maxTv) maxTv = s.tv; });
-    return m.sectors.map(function (s) {
-    var up = (s.c || 0) >= 0;
-    return '<div class="crow"><span class="l">' + pick(s) + '</span>' +
-    '<div class="track"><div class="fill" data-w="' + clamp((s.tv || 0) / maxTv * 100, 4, 100) + '" style="background:' + (up ? 'var(--up)' : 'var(--down)') + '"></div></div>' +
-    '<span class="v">' + fmtB((s.tv || 0) / 1e8) + ' ' + pill(s.c || 0) + '</span></div>';
-    }).join('');
+        var maxTv = 1;
+        m.sectors.forEach(function (s) { if ((s.tv || 0) > maxTv) maxTv = s.tv; });
+        return m.sectors.map(function (s) {
+            var up = (s.c || 0) >= 0;
+            return '<div class="crow"><span class="l">' + pick(s) + '</span>' +
+            '<div class="track"><div class="fill" data-w="' + clamp((s.tv || 0) / maxTv * 100, 4, 100) + '" style="background:' + (up ? 'var(--up)' : 'var(--down)') + '"></div></div>' +
+            '<span class="v">' + fmtB((s.tv || 0) / 1e8) + ' ' + pill(s.c || 0) + '</span></div>';
+        }).join('');
     })() + '</div></div>';
 
     observe($('#panel-data'));
