@@ -491,3 +491,10 @@ footer{padding-top:20px;padding-bottom:20px}
 
 .ad-slot{display:block;width:100%;max-width:970px;min-height:90px;margin:22px auto 0}
 
+#dataBadge .asof-l::after { content: ' ·'; }
+#dataBadge .asof-d { margin-left: 6px; }
+@media (max-width: 600px) {
+    #dataBadge .asof-l, #dataBadge .asof-d { display: block; }
+    #dataBadge .asof-l::after { content: ''; }
+    #dataBadge .asof-d { margin-left: 0; }
+}

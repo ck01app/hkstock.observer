@@ -26,7 +26,7 @@ function t(k) { return (I18N[L()] && I18N[L()][k]) || k; }
 /* ---------- i18n ---------- */
 var I18N = {
 zh:{
-'skip':'跳到主要内容','brand.tag':'港股數據研究站','common.afterhours':'收市數據','common.asOf':'數據截至','common.reload':'重新載入數據',
+'skip':'跳到主要内容','brand.tag':'港股數據研究站','common.afterhours':'更新於','common.asOf':'數據截至','common.reload':'重新載入數據',
 'nav.overview': '大市總覽','nav.overview.cap':'Market Overview','nav.factors':'藍籌五層因子分析','nav.factors.cap':'Factor Matrix',
 'nav.ai':'AI 港股分析','nav.ai.cap':'AI Insights','nav.data':'市場數據','nav.data.cap':'Market Data','nav.quotes':'投資格言','nav.quotes.cap':'Investment Wisdom',
 's1.kick':'大市總覽','s1.title':'恒指走勢與核心指標','s1.sub':'即時掌握大市脈搏:指數走勢、成交、北水與市場廣度。','s1.hsi':'恒生指數','s1.prev':'前收',
@@ -79,7 +79,7 @@ zh:{
 'm.disc.p3':'閣下在作出任何投資決定前,應細閱有關產品的銷售文件,並按本身的投資目標、財務狀況及風險承受能力,徵詢獨立專業意見。本網站及其營運者概不就因使用或依賴本網站內容而直接或間接引致的任何損失或損害承擔責任。'
 },
 en:{
-'skip':'Skip to content','brand.tag':'Hong Kong Equities Research','common.afterhours':'After-close data','common.asOf':'Data as of',
+'skip':'Skip to content','brand.tag':'Hong Kong Equities Research','common.afterhours':'Updated on','common.asOf':'Data as of',
 'common.reload':'Reload data','nav.overview':'Market Overview','nav.overview.cap':'大市總覽','nav.factors':'Blue-chip Factor Matrix',
 'nav.factors.cap':'藍籌五層因子','nav.ai':'AI Insights','nav.ai.cap':'AI 港股分析','nav.data':'Market Data','nav.data.cap':'市場數據',
 'nav.quotes':'Investment Wisdom','nav.quotes.cap':'投資格言','s1.kick':'MARKET OVERVIEW','s1.title':'HSI Trend & Core Indicators',
@@ -373,10 +373,10 @@ function renderOverview() {
     if (typeof renderOptions === 'function') renderOptions();
 }
 
-/* Point 2: show "last update: yyyy-mm-dd hh:mm" behind badge */
+/* Point 2: show "Updated on yyyy-mm-dd hh:mm" behind badge (two rows on mobile) */
 function applyI18nBadge() {
     if (!usingFallback) {
-        var txt = t('common.afterhours');
+        var dateStr = '';
         if (DATA.asOf) {
             var d = new Date(DATA.asOf);
             if (!isNaN(d.getTime())) {
@@ -385,10 +385,11 @@ function applyI18nBadge() {
                 var day = String(d.getDate()).padStart(2, '0');
                 var hh = String(d.getHours()).padStart(2, '0');
                 var mm = String(d.getMinutes()).padStart(2, '0');
-                txt += ' · ' + y + '-' + mo + '-' + day + ' ' + hh + ':' + mm;
+                dateStr = y + '-' + mo + '-' + day + ' ' + hh + ':' + mm;
             }
         }
-        $('#dataBadge').textContent = txt;
+        $('#dataBadge').innerHTML = '<span class="asof-l">' + t('common.afterhours') + '</span>' +
+            (dateStr ? '<span class="asof-d">' + dateStr + '</span>' : '');
     }
 }
 
