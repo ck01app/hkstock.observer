@@ -11,19 +11,19 @@
   "usdhkd": 7.847,
   "usdcnh": 6.7432,
   "gold": {
-    "v": 4429.1,
-    "c": 0.5
+    "v": 4433.3,
+    "c": 0.6
   },
   "brent": {
-    "v": 87.59,
+    "v": 87.52,
     "c": -1.6
   },
   "vix": {
-    "v": 14.68,
-    "c": 0.9
+    "v": 14.69,
+    "c": 1.0
   },
   "dxy": {
-    "v": 99.99,
+    "v": 99.96,
     "c": -0.0
   },
   "short": 14.0,
@@ -48,7 +48,7 @@
   },
   "sectors": [
     {
-      "zh": "Chinese SOEs",
+      "zh": "中國國有企業",
       "en": "Chinese SOEs",
       "c": 0.07,
       "tv": 42934184134.0
@@ -60,7 +60,7 @@
       "tv": 30875393642.0
     },
     {
-      "zh": "AI相關新上市股份",
+      "zh": "AI相關新股",
       "en": "AI-related newly listed stocks",
       "c": 2.75,
       "tv": 26256511600.0
@@ -72,13 +72,13 @@
       "tv": 20259138086.0
     },
     {
-      "zh": "High Dividends",
+      "zh": "高股息",
       "en": "High Dividends",
       "c": 0.23,
       "tv": 16201738667.0
     },
     {
-      "zh": "光通訊",
+      "zh": "光學通訊",
       "en": "Optical Communications",
       "c": 2.39,
       "tv": 14582686263.0
@@ -90,37 +90,37 @@
       "tv": 14422160023.0
     },
     {
-      "zh": "Top Gainers Yesterday",
+      "zh": "昨日升幅榜",
       "en": "Top Gainers Yesterday",
       "c": 0.36,
       "tv": 14227485489.0
     },
     {
-      "zh": "Innovative drug",
+      "zh": "創新藥",
       "en": "Innovative drug",
       "c": 0.49,
       "tv": 13173849689.0
     },
     {
-      "zh": "Stablecoin Stocks",
+      "zh": "穩定幣概念股",
       "en": "Stablecoin Stocks",
       "c": 0.69,
       "tv": 11014463185.0
     },
     {
-      "zh": "Ant Group Ecosystem",
+      "zh": "螞蟻集團生態系統",
       "en": "Ant Group Ecosystem",
       "c": 0.03,
       "tv": 9346305536.0
     },
     {
-      "zh": "Biotechnology",
+      "zh": "生物科技",
       "en": "Biotechnology",
       "c": 1.22,
       "tv": 8372914147.0
     },
     {
-      "zh": "近期新股",
+      "zh": "近期IPO",
       "en": "Recent IPOs",
       "c": 0.92,
       "tv": 8177006818.0
@@ -132,7 +132,7 @@
       "tv": 7138270034.0
     },
     {
-      "zh": "臨床前CRO",
+      "zh": "CRO",
       "en": "CRO",
       "c": 1.56,
       "tv": 4916031519.0
