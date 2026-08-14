@@ -516,3 +516,11 @@ footer{padding-top:20px;padding-bottom:20px}
     .seg-btn{height:34px;padding:0 12px;font-size:12px}
     .icon-btn{width:34px;height:34px}
 }
+
+/* ---------------- T1 · factors table: freeze STOCK + PRICE·CHG ---------- */
+.tbl th:nth-child(1),.tbl td:nth-child(1){position:sticky;left:0;width:136px;min-width:136px;background:var(--panel);z-index:3}
+.tbl th:nth-child(2),.tbl td:nth-child(2){position:sticky;left:136px;min-width:150px;background:var(--panel);z-index:3;box-shadow:2px 0 0 var(--line)}
+.tbl th:nth-child(1),.tbl th:nth-child(2){background:var(--panel2);z-index:5}
+.tbl tbody tr:hover td:nth-child(-n+2){background:var(--panel2)}
+.tbl tbody tr.sel td:nth-child(-n+2){background:var(--accent-soft)}
+

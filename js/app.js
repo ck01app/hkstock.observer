@@ -647,18 +647,20 @@ function renderFactors() {
         '<p>' + overall + '</p></div>' +
         '<div class="v-score"><div class="num ' + (score >= 0 ? 'up' : 'down') + '">' + (score >= 0 ? '+' : '') + fmt(score, 2) + '</div>' +
         '<div class="lbl">HSI Score</div></div>';
-    $('#fLegend').innerHTML = FACTOR_KEYS.map(function (k) {
-        return '<span class="f-chip"><b>' + t('f.' + k) + '</b></span>';
-    }).join('');
     renderFactorRows();
 }
 
 function renderFactorHead() {
-    var h = '<th>' + t('s2.stock') + '</th><th>' + t('s2.px') + '</th>';
+    function arr(k) {
+        if (fSort.k !== k) return '';
+        var asc = (k === 'c') ? (fSort.dir === 1) : (fSort.dir === -1);
+        return ' <span class="arr">' + (asc ? '▲' : '▼') + '</span>';
+    }
+    var h = '<th data-k="c">' + t('s2.stock') + arr('c') + '</th><th>' + t('s2.px') + '</th>';
     FACTOR_KEYS.forEach(function (k) {
-        h += '<th data-k="' + k + '">' + t('f.' + k) + (fSort.k === k ? ' <span class="arr">' + (fSort.dir === 1 ? '▼' : '▲') + '</span>' : '') + '</th>';
+        h += '<th data-k="' + k + '">' + t('f.' + k) + arr(k) + '</th>';
     });
-    h += '<th data-k="comp" style="color:var(--gold)">' + t('s2.comp') + (fSort.k === 'comp' ? ' <span class="arr">' + (fSort.dir === 1 ? '▼' : '▲') + '</span>' : '') + '</th>';
+    h += '<th data-k="comp" style="color:var(--gold)">' + t('s2.comp') + arr('comp') + '</th>';
     $('#fHead').innerHTML = h;
 }
 
@@ -669,7 +671,10 @@ function filteredStocks() {
         list = list.slice(0, 10);
     }
     var k = fSort.k, dir = fSort.dir;
-    list.sort(function (a, b) { return ((b[k] || 0) - (a[k] || 0)) * dir; });
+    list.sort(function (a, b) {
+        if (k === 'c') return String(a[k] || '').localeCompare(String(b[k] || '')) * dir;
+        return ((b[k] || 0) - (a[k] || 0)) * dir;
+    });
     return list;
 }
 
