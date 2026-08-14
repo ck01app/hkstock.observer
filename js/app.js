@@ -770,6 +770,7 @@ var aiIdx = 0, typeTimer = null;
 function renderAI() {
     var ai = DATA.ai || FALLBACK.ai, sc = ai.score || 50;
     $('#gWord').textContent = sc >= 60 ? t('s3.bull') : (sc >= 45 ? t('s3.neutral') : t('s3.bear'));
+    $('#gWord').className = 'g-word ' + (sc >= 60 ? 'up' : (sc < 45 ? 'down' : ''));
     $('#aiCards').innerHTML = (ai.reports || []).map(function (r) {
         var sk = r.sent === 'bull' ? 's3.bull' : r.sent === 'bear' ? 's3.bear' : r.sent === 'caut' ? 's3.caut' : 's3.neutral';
         var cls = r.sent === 'bull' ? 'bull' : r.sent === 'bear' ? 'bear' : 'neutral';
@@ -898,7 +899,8 @@ function showQuote(i) {
 function renderQuotes() {
     showQuote(qIdx);
     $('#quoteChips').innerHTML = QUOTES.map(function (q, i) {
-        return '<div class="card qchip rv" data-i="' + i + '"><p>「' + q.zh + '」</p><span>' + q.zs + '</span></div>';
+        var qt = L() === 'zh' ? q.zh : q.en, qs = L() === 'zh' ? q.zs : q.es;
+        return '<div class="card qchip rv" data-i="' + i + '"><p>「' + qt + '」</p><span>' + qs + '</span></div>';
     }).join('');
     observe($('#panel-quotes'));
 }
