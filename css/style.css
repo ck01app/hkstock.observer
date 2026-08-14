@@ -524,3 +524,15 @@ footer{padding-top:20px;padding-bottom:20px}
 .tbl tbody tr:hover td:nth-child(-n+2){background:var(--panel2)}
 .tbl tbody tr.sel td:nth-child(-n+2){background:var(--accent-soft)}
 
+/* ---------------- T1 · market data mobile stack ---------- */
+@media (max-width:720px){
+    .md-grid>.card.half{grid-column:span 12}
+}
+@media (max-width:600px){
+    .crow{grid-template-columns:92px 1fr 118px;gap:8px}
+    .crow .l{font-size:11.5px}
+    .crow .v{font-size:11px}
+}
+@media (max-width:380px){
+    .tiles{grid-template-columns:1fr}
+}
