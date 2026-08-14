@@ -1,37 +1,35 @@
 {
-  "score": 35,
+  "score": 25,
   "lines": {
     "zh": [
-      "恒生指數收報 25,160.25，跌幅達 0.93%。",
-      "市場情緒偏向悲觀，下跌個股達 59 家。",
-      "成交額錄得 135.7 億港元，市場活躍度中等。",
-      "北水持續流入，單日淨買入 37 億港元。",
-      "期權市場看跌期權牆位於 23,400 點。",
-      "看漲期權牆壓力位暫定於 26,200 點。"
+      "恒生指數收報 25,116.85，下跌 1.10%。",
+      "市場情緒偏弱，下跌個股達 63 家，佔比顯著。",
+      "大市成交額為 254.2 億港元，流動性維持穩定。",
+      "北水持續流入，今日淨買入 37 億港元。",
+      "期權行使價牆顯示下行支撐於 23,400，上行壓力於 26,200。"
     ],
     "en": [
-      "HSI closed at 25,160.25, down 0.93%.",
-      "Market breadth remains weak with 59 stocks declining.",
-      "Daily turnover recorded at HK$13.57 billion.",
-      "Southbound net inflow reached HK$3.7 billion.",
-      "Put option wall identified at 23,400.",
-      "Call option wall resistance set at 26,200."
+      "HSI closed at 25,116.85, down 1.10%.",
+      "Market breadth is weak with 63 stocks declining.",
+      "Turnover remains stable at HK$25.42 billion.",
+      "Southbound net inflow reached HK$3.7 billion today.",
+      "Options wall set at 23,400 (Put) and 26,200 (Call)."
     ]
   },
   "reports": [
     {
       "zhT": "趨勢與技術分析",
       "enT": "Trend and Technical Analysis",
-      "zhA": "恒生指數今日下跌 0.93%，市場廣度顯示多數個股走低。技術面顯示短期走勢承壓。",
-      "enA": "HSI fell 0.93% today, with market breadth showing most stocks declined. Technicals suggest short-term pressure.",
+      "zhA": "恒生指數下跌 1.10%，市場廣度顯示多數個股走低。整體趨勢目前呈現弱勢震盪。",
+      "enA": "HSI fell 1.10% with negative breadth as 63 stocks declined. The overall trend shows bearish consolidation.",
       "tags": {
         "zh": [
-          "指數走勢",
-          "市場廣度"
+          "恒生指數",
+          "技術面"
         ],
         "en": [
-          "Index Trend",
-          "Market Breadth"
+          "HSI",
+          "Technicals"
         ]
       },
       "sent": "bear",
@@ -41,18 +39,18 @@
       "read": 5
     },
     {
-      "zhT": "資金流向與北向資金",
-      "enT": "Capital Flows and Southbound Inflow",
-      "zhA": "北向資金呈現淨流入狀態，單日買入 37 億港元。資金流向顯示外資情緒穩定。",
-      "enA": "Southbound capital shows net inflow of HK$3.7 billion. Flow indicates stable sentiment from mainland investors.",
+      "zhT": "資金流向與北水動向",
+      "enT": "Capital Flows and Southbound Trends",
+      "zhA": "北水呈現淨流入態勢，今日淨買入 37 億港元。這顯示內地資金對港股仍有持續買入需求。",
+      "enA": "Southbound net inflow recorded HK$3.7 billion today. This indicates sustained buying interest from mainland investors.",
       "tags": {
         "zh": [
-          "北水流向",
-          "資金面"
+          "北水",
+          "資金流"
         ],
         "en": [
-          "Southbound Flow",
-          "Capital Flow"
+          "Southbound",
+          "Flows"
         ]
       },
       "sent": "bull",
@@ -62,18 +60,18 @@
       "read": 4
     },
     {
-      "zhT": "期權與估值牆",
-      "enT": "Options and Valuation Walls",
-      "zhA": "期權行使價顯示下方支撐於 23,400 點，上方阻力於 26,200 點。市場波動區間明確。",
-      "enA": "Options walls place support at 23,400 and resistance at 26,200. Market volatility range is defined.",
+      "zhT": "期權與市場估值",
+      "enT": "Options and Market Valuation",
+      "zhA": "期權行使價牆顯示下方支撐位在 23,400。市場目前在 23,400 至 26,200 之間尋求平衡。",
+      "enA": "Options wall places support at 23,400 and resistance at 26,200. The market seeks equilibrium within this range.",
       "tags": {
         "zh": [
-          "期權牆",
-          "阻力支撐"
+          "期權",
+          "支撐與阻力"
         ],
         "en": [
-          "Options Wall",
-          "Support & Resistance"
+          "Options",
+          "Support/Resistance"
         ]
       },
       "sent": "caut",
