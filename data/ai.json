@@ -2,83 +2,83 @@
   "score": 25,
   "lines": {
     "zh": [
-      "恒生指數收報 25,116.85，下跌 1.10%。",
-      "市場情緒偏弱，下跌個股達 63 家，佔比顯著。",
-      "大市成交額為 254.2 億港元，流動性維持穩定。",
-      "北水持續流入，今日淨買入 37 億港元。",
-      "期權行使價牆顯示下行支撐於 23,400，上行壓力於 26,200。"
+      "恒生指數下跌 1.10% 收於 25,116.85 點，市場情緒偏向悲觀。",
+      "市場廣度顯示大部分個股下跌，僅 27 隻股票上漲，63 隻下跌。",
+      "大市成交額錄得 254.2 億港元，市場流動性表現平平。",
+      "北向資金持續流入，今日淨流入金額達 37 億港元。",
+      "期權市場顯示看跌期權行使價牆位於 23,400 點，看漲則在 26,200 點。"
     ],
     "en": [
-      "HSI closed at 25,116.85, down 1.10%.",
-      "Market breadth is weak with 63 stocks declining.",
-      "Turnover remains stable at HK$25.42 billion.",
-      "Southbound net inflow reached HK$3.7 billion today.",
-      "Options wall set at 23,400 (Put) and 26,200 (Call)."
+      "HSI closed at 25,116.85, down 1.10%, reflecting bearish sentiment.",
+      "Market breadth remains weak with 63 stocks declining and only 27 advancing.",
+      "Market turnover recorded at HK$25.42 billion, showing moderate liquidity.",
+      "Southbound capital saw a net inflow of HK$3.7 billion, marking a 1-day streak.",
+      "Options walls are positioned at 23,400 (Put) and 26,200 (Call)."
     ]
   },
   "reports": [
     {
-      "zhT": "趨勢與技術分析",
+      "zhT": "趨勢與技術面分析",
       "enT": "Trend and Technical Analysis",
-      "zhA": "恒生指數下跌 1.10%，市場廣度顯示多數個股走低。整體趨勢目前呈現弱勢震盪。",
-      "enA": "HSI fell 1.10% with negative breadth as 63 stocks declined. The overall trend shows bearish consolidation.",
+      "zhA": "恒生指數今日下跌 1.10%，市場廣度顯示大多數個股走低。技術面上，指數受壓於期權看漲牆 26,200 點下方。",
+      "enA": "The HSI dropped 1.10% today, with market breadth indicating most stocks declined. Technically, the index remains below the 26,200 call wall.",
       "tags": {
         "zh": [
-          "恒生指數",
-          "技術面"
+          "指數走勢",
+          "市場廣度"
         ],
         "en": [
-          "HSI",
-          "Technicals"
+          "Index Trend",
+          "Market Breadth"
         ]
       },
       "sent": "bear",
-      "date": "2026-08-14",
-      "model": "Gemma-4-26b-it",
-      "conf": 71,
-      "read": 5
+      "date": "2026-08-15",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "conf": 80,
+      "read": 3
     },
     {
-      "zhT": "資金流向與北水動向",
-      "enT": "Capital Flows and Southbound Trends",
-      "zhA": "北水呈現淨流入態勢，今日淨買入 37 億港元。這顯示內地資金對港股仍有持續買入需求。",
-      "enA": "Southbound net inflow recorded HK$3.7 billion today. This indicates sustained buying interest from mainland investors.",
+      "zhT": "資金流向觀察",
+      "enT": "Capital Flow Observation",
+      "zhA": "南向資金呈現淨流入態勢，今日淨流入 37 億港元。這顯示內地資金對港股仍有持續買入興趣。",
+      "enA": "Southbound capital recorded a net inflow of HK$3.7 billion today. This indicates sustained buying interest from mainland investors.",
       "tags": {
         "zh": [
-          "北水",
-          "資金流"
+          "北水流向",
+          "資金面"
         ],
         "en": [
-          "Southbound",
-          "Flows"
+          "Southbound Flow",
+          "Capital Flow"
         ]
       },
       "sent": "bull",
-      "date": "2026-08-14",
-      "model": "Gemma-4-26b-it",
-      "conf": 73,
-      "read": 4
+      "date": "2026-08-15",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "conf": 79,
+      "read": 3
     },
     {
-      "zhT": "期權與市場估值",
-      "enT": "Options and Market Valuation",
-      "zhA": "期權行使價牆顯示下方支撐位在 23,400。市場目前在 23,400 至 26,200 之間尋求平衡。",
-      "enA": "Options wall places support at 23,400 and resistance at 26,200. The market seeks equilibrium within this range.",
+      "zhT": "期權與風險評估",
+      "enT": "Options and Risk Assessment",
+      "zhA": "期權行使價牆顯示下方支撐位在 23,400 點。目前市場波動主要受制於期權結算價位的壓力。",
+      "enA": "Options walls identify a support level at 23,400. Current market volatility is constrained by key option strike prices.",
       "tags": {
         "zh": [
-          "期權",
-          "支撐與阻力"
+          "期權牆",
+          "風險水平"
         ],
         "en": [
-          "Options",
-          "Support/Resistance"
+          "Options Wall",
+          "Risk Profile"
         ]
       },
       "sent": "caut",
-      "date": "2026-08-14",
-      "model": "Gemma-4-26b-it",
-      "conf": 70,
-      "read": 4
+      "date": "2026-08-15",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "conf": 76,
+      "read": 6
     }
   ]
 }
