@@ -1,85 +1,83 @@
 {
-  "score": 85,
+  "score": 75,
   "lines": {
     "zh": [
-      "AI 綜合情緒偏多（85/100）：恒指收報 25,521.99，升 1.61%。",
-      "市場廣度：上升 76 家、下跌 17 家，買盤覆蓋較廣。",
-      "大市成交 1,182 億港元，氣氛觀望，資金入市意欲一般。",
-      "北水淨流出 HK$1.3B，南向資金態度觀望。",
-      "期權牆：23,400 一帶見 Put 支撐，26,200 為短線 Call 牆阻力。",
-      "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
+      "恒生指數收報 25,453.23，今日大漲 1.34%。",
+      "市場情緒偏向樂觀，上升股達 68 家。",
+      "大市成交金額錄得 210.8 億港元。",
+      "南向資金呈現流出態勢，淨流出 13 億港元。",
+      "期權行使價牆顯示看跌與看漲邊界分別為 23,400 及 26,200。"
     ],
     "en": [
-      "AI sentiment Bullish (85/100): HSI closed at 25,521.99, up 1.61%.",
-      "Breadth: 76 advancers vs 17 decliners — broad buying coverage.",
-      "Turnover HK$118.2B — cautious tone, modest participation.",
-      "Southbound net outflow of HK$1.3B — cautious flows.",
-      "Options wall: put support near 23,400; call resistance at 26,200.",
-      "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
+      "HSI closed at 25,453.23, up 1.34% today.",
+      "Market breadth remains positive with 68 advancing stocks.",
+      "Total market turnover reached HK$210.8 billion.",
+      "Southbound capital recorded a net outflow of HK$1.3 billion.",
+      "Options walls set at Put 23,400 and Call 26,200."
     ]
   },
   "reports": [
     {
-      "sent": "bull",
-      "zhT": "恒指動能轉強：均線之上續看多",
-      "enT": "HSI momentum strengthens: bullish above the averages",
-      "zhA": "指數站穩短期均線，動量與廣度同步改善。若成交維持，有望挑戰近期高位；回踩不破前頂可視為健康換手，策略上傾向持股待漲。",
-      "enA": "The index holds above short-term averages with momentum and breadth improving together. Sustained turnover supports a test of recent highs; pullbacks holding prior resistance-turned-support are healthy — lean bullish.",
+      "zhT": "趨勢與技術分析",
+      "enT": "Trend and Technical Analysis",
+      "zhA": "恒生指數強勢上揚 1.34%，市場廣度顯示多頭佔優。目前指數正向技術支撐位回升。",
+      "enA": "HSI surged 1.34% with positive market breadth favoring bulls. The index is rebounding towards technical support levels.",
       "tags": {
         "zh": [
-          "大市趨勢",
-          "技術分析"
+          "恒生指數",
+          "技術面"
         ],
         "en": [
-          "Market Trend",
+          "HSI",
           "Technicals"
         ]
       },
+      "sent": "bull",
       "date": "2026-08-17",
-      "model": "HK-Observer-v2 (rule-based)",
-      "conf": 92,
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "conf": 70,
       "read": 3
     },
     {
-      "sent": "caut",
-      "zhT": "資金觀望：北水節奏決定反彈高度",
-      "enT": "Flows on the sideline: southbound pace caps the rebound",
-      "zhA": "南向資金今日淨流出 13.2 億，反彈缺乏持續買盤；留意北水能否重新加速，以及機構掛單是否轉為淨支撐。",
-      "enA": "Southbound recorded a HK$1.3B net outflow today; rebounds lack lasting demand. Watch whether net inflows re-accelerate and broker queues turn to net support.",
+      "zhT": "資金流向觀察",
+      "enT": "Capital Flow Observation",
+      "zhA": "大市成交額維持在 210.8 億港元，但南向資金出現 13 億港元淨流出。",
+      "enA": "Market turnover stands at HK$210.8B, while Southbound funds saw a net outflow of HK$1.3B.",
       "tags": {
         "zh": [
-          "資金流向",
-          "北水"
+          "北水流向",
+          "成交額"
         ],
         "en": [
-          "Capital Flow",
-          "Southbound"
+          "Southbound Flows",
+          "Turnover"
         ]
       },
+      "sent": "neutral",
       "date": "2026-08-17",
-      "model": "HK-Observer-v2 (rule-based)",
-      "conf": 92,
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "conf": 69,
       "read": 6
     },
     {
-      "sent": "neutral",
-      "zhT": "期權牆解讀：26,200 為短線磁石",
-      "enT": "Options read: 26,200 as the near-term magnet",
-      "zhA": "Call 牆集中於 26,200，Put 支撐見於 23,400；指數大概率於兩牆之間運行，關注 OI 變化較快的一側所透露的多空態度。",
-      "enA": "Call wall clustered at 26,200, put support at 23,400. The index is likely to trade between the walls; watch which side's OI builds faster for directional clues.",
+      "zhT": "期權與風險評估",
+      "enT": "Options and Risk Assessment",
+      "zhA": "期權行使價牆定於 Put 23,400 及 Call 26,200。市場需關注上方阻力位。",
+      "enA": "Options walls are positioned at Put 23,400 and Call 26,200. Investors should watch the upper resistance levels.",
       "tags": {
         "zh": [
           "期權牆",
-          "技術分析"
+          "風險控制"
         ],
         "en": [
           "Options Wall",
-          "Technicals"
+          "Risk Control"
         ]
       },
+      "sent": "caut",
       "date": "2026-08-17",
-      "model": "HK-Observer-v2 (rule-based)",
-      "conf": 92,
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "conf": 76,
       "read": 3
     }
   ]
