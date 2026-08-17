@@ -1,84 +1,84 @@
 {
-  "score": 25,
+  "score": 75,
   "lines": {
     "zh": [
-      "恒生指數下跌 1.10% 收於 25,116.85 點，市場情緒偏向悲觀。",
-      "市場廣度顯示大部分個股下跌，僅 27 隻股票上漲，63 隻下跌。",
-      "大市成交額錄得 254.2 億港元，市場流動性表現平平。",
-      "北向資金持續流入，今日淨流入金額達 37 億港元。",
-      "期權市場顯示看跌期權行使價牆位於 23,400 點，看漲則在 26,200 點。"
+      "恒生指數報 25,303.41，今日上漲 0.74%。",
+      "市場情緒偏向樂觀，上升股數達 63 家。",
+      "今日大市成交金額錄得 24 億港元。",
+      "南向資金呈現流出態勢，淨流出 13 億港元。",
+      "期權市場看跌與看漲行使價分別為 23,400 及 26,200。"
     ],
     "en": [
-      "HSI closed at 25,116.85, down 1.10%, reflecting bearish sentiment.",
-      "Market breadth remains weak with 63 stocks declining and only 27 advancing.",
-      "Market turnover recorded at HK$25.42 billion, showing moderate liquidity.",
-      "Southbound capital saw a net inflow of HK$3.7 billion, marking a 1-day streak.",
-      "Options walls are positioned at 23,400 (Put) and 26,200 (Call)."
+      "HSI closed at 25,303.41, gaining 0.74% today.",
+      "Market breadth remains positive with 63 advancing stocks.",
+      "Total market turnover recorded HK$24 billion.",
+      "Southbound capital saw a net outflow of HK$1.3 billion.",
+      "Options walls positioned at Put 23,400 and Call 26,200."
     ]
   },
   "reports": [
     {
-      "zhT": "趨勢與技術面分析",
-      "enT": "Trend and Technical Analysis",
-      "zhA": "恒生指數今日下跌 1.10%，市場廣度顯示大多數個股走低。技術面上，指數受壓於期權看漲牆 26,200 點下方。",
-      "enA": "The HSI dropped 1.10% today, with market breadth indicating most stocks declined. Technically, the index remains below the 26,200 call wall.",
+      "zhT": "指數走勢與技術面",
+      "enT": "Index Trend and Technicals",
+      "zhA": "恒生指數今日收高，升幅 0.74%。市場廣度顯示多數股票走勢向上，情緒偏向積極。",
+      "enA": "HSI closed higher today with a 0.74% gain. Positive market breadth with 63 advancing stocks reflects optimistic sentiment.",
       "tags": {
         "zh": [
-          "指數走勢",
+          "恒生指數",
           "市場廣度"
         ],
         "en": [
-          "Index Trend",
+          "HSI",
           "Market Breadth"
         ]
       },
-      "sent": "bear",
-      "date": "2026-08-15",
+      "sent": "bull",
+      "date": "2026-08-17",
       "model": "google/gemma-4-26b-a4b-it:free",
-      "conf": 80,
+      "conf": 70,
       "read": 3
     },
     {
-      "zhT": "資金流向觀察",
-      "enT": "Capital Flow Observation",
-      "zhA": "南向資金呈現淨流入態勢，今日淨流入 37 億港元。這顯示內地資金對港股仍有持續買入興趣。",
-      "enA": "Southbound capital recorded a net inflow of HK$3.7 billion today. This indicates sustained buying interest from mainland investors.",
+      "zhT": "資金流向分析",
+      "enT": "Capital Flow Analysis",
+      "zhA": "今日大市成交額為 24 億港元。值得關注的是，北向資金出現 13 億港元的淨流出。",
+      "enA": "Market turnover reached HK$24 billion. Notably, Southbound investors recorded a net outflow of HK$1.3 billion.",
       "tags": {
         "zh": [
-          "北水流向",
-          "資金面"
+          "北向資金",
+          "成交額"
         ],
         "en": [
-          "Southbound Flow",
-          "Capital Flow"
+          "Southbound Flows",
+          "Turnover"
         ]
       },
-      "sent": "bull",
-      "date": "2026-08-15",
+      "sent": "caut",
+      "date": "2026-08-17",
       "model": "google/gemma-4-26b-a4b-it:free",
-      "conf": 79,
-      "read": 3
+      "conf": 69,
+      "read": 6
     },
     {
       "zhT": "期權與風險評估",
       "enT": "Options and Risk Assessment",
-      "zhA": "期權行使價牆顯示下方支撐位在 23,400 點。目前市場波動主要受制於期權結算價位的壓力。",
-      "enA": "Options walls identify a support level at 23,400. Current market volatility is constrained by key option strike prices.",
+      "zhA": "期權行使價牆顯示看跌位於 23,400，看漲位於 26,200。投資者需留意潛在波動風險。",
+      "enA": "Options walls are set at Put 23,400 and Call 26,200. Investors should monitor potential volatility risks.",
       "tags": {
         "zh": [
           "期權牆",
-          "風險水平"
+          "風險管理"
         ],
         "en": [
           "Options Wall",
-          "Risk Profile"
+          "Risk Management"
         ]
       },
-      "sent": "caut",
-      "date": "2026-08-15",
+      "sent": "neutral",
+      "date": "2026-08-17",
       "model": "google/gemma-4-26b-a4b-it:free",
       "conf": 76,
-      "read": 6
+      "read": 3
     }
   ]
 }
