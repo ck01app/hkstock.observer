@@ -1,83 +1,83 @@
 {
-  "score": 75,
+  "score": 45,
   "lines": {
     "zh": [
-      "恒生指數收報 25,453.23，今日大漲 1.34%。",
-      "市場情緒偏向樂觀，上升股達 68 家。",
-      "大市成交金額錄得 210.8 億港元。",
-      "南向資金呈現流出態勢，淨流出 13 億港元。",
-      "期權行使價牆顯示看跌與看漲邊界分別為 23,400 及 26,200。"
+      "恒生指數微跌 0.33% 至 25,368.87點，市場情緒偏向審慎。",
+      "市場廣度顯示跌多升少，下跌個數達 44 家，佔據主導地位。",
+      "大市成交額錄得 180 億港元，市場流動性維持平穩水平。",
+      "北向資金持續流入，今日淨買入 31 億港元，呈現連續買盤。",
+      "期權市場顯示下行支撐位於 23,400，上行壓力位於 26,200。"
     ],
     "en": [
-      "HSI closed at 25,453.23, up 1.34% today.",
-      "Market breadth remains positive with 68 advancing stocks.",
-      "Total market turnover reached HK$210.8 billion.",
-      "Southbound capital recorded a net outflow of HK$1.3 billion.",
-      "Options walls set at Put 23,400 and Call 26,200."
+      "HSI closed at 25,368.87, down 0.33% amid cautious sentiment.",
+      "Market breadth was weak with 44 stocks declining and 23 advancing.",
+      "Total market turnover recorded at HK$18 billion, maintaining steady liquidity.",
+      "Southbound net inflow reached HK$3.1B, marking a 1-day streak.",
+      "Options walls are positioned at 23,400 (Put) and 26,200 (Call)."
     ]
   },
   "reports": [
     {
-      "zhT": "趨勢與技術分析",
+      "zhT": "趨勢與技術面分析",
       "enT": "Trend and Technical Analysis",
-      "zhA": "恒生指數強勢上揚 1.34%，市場廣度顯示多頭佔優。目前指數正向技術支撐位回升。",
-      "enA": "HSI surged 1.34% with positive market breadth favoring bulls. The index is rebounding towards technical support levels.",
+      "zhA": "恒生指數小幅回調，市場廣度顯示下跌個數明顯多於上升個數。短期走勢呈現震盪整理態勢。",
+      "enA": "HSI edged lower with negative breadth as decliners outnumbered advancers. The short-term trend remains in a consolidation phase.",
       "tags": {
         "zh": [
           "恒生指數",
-          "技術面"
+          "市場廣度"
         ],
         "en": [
           "HSI",
-          "Technicals"
+          "Market Breadth"
         ]
       },
-      "sent": "bull",
-      "date": "2026-08-17",
+      "sent": "bear",
+      "date": "2026-08-18",
       "model": "google/gemma-4-26b-a4b-it:free",
-      "conf": 70,
+      "conf": 78,
       "read": 3
     },
     {
       "zhT": "資金流向觀察",
       "enT": "Capital Flow Observation",
-      "zhA": "大市成交額維持在 210.8 億港元，但南向資金出現 13 億港元淨流出。",
-      "enA": "Market turnover stands at HK$210.8B, while Southbound funds saw a net outflow of HK$1.3B.",
+      "zhA": "北向資金表現強勁，今日淨流入 31 億港元，顯示內地資金持續進場。這為市場提供了支撐。",
+      "enA": "Southbound capital showed strength with a net inflow of HK$3.1B. This continuous buying provides support to the market.",
       "tags": {
         "zh": [
-          "北水流向",
-          "成交額"
+          "北向資金",
+          "淨流入"
         ],
         "en": [
-          "Southbound Flows",
-          "Turnover"
+          "Southbound Flow",
+          "Net Inflow"
         ]
       },
-      "sent": "neutral",
-      "date": "2026-08-17",
+      "sent": "bull",
+      "date": "2026-08-18",
       "model": "google/gemma-4-26b-a4b-it:free",
-      "conf": 69,
-      "read": 6
+      "conf": 79,
+      "read": 3
     },
     {
       "zhT": "期權與風險評估",
       "enT": "Options and Risk Assessment",
-      "zhA": "期權行使價牆定於 Put 23,400 及 Call 26,200。市場需關注上方阻力位。",
-      "enA": "Options walls are positioned at Put 23,400 and Call 26,200. Investors should watch the upper resistance levels.",
+      "zhA": "期權行使價牆顯示下方支撐位於 23,400，上方阻力位於 26,200。投資者需留意波幅風險。",
+      "enA": "Options walls are set at 23,400 for Puts and 26,200 for Calls. Investors should monitor potential volatility risks.",
       "tags": {
         "zh": [
           "期權牆",
-          "風險控制"
+          "風險管理"
         ],
         "en": [
           "Options Wall",
-          "Risk Control"
+          "Risk Management"
         ]
       },
       "sent": "caut",
-      "date": "2026-08-17",
+      "date": "2026-08-18",
       "model": "google/gemma-4-26b-a4b-it:free",
-      "conf": 76,
+      "conf": 78,
       "read": 3
     }
   ]
