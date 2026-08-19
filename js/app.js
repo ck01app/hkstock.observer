@@ -49,7 +49,8 @@ zh:{
 's3.min':'分鐘',
 's4.kick':'市場數據','s4.title':'利率、匯率與資金流','s4.sub':'宏觀與市場結構一覽:拆息、聯繫匯率、商品、沽空與集資。','g.rates':'港美利率',
 'g.fx':'匯率','g.global':'環球商品與風險','g.struct':'港股結構','g.perf':'指數階段表現',
-'g.sector':'熱門概念成交排行','d.sectorNote':'橫條長度 = 該概念今日成交額;顏色 = 概念升跌幅。',
+'g.sector':'熱門概念成交排行',
+'d.sectorNote':'橫條長度 = 該概念今日成交額;顏色 = 概念升跌幅。','d.leader':'龍頭',
 'd.hO':'隔夜','d.h1':'1個月',
 'd.h3':'3個月','d.pegb':'強方保證 7.75','d.pegs':'弱方保證 7.85','d.usdhkd':'美元兌港元','d.usdcnh':'美元兌離岸人民幣',
 'd.us3':'美債 3 個月','d.us2':'美債 2 年期','d.us10':'美債 10 年期',
@@ -102,7 +103,8 @@ en:{
 's4.kick':'MARKET DATA','s4.title':'Rates, FX & Flows','s4.sub':'Macro and market structure at a glance: HIBOR, the peg, commodities, shorting and IPOs.',
 'g.rates':'HK & US Rates','g.fx':'Foreign Exchange','g.global':'Global & Risk','g.struct':'HK Market Structure',
 'g.perf':'Index Performance',
-'g.sector':'Concept Turnover Leaders','d.sectorNote':'Bar length = concept turnover today; colour = change.',
+'g.sector':'Concept Turnover Leaders',
+'d.sectorNote':'Bar length = concept turnover today; colour = change.', 'd.leader':'Leader',
 'd.hO':'Overnight','d.h1':'1 Month','d.h3':'3 Months',
 'd.pegb':'Strong-side 7.75','d.pegs':'Weak-side 7.85','d.usdhkd':'USD/HKD','d.usdcnh':'USD/CNH',
 'd.us3':'US 3-Month','d.us2':'US 2-Year','d.us10':'US 10-Year',
@@ -847,9 +849,16 @@ function renderMarket() {
         m.sectors.forEach(function (s) { if ((s.tv || 0) > maxTv) maxTv = s.tv; });
         return m.sectors.map(function (s) {
             var up = (s.c || 0) >= 0;
+            var ld = s.leader || null;
+            var ldr = '';
+            if (ld) {
+                var ldrName = L() === 'zh' ? ld.zh : (ld.en || ld.zh);
+                ldr = '<div class="crow-ldr"><b>' + t('d.leader') + '</b><span class="ldr-c">' + (ld.c || '') + '</span><span>' + ldrName + ' · ' + fmtB((ld.tv || 0) / 1e8) + '</span></div>';
+            }
             return '<div class="crow"><span class="l">' + pick(s) + '</span>' +
             '<div class="track"><div class="fill" data-w="' + clamp((s.tv || 0) / maxTv * 100, 4, 100) + '" style="background:' + (up ? 'var(--up)' : 'var(--down)') + '"></div></div>' +
-            '<span class="v">' + fmtB((s.tv || 0) / 1e8) + ' ' + pill(s.c || 0) + '</span></div>';
+            '<span class="v">' + fmtB((s.tv || 0) / 1e8) + ' ' + pill(s.c || 0) + '</span></div>' +
+            ldr;
         }).join('');
     })() + '</div></div>';
 
