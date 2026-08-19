@@ -1,85 +1,85 @@
 {
-  "score": 50,
+  "score": 35,
   "lines": {
     "zh": [
-      "恒生指數微升 0.07% 至 25,471.15，市場情緒偏向震盪。",
-      "市場廣度顯示下跌個股達 50 家，多空力量呈現拉鋸狀態。",
-      "大市成交額維持在 2,555 億港元，流動性水平穩定。",
-      "北向資金持續流入，今日淨買入金額達 31 億港元。",
-      "期權行使價牆顯示下方支撐於 23,400，上方阻力於 26,200。",
-      "指數走勢接近平盤，市場正等待更明確的方向性訊號。"
+      "恒生指數小幅下跌 0.49%，收報 25,346.90點。",
+      "市場情緒偏向悲觀，下跌股數達 55 家，顯著多於升幅股。",
+      "北水資金持續流入，今日淨買入額達 140 億港元。",
+      "南向資金已連續兩日呈現淨流入狀態。",
+      "期權市場顯示看跌行使價於 23,400，看漲行使價於 26,200。",
+      "今日大市成交額維持在 310 億港元水平。"
     ],
     "en": [
-      "HSI closed at 25,471.15, up 0.07%, reflecting sideways movement.",
-      "Market breadth shows 50 losers versus 41 gainers, indicating tension.",
-      "Daily turnover remains steady at HK$255.5 billion.",
-      "Southbound net inflow continues with a HK$3.1 billion daily increase.",
-      "Options walls are positioned at 23,400 (Put) and 26,200 (Call).",
-      "The index remains near flat as market participants await direction."
+      "HSI closed at 25,346.90, down 0.49% today.",
+      "Market breadth leans bearish with 55 stocks declining and only 19 advancing.",
+      "Southbound net inflow reaches HK$14.0B, marking a 2-day streak.",
+      "Total market turnover recorded at HK$31B.",
+      "Options walls are positioned at Put 23,400 and Call 26,200.",
+      "Market sentiment remains cautious amid broad-based selling."
     ]
   },
   "reports": [
     {
-      "zhT": "趨勢與技術分析",
-      "enT": "Trend and Technical Analysis",
-      "zhA": "恒生指數小幅上漲，但市場廣度顯示下跌個股多於上升個股。目前指數處於橫盤整理階段。",
-      "enA": "HSI edged up slightly, but market breadth shows more decliners than advancers. The index is currently in a consolidation phase.",
+      "zhT": "市場趨勢與技術面分析",
+      "enT": "Market Trend and Technical Analysis",
+      "zhA": "恒指今日微跌 0.49%，市場廣度顯示下跌股佔據主導地位。指數目前在技術面呈現弱勢震盪態勢。",
+      "enA": "HSI fell 0.49% today, with market breadth indicating dominant selling pressure. The index shows signs of weak sideways movement.",
       "tags": {
         "zh": [
-          "橫盤",
-          "技術面"
+          "恒生指數",
+          "市場廣度"
         ],
         "en": [
-          "sideways",
-          "technicals"
+          "HSI",
+          "Market Breadth"
         ]
       },
-      "sent": "neutral",
-      "date": "2026-08-18",
+      "sent": "bear",
+      "date": "2026-08-19",
       "model": "google/gemma-4-26b-a4b-it:free",
-      "conf": 78,
-      "read": 3
+      "conf": 80,
+      "read": 5
     },
     {
-      "zhT": "資金流向觀察",
-      "enT": "Capital Flow Observation",
-      "zhA": "北向資金呈現淨流入態勢，今日淨買入 31 億港元，已連續一日流入。",
-      "enA": "Southbound capital shows net inflow, with HK$3.1 billion bought today, marking a one-day streak.",
+      "zhT": "資金流向與北向資金觀察",
+      "enT": "Capital Flows and Southbound Inflow Observation",
+      "zhA": "北水資金表現強勁，連續兩日錄得 140 億港元淨流入。這顯示內地資金對港股仍有持續買入意圖。",
+      "enA": "Southbound capital remains strong with a HK$14.0B net inflow for the second consecutive day. This indicates sustained buying interest from mainland investors.",
       "tags": {
         "zh": [
           "北向資金",
           "淨流入"
         ],
         "en": [
-          "Southbound flow",
-          "net inflow"
+          "Southbound Flow",
+          "Net Inflow"
         ]
       },
       "sent": "bull",
-      "date": "2026-08-18",
+      "date": "2026-08-19",
       "model": "google/gemma-4-26b-a4b-it:free",
-      "conf": 79,
+      "conf": 73,
       "read": 3
     },
     {
-      "zhT": "期權與風險評估",
-      "enT": "Options and Risk Assessment",
-      "zhA": "期權行使價牆顯示下方支撐位於 23,400，上方壓力位在 26,200。需留意市場波動風險。",
-      "enA": "Options walls place support at 23,400 and resistance at 26,200. Monitor volatility risks ahead.",
+      "zhT": "期權佈局與風險區間",
+      "enT": "Options Positioning and Risk Range",
+      "zhA": "期權行使價牆顯示下方支撐於 23,400，上方阻力位於 26,200。市場波動預期受此區間影響。",
+      "enA": "Options walls are set at Put 23,400 and Call 26,200. Market volatility is expected to be influenced by these key levels.",
       "tags": {
         "zh": [
           "期權牆",
-          "風險控制"
+          "風險區間"
         ],
         "en": [
-          "options wall",
-          "risk control"
+          "Options Wall",
+          "Risk Range"
         ]
       },
       "sent": "caut",
-      "date": "2026-08-18",
+      "date": "2026-08-19",
       "model": "google/gemma-4-26b-a4b-it:free",
-      "conf": 78,
+      "conf": 71,
       "read": 3
     }
   ]
