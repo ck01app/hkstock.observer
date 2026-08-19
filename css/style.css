@@ -539,3 +539,9 @@ footer{padding-top:20px;padding-bottom:20px}
     .ticker-track{gap:24px;padding:6px 0}
     .titem{font-size:11.5px;gap:7px}
 }
+
+/* ---------------- sector leader sub-row ---------- */
+.crow-ldr{display:flex;gap:7px;align-items:baseline;font-size:10.5px;color:var(--muted);margin:-2px 0 10px}
+.crow-ldr b{color:var(--gold);font-weight:700;font-size:10px;letter-spacing:.4px;flex:none}
+.crow-ldr .ldr-c{font-family:var(--mono);font-weight:600;color:var(--ink2);flex:none}
+.crow-ldr span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
