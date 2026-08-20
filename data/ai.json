@@ -1,86 +1,84 @@
 {
-  "score": 55,
+  "score": 75,
   "lines": {
     "zh": [
-      "恒生指數微升 0.09% 至 25,495.07點，市場情緒偏向平穩。",
-      "市場廣度呈現多頭佔優，上升股數達 55 家，下跌 36 家。",
-      "大市成交額錄得 253.2 億港元，市場流動性維持穩健水平。",
-      "北水資金持續流入，連續兩日錄得 140 億港元淨買入。",
-      "期權市場顯示看跌行使價於 23,400，看漲行使價於 26,200。",
-      "指數在窄幅區間內震盪，市場正等待更明確的趨勢信號。"
+      "恒生指數報 25,779.08 點，大幅上升 1.11%。",
+      "市場情緒廣度偏向樂觀，上升股數達 74 家。",
+      "今日大市成交額錄得 36 億港元。",
+      "北向資金呈現明顯流出，淨流出 106 億港元。",
+      "期權行使價牆顯示 Call 在 26,200，Put 在 23,400。"
     ],
     "en": [
-      "HSI closed at 25,495.07, up 0.09%, reflecting stable market sentiment.",
-      "Market breadth favors bulls with 55 advancing stocks and 36 declining.",
-      "Total turnover reached HK$25.32B, maintaining healthy liquidity levels.",
-      "Southbound net inflow continues for a second day at HK$14.0B.",
-      "Options walls identified at 23,400 (Put) and 26,200 (Call).",
-      "The index is consolidating within a narrow range awaiting clear direction."
+      "HSI closed at 25,779.08, up 1.11%.",
+      "Market breadth remains positive with 74 advancing stocks.",
+      "Daily turnover reached HK$36 billion.",
+      "Southbound net outflow recorded at HK$10.6 billion.",
+      "Options walls sit at Call 26,200 and Put 23,400."
     ]
   },
   "reports": [
     {
-      "zhT": "趨勢與技術面分析",
+      "zhT": "趨勢與技術分析",
       "enT": "Trend and Technical Analysis",
-      "zhA": "恒生指數小幅收高，目前處於窄幅震盪階段。市場廣度顯示多頭佔優，但指數漲幅有限。",
-      "enA": "HSI closed slightly higher, currently in a narrow consolidation phase. Positive market breadth suggests bullish sentiment, but index gains remain modest.",
+      "zhA": "恒生指數今日強勢上揚 1.11%，市場廣度顯示大部分個股走勢向上。整體技術面呈現偏多格局。",
+      "enA": "HSI rose strongly by 1.11% today, with market breadth showing most stocks trending upward. The overall technical outlook remains bullish.",
       "tags": {
         "zh": [
-          "恒生指數",
-          "技術面"
+          "指數上漲",
+          "市場廣度"
         ],
         "en": [
-          "HSI",
-          "Technicals"
-        ]
-      },
-      "sent": "neutral",
-      "date": "2026-08-19",
-      "model": "google/gemma-4-26b-a4b-it:free",
-      "conf": 80,
-      "read": 5
-    },
-    {
-      "zhT": "資金流向觀察",
-      "enT": "Capital Flow Observation",
-      "zhA": "北水資金表現強勁，連續兩天錄得 140 億港元淨流入。外資情緒對港股構成支撐。",
-      "enA": "Southbound flows remain strong with HK$14.0B net inflow for the second consecutive day. This continuous inflow supports the local market.",
-      "tags": {
-        "zh": [
-          "北水",
-          "資金流"
-        ],
-        "en": [
-          "Southbound",
-          "Capital Flows"
+          "Index Rally",
+          "Market Breadth"
         ]
       },
       "sent": "bull",
-      "date": "2026-08-19",
+      "date": "2026-08-20",
       "model": "google/gemma-4-26b-a4b-it:free",
-      "conf": 73,
+      "conf": 80,
       "read": 3
+    },
+    {
+      "zhT": "資金流向分析",
+      "enT": "Capital Flow Analysis",
+      "zhA": "儘管指數上漲，北向資金卻錄得 106 億港元的顯著淨流出。資金流向與指數走勢出現背離。",
+      "enA": "Despite the index gain, Southbound funds saw a significant net outflow of HK$10.6 billion. Capital flows are diverging from the index movement.",
+      "tags": {
+        "zh": [
+          "北水流出",
+          "資金背離"
+        ],
+        "en": [
+          "Southbound Outflow",
+          "Divergence"
+        ]
+      },
+      "sent": "caut",
+      "date": "2026-08-20",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "conf": 69,
+      "read": 6
     },
     {
       "zhT": "期權與風險水平",
       "enT": "Options and Risk Levels",
-      "zhA": "期權行使價牆顯示下方支撐於 23,400，上方壓力位於 26,200。市場波動預期受限於此區間。",
-      "enA": "Options walls place support at 23,400 and resistance at 26,200. Expected volatility remains contained within this range.",
+      "zhA": "期權市場顯示上方阻力位於 26,200，下方支撐位於 23,400。投資者需關注關鍵行使價的壓力。",
+      "enA": "Options data indicates a resistance level at 26,200 and support at 23,400. Investors should monitor pressure at these key strikes.",
       "tags": {
         "zh": [
-          "期權",
-          "風險控制"
+          "期權牆",
+          "阻力與支撐"
         ],
         "en": [
-          "Options",
-          "Risk Management"
+          "Options Wall",
+          "Support and Resistance"
         ]
       },
-      "sent": "caut",
-      "date": "2026-08-19",
+      "sent": "neutral",
+      "date": "2026-08-20",
       "model": "google/gemma-4-26b-a4b-it:free",
-      "conf": 71,
-      "read": 3
+      "conf": 73,
+      "read": 6
     }
   ]
 }
