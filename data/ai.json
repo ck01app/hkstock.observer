@@ -2,83 +2,85 @@
   "score": 75,
   "lines": {
     "zh": [
-      "恒生指數報 25,779.08 點，大幅上升 1.11%。",
-      "市場情緒廣度偏向樂觀，上升股數達 74 家。",
-      "今日大市成交額錄得 36 億港元。",
-      "北向資金呈現明顯流出，淨流出 106 億港元。",
-      "期權行使價牆顯示 Call 在 26,200，Put 在 23,400。"
+      "AI 綜合情緒偏多（75/100）：恒指收報 25,786.32，升 1.14%。",
+      "市場廣度：上升 72 家、下跌 19 家，買盤覆蓋較廣。",
+      "大市成交 1,441 億港元，氣氛觀望，資金入市意欲一般。",
+      "北水淨流出 HK$10.6B，南向資金態度觀望。",
+      "期權牆：23,400 一帶見 Put 支撐，26,200 為短線 Call 牆阻力。",
+      "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
     ],
     "en": [
-      "HSI closed at 25,779.08, up 1.11%.",
-      "Market breadth remains positive with 74 advancing stocks.",
-      "Daily turnover reached HK$36 billion.",
-      "Southbound net outflow recorded at HK$10.6 billion.",
-      "Options walls sit at Call 26,200 and Put 23,400."
+      "AI sentiment Bullish (75/100): HSI closed at 25,786.32, up 1.14%.",
+      "Breadth: 72 advancers vs 19 decliners — broad buying coverage.",
+      "Turnover HK$144.1B — cautious tone, modest participation.",
+      "Southbound net outflow of HK$10.6B — cautious flows.",
+      "Options wall: put support near 23,400; call resistance at 26,200.",
+      "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
     ]
   },
   "reports": [
     {
-      "zhT": "趨勢與技術分析",
-      "enT": "Trend and Technical Analysis",
-      "zhA": "恒生指數今日強勢上揚 1.11%，市場廣度顯示大部分個股走勢向上。整體技術面呈現偏多格局。",
-      "enA": "HSI rose strongly by 1.11% today, with market breadth showing most stocks trending upward. The overall technical outlook remains bullish.",
-      "tags": {
-        "zh": [
-          "指數上漲",
-          "市場廣度"
-        ],
-        "en": [
-          "Index Rally",
-          "Market Breadth"
-        ]
-      },
       "sent": "bull",
-      "date": "2026-08-20",
-      "model": "google/gemma-4-26b-a4b-it:free",
-      "conf": 80,
-      "read": 3
-    },
-    {
-      "zhT": "資金流向分析",
-      "enT": "Capital Flow Analysis",
-      "zhA": "儘管指數上漲，北向資金卻錄得 106 億港元的顯著淨流出。資金流向與指數走勢出現背離。",
-      "enA": "Despite the index gain, Southbound funds saw a significant net outflow of HK$10.6 billion. Capital flows are diverging from the index movement.",
+      "zhT": "恒指動能轉強：均線之上續看多",
+      "enT": "HSI momentum strengthens: bullish above the averages",
+      "zhA": "指數站穩短期均線，動量與廣度同步改善。若成交維持，有望挑戰近期高位；回踩不破前頂可視為健康換手，策略上傾向持股待漲。",
+      "enA": "The index holds above short-term averages with momentum and breadth improving together. Sustained turnover supports a test of recent highs; pullbacks holding prior resistance-turned-support are healthy — lean bullish.",
       "tags": {
         "zh": [
-          "北水流出",
-          "資金背離"
+          "大市趨勢",
+          "技術分析"
         ],
         "en": [
-          "Southbound Outflow",
-          "Divergence"
+          "Market Trend",
+          "Technicals"
         ]
       },
-      "sent": "caut",
       "date": "2026-08-20",
-      "model": "google/gemma-4-26b-a4b-it:free",
-      "conf": 69,
+      "model": "HK-Observer-v2 (rule-based)",
+      "conf": 92,
       "read": 6
     },
     {
-      "zhT": "期權與風險水平",
-      "enT": "Options and Risk Levels",
-      "zhA": "期權市場顯示上方阻力位於 26,200，下方支撐位於 23,400。投資者需關注關鍵行使價的壓力。",
-      "enA": "Options data indicates a resistance level at 26,200 and support at 23,400. Investors should monitor pressure at these key strikes.",
+      "sent": "caut",
+      "zhT": "資金觀望：北水節奏決定反彈高度",
+      "enT": "Flows on the sideline: southbound pace caps the rebound",
+      "zhA": "南向資金今日淨流出 106.2 億，反彈缺乏持續買盤；留意北水能否重新加速，以及機構掛單是否轉為淨支撐。",
+      "enA": "Southbound recorded a HK$10.6B net outflow today; rebounds lack lasting demand. Watch whether net inflows re-accelerate and broker queues turn to net support.",
+      "tags": {
+        "zh": [
+          "資金流向",
+          "北水"
+        ],
+        "en": [
+          "Capital Flow",
+          "Southbound"
+        ]
+      },
+      "date": "2026-08-20",
+      "model": "HK-Observer-v2 (rule-based)",
+      "conf": 92,
+      "read": 4
+    },
+    {
+      "sent": "neutral",
+      "zhT": "期權牆解讀：26,200 為短線磁石",
+      "enT": "Options read: 26,200 as the near-term magnet",
+      "zhA": "Call 牆集中於 26,200，Put 支撐見於 23,400；指數大概率於兩牆之間運行，關注 OI 變化較快的一側所透露的多空態度。",
+      "enA": "Call wall clustered at 26,200, put support at 23,400. The index is likely to trade between the walls; watch which side's OI builds faster for directional clues.",
       "tags": {
         "zh": [
           "期權牆",
-          "阻力與支撐"
+          "技術分析"
         ],
         "en": [
           "Options Wall",
-          "Support and Resistance"
+          "Technicals"
         ]
       },
-      "sent": "neutral",
       "date": "2026-08-20",
-      "model": "google/gemma-4-26b-a4b-it:free",
-      "conf": 73,
-      "read": 6
+      "model": "HK-Observer-v2 (rule-based)",
+      "conf": 92,
+      "read": 5
     }
   ]
 }
