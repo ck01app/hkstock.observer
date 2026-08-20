@@ -11,196 +11,220 @@
   "usdhkd": 7.8416,
   "usdcnh": 6.7382,
   "gold": {
-    "v": 4552.4,
+    "v": 4552.5,
     "c": 1.4
   },
   "brent": {
-    "v": 91.95,
-    "c": 0.4
+    "v": 93.21,
+    "c": 1.7
   },
   "vix": {
-    "v": 14.89,
-    "c": -6.0
+    "v": 15.15,
+    "c": 1.7
   },
   "dxy": {
-    "v": 98.81,
-    "c": -0.0
+    "v": 98.72,
+    "c": -0.1
   },
-  "short": 17.0,
+  "short": 18.0,
   "sbT": -106.2,
   "sbY": 65.5,
   "perf": {
     "HSI": {
-      "m1": 2.6,
-      "m3": -0.7,
-      "ytd": -2.1
+      "m1": 2.3,
+      "m3": -1.0,
+      "ytd": -2.4
     },
     "HSTECH": {
-      "m1": -1.3,
-      "m3": -3.8,
-      "ytd": -17.1
+      "m1": -2.4,
+      "m3": -4.9,
+      "ytd": -18.1
     },
     "HSCEI": {
-      "m1": 2.8,
-      "m3": -1.1,
-      "ytd": -6.3
+      "m1": 2.2,
+      "m3": -1.6,
+      "ytd": -6.8
     }
   },
   "sectors": [
     {
       "zh": "創新藥",
       "en": "Innovative drug",
-      "c": 4.99,
-      "tv": 21419367556.0,
+      "c": 1.97,
+      "tv": 37021493283.0,
       "leader": {
         "c": "01952",
         "zh": "EVEREST MED",
         "en": "EVEREST MED",
-        "tv": 2671598500.0
-      }
-    },
-    {
-      "zh": "港交所第二上市",
-      "en": "HKEX Secondary Listings",
-      "c": 2.51,
-      "tv": 10276128124.0,
-      "leader": {
-        "c": "03896",
-        "zh": "KINGSOFT CLOUD",
-        "en": "KINGSOFT CLOUD",
-        "tv": 647491715.0
+        "tv": 4268913204.0
       }
     },
     {
       "zh": "生物科技",
       "en": "Biotechnology",
-      "c": 5.63,
-      "tv": 10073474719.0,
+      "c": 3.11,
+      "tv": 17272025787.0,
       "leader": {
         "c": "01548",
         "zh": "GENSCRIPT BIO",
         "en": "GENSCRIPT BIO",
-        "tv": 2741663754.0
+        "tv": 3788360849.0
+      }
+    },
+    {
+      "zh": "AI相關新股",
+      "en": "AI-related newly listed stocks",
+      "c": 1.82,
+      "tv": 14213597936.0,
+      "leader": {
+        "c": "02526",
+        "zh": "DIAGENS-B",
+        "en": "DIAGENS-B",
+        "tv": 31327049.0
       }
     },
     {
       "zh": "有色金屬",
       "en": "Nonferrous Metals",
-      "c": 5.29,
-      "tv": 7545430393.0,
+      "c": 3.77,
+      "tv": 12111232752.0,
       "leader": {
         "c": "02259",
         "zh": "ZIJIN GOLD INTL",
         "en": "ZIJIN GOLD INTL",
-        "tv": 1939752907.0
+        "tv": 3098107219.0
       }
     },
     {
       "zh": "CRO",
       "en": "CRO",
-      "c": 6.29,
-      "tv": 6777524400.0,
+      "c": 3.68,
+      "tv": 10940578124.0,
       "leader": {
         "c": "01548",
         "zh": "GENSCRIPT BIO",
         "en": "GENSCRIPT BIO",
-        "tv": 2741663754.0
+        "tv": 3788360849.0
       }
     },
     {
       "zh": "黃金",
       "en": "Gold",
-      "c": 8.56,
-      "tv": 6611973705.0,
+      "c": 6.74,
+      "tv": 10160980138.0,
       "leader": {
         "c": "02259",
         "zh": "ZIJIN GOLD INTL",
         "en": "ZIJIN GOLD INTL",
-        "tv": 1939752907.0
+        "tv": 3098107219.0
       }
     },
     {
       "zh": "電動車",
       "en": "Electric Vehicles",
-      "c": 3.56,
-      "tv": 4944801919.0,
+      "c": 2.41,
+      "tv": 9312576238.0,
       "leader": {
         "c": "02015",
         "zh": "LI AUTO-W",
         "en": "LI AUTO-W",
-        "tv": 324867589.0
+        "tv": 661595748.0
       }
     },
     {
       "zh": "汽車",
       "en": "Automobile",
-      "c": 3.57,
-      "tv": 4903901148.0,
+      "c": 2.36,
+      "tv": 9232139504.0,
       "leader": {
         "c": "02015",
         "zh": "LI AUTO-W",
         "en": "LI AUTO-W",
-        "tv": 324867589.0
+        "tv": 661595748.0
+      }
+    },
+    {
+      "zh": "碳中和",
+      "en": "Carbon Neutral",
+      "c": 1.66,
+      "tv": 8963577596.0,
+      "leader": {
+        "c": "00438",
+        "zh": "IRICO NEWENERGY",
+        "en": "IRICO NEWENERGY",
+        "tv": 3848.0
+      }
+    },
+    {
+      "zh": "巴以衝突",
+      "en": "Israel-Palestine Conflict",
+      "c": 2.09,
+      "tv": 7635661409.0,
+      "leader": {
+        "c": "02099",
+        "zh": "CHINAGOLDINTL",
+        "en": "CHINAGOLDINTL",
+        "tv": 741872214.0
       }
     },
     {
       "zh": "製藥公司",
       "en": "Pharmaceutical Companies",
-      "c": 7.03,
-      "tv": 4036159017.0,
+      "c": 3.11,
+      "tv": 6842130563.0,
       "leader": {
         "c": "01952",
         "zh": "EVEREST MED",
         "en": "EVEREST MED",
-        "tv": 2671598500.0
+        "tv": 4268913204.0
       }
     },
     {
       "zh": "銅礦概念股",
       "en": "Copper mining stocks",
-      "c": 4.76,
-      "tv": 3565441433.0,
+      "c": 3.74,
+      "tv": 5994660226.0,
       "leader": {
-        "c": "03939",
-        "zh": "WANGUO GOLD GP",
-        "en": "WANGUO GOLD GP",
-        "tv": 503971190.0
-      }
-    },
-    {
-      "zh": "小米生態系統",
-      "en": "Xiaomi Ecosystem",
-      "c": 2.54,
-      "tv": 3410838884.0,
-      "leader": {
-        "c": "01810",
-        "zh": "小米集團",
-        "en": "Xiaomi",
-        "tv": 3088509812.0
+        "c": "02099",
+        "zh": "CHINAGOLDINTL",
+        "en": "CHINAGOLDINTL",
+        "tv": 741872214.0
       }
     },
     {
       "zh": "特斯拉生態系統",
       "en": "Tesla Ecosystem",
-      "c": 2.51,
-      "tv": 1181250395.0,
+      "c": 2.08,
+      "tv": 2733081195.0,
       "leader": {
         "c": "00762",
         "zh": "CHINA UNICOM",
         "en": "CHINA UNICOM",
-        "tv": 247415267.0
+        "tv": 600045486.0
       }
     },
     {
-      "zh": "SaaS",
-      "en": "SaaS",
-      "c": 2.64,
-      "tv": 1066037988.0,
+      "zh": "中國大陸房地產",
+      "en": "China Mainland Real Estate",
+      "c": 2.58,
+      "tv": 2527561358.0,
       "leader": {
-        "c": "02858",
-        "zh": "YIXIN",
-        "en": "YIXIN",
-        "tv": 77747727.0
+        "c": "00960",
+        "zh": "LONGFOR GROUP",
+        "en": "LONGFOR GROUP",
+        "tv": 144132806.0
+      }
+    },
+    {
+      "zh": "醫美",
+      "en": "Aesthetic Medicine",
+      "c": 2.51,
+      "tv": 1862894203.0,
+      "leader": {
+        "c": "02196",
+        "zh": "FOSUN PHARMA",
+        "en": "FOSUN PHARMA",
+        "tv": 282547743.0
       }
     }
   ],
