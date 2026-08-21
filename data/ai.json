@@ -1,19 +1,19 @@
 {
-  "score": 75,
+  "score": 65,
   "lines": {
     "zh": [
-      "AI 綜合情緒偏多（75/100）：恒指收報 25,698.49，升 0.80%。",
-      "市場廣度：上升 71 家、下跌 22 家，買盤覆蓋較廣。",
-      "大市成交 2,691 億港元，高於近期均值，資金參與度佳。",
-      "北水淨流出 HK$10.6B，南向資金態度觀望。",
+      "AI 綜合情緒偏多（65/100）：恒指收報 25,807.61，升 0.42%。",
+      "市場廣度：上升 56 家、下跌 19 家，買盤覆蓋較廣。",
+      "大市成交 29 億港元，氣氛觀望，資金入市意欲一般。",
+      "北水淨流出 HK$10.4B，南向資金態度觀望。",
       "期權牆：23,400 一帶見 Put 支撐，26,200 為短線 Call 牆阻力。",
       "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
     ],
     "en": [
-      "AI sentiment Bullish (75/100): HSI closed at 25,698.49, up 0.80%.",
-      "Breadth: 71 advancers vs 22 decliners — broad buying coverage.",
-      "Turnover HK$269.1B — above recent average, healthy participation.",
-      "Southbound net outflow of HK$10.6B — cautious flows.",
+      "AI sentiment Bullish (65/100): HSI closed at 25,807.61, up 0.42%.",
+      "Breadth: 56 advancers vs 19 decliners — broad buying coverage.",
+      "Turnover HK$2.9B — cautious tone, modest participation.",
+      "Southbound net outflow of HK$10.4B — cautious flows.",
       "Options wall: put support near 23,400; call resistance at 26,200.",
       "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
     ]
@@ -35,17 +35,17 @@
           "Technicals"
         ]
       },
-      "date": "2026-08-20",
+      "date": "2026-08-21",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 92,
-      "read": 6
+      "conf": 91,
+      "read": 5
     },
     {
       "sent": "caut",
       "zhT": "資金觀望：北水節奏決定反彈高度",
       "enT": "Flows on the sideline: southbound pace caps the rebound",
-      "zhA": "南向資金今日淨流出 106.2 億，反彈缺乏持續買盤；留意北水能否重新加速，以及機構掛單是否轉為淨支撐。",
-      "enA": "Southbound recorded a HK$10.6B net outflow today; rebounds lack lasting demand. Watch whether net inflows re-accelerate and broker queues turn to net support.",
+      "zhA": "南向資金今日淨流出 104.1 億，反彈缺乏持續買盤；留意北水能否重新加速，以及機構掛單是否轉為淨支撐。",
+      "enA": "Southbound recorded a HK$10.4B net outflow today; rebounds lack lasting demand. Watch whether net inflows re-accelerate and broker queues turn to net support.",
       "tags": {
         "zh": [
           "資金流向",
@@ -56,10 +56,10 @@
           "Southbound"
         ]
       },
-      "date": "2026-08-20",
+      "date": "2026-08-21",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 92,
-      "read": 4
+      "conf": 89,
+      "read": 6
     },
     {
       "sent": "neutral",
@@ -77,7 +77,7 @@
           "Technicals"
         ]
       },
-      "date": "2026-08-20",
+      "date": "2026-08-21",
       "model": "HK-Observer-v2 (rule-based)",
       "conf": 92,
       "read": 5
