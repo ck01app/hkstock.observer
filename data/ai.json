@@ -5,7 +5,7 @@
       "AI 綜合情緒偏多（75/100）：恒指收報 26,009.46，升 1.21%。",
       "市場廣度：上升 76 家、下跌 15 家，買盤覆蓋較廣。",
       "大市成交 2,573 億港元，高於近期均值，資金參與度佳。",
-      "北水淨流出 HK$10.4B，南向資金態度觀望。",
+      "北水淨流出 HK$7.6B，南向資金態度觀望。",
       "期權牆：23,400 一帶見 Put 支撐，26,200 為短線 Call 牆阻力。",
       "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
     ],
@@ -13,7 +13,7 @@
       "AI sentiment Bullish (75/100): HSI closed at 26,009.46, up 1.21%.",
       "Breadth: 76 advancers vs 15 decliners — broad buying coverage.",
       "Turnover HK$257.3B — above recent average, healthy participation.",
-      "Southbound net outflow of HK$10.4B — cautious flows.",
+      "Southbound net outflow of HK$7.6B — cautious flows.",
       "Options wall: put support near 23,400; call resistance at 26,200.",
       "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
     ]
@@ -35,7 +35,7 @@
           "Technicals"
         ]
       },
-      "date": "2026-08-21",
+      "date": "2026-08-22",
       "model": "HK-Observer-v2 (rule-based)",
       "conf": 92,
       "read": 5
@@ -44,8 +44,8 @@
       "sent": "caut",
       "zhT": "資金觀望：北水節奏決定反彈高度",
       "enT": "Flows on the sideline: southbound pace caps the rebound",
-      "zhA": "南向資金今日淨流出 104.1 億，反彈缺乏持續買盤；留意北水能否重新加速，以及機構掛單是否轉為淨支撐。",
-      "enA": "Southbound recorded a HK$10.4B net outflow today; rebounds lack lasting demand. Watch whether net inflows re-accelerate and broker queues turn to net support.",
+      "zhA": "南向資金今日淨流出 76.3 億，反彈缺乏持續買盤；留意北水能否重新加速，以及機構掛單是否轉為淨支撐。",
+      "enA": "Southbound recorded a HK$7.6B net outflow today; rebounds lack lasting demand. Watch whether net inflows re-accelerate and broker queues turn to net support.",
       "tags": {
         "zh": [
           "資金流向",
@@ -56,10 +56,10 @@
           "Southbound"
         ]
       },
-      "date": "2026-08-21",
+      "date": "2026-08-22",
       "model": "HK-Observer-v2 (rule-based)",
       "conf": 92,
-      "read": 6
+      "read": 4
     },
     {
       "sent": "neutral",
@@ -77,10 +77,10 @@
           "Technicals"
         ]
       },
-      "date": "2026-08-21",
+      "date": "2026-08-22",
       "model": "HK-Observer-v2 (rule-based)",
       "conf": 92,
-      "read": 5
+      "read": 6
     }
   ]
 }
