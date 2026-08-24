@@ -11,208 +11,220 @@
   "usdhkd": 7.8405,
   "usdcnh": 6.7206,
   "gold": {
-    "v": 4695.8,
-    "c": 1.6
+    "v": 4692.1,
+    "c": 1.5
   },
   "brent": {
-    "v": 93.05,
-    "c": -1.4
+    "v": 93.3,
+    "c": -1.2
   },
   "vix": {
-    "v": 15.13,
-    "c": -5.5
+    "v": 15.92,
+    "c": 5.2
   },
   "dxy": {
-    "v": 98.84,
-    "c": 0.0
+    "v": 99.0,
+    "c": 0.2
   },
-  "short": 18.0,
+  "short": 21.0,
   "sbT": -76.3,
   "sbY": -114.9,
   "perf": {
     "HSI": {
-      "m1": 1.0,
-      "m3": -1.3,
-      "ytd": -3.3
+      "m1": 1.2,
+      "m3": -1.1,
+      "ytd": -3.1
     },
     "HSTECH": {
-      "m1": -2.5,
-      "m3": -5.7,
-      "ytd": -20.1
+      "m1": -2.2,
+      "m3": -5.4,
+      "ytd": -19.9
     },
     "HSCEI": {
-      "m1": 1.3,
-      "m3": -2.1,
-      "ytd": -7.7
+      "m1": 1.4,
+      "m3": -2.0,
+      "ytd": -7.6
     }
   },
   "sectors": [
     {
       "zh": "中國國有企業",
       "en": "Chinese SOEs",
-      "c": -0.26,
-      "tv": 21237018651.0,
+      "c": -0.21,
+      "tv": 40557644349.0,
       "leader": {
         "c": "00661",
         "zh": "CDAYENONFER",
         "en": "CDAYENONFER",
-        "tv": 24670746.0
-      }
-    },
-    {
-      "zh": "有色金屬",
-      "en": "Nonferrous Metals",
-      "c": 0.2,
-      "tv": 9286146762.0,
-      "leader": {
-        "c": "01772",
-        "zh": "GANFENGLITHIUM",
-        "en": "GANFENGLITHIUM",
-        "tv": 800503229.0
+        "tv": 31417602.0
       }
     },
     {
       "zh": "高股息",
       "en": "High Dividends",
-      "c": -0.09,
-      "tv": 8428513554.0,
+      "c": -0.08,
+      "tv": 17653134075.0,
       "leader": {
         "c": "00386",
         "zh": "SINOPEC CORP",
         "en": "SINOPEC CORP",
-        "tv": 1173865647.0
+        "tv": 2015051243.0
+      }
+    },
+    {
+      "zh": "有色金屬",
+      "en": "Nonferrous Metals",
+      "c": 0.28,
+      "tv": 14910971487.0,
+      "leader": {
+        "c": "01772",
+        "zh": "GANFENGLITHIUM",
+        "en": "GANFENGLITHIUM",
+        "tv": 1103639816.0
       }
     },
     {
       "zh": "碳中和",
       "en": "Carbon Neutral",
-      "c": 0.07,
-      "tv": 5982714106.0,
+      "c": 0.28,
+      "tv": 11014906573.0,
       "leader": {
-        "c": "01772",
-        "zh": "GANFENGLITHIUM",
-        "en": "GANFENGLITHIUM",
-        "tv": 800503229.0
+        "c": "01250",
+        "zh": "SDHS NEW ENERGY",
+        "en": "SDHS NEW ENERGY",
+        "tv": 3510.0
       }
     },
     {
       "zh": "巴以衝突",
       "en": "Israel-Palestine Conflict",
-      "c": -0.39,
-      "tv": 5239227461.0,
+      "c": 0.09,
+      "tv": 9191846049.0,
       "leader": {
         "c": "01818",
         "zh": "ZHAOJIN MINING",
         "en": "ZHAOJIN MINING",
-        "tv": 1105184158.0
+        "tv": 1598418462.0
       }
     },
     {
       "zh": "銅礦概念股",
       "en": "Copper mining stocks",
-      "c": -0.17,
-      "tv": 4049256605.0,
+      "c": 0.21,
+      "tv": 6798606784.0,
       "leader": {
-        "c": "01258",
-        "zh": "CHINFMINING",
-        "en": "CHINFMINING",
-        "tv": 243192893.0
+        "c": "03939",
+        "zh": "WANGUO GOLD GP",
+        "en": "WANGUO GOLD GP",
+        "tv": 972697734.0
       }
     },
     {
       "zh": "中國大陸銀行",
       "en": "China Mainland Banks",
-      "c": -0.11,
-      "tv": 3222387925.0,
+      "c": -0.29,
+      "tv": 6473418002.0,
       "leader": {
         "c": "01963",
         "zh": "BCQ",
         "en": "BCQ",
-        "tv": 18432414.0
+        "tv": 29597282.0
       }
     },
     {
-      "zh": "大灣區",
-      "en": "Greater Bay Area",
-      "c": 0.28,
-      "tv": 2158378336.0,
+      "zh": "液冷",
+      "en": "Liquid cooling",
+      "c": 0.15,
+      "tv": 5799924242.0,
       "leader": {
-        "c": "01313",
-        "zh": "CR BLDG MAT TEC",
-        "en": "CR BLDG MAT TEC",
-        "tv": 5628080.0
-      }
-    },
-    {
-      "zh": "一帶一路倡議",
-      "en": "Belt & Road Initiative",
-      "c": -0.07,
-      "tv": 2098642088.0,
-      "leader": {
-        "c": "00386",
-        "zh": "SINOPEC CORP",
-        "en": "SINOPEC CORP",
-        "tv": 1173865647.0
+        "c": "06613",
+        "zh": "LENS",
+        "en": "LENS",
+        "tv": 689792836.0
       }
     },
     {
       "zh": "石油",
       "en": "Petroleum",
-      "c": 0.4,
-      "tv": 2056666818.0,
+      "c": 1.17,
+      "tv": 4393162594.0,
       "leader": {
         "c": "00386",
         "zh": "SINOPEC CORP",
         "en": "SINOPEC CORP",
-        "tv": 1173865647.0
+        "tv": 2015051243.0
       }
     },
     {
       "zh": "石油與天然氣",
       "en": "Oil & Gas",
-      "c": 0.46,
-      "tv": 2007462261.0,
+      "c": 1.22,
+      "tv": 4232321897.0,
       "leader": {
         "c": "09689",
         "zh": "JTF INTL",
         "en": "JTF INTL",
-        "tv": 109540.0
+        "tv": 339220.0
       }
     },
     {
-      "zh": "阿里生態系統",
-      "en": "Alibaba Ecosystem",
-      "c": 0.6,
-      "tv": 1954108720.0,
+      "zh": "一帶一路倡議",
+      "en": "Belt & Road Initiative",
+      "c": 0.42,
+      "tv": 4178788664.0,
       "leader": {
-        "c": "00376",
-        "zh": "YUNFENG FIN",
-        "en": "YUNFENG FIN",
-        "tv": 20378340.0
+        "c": "00386",
+        "zh": "SINOPEC CORP",
+        "en": "SINOPEC CORP",
+        "tv": 2015051243.0
+      }
+    },
+    {
+      "zh": "大灣區",
+      "en": "Greater Bay Area",
+      "c": 0.07,
+      "tv": 4112550542.0,
+      "leader": {
+        "c": "08191",
+        "zh": "HONG WEI ASIA",
+        "en": "HONG WEI ASIA",
+        "tv": 646848.0
       }
     },
     {
       "zh": "氫能",
       "en": "Hydrogen Energy",
-      "c": -0.25,
-      "tv": 1924149601.0,
+      "c": 0.21,
+      "tv": 3715466851.0,
       "leader": {
         "c": "00386",
         "zh": "SINOPEC CORP",
         "en": "SINOPEC CORP",
-        "tv": 1173865647.0
+        "tv": 2015051243.0
       }
     },
     {
-      "zh": "世界盃概念股",
-      "en": "World Cup concept stocks",
-      "c": -0.48,
-      "tv": 1177688695.0,
+      "zh": "阿里生態系統",
+      "en": "Alibaba Ecosystem",
+      "c": 0.25,
+      "tv": 3559268094.0,
       "leader": {
-        "c": "02313",
-        "zh": "SHENZHOU INTL",
-        "en": "SHENZHOU INTL",
-        "tv": 98856536.0
+        "c": "00376",
+        "zh": "YUNFENG FIN",
+        "en": "YUNFENG FIN",
+        "tv": 30567510.0
+      }
+    },
+    {
+      "zh": "港口與航運",
+      "en": "Ports & Shipping",
+      "c": 0.01,
+      "tv": 1419075623.0,
+      "leader": {
+        "c": "00144",
+        "zh": "CHINA MER PORT",
+        "en": "CHINA MER PORT",
+        "tv": 60154957.0
       }
     }
   ],
