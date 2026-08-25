@@ -1,18 +1,18 @@
 {
-  "score": 45,
+  "score": 50,
   "lines": {
     "zh": [
-      "AI 綜合情緒審慎偏淡（45/100）：恒指收報 25,453.19，跌 0.25%。",
-      "市場廣度：上升 39 家、下跌 52 家，拋壓仍待消化。",
-      "大市成交 1,268 億港元，氣氛觀望，資金入市意欲一般。",
+      "AI 綜合情緒中性（50/100）：恒指收報 25,511.10，跌 0.02%。",
+      "市場廣度：上升 42 家、下跌 50 家，拋壓仍待消化。",
+      "大市成交 2,541 億港元，高於近期均值，資金參與度佳。",
       "北水淨流入 HK$11.6B（連續 1 日），南向資金態度明確。",
       "期權牆：23,400 一帶見 Put 支撐，26,200 為短線 Call 牆阻力。",
       "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
     ],
     "en": [
-      "AI sentiment Cautiously bearish (45/100): HSI closed at 25,453.19, down 0.25%.",
-      "Breadth: 39 advancers vs 52 decliners — selling pressure still to digest.",
-      "Turnover HK$126.8B — cautious tone, modest participation.",
+      "AI sentiment Neutral (50/100): HSI closed at 25,511.10, down 0.02%.",
+      "Breadth: 42 advancers vs 50 decliners — selling pressure still to digest.",
+      "Turnover HK$254.1B — above recent average, healthy participation.",
       "Southbound net inflow of HK$11.6B (1-day streak) — persistent support.",
       "Options wall: put support near 23,400; call resistance at 26,200.",
       "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
@@ -37,7 +37,7 @@
       },
       "date": "2026-08-25",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 76,
+      "conf": 79,
       "read": 5
     },
     {
@@ -58,7 +58,7 @@
       },
       "date": "2026-08-25",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 85,
+      "conf": 88,
       "read": 4
     },
     {
@@ -79,7 +79,7 @@
       },
       "date": "2026-08-25",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 80,
+      "conf": 83,
       "read": 5
     }
   ]

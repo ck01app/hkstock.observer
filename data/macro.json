@@ -11,220 +11,220 @@
   "usdhkd": 7.8368,
   "usdcnh": 6.7227,
   "gold": {
-    "v": 4689.8,
-    "c": 1.1
+    "v": 4685.2,
+    "c": 1.0
   },
   "brent": {
-    "v": 92.37,
-    "c": 0.2
+    "v": 90.1,
+    "c": -2.2
   },
   "vix": {
-    "v": 15.85,
-    "c": 4.8
+    "v": 15.82,
+    "c": -0.2
   },
   "dxy": {
     "v": 99.07,
     "c": 0.1
   },
-  "short": 21.0,
+  "short": 22.0,
   "sbT": 115.7,
   "sbY": 0.7,
   "perf": {
     "HSI": {
-      "m1": 2.0,
-      "m3": -0.8,
-      "ytd": -3.4
+      "m1": 2.2,
+      "m3": -0.5,
+      "ytd": -3.1
     },
     "HSTECH": {
-      "m1": -1.5,
-      "m3": -6.4,
-      "ytd": -20.5
+      "m1": -0.9,
+      "m3": -5.9,
+      "ytd": -20.0
     },
     "HSCEI": {
-      "m1": 2.0,
-      "m3": -2.0,
-      "ytd": -8.0
+      "m1": 2.1,
+      "m3": -1.9,
+      "ytd": -7.9
     }
   },
   "sectors": [
     {
       "zh": "人工智能",
       "en": "Artificial Intelligence",
-      "c": 0.52,
-      "tv": 38165879097.0,
+      "c": 1.29,
+      "tv": 81894719174.0,
       "leader": {
-        "c": "02706",
-        "zh": "HAIZHI TECH GP",
-        "en": "HAIZHI TECH GP",
-        "tv": 143537240.0
+        "c": "06869",
+        "zh": "YOFC",
+        "en": "YOFC",
+        "tv": 7674574716.0
       }
     },
     {
-      "zh": "創新藥",
-      "en": "Innovative drug",
-      "c": 1.47,
-      "tv": 7999406174.0,
+      "zh": "雲端運算",
+      "en": "Cloud Computing",
+      "c": 0.96,
+      "tv": 24088101818.0,
       "leader": {
-        "c": "02268",
-        "zh": "WUXI XDC",
-        "en": "WUXI XDC",
-        "tv": 1207594405.0
+        "c": "00268",
+        "zh": "KINGDEE INT'L",
+        "en": "KINGDEE INT'L",
+        "tv": 833897482.0
       }
     },
     {
       "zh": "手機產業鏈",
       "en": "Mobile phone industrial chain",
-      "c": 0.49,
-      "tv": 7969492991.0,
+      "c": 1.34,
+      "tv": 17418442497.0,
       "leader": {
         "c": "00148",
         "zh": "KINGBOARD HLDG",
         "en": "KINGBOARD HLDG",
-        "tv": 1083839125.0
+        "tv": 1824092435.0
       }
     },
     {
       "zh": "穩定幣概念股",
       "en": "Stablecoin Stocks",
-      "c": 0.77,
-      "tv": 7736527877.0,
+      "c": 1.13,
+      "tv": 17362466771.0,
       "leader": {
         "c": "00376",
         "zh": "YUNFENG FIN",
         "en": "YUNFENG FIN",
-        "tv": 31889000.0
+        "tv": 45592325.0
+      }
+    },
+    {
+      "zh": "創新藥",
+      "en": "Innovative drug",
+      "c": 2.48,
+      "tv": 15985056559.0,
+      "leader": {
+        "c": "01952",
+        "zh": "EVEREST MED",
+        "en": "EVEREST MED",
+        "tv": 1176432896.0
       }
     },
     {
       "zh": "AI相關新股",
       "en": "AI-related newly listed stocks",
-      "c": 1.87,
-      "tv": 7448606690.0,
+      "c": 3.03,
+      "tv": 14451516045.0,
       "leader": {
         "c": "03696",
         "zh": "INSILICO",
         "en": "INSILICO",
-        "tv": 596174490.0
+        "tv": 1001039212.0
+      }
+    },
+    {
+      "zh": "光學通訊",
+      "en": "Optical Communications",
+      "c": 1.02,
+      "tv": 12713453083.0,
+      "leader": {
+        "c": "06869",
+        "zh": "YOFC",
+        "en": "YOFC",
+        "tv": 7674574716.0
       }
     },
     {
       "zh": "半導體",
       "en": "Semiconductors",
-      "c": 1.35,
-      "tv": 5606754043.0,
+      "c": 2.82,
+      "tv": 11283057011.0,
       "leader": {
         "c": "03277",
         "zh": "GPIXEL",
         "en": "GPIXEL",
-        "tv": 11375515.0
+        "tv": 29938830.0
       }
     },
     {
       "zh": "生物科技",
       "en": "Biotechnology",
-      "c": 2.67,
-      "tv": 5266746702.0,
+      "c": 3.85,
+      "tv": 9796858442.0,
       "leader": {
         "c": "02268",
         "zh": "WUXI XDC",
         "en": "WUXI XDC",
-        "tv": 1207594405.0
-      }
-    },
-    {
-      "zh": "PCB概念",
-      "en": "PCB concept",
-      "c": 3.49,
-      "tv": 4765079278.0,
-      "leader": {
-        "c": "01888",
-        "zh": "KB LAMINATES",
-        "en": "KB LAMINATES",
-        "tv": 2916069306.0
+        "tv": 1818912341.0
       }
     },
     {
       "zh": "數據儲存概念",
       "en": "Data storage concept",
-      "c": 2.29,
-      "tv": 4652018199.0,
+      "c": 4.69,
+      "tv": 8928057369.0,
       "leader": {
-        "c": "03986",
-        "zh": "GIGADEVICE",
-        "en": "GIGADEVICE",
-        "tv": 627343119.0
+        "c": "06809",
+        "zh": "MONTAGE TECH",
+        "en": "MONTAGE TECH",
+        "tv": 728203700.0
+      }
+    },
+    {
+      "zh": "PCB概念",
+      "en": "PCB concept",
+      "c": 4.79,
+      "tv": 8186361854.0,
+      "leader": {
+        "c": "01888",
+        "zh": "KB LAMINATES",
+        "en": "KB LAMINATES",
+        "tv": 4643767579.0
       }
     },
     {
       "zh": "5G",
       "en": "5G",
-      "c": 0.96,
-      "tv": 4314557590.0,
+      "c": 1.32,
+      "tv": 7236596569.0,
       "leader": {
         "c": "01888",
         "zh": "KB LAMINATES",
         "en": "KB LAMINATES",
-        "tv": 2916069306.0
+        "tv": 4643767579.0
+      }
+    },
+    {
+      "zh": "液冷",
+      "en": "Liquid cooling",
+      "c": 1.0,
+      "tv": 6939487941.0,
+      "leader": {
+        "c": "00992",
+        "zh": "LENOVO GROUP",
+        "en": "LENOVO GROUP",
+        "tv": 4753883739.0
       }
     },
     {
       "zh": "CRO",
       "en": "CRO",
-      "c": 3.36,
-      "tv": 3250945666.0,
+      "c": 5.11,
+      "tv": 6273836803.0,
       "leader": {
         "c": "06821",
         "zh": "ASYMCHEM",
         "en": "ASYMCHEM",
-        "tv": 282917073.0
+        "tv": 468953693.0
       }
     },
     {
-      "zh": "中國大陸銀行",
-      "en": "China Mainland Banks",
-      "c": 0.51,
-      "tv": 2965494420.0,
+      "zh": "近期IPO",
+      "en": "Recent IPOs",
+      "c": 0.96,
+      "tv": 3817920457.0,
       "leader": {
-        "c": "01578",
-        "zh": "BANK OF TIANJIN",
-        "en": "BANK OF TIANJIN",
-        "tv": 9900.0
-      }
-    },
-    {
-      "zh": "世界盃概念股",
-      "en": "World Cup concept stocks",
-      "c": 0.53,
-      "tv": 1527560931.0,
-      "leader": {
-        "c": "01876",
-        "zh": "BUD APAC",
-        "en": "BUD APAC",
-        "tv": 32520784.0
-      }
-    },
-    {
-      "zh": "小米生態系統",
-      "en": "Xiaomi Ecosystem",
-      "c": 0.51,
-      "tv": 1451524030.0,
-      "leader": {
-        "c": "03888",
-        "zh": "KINGSOFT",
-        "en": "KINGSOFT",
-        "tv": 114286918.0
-      }
-    },
-    {
-      "zh": "電信",
-      "en": "Telecommunications",
-      "c": 0.75,
-      "tv": 1247198224.0,
-      "leader": {
-        "c": "00728",
-        "zh": "CHINA TELECOM",
-        "en": "CHINA TELECOM",
-        "tv": 94495314.0
+        "c": "01392",
+        "zh": "HQVT",
+        "en": "HQVT",
+        "tv": 22073513.0
       }
     }
   ],
