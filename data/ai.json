@@ -1,18 +1,18 @@
 {
-  "score": 65,
+  "score": 45,
   "lines": {
     "zh": [
-      "AI 綜合情緒偏多（65/100）：恒指收報 25,634.22，升 0.46%。",
-      "市場廣度：上升 62 家、下跌 13 家，買盤覆蓋較廣。",
-      "大市成交 31 億港元，氣氛觀望，資金入市意欲一般。",
+      "AI 綜合情緒審慎偏淡（45/100）：恒指收報 25,453.19，跌 0.25%。",
+      "市場廣度：上升 39 家、下跌 52 家，拋壓仍待消化。",
+      "大市成交 1,268 億港元，氣氛觀望，資金入市意欲一般。",
       "北水淨流入 HK$11.6B（連續 1 日），南向資金態度明確。",
       "期權牆：23,400 一帶見 Put 支撐，26,200 為短線 Call 牆阻力。",
       "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
     ],
     "en": [
-      "AI sentiment Bullish (65/100): HSI closed at 25,634.22, up 0.46%.",
-      "Breadth: 62 advancers vs 13 decliners — broad buying coverage.",
-      "Turnover HK$3.1B — cautious tone, modest participation.",
+      "AI sentiment Cautiously bearish (45/100): HSI closed at 25,453.19, down 0.25%.",
+      "Breadth: 39 advancers vs 52 decliners — selling pressure still to digest.",
+      "Turnover HK$126.8B — cautious tone, modest participation.",
       "Southbound net inflow of HK$11.6B (1-day streak) — persistent support.",
       "Options wall: put support near 23,400; call resistance at 26,200.",
       "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
@@ -20,11 +20,11 @@
   },
   "reports": [
     {
-      "sent": "bull",
-      "zhT": "恒指動能轉強：均線之上續看多",
-      "enT": "HSI momentum strengthens: bullish above the averages",
-      "zhA": "指數站穩短期均線，動量與廣度同步改善。若成交維持，有望挑戰近期高位；回踩不破前頂可視為健康換手，策略上傾向持股待漲。",
-      "enA": "The index holds above short-term averages with momentum and breadth improving together. Sustained turnover supports a test of recent highs; pullbacks holding prior resistance-turned-support are healthy — lean bullish.",
+      "sent": "neutral",
+      "zhT": "恒指區間震盪：等待方向選擇",
+      "enT": "HSI range-bound: awaiting directional cue",
+      "zhA": "指數於支撐與阻力之間徘徊，板塊輪動偏快。突破需見成交與資金共振；未突破前以區間思路操作，聚焦基本面穩健的龍頭。",
+      "enA": "The index oscillates between support and resistance with fast sector rotation. A breakout needs volume and flow confirmation; until then trade the range and focus on fundamentally solid leaders.",
       "tags": {
         "zh": [
           "大市趨勢",
@@ -37,7 +37,7 @@
       },
       "date": "2026-08-25",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 86,
+      "conf": 76,
       "read": 5
     },
     {
@@ -58,7 +58,7 @@
       },
       "date": "2026-08-25",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 92,
+      "conf": 85,
       "read": 4
     },
     {
@@ -79,7 +79,7 @@
       },
       "date": "2026-08-25",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 90,
+      "conf": 80,
       "read": 5
     }
   ]
