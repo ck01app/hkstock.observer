@@ -11,65 +11,209 @@
   "usdhkd": 7.838,
   "usdcnh": 6.7198,
   "gold": {
-    "v": 4700.7,
+    "v": 4698.8,
     "c": 1.3
   },
   "brent": {
-    "v": 85.25,
-    "c": -7.5
+    "v": 85.21,
+    "c": -3.8
   },
   "vix": {
     "v": 15.45,
     "c": -2.5
   },
   "dxy": {
-    "v": 98.93,
-    "c": -0.1
+    "v": 98.99,
+    "c": 0.1
   },
-  "short": 22.0,
+  "short": 18.0,
   "sbT": -66.0,
   "sbY": -65.3,
   "perf": {
     "HSI": {
-      "m1": 1.7,
-      "m3": 1.0,
-      "ytd": -2.7
+      "m1": 1.9,
+      "m3": 1.2,
+      "ytd": -2.5
     },
     "HSTECH": {
-      "m1": -1.7,
-      "m3": -3.1,
-      "ytd": -19.4
+      "m1": -0.9,
+      "m3": -2.3,
+      "ytd": -18.8
     },
     "HSCEI": {
-      "m1": 1.6,
-      "m3": 0.3,
-      "ytd": -7.3
+      "m1": 2.2,
+      "m3": 0.9,
+      "ytd": -6.8
     }
   },
   "sectors": [
     {
-      "zh": "資訊科技",
-      "en": "Info Tech",
-      "w": 25,
-      "c": 1.8
+      "zh": "手機產業鏈",
+      "en": "Mobile phone industrial chain",
+      "c": 3.34,
+      "tv": 11119557944.0,
+      "leader": {
+        "c": "01347",
+        "zh": "HUA HONG GRACE",
+        "en": "HUA HONG GRACE",
+        "tv": 2417349841.0
+      }
     },
     {
-      "zh": "金融業",
-      "en": "Financials",
-      "w": 28,
-      "c": -0.4
+      "zh": "光學通訊",
+      "en": "Optical Communications",
+      "c": 2.76,
+      "tv": 8971352713.0,
+      "leader": {
+        "c": "06166",
+        "zh": "CIG",
+        "en": "CIG",
+        "tv": 1209106337.0
+      }
     },
     {
-      "zh": "能源",
-      "en": "Energy",
-      "w": 6,
-      "c": 0.6
+      "zh": "半導體",
+      "en": "Semiconductors",
+      "c": 2.95,
+      "tv": 8222451928.0,
+      "leader": {
+        "c": "00600",
+        "zh": "AXERA",
+        "en": "AXERA",
+        "tv": 17344593.0
+      }
     },
     {
-      "zh": "地產建築",
-      "en": "Properties",
-      "w": 8,
-      "c": -0.8
+      "zh": "螞蟻集團生態系統",
+      "en": "Ant Group Ecosystem",
+      "c": 2.11,
+      "tv": 8210213344.0,
+      "leader": {
+        "c": "00376",
+        "zh": "YUNFENG FIN",
+        "en": "YUNFENG FIN",
+        "tv": 32951825.0
+      }
+    },
+    {
+      "zh": "碳中和",
+      "en": "Carbon Neutral",
+      "c": 2.4,
+      "tv": 7238545562.0,
+      "leader": {
+        "c": "00358",
+        "zh": "JIANGXI COPPER",
+        "en": "JIANGXI COPPER",
+        "tv": 1122285466.0
+      }
+    },
+    {
+      "zh": "有色金屬",
+      "en": "Nonferrous Metals",
+      "c": 3.83,
+      "tv": 6910329895.0,
+      "leader": {
+        "c": "00358",
+        "zh": "JIANGXI COPPER",
+        "en": "JIANGXI COPPER",
+        "tv": 1122285466.0
+      }
+    },
+    {
+      "zh": "銅礦概念股",
+      "en": "Copper mining stocks",
+      "c": 5.8,
+      "tv": 4915695750.0,
+      "leader": {
+        "c": "00358",
+        "zh": "JIANGXI COPPER",
+        "en": "JIANGXI COPPER",
+        "tv": 1122285466.0
+      }
+    },
+    {
+      "zh": "PCB概念",
+      "en": "PCB concept",
+      "c": 2.48,
+      "tv": 4108074685.0,
+      "leader": {
+        "c": "09630",
+        "zh": "CFMEE",
+        "en": "CFMEE",
+        "tv": 153689370.0
+      }
+    },
+    {
+      "zh": "黃金",
+      "en": "Gold",
+      "c": 2.79,
+      "tv": 3749903487.0,
+      "leader": {
+        "c": "02899",
+        "zh": "紫金礦業",
+        "en": "Zijin Mining",
+        "tv": 1537838414.0
+      }
+    },
+    {
+      "zh": "小米生態系統",
+      "en": "Xiaomi Ecosystem",
+      "c": 2.92,
+      "tv": 2861726257.0,
+      "leader": {
+        "c": "00833",
+        "zh": "華訊",
+        "en": "Alltronics",
+        "tv": 351080.0
+      }
+    },
+    {
+      "zh": "功率半導體",
+      "en": "Power semiconductor",
+      "c": 3.2,
+      "tv": 2844486727.0,
+      "leader": {
+        "c": "01347",
+        "zh": "HUA HONG GRACE",
+        "en": "HUA HONG GRACE",
+        "tv": 2417349841.0
+      }
+    },
+    {
+      "zh": "中國券商",
+      "en": "Chinese Brokers",
+      "c": 5.17,
+      "tv": 2426570009.0,
+      "leader": {
+        "c": "03908",
+        "zh": "CICC",
+        "en": "CICC",
+        "tv": 415123306.0
+      }
+    },
+    {
+      "zh": "阿里生態系統",
+      "en": "Alibaba Ecosystem",
+      "c": 2.11,
+      "tv": 1619777254.0,
+      "leader": {
+        "c": "03908",
+        "zh": "CICC",
+        "en": "CICC",
+        "tv": 415123306.0
+      }
+    },
+    {
+      "zh": "電機設備",
+      "en": "Electrical Equipment",
+      "c": 2.32,
+      "tv": 1246625304.0,
+      "leader": {
+        "c": "02208",
+        "zh": "GOLDWIND",
+        "en": "GOLDWIND",
+        "tv": 403780480.0
+      }
     }
   ],
   "us3": {
