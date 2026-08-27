@@ -5,26 +5,26 @@
     "m3": 3.71
   },
   "us10": {
-    "v": 4.7,
-    "c": -0.8
+    "v": 4.64,
+    "c": -1.3
   },
-  "usdhkd": 7.838,
-  "usdcnh": 6.7198,
+  "usdhkd": 7.8381,
+  "usdcnh": 6.7205,
   "gold": {
-    "v": 4680.3,
-    "c": 0.9
+    "v": 4671.6,
+    "c": 0.7
   },
   "brent": {
-    "v": 85.55,
-    "c": -3.4
+    "v": 86.53,
+    "c": -2.3
   },
   "vix": {
-    "v": 15.71,
-    "c": 1.7
+    "v": 15.21,
+    "c": -1.6
   },
   "dxy": {
-    "v": 98.93,
-    "c": 0.0
+    "v": 99.12,
+    "c": -0.1
   },
   "short": 21.0,
   "sbT": -66.0,
@@ -32,209 +32,53 @@
   "perf": {
     "HSI": {
       "m1": 1.8,
-      "m3": 1.0,
-      "ytd": -2.6
+      "m3": 0.7,
+      "ytd": -2.1
     },
     "HSTECH": {
-      "m1": -1.6,
-      "m3": -3.0,
-      "ytd": -19.4
+      "m1": -1.4,
+      "m3": -4.2,
+      "ytd": -18.7
     },
     "HSCEI": {
-      "m1": 2.0,
-      "m3": 0.7,
-      "ytd": -6.9
+      "m1": 1.6,
+      "m3": 0.3,
+      "ytd": -6.5
     }
   },
   "sectors": [
     {
-      "zh": "港交所第二上市",
-      "en": "HKEX Secondary Listings",
-      "c": 1.38,
-      "tv": 24982484381.0,
-      "leader": {
-        "c": "09868",
-        "zh": "XPENG-W",
-        "en": "XPENG-W",
-        "tv": 1281701755.0
-      }
+      "zh": "資訊科技",
+      "en": "Info Tech",
+      "w": 25,
+      "c": 1.8
     },
     {
-      "zh": "螞蟻集團生態系統",
-      "en": "Ant Group Ecosystem",
-      "c": 2.57,
-      "tv": 18705276539.0,
-      "leader": {
-        "c": "01336",
-        "zh": "NCI",
-        "en": "NCI",
-        "tv": 472191892.0
-      }
+      "zh": "金融業",
+      "en": "Financials",
+      "w": 28,
+      "c": -0.4
     },
     {
-      "zh": "手機產業鏈",
-      "en": "Mobile phone industrial chain",
-      "c": 1.94,
-      "tv": 18644646302.0,
-      "leader": {
-        "c": "01347",
-        "zh": "HUA HONG GRACE",
-        "en": "HUA HONG GRACE",
-        "tv": 3971332613.0
-      }
+      "zh": "能源",
+      "en": "Energy",
+      "w": 6,
+      "c": 0.6
     },
     {
-      "zh": "光學通訊",
-      "en": "Optical Communications",
-      "c": 1.65,
-      "tv": 13914546391.0,
-      "leader": {
-        "c": "06166",
-        "zh": "CIG",
-        "en": "CIG",
-        "tv": 1632599883.0
-      }
-    },
-    {
-      "zh": "半導體",
-      "en": "Semiconductors",
-      "c": 1.69,
-      "tv": 13114254658.0,
-      "leader": {
-        "c": "00600",
-        "zh": "AXERA",
-        "en": "AXERA",
-        "tv": 27857930.0
-      }
-    },
-    {
-      "zh": "碳中和",
-      "en": "Carbon Neutral",
-      "c": 1.54,
-      "tv": 12707918749.0,
-      "leader": {
-        "c": "00691",
-        "zh": "SHANSHUI CEMENT",
-        "en": "SHANSHUI CEMENT",
-        "tv": 12560.0
-      }
-    },
-    {
-      "zh": "有色金屬",
-      "en": "Nonferrous Metals",
-      "c": 2.31,
-      "tv": 12137474509.0,
-      "leader": {
-        "c": "00358",
-        "zh": "JIANGXI COPPER",
-        "en": "JIANGXI COPPER",
-        "tv": 1655621094.0
-      }
-    },
-    {
-      "zh": "騰訊生態系統",
-      "en": "Tencent Ecosystem",
-      "c": 1.31,
-      "tv": 10657826726.0,
-      "leader": {
-        "c": "06060",
-        "zh": "ZA ONLINE",
-        "en": "ZA ONLINE",
-        "tv": 574566594.0
-      }
-    },
-    {
-      "zh": "銅礦概念股",
-      "en": "Copper mining stocks",
-      "c": 4.36,
-      "tv": 8178727760.0,
-      "leader": {
-        "c": "00358",
-        "zh": "JIANGXI COPPER",
-        "en": "JIANGXI COPPER",
-        "tv": 1655621094.0
-      }
-    },
-    {
-      "zh": "小米生態系統",
-      "en": "Xiaomi Ecosystem",
-      "c": 1.88,
-      "tv": 5083377292.0,
-      "leader": {
-        "c": "00833",
-        "zh": "華訊",
-        "en": "Alltronics",
-        "tv": 458920.0
-      }
-    },
-    {
-      "zh": "功率半導體",
-      "en": "Power semiconductor",
-      "c": 2.12,
-      "tv": 4772502364.0,
-      "leader": {
-        "c": "01347",
-        "zh": "HUA HONG GRACE",
-        "en": "HUA HONG GRACE",
-        "tv": 3971332613.0
-      }
-    },
-    {
-      "zh": "中國券商",
-      "en": "Chinese Brokers",
-      "c": 5.07,
-      "tv": 4417283511.0,
-      "leader": {
-        "c": "03908",
-        "zh": "CICC",
-        "en": "CICC",
-        "tv": 730265106.0
-      }
-    },
-    {
-      "zh": "近期IPO",
-      "en": "Recent IPOs",
-      "c": 1.33,
-      "tv": 3973364229.0,
-      "leader": {
-        "c": "03277",
-        "zh": "GPIXEL",
-        "en": "GPIXEL",
-        "tv": 56078977.0
-      }
-    },
-    {
-      "zh": "阿里生態系統",
-      "en": "Alibaba Ecosystem",
-      "c": 2.47,
-      "tv": 3590566419.0,
-      "leader": {
-        "c": "03908",
-        "zh": "CICC",
-        "en": "CICC",
-        "tv": 730265106.0
-      }
-    },
-    {
-      "zh": "體育用品",
-      "en": "Sporting Goods",
-      "c": 6.42,
-      "tv": 2320881577.0,
-      "leader": {
-        "c": "02020",
-        "zh": "ANTA SPORTS",
-        "en": "ANTA SPORTS",
-        "tv": 1677960160.0
-      }
+      "zh": "地產建築",
+      "en": "Properties",
+      "w": 8,
+      "c": -0.8
     }
   ],
   "us3": {
-    "v": 3.87,
+    "v": 3.86,
     "c": -0.3
   },
   "us2": {
-    "v": 4.24,
-    "c": 0.0
+    "v": 4.17,
+    "c": -1.7
   },
   "sbDays": 0
 }
