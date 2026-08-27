@@ -11,220 +11,220 @@
   "usdhkd": 7.8381,
   "usdcnh": 6.7205,
   "gold": {
-    "v": 4678.3,
-    "c": 1.7
+    "v": 4655.4,
+    "c": 1.2
   },
   "brent": {
-    "v": 86.54,
-    "c": -1.5
+    "v": 86.23,
+    "c": -1.8
   },
   "vix": {
-    "v": 15.21,
-    "c": -1.6
+    "v": 14.84,
+    "c": -2.4
   },
   "dxy": {
-    "v": 99.15,
+    "v": 99.17,
     "c": -0.0
   },
-  "short": 17.0,
-  "sbT": -66.0,
-  "sbY": -65.3,
+  "short": 20.0,
+  "sbT": 4.5,
+  "sbY": -60.8,
   "perf": {
     "HSI": {
-      "m1": 0.9,
+      "m1": 1.0,
       "m3": -0.2,
-      "ytd": -3.0
+      "ytd": -2.9
     },
     "HSTECH": {
-      "m1": -2.0,
-      "m3": -4.8,
-      "ytd": -19.2
+      "m1": -2.3,
+      "m3": -5.1,
+      "ytd": -19.5
     },
     "HSCEI": {
-      "m1": 0.5,
-      "m3": -0.8,
-      "ytd": -7.5
+      "m1": 0.6,
+      "m3": -0.7,
+      "ytd": -7.4
     }
   },
   "sectors": [
     {
       "zh": "人工智能",
       "en": "Artificial Intelligence",
-      "c": 1.42,
-      "tv": 41156915139.0,
+      "c": 1.23,
+      "tv": 73299839417.0,
       "leader": {
-        "c": "06809",
-        "zh": "MONTAGE TECH",
-        "en": "MONTAGE TECH",
-        "tv": 1174515010.0
+        "c": "02513",
+        "zh": "Z.AI",
+        "en": "Z.AI",
+        "tv": 7654003404.0
       }
     },
     {
       "zh": "AI應用概念股",
       "en": "AI applications stocks",
-      "c": 0.69,
-      "tv": 23593108879.0,
+      "c": 0.43,
+      "tv": 44423229966.0,
       "leader": {
-        "c": "01119",
-        "zh": "創夢天地",
-        "en": "IDreamSky",
-        "tv": 4100468.0
-      }
-    },
-    {
-      "zh": "OpenClaw概念股",
-      "en": "OpenClaw Concept Stocks",
-      "c": 0.77,
-      "tv": 20392486168.0,
-      "leader": {
-        "c": "02513",
-        "zh": "Z.AI",
-        "en": "Z.AI",
-        "tv": 4671071656.0
-      }
-    },
-    {
-      "zh": "明星科技股",
-      "en": "Star Tech Companies",
-      "c": 0.29,
-      "tv": 13611734479.0,
-      "leader": {
-        "c": "02076",
-        "zh": "BOSS ZHIPIN-W",
-        "en": "BOSS ZHIPIN-W",
-        "tv": 14780735.0
+        "c": "02718",
+        "zh": "MININGLAMP-W",
+        "en": "MININGLAMP-W",
+        "tv": 236412311.0
       }
     },
     {
       "zh": "創新藥",
       "en": "Innovative drug",
-      "c": 0.42,
-      "tv": 13311167006.0,
+      "c": 1.45,
+      "tv": 21176715257.0,
       "leader": {
         "c": "03692",
         "zh": "HANSOH PHARMA",
         "en": "HANSOH PHARMA",
-        "tv": 815035371.0
+        "tv": 1208454975.0
       }
     },
     {
       "zh": "AI相關新股",
       "en": "AI-related newly listed stocks",
-      "c": 5.88,
-      "tv": 12761319171.0,
+      "c": 7.33,
+      "tv": 20550436673.0,
       "leader": {
-        "c": "06809",
-        "zh": "MONTAGE TECH",
-        "en": "MONTAGE TECH",
-        "tv": 1174515010.0
-      }
-    },
-    {
-      "zh": "雙十一銷售",
-      "en": "Singles Day Sales",
-      "c": 0.29,
-      "tv": 11472039193.0,
-      "leader": {
-        "c": "00598",
-        "zh": "SINOTRANS",
-        "en": "SINOTRANS",
-        "tv": 18695100.0
+        "c": "02718",
+        "zh": "MININGLAMP-W",
+        "en": "MININGLAMP-W",
+        "tv": 236412311.0
       }
     },
     {
       "zh": "手機產業鏈",
       "en": "Mobile phone industrial chain",
-      "c": 1.19,
-      "tv": 10396851809.0,
+      "c": 0.44,
+      "tv": 18535852699.0,
       "leader": {
         "c": "00148",
         "zh": "KINGBOARD HLDG",
         "en": "KINGBOARD HLDG",
-        "tv": 1187745181.0
+        "tv": 1920399623.0
       }
     },
     {
       "zh": "光學通訊",
       "en": "Optical Communications",
-      "c": 4.91,
-      "tv": 9720620475.0,
+      "c": 3.63,
+      "tv": 15029790995.0,
       "leader": {
         "c": "06869",
         "zh": "YOFC",
         "en": "YOFC",
-        "tv": 3927636698.0
-      }
-    },
-    {
-      "zh": "雲端運算",
-      "en": "Cloud Computing",
-      "c": 0.54,
-      "tv": 8841510760.0,
-      "leader": {
-        "c": "01396",
-        "zh": "GBA AI COMP",
-        "en": "GBA AI COMP",
-        "tv": 33518964.0
-      }
-    },
-    {
-      "zh": "遠端工作",
-      "en": "Remote Work",
-      "c": 0.63,
-      "tv": 8120945838.0,
-      "leader": {
-        "c": "00700",
-        "zh": "騰訊控股",
-        "en": "Tencent",
-        "tv": 2678909075.0
+        "tv": 6008529848.0
       }
     },
     {
       "zh": "半導體",
       "en": "Semiconductors",
-      "c": 4.75,
-      "tv": 8032923911.0,
+      "c": 4.94,
+      "tv": 13178569689.0,
       "leader": {
         "c": "06809",
         "zh": "MONTAGE TECH",
         "en": "MONTAGE TECH",
-        "tv": 1174515010.0
-      }
-    },
-    {
-      "zh": "虛擬實境",
-      "en": "Virtual Reality",
-      "c": 0.42,
-      "tv": 6212454389.0,
-      "leader": {
-        "c": "02382",
-        "zh": "SUNNY OPTICAL",
-        "en": "SUNNY OPTICAL",
-        "tv": 1156899147.0
+        "tv": 1923464710.0
       }
     },
     {
       "zh": "數據儲存概念",
       "en": "Data storage concept",
-      "c": 8.3,
-      "tv": 6080690481.0,
+      "c": 9.28,
+      "tv": 9536688916.0,
       "leader": {
         "c": "06809",
         "zh": "MONTAGE TECH",
         "en": "MONTAGE TECH",
-        "tv": 1174515010.0
+        "tv": 1923464710.0
       }
     },
     {
       "zh": "PCB概念",
       "en": "PCB concept",
-      "c": 6.53,
-      "tv": 5738732446.0,
+      "c": 5.39,
+      "tv": 9512483044.0,
+      "leader": {
+        "c": "01888",
+        "zh": "KB LAMINATES",
+        "en": "KB LAMINATES",
+        "tv": 4339080359.0
+      }
+    },
+    {
+      "zh": "近期IPO",
+      "en": "Recent IPOs",
+      "c": 2.06,
+      "tv": 5748611839.0,
+      "leader": {
+        "c": "06915",
+        "zh": "JIANGXI BIO",
+        "en": "JIANGXI BIO",
+        "tv": 44134895.0
+      }
+    },
+    {
+      "zh": "液冷",
+      "en": "Liquid cooling",
+      "c": 0.59,
+      "tv": 5511309678.0,
       "leader": {
         "c": "00189",
         "zh": "DONGYUE GROUP",
         "en": "DONGYUE GROUP",
-        "tv": 703731866.0
+        "tv": 1035574184.0
+      }
+    },
+    {
+      "zh": "功率半導體",
+      "en": "Power semiconductor",
+      "c": 3.52,
+      "tv": 4107112218.0,
+      "leader": {
+        "c": "09971",
+        "zh": "BASICSEMI",
+        "en": "BASICSEMI",
+        "tv": 50065913.0
+      }
+    },
+    {
+      "zh": "石油",
+      "en": "Petroleum",
+      "c": 0.44,
+      "tv": 2408736780.0,
+      "leader": {
+        "c": "00135",
+        "zh": "KUNLUN ENERGY",
+        "en": "KUNLUN ENERGY",
+        "tv": 84885552.0
+      }
+    },
+    {
+      "zh": "石油與天然氣",
+      "en": "Oil & Gas",
+      "c": 0.43,
+      "tv": 2269343206.0,
+      "leader": {
+        "c": "00681",
+        "zh": "CHI PEOPLE HOLD",
+        "en": "CHI PEOPLE HOLD",
+        "tv": 149564.0
+      }
+    },
+    {
+      "zh": "製藥公司",
+      "en": "Pharmaceutical Companies",
+      "c": 1.2,
+      "tv": 1759941974.0,
+      "leader": {
+        "c": "06855",
+        "zh": "ASCENTAGE",
+        "en": "ASCENTAGE",
+        "tv": 169052294.0
       }
     }
   ],
@@ -236,5 +236,5 @@
     "v": 4.17,
     "c": -1.7
   },
-  "sbDays": 0
+  "sbDays": 1
 }
