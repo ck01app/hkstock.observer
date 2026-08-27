@@ -1,18 +1,18 @@
 {
-  "score": 65,
+  "score": 35,
   "lines": {
     "zh": [
-      "AI 綜合情緒偏多（65/100）：恒指收報 25,774.87，升 0.48%。",
-      "市場廣度：上升 48 家、下跌 17 家，買盤覆蓋較廣。",
-      "大市成交 73 億港元，氣氛觀望，資金入市意欲一般。",
+      "AI 綜合情緒偏淡（35/100）：恒指收報 25,544.93，跌 0.42%。",
+      "市場廣度：上升 23 家、下跌 68 家，拋壓仍待消化。",
+      "大市成交 1,253 億港元，氣氛觀望，資金入市意欲一般。",
       "北水淨流出 HK$6.6B，南向資金態度觀望。",
       "期權牆：23,400 一帶見 Put 支撐，26,000 為短線 Call 牆阻力。",
       "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
     ],
     "en": [
-      "AI sentiment Bullish (65/100): HSI closed at 25,774.87, up 0.48%.",
-      "Breadth: 48 advancers vs 17 decliners — broad buying coverage.",
-      "Turnover HK$7.3B — cautious tone, modest participation.",
+      "AI sentiment Bearish (35/100): HSI closed at 25,544.93, down 0.42%.",
+      "Breadth: 23 advancers vs 68 decliners — selling pressure still to digest.",
+      "Turnover HK$125.3B — cautious tone, modest participation.",
       "Southbound net outflow of HK$6.6B — cautious flows.",
       "Options wall: put support near 23,400; call resistance at 26,000.",
       "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
@@ -20,11 +20,11 @@
   },
   "reports": [
     {
-      "sent": "bull",
-      "zhT": "恒指動能轉強：均線之上續看多",
-      "enT": "HSI momentum strengthens: bullish above the averages",
-      "zhA": "指數站穩短期均線，動量與廣度同步改善。若成交維持，有望挑戰近期高位；回踩不破前頂可視為健康換手，策略上傾向持股待漲。",
-      "enA": "The index holds above short-term averages with momentum and breadth improving together. Sustained turnover supports a test of recent highs; pullbacks holding prior resistance-turned-support are healthy — lean bullish.",
+      "sent": "bear",
+      "zhT": "恒指承壓：先守支撐，再談反彈",
+      "enT": "HSI under pressure: defend support before talking rebound",
+      "zhA": "指數受制於中期均線，短線動能偏弱。若失守近日低點，或下探較深支撐；反彈需見成交配合與廣度修復，宜先以防守配置為主。",
+      "enA": "The index is capped by mid-term averages with weak short-term momentum. A break of the recent low opens deeper support; a rebound needs volume and breadth repair — stay defensive first.",
       "tags": {
         "zh": [
           "大市趨勢",
@@ -37,7 +37,7 @@
       },
       "date": "2026-08-27",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 92,
+      "conf": 81,
       "read": 3
     },
     {
@@ -58,7 +58,7 @@
       },
       "date": "2026-08-27",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 88,
+      "conf": 73,
       "read": 6
     },
     {
@@ -79,7 +79,7 @@
       },
       "date": "2026-08-27",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 92,
+      "conf": 81,
       "read": 6
     }
   ]

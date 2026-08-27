@@ -11,65 +11,221 @@
   "usdhkd": 7.8381,
   "usdcnh": 6.7205,
   "gold": {
-    "v": 4671.6,
-    "c": 0.7
+    "v": 4678.3,
+    "c": 1.7
   },
   "brent": {
-    "v": 86.53,
-    "c": -2.3
+    "v": 86.54,
+    "c": -1.5
   },
   "vix": {
     "v": 15.21,
     "c": -1.6
   },
   "dxy": {
-    "v": 99.12,
-    "c": -0.1
+    "v": 99.15,
+    "c": -0.0
   },
-  "short": 21.0,
+  "short": 17.0,
   "sbT": -66.0,
   "sbY": -65.3,
   "perf": {
     "HSI": {
-      "m1": 1.8,
-      "m3": 0.7,
-      "ytd": -2.1
+      "m1": 0.9,
+      "m3": -0.2,
+      "ytd": -3.0
     },
     "HSTECH": {
-      "m1": -1.4,
-      "m3": -4.2,
-      "ytd": -18.7
+      "m1": -2.0,
+      "m3": -4.8,
+      "ytd": -19.2
     },
     "HSCEI": {
-      "m1": 1.6,
-      "m3": 0.3,
-      "ytd": -6.5
+      "m1": 0.5,
+      "m3": -0.8,
+      "ytd": -7.5
     }
   },
   "sectors": [
     {
-      "zh": "資訊科技",
-      "en": "Info Tech",
-      "w": 25,
-      "c": 1.8
+      "zh": "人工智能",
+      "en": "Artificial Intelligence",
+      "c": 1.42,
+      "tv": 41156915139.0,
+      "leader": {
+        "c": "06809",
+        "zh": "MONTAGE TECH",
+        "en": "MONTAGE TECH",
+        "tv": 1174515010.0
+      }
     },
     {
-      "zh": "金融業",
-      "en": "Financials",
-      "w": 28,
-      "c": -0.4
+      "zh": "AI應用概念股",
+      "en": "AI applications stocks",
+      "c": 0.69,
+      "tv": 23593108879.0,
+      "leader": {
+        "c": "01119",
+        "zh": "創夢天地",
+        "en": "IDreamSky",
+        "tv": 4100468.0
+      }
     },
     {
-      "zh": "能源",
-      "en": "Energy",
-      "w": 6,
-      "c": 0.6
+      "zh": "OpenClaw概念股",
+      "en": "OpenClaw Concept Stocks",
+      "c": 0.77,
+      "tv": 20392486168.0,
+      "leader": {
+        "c": "02513",
+        "zh": "Z.AI",
+        "en": "Z.AI",
+        "tv": 4671071656.0
+      }
     },
     {
-      "zh": "地產建築",
-      "en": "Properties",
-      "w": 8,
-      "c": -0.8
+      "zh": "明星科技股",
+      "en": "Star Tech Companies",
+      "c": 0.29,
+      "tv": 13611734479.0,
+      "leader": {
+        "c": "02076",
+        "zh": "BOSS ZHIPIN-W",
+        "en": "BOSS ZHIPIN-W",
+        "tv": 14780735.0
+      }
+    },
+    {
+      "zh": "創新藥",
+      "en": "Innovative drug",
+      "c": 0.42,
+      "tv": 13311167006.0,
+      "leader": {
+        "c": "03692",
+        "zh": "HANSOH PHARMA",
+        "en": "HANSOH PHARMA",
+        "tv": 815035371.0
+      }
+    },
+    {
+      "zh": "AI相關新股",
+      "en": "AI-related newly listed stocks",
+      "c": 5.88,
+      "tv": 12761319171.0,
+      "leader": {
+        "c": "06809",
+        "zh": "MONTAGE TECH",
+        "en": "MONTAGE TECH",
+        "tv": 1174515010.0
+      }
+    },
+    {
+      "zh": "雙十一銷售",
+      "en": "Singles Day Sales",
+      "c": 0.29,
+      "tv": 11472039193.0,
+      "leader": {
+        "c": "00598",
+        "zh": "SINOTRANS",
+        "en": "SINOTRANS",
+        "tv": 18695100.0
+      }
+    },
+    {
+      "zh": "手機產業鏈",
+      "en": "Mobile phone industrial chain",
+      "c": 1.19,
+      "tv": 10396851809.0,
+      "leader": {
+        "c": "00148",
+        "zh": "KINGBOARD HLDG",
+        "en": "KINGBOARD HLDG",
+        "tv": 1187745181.0
+      }
+    },
+    {
+      "zh": "光學通訊",
+      "en": "Optical Communications",
+      "c": 4.91,
+      "tv": 9720620475.0,
+      "leader": {
+        "c": "06869",
+        "zh": "YOFC",
+        "en": "YOFC",
+        "tv": 3927636698.0
+      }
+    },
+    {
+      "zh": "雲端運算",
+      "en": "Cloud Computing",
+      "c": 0.54,
+      "tv": 8841510760.0,
+      "leader": {
+        "c": "01396",
+        "zh": "GBA AI COMP",
+        "en": "GBA AI COMP",
+        "tv": 33518964.0
+      }
+    },
+    {
+      "zh": "遠端工作",
+      "en": "Remote Work",
+      "c": 0.63,
+      "tv": 8120945838.0,
+      "leader": {
+        "c": "00700",
+        "zh": "騰訊控股",
+        "en": "Tencent",
+        "tv": 2678909075.0
+      }
+    },
+    {
+      "zh": "半導體",
+      "en": "Semiconductors",
+      "c": 4.75,
+      "tv": 8032923911.0,
+      "leader": {
+        "c": "06809",
+        "zh": "MONTAGE TECH",
+        "en": "MONTAGE TECH",
+        "tv": 1174515010.0
+      }
+    },
+    {
+      "zh": "虛擬實境",
+      "en": "Virtual Reality",
+      "c": 0.42,
+      "tv": 6212454389.0,
+      "leader": {
+        "c": "02382",
+        "zh": "SUNNY OPTICAL",
+        "en": "SUNNY OPTICAL",
+        "tv": 1156899147.0
+      }
+    },
+    {
+      "zh": "數據儲存概念",
+      "en": "Data storage concept",
+      "c": 8.3,
+      "tv": 6080690481.0,
+      "leader": {
+        "c": "06809",
+        "zh": "MONTAGE TECH",
+        "en": "MONTAGE TECH",
+        "tv": 1174515010.0
+      }
+    },
+    {
+      "zh": "PCB概念",
+      "en": "PCB concept",
+      "c": 6.53,
+      "tv": 5738732446.0,
+      "leader": {
+        "c": "00189",
+        "zh": "DONGYUE GROUP",
+        "en": "DONGYUE GROUP",
+        "tv": 703731866.0
+      }
     }
   ],
   "us3": {
