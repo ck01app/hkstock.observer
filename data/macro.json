@@ -11,220 +11,220 @@
   "usdhkd": 7.8387,
   "usdcnh": 6.7203,
   "gold": {
-    "v": 4635.5,
-    "c": 0.6
+    "v": 4662.0,
+    "c": 1.1
   },
   "brent": {
-    "v": 88.19,
+    "v": 88.17,
     "c": -1.7
   },
   "vix": {
-    "v": 14.51,
-    "c": -4.6
+    "v": 14.56,
+    "c": 0.3
   },
   "dxy": {
-    "v": 99.17,
+    "v": 99.18,
     "c": 0.0
   },
-  "short": 19.0,
+  "short": 24.0,
   "sbT": 31.8,
   "sbY": -29.0,
   "perf": {
     "HSI": {
-      "m1": -0.5,
-      "m3": 0.3,
-      "ytd": -2.5
+      "m1": -0.9,
+      "m3": -0.1,
+      "ytd": -2.9
     },
     "HSTECH": {
-      "m1": -4.5,
-      "m3": -6.0,
-      "ytd": -19.0
+      "m1": -5.3,
+      "m3": -6.9,
+      "ytd": -19.7
     },
     "HSCEI": {
-      "m1": -1.0,
-      "m3": -0.5,
-      "ytd": -6.9
+      "m1": -1.5,
+      "m3": -1.0,
+      "ytd": -7.4
     }
   },
   "sectors": [
     {
-      "zh": "智能駕駛概念股",
-      "en": "Intelligent driving concept stocks",
-      "c": 1.04,
-      "tv": 17560306558.0,
-      "leader": {
-        "c": "02238",
-        "zh": "GAC GROUP",
-        "en": "GAC GROUP",
-        "tv": 53303369.0
-      }
-    },
-    {
-      "zh": "明星科技股",
-      "en": "Star Tech Companies",
-      "c": 1.02,
-      "tv": 16214284852.0,
-      "leader": {
-        "c": "09626",
-        "zh": "BILIBILI-W",
-        "en": "BILIBILI-W",
-        "tv": 298648412.0
-      }
-    },
-    {
-      "zh": "元宇宙",
-      "en": "Metaverse",
-      "c": 1.26,
-      "tv": 16213327321.0,
-      "leader": {
-        "c": "03738",
-        "zh": "VOBILE GROUP",
-        "en": "VOBILE GROUP",
-        "tv": 188400205.0
-      }
-    },
-    {
-      "zh": "雙十一銷售",
-      "en": "Singles Day Sales",
-      "c": 1.02,
-      "tv": 13277875973.0,
-      "leader": {
-        "c": "00598",
-        "zh": "SINOTRANS",
-        "en": "SINOTRANS",
-        "tv": 16960538.0
-      }
-    },
-    {
-      "zh": "雲端運算",
-      "en": "Cloud Computing",
-      "c": 1.08,
-      "tv": 12648098184.0,
-      "leader": {
-        "c": "00268",
-        "zh": "KINGDEE INT'L",
-        "en": "KINGDEE INT'L",
-        "tv": 576130984.0
-      }
-    },
-    {
-      "zh": "遠端工作",
-      "en": "Remote Work",
-      "c": 1.16,
-      "tv": 11567980569.0,
-      "leader": {
-        "c": "00268",
-        "zh": "KINGDEE INT'L",
-        "en": "KINGDEE INT'L",
-        "tv": 576130984.0
-      }
-    },
-    {
       "zh": "虛擬實境",
       "en": "Virtual Reality",
-      "c": 2.05,
-      "tv": 8999591777.0,
+      "c": 1.4,
+      "tv": 18396738341.0,
       "leader": {
         "c": "00285",
         "zh": "BYD ELECTRONIC",
         "en": "BYD ELECTRONIC",
-        "tv": 296146582.0
-      }
-    },
-    {
-      "zh": "騰訊生態系統",
-      "en": "Tencent Ecosystem",
-      "c": 1.95,
-      "tv": 6986712309.0,
-      "leader": {
-        "c": "01896",
-        "zh": "MAOYAN ENT",
-        "en": "MAOYAN ENT",
-        "tv": 15521751.0
+        "tv": 542618010.0
       }
     },
     {
       "zh": "手機遊戲",
       "en": "Mobile Gaming",
-      "c": 1.92,
-      "tv": 6951665373.0,
+      "c": 1.37,
+      "tv": 14846721591.0,
       "leader": {
-        "c": "01022",
-        "zh": "FEIYU",
-        "en": "FEIYU",
-        "tv": 53835.0
+        "c": "00797",
+        "zh": "7ROAD",
+        "en": "7ROAD",
+        "tv": 1268150.0
       }
     },
     {
-      "zh": "光學通訊",
-      "en": "Optical Communications",
-      "c": 2.32,
-      "tv": 6667121679.0,
+      "zh": "騰訊生態系統",
+      "en": "Tencent Ecosystem",
+      "c": 1.38,
+      "tv": 14754224823.0,
       "leader": {
-        "c": "01300",
-        "zh": "TRIGIANT",
-        "en": "TRIGIANT",
-        "tv": 8582730.0
+        "c": "01896",
+        "zh": "MAOYAN ENT",
+        "en": "MAOYAN ENT",
+        "tv": 24385701.0
+      }
+    },
+    {
+      "zh": "碳中和",
+      "en": "Carbon Neutral",
+      "c": 0.79,
+      "tv": 8137652420.0,
+      "leader": {
+        "c": "03800",
+        "zh": "GCL TECH",
+        "en": "GCL TECH",
+        "tv": 247467730.0
       }
     },
     {
       "zh": "有色金屬",
       "en": "Nonferrous Metals",
-      "c": 1.66,
-      "tv": 4258304571.0,
+      "c": 2.03,
+      "tv": 7843757538.0,
       "leader": {
-        "c": "09696",
-        "zh": "TIANQI LITHIUM",
-        "en": "TIANQI LITHIUM",
-        "tv": 278166358.0
-      }
-    },
-    {
-      "zh": "電動車",
-      "en": "Electric Vehicles",
-      "c": 1.43,
-      "tv": 2872820523.0,
-      "leader": {
-        "c": "02238",
-        "zh": "GAC GROUP",
-        "en": "GAC GROUP",
-        "tv": 53303369.0
-      }
-    },
-    {
-      "zh": "汽車",
-      "en": "Automobile",
-      "c": 1.46,
-      "tv": 2864133783.0,
-      "leader": {
-        "c": "02238",
-        "zh": "GAC GROUP",
-        "en": "GAC GROUP",
-        "tv": 53303369.0
+        "c": "01258",
+        "zh": "CHINFMINING",
+        "en": "CHINFMINING",
+        "tv": 316849229.0
       }
     },
     {
       "zh": "黃金",
       "en": "Gold",
-      "c": 1.64,
-      "tv": 2543893406.0,
+      "c": 2.66,
+      "tv": 5072455785.0,
       "leader": {
         "c": "02099",
         "zh": "CHINAGOLDINTL",
         "en": "CHINAGOLDINTL",
-        "tv": 350808682.0
+        "tv": 771457564.0
+      }
+    },
+    {
+      "zh": "巴以衝突",
+      "en": "Israel-Palestine Conflict",
+      "c": 1.97,
+      "tv": 5005159640.0,
+      "leader": {
+        "c": "02099",
+        "zh": "CHINAGOLDINTL",
+        "en": "CHINAGOLDINTL",
+        "tv": 771457564.0
       }
     },
     {
       "zh": "銅礦概念股",
       "en": "Copper mining stocks",
-      "c": 1.35,
-      "tv": 2193036418.0,
+      "c": 2.0,
+      "tv": 4483197314.0,
       "leader": {
         "c": "02099",
         "zh": "CHINAGOLDINTL",
         "en": "CHINAGOLDINTL",
-        "tv": 350808682.0
+        "tv": 771457564.0
+      }
+    },
+    {
+      "zh": "一帶一路倡議",
+      "en": "Belt & Road Initiative",
+      "c": 1.79,
+      "tv": 3340927512.0,
+      "leader": {
+        "c": "02338",
+        "zh": "WEICHAI POWER",
+        "en": "WEICHAI POWER",
+        "tv": 968560980.0
+      }
+    },
+    {
+      "zh": "小米生態系統",
+      "en": "Xiaomi Ecosystem",
+      "c": 0.88,
+      "tv": 3067439252.0,
+      "leader": {
+        "c": "00698",
+        "zh": "TONGDA GROUP",
+        "en": "TONGDA GROUP",
+        "tv": 529241.0
+      }
+    },
+    {
+      "zh": "氫能",
+      "en": "Hydrogen Energy",
+      "c": 1.76,
+      "tv": 3054371136.0,
+      "leader": {
+        "c": "02338",
+        "zh": "WEICHAI POWER",
+        "en": "WEICHAI POWER",
+        "tv": 968560980.0
+      }
+    },
+    {
+      "zh": "石油",
+      "en": "Petroleum",
+      "c": 1.81,
+      "tv": 2940122079.0,
+      "leader": {
+        "c": "00857",
+        "zh": "中國石油",
+        "en": "PetroChina",
+        "tv": 673255098.0
+      }
+    },
+    {
+      "zh": "SaaS",
+      "en": "SaaS",
+      "c": 2.16,
+      "tv": 2824634673.0,
+      "leader": {
+        "c": "01753",
+        "zh": "DUIBA",
+        "en": "DUIBA",
+        "tv": 5295786.0
+      }
+    },
+    {
+      "zh": "石油與天然氣",
+      "en": "Oil & Gas",
+      "c": 1.82,
+      "tv": 2815265450.0,
+      "leader": {
+        "c": "01555",
+        "zh": "MI能源",
+        "en": "MIE Holdings",
+        "tv": 42510.0
+      }
+    },
+    {
+      "zh": "電機設備",
+      "en": "Electrical Equipment",
+      "c": 2.07,
+      "tv": 2082126288.0,
+      "leader": {
+        "c": "03800",
+        "zh": "GCL TECH",
+        "en": "GCL TECH",
+        "tv": 247467730.0
       }
     }
   ],
