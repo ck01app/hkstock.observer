@@ -35,10 +35,10 @@
           "Technicals"
         ]
       },
-      "date": "2026-08-28",
+      "date": "2026-08-29",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 82,
-      "read": 6
+      "conf": 83,
+      "read": 5
     },
     {
       "sent": "bull",
@@ -56,10 +56,10 @@
           "Southbound"
         ]
       },
-      "date": "2026-08-28",
+      "date": "2026-08-29",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 77,
-      "read": 3
+      "conf": 83,
+      "read": 4
     },
     {
       "sent": "neutral",
@@ -77,10 +77,10 @@
           "Technicals"
         ]
       },
-      "date": "2026-08-28",
+      "date": "2026-08-29",
       "model": "HK-Observer-v2 (rule-based)",
       "conf": 80,
-      "read": 3
+      "read": 5
     }
   ]
 }
