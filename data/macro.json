@@ -11,29 +11,29 @@
   "usdhkd": 7.8396,
   "usdcnh": 6.7209,
   "gold": {
-    "v": 4490.1,
-    "c": 0.3
+    "v": 4488.8,
+    "c": 0.2
   },
   "brent": {
-    "v": 89.64,
-    "c": 0.4
+    "v": 88.32,
+    "c": -1.1
   },
   "vix": {
-    "v": 15.25,
-    "c": 5.1
+    "v": 15.24,
+    "c": 5.0
   },
   "dxy": {
-    "v": 99.58,
+    "v": 99.54,
     "c": 0.4
   },
-  "short": 21.0,
+  "short": 20.0,
   "sbT": 11.8,
   "sbY": -17.2,
   "perf": {
     "HSI": {
-      "m1": -1.3,
-      "m3": 0.8,
-      "ytd": -3.1
+      "m1": -1.1,
+      "m3": 0.9,
+      "ytd": -2.9
     },
     "HSTECH": {
       "m1": -3.8,
@@ -41,190 +41,190 @@
       "ytd": -19.5
     },
     "HSCEI": {
-      "m1": -1.6,
-      "m3": 0.5,
-      "ytd": -7.3
+      "m1": -1.5,
+      "m3": 0.6,
+      "ytd": -7.2
     }
   },
   "sectors": [
     {
       "zh": "人工智能",
       "en": "Artificial Intelligence",
-      "c": 0.5,
-      "tv": 65553282091.0,
+      "c": 0.42,
+      "tv": 91589390099.0,
       "leader": {
         "c": "01392",
         "zh": "HQVT",
         "en": "HQVT",
-        "tv": 33938016.0
+        "tv": 36596876.0
       }
     },
     {
       "zh": "港股通核心資產",
       "en": "Core Stock Connect Assets",
-      "c": 0.54,
-      "tv": 53540337988.0,
+      "c": 0.69,
+      "tv": 78992844668.0,
       "leader": {
         "c": "01658",
         "zh": "PSBC",
         "en": "PSBC",
-        "tv": 1071939623.0
+        "tv": 1300419997.0
       }
     },
     {
       "zh": "AI應用概念股",
       "en": "AI applications stocks",
-      "c": 0.63,
-      "tv": 46151233229.0,
+      "c": 0.68,
+      "tv": 68199732574.0,
       "leader": {
-        "c": "00100",
-        "zh": "MINIMAX-W",
-        "en": "MINIMAX-W",
-        "tv": 7608990443.0
+        "c": "02723",
+        "zh": "DEEPZERO",
+        "en": "DEEPZERO",
+        "tv": 159930844.0
       }
     },
     {
       "zh": "中國國有企業",
       "en": "Chinese SOEs",
-      "c": 0.75,
-      "tv": 44943262109.0,
+      "c": 0.93,
+      "tv": 62853523469.0,
       "leader": {
         "c": "08271",
         "zh": "GDC",
         "en": "GDC",
-        "tv": 158396.0
+        "tv": 178876.0
       }
     },
     {
       "zh": "OpenClaw概念股",
       "en": "OpenClaw Concept Stocks",
-      "c": 0.68,
-      "tv": 38804583103.0,
+      "c": 0.65,
+      "tv": 54309573527.0,
       "leader": {
         "c": "00100",
         "zh": "MINIMAX-W",
         "en": "MINIMAX-W",
-        "tv": 7608990443.0
-      }
-    },
-    {
-      "zh": "AI相關新股",
-      "en": "AI-related newly listed stocks",
-      "c": 3.66,
-      "tv": 22109850581.0,
-      "leader": {
-        "c": "01392",
-        "zh": "HQVT",
-        "en": "HQVT",
-        "tv": 33938016.0
+        "tv": 8243771642.0
       }
     },
     {
       "zh": "高股息",
       "en": "High Dividends",
-      "c": 1.53,
-      "tv": 20861430127.0,
+      "c": 1.72,
+      "tv": 30138083177.0,
       "leader": {
         "c": "01199",
         "zh": "COSCO SHIP PORT",
         "en": "COSCO SHIP PORT",
-        "tv": 64916388.0
+        "tv": 78476128.0
+      }
+    },
+    {
+      "zh": "AI相關新股",
+      "en": "AI-related newly listed stocks",
+      "c": 4.19,
+      "tv": 29500028445.0,
+      "leader": {
+        "c": "01392",
+        "zh": "HQVT",
+        "en": "HQVT",
+        "tv": 36596876.0
       }
     },
     {
       "zh": "手機產業鏈",
       "en": "Mobile phone industrial chain",
-      "c": 1.11,
-      "tv": 14295295470.0,
+      "c": 1.13,
+      "tv": 21574627022.0,
       "leader": {
         "c": "00285",
         "zh": "BYD ELECTRONIC",
         "en": "BYD ELECTRONIC",
-        "tv": 1417775230.0
+        "tv": 1674522746.0
       }
     },
     {
       "zh": "中國大陸銀行",
       "en": "China Mainland Banks",
-      "c": 2.85,
-      "tv": 12934859302.0,
+      "c": 3.22,
+      "tv": 18629115831.0,
       "leader": {
         "c": "01658",
         "zh": "PSBC",
         "en": "PSBC",
-        "tv": 1071939623.0
-      }
-    },
-    {
-      "zh": "半導體",
-      "en": "Semiconductors",
-      "c": 0.57,
-      "tv": 11254212609.0,
-      "leader": {
-        "c": "06082",
-        "zh": "BIREN TECH",
-        "en": "BIREN TECH",
-        "tv": 1166970329.0
+        "tv": 1300419997.0
       }
     },
     {
       "zh": "穩定幣概念股",
       "en": "Stablecoin Stocks",
-      "c": 0.28,
-      "tv": 10117409097.0,
+      "c": 0.31,
+      "tv": 14265677725.0,
       "leader": {
         "c": "00856",
         "zh": "VSTECS",
         "en": "VSTECS",
-        "tv": 27725384.0
+        "tv": 64154114.0
+      }
+    },
+    {
+      "zh": "半導體",
+      "en": "Semiconductors",
+      "c": 0.5,
+      "tv": 13522916632.0,
+      "leader": {
+        "c": "06082",
+        "zh": "BIREN TECH",
+        "en": "BIREN TECH",
+        "tv": 1430804972.0
       }
     },
     {
       "zh": "螞蟻集團生態系統",
       "en": "Ant Group Ecosystem",
-      "c": 0.81,
-      "tv": 9598638914.0,
+      "c": 0.76,
+      "tv": 12956350056.0,
       "leader": {
         "c": "02628",
         "zh": "CHINA LIFE",
         "en": "CHINA LIFE",
-        "tv": 1603575588.0
+        "tv": 2129520843.0
+      }
+    },
+    {
+      "zh": "PCB概念",
+      "en": "PCB concept",
+      "c": 1.85,
+      "tv": 11151869700.0,
+      "leader": {
+        "c": "03200",
+        "zh": "HANS CNC",
+        "en": "HANS CNC",
+        "tv": 353492813.0
       }
     },
     {
       "zh": "假期",
       "en": "Holidays",
       "c": 0.47,
-      "tv": 7376504854.0,
+      "tv": 9801225977.0,
       "leader": {
         "c": "09961",
         "zh": "攜程集團",
         "en": "Trip.com",
-        "tv": 641592238.0
+        "tv": 1041183329.0
       }
     },
     {
-      "zh": "PCB概念",
-      "en": "PCB concept",
-      "c": 2.15,
-      "tv": 6883594999.0,
-      "leader": {
-        "c": "03200",
-        "zh": "HANS CNC",
-        "en": "HANS CNC",
-        "tv": 300573453.0
-      }
-    },
-    {
-      "zh": "液冷",
-      "en": "Liquid cooling",
+      "zh": "大灣區",
+      "en": "Greater Bay Area",
       "c": 1.69,
-      "tv": 5441468016.0,
+      "tv": 8785293941.0,
       "leader": {
-        "c": "00285",
-        "zh": "BYD ELECTRONIC",
-        "en": "BYD ELECTRONIC",
-        "tv": 1417775230.0
+        "c": "01330",
+        "zh": "DYNAGREEN ENV",
+        "en": "DYNAGREEN ENV",
+        "tv": 54314450.0
       }
     }
   ],
