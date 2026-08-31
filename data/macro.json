@@ -11,19 +11,19 @@
   "usdhkd": 7.8396,
   "usdcnh": 6.7209,
   "gold": {
-    "v": 4504.1,
-    "c": -2.3
+    "v": 4486.6,
+    "c": 0.2
   },
   "brent": {
-    "v": 88.29,
-    "c": -1.6
+    "v": 90.2,
+    "c": 1.0
   },
   "vix": {
-    "v": 14.43,
-    "c": -0.6
+    "v": 14.51,
+    "c": -4.6
   },
   "dxy": {
-    "v": 99.68,
+    "v": 99.64,
     "c": 0.5
   },
   "short": 24.0,
@@ -31,201 +31,45 @@
   "sbY": -29.0,
   "perf": {
     "HSI": {
-      "m1": -0.9,
-      "m3": -0.1,
-      "ytd": -2.9
+      "m1": -1.7,
+      "m3": 0.4,
+      "ytd": -3.5
     },
     "HSTECH": {
-      "m1": -5.3,
-      "m3": -6.9,
-      "ytd": -19.7
+      "m1": -4.5,
+      "m3": -6.6,
+      "ytd": -20.1
     },
     "HSCEI": {
-      "m1": -1.5,
-      "m3": -1.0,
-      "ytd": -7.4
+      "m1": -2.3,
+      "m3": -0.2,
+      "ytd": -7.9
     }
   },
   "sectors": [
     {
-      "zh": "虛擬實境",
-      "en": "Virtual Reality",
-      "c": 1.4,
-      "tv": 18396738341.0,
-      "leader": {
-        "c": "00285",
-        "zh": "BYD ELECTRONIC",
-        "en": "BYD ELECTRONIC",
-        "tv": 542618010.0
-      }
+      "zh": "資訊科技",
+      "en": "Info Tech",
+      "w": 25,
+      "c": 1.8
     },
     {
-      "zh": "手機遊戲",
-      "en": "Mobile Gaming",
-      "c": 1.37,
-      "tv": 14846721591.0,
-      "leader": {
-        "c": "00797",
-        "zh": "7ROAD",
-        "en": "7ROAD",
-        "tv": 1268150.0
-      }
+      "zh": "金融業",
+      "en": "Financials",
+      "w": 28,
+      "c": -0.4
     },
     {
-      "zh": "騰訊生態系統",
-      "en": "Tencent Ecosystem",
-      "c": 1.38,
-      "tv": 14754224823.0,
-      "leader": {
-        "c": "01896",
-        "zh": "MAOYAN ENT",
-        "en": "MAOYAN ENT",
-        "tv": 24385701.0
-      }
+      "zh": "能源",
+      "en": "Energy",
+      "w": 6,
+      "c": 0.6
     },
     {
-      "zh": "碳中和",
-      "en": "Carbon Neutral",
-      "c": 0.79,
-      "tv": 8137652420.0,
-      "leader": {
-        "c": "03800",
-        "zh": "GCL TECH",
-        "en": "GCL TECH",
-        "tv": 247467730.0
-      }
-    },
-    {
-      "zh": "有色金屬",
-      "en": "Nonferrous Metals",
-      "c": 2.03,
-      "tv": 7843757538.0,
-      "leader": {
-        "c": "01258",
-        "zh": "CHINFMINING",
-        "en": "CHINFMINING",
-        "tv": 316849229.0
-      }
-    },
-    {
-      "zh": "黃金",
-      "en": "Gold",
-      "c": 2.66,
-      "tv": 5072455785.0,
-      "leader": {
-        "c": "02099",
-        "zh": "CHINAGOLDINTL",
-        "en": "CHINAGOLDINTL",
-        "tv": 771457564.0
-      }
-    },
-    {
-      "zh": "巴以衝突",
-      "en": "Israel-Palestine Conflict",
-      "c": 1.97,
-      "tv": 5005159640.0,
-      "leader": {
-        "c": "02099",
-        "zh": "CHINAGOLDINTL",
-        "en": "CHINAGOLDINTL",
-        "tv": 771457564.0
-      }
-    },
-    {
-      "zh": "銅礦概念股",
-      "en": "Copper mining stocks",
-      "c": 2.0,
-      "tv": 4483197314.0,
-      "leader": {
-        "c": "02099",
-        "zh": "CHINAGOLDINTL",
-        "en": "CHINAGOLDINTL",
-        "tv": 771457564.0
-      }
-    },
-    {
-      "zh": "一帶一路倡議",
-      "en": "Belt & Road Initiative",
-      "c": 1.79,
-      "tv": 3340927512.0,
-      "leader": {
-        "c": "02338",
-        "zh": "WEICHAI POWER",
-        "en": "WEICHAI POWER",
-        "tv": 968560980.0
-      }
-    },
-    {
-      "zh": "小米生態系統",
-      "en": "Xiaomi Ecosystem",
-      "c": 0.88,
-      "tv": 3067439252.0,
-      "leader": {
-        "c": "00698",
-        "zh": "TONGDA GROUP",
-        "en": "TONGDA GROUP",
-        "tv": 529241.0
-      }
-    },
-    {
-      "zh": "氫能",
-      "en": "Hydrogen Energy",
-      "c": 1.76,
-      "tv": 3054371136.0,
-      "leader": {
-        "c": "02338",
-        "zh": "WEICHAI POWER",
-        "en": "WEICHAI POWER",
-        "tv": 968560980.0
-      }
-    },
-    {
-      "zh": "石油",
-      "en": "Petroleum",
-      "c": 1.81,
-      "tv": 2940122079.0,
-      "leader": {
-        "c": "00857",
-        "zh": "中國石油",
-        "en": "PetroChina",
-        "tv": 673255098.0
-      }
-    },
-    {
-      "zh": "SaaS",
-      "en": "SaaS",
-      "c": 2.16,
-      "tv": 2824634673.0,
-      "leader": {
-        "c": "01753",
-        "zh": "DUIBA",
-        "en": "DUIBA",
-        "tv": 5295786.0
-      }
-    },
-    {
-      "zh": "石油與天然氣",
-      "en": "Oil & Gas",
-      "c": 1.82,
-      "tv": 2815265450.0,
-      "leader": {
-        "c": "01555",
-        "zh": "MI能源",
-        "en": "MIE Holdings",
-        "tv": 42510.0
-      }
-    },
-    {
-      "zh": "電機設備",
-      "en": "Electrical Equipment",
-      "c": 2.07,
-      "tv": 2082126288.0,
-      "leader": {
-        "c": "03800",
-        "zh": "GCL TECH",
-        "en": "GCL TECH",
-        "tv": 247467730.0
-      }
+      "zh": "地產建築",
+      "en": "Properties",
+      "w": 8,
+      "c": -0.8
     }
   ],
   "us3": {
