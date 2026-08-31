@@ -11,11 +11,11 @@
   "usdhkd": 7.8396,
   "usdcnh": 6.7209,
   "gold": {
-    "v": 4486.6,
-    "c": 0.2
+    "v": 4467.4,
+    "c": -0.2
   },
   "brent": {
-    "v": 90.2,
+    "v": 90.17,
     "c": 1.0
   },
   "vix": {
@@ -23,53 +23,197 @@
     "c": -4.6
   },
   "dxy": {
-    "v": 99.64,
-    "c": 0.5
+    "v": 99.6,
+    "c": 0.4
   },
-  "short": 24.0,
-  "sbT": 31.8,
-  "sbY": -29.0,
+  "short": 21.0,
+  "sbT": 11.8,
+  "sbY": -17.2,
   "perf": {
     "HSI": {
-      "m1": -1.7,
-      "m3": 0.4,
-      "ytd": -3.5
+      "m1": -1.8,
+      "m3": 0.3,
+      "ytd": -3.6
     },
     "HSTECH": {
-      "m1": -4.5,
-      "m3": -6.6,
-      "ytd": -20.1
+      "m1": -5.1,
+      "m3": -7.1,
+      "ytd": -20.6
     },
     "HSCEI": {
-      "m1": -2.3,
-      "m3": -0.2,
-      "ytd": -7.9
+      "m1": -2.1,
+      "m3": 0.0,
+      "ytd": -7.7
     }
   },
   "sectors": [
     {
-      "zh": "資訊科技",
-      "en": "Info Tech",
-      "w": 25,
-      "c": 1.8
+      "zh": "港股通核心資產",
+      "en": "Core Stock Connect Assets",
+      "c": 0.27,
+      "tv": 33906585032.0,
+      "leader": {
+        "c": "01658",
+        "zh": "PSBC",
+        "en": "PSBC",
+        "tv": 711363082.0
+      }
     },
     {
-      "zh": "金融業",
-      "en": "Financials",
-      "w": 28,
-      "c": -0.4
+      "zh": "中國國有企業",
+      "en": "Chinese SOEs",
+      "c": 0.62,
+      "tv": 28428074872.0,
+      "leader": {
+        "c": "08310",
+        "zh": "YANCHENG PORT",
+        "en": "YANCHENG PORT",
+        "tv": 126430.0
+      }
     },
     {
-      "zh": "能源",
-      "en": "Energy",
-      "w": 6,
-      "c": 0.6
+      "zh": "高股息",
+      "en": "High Dividends",
+      "c": 1.54,
+      "tv": 13626244961.0,
+      "leader": {
+        "c": "01199",
+        "zh": "COSCO SHIP PORT",
+        "en": "COSCO SHIP PORT",
+        "tv": 44196914.0
+      }
     },
     {
-      "zh": "地產建築",
-      "en": "Properties",
-      "w": 8,
-      "c": -0.8
+      "zh": "中國大陸銀行",
+      "en": "China Mainland Banks",
+      "c": 2.9,
+      "tv": 8805522249.0,
+      "leader": {
+        "c": "01658",
+        "zh": "PSBC",
+        "en": "PSBC",
+        "tv": 711363082.0
+      }
+    },
+    {
+      "zh": "螞蟻集團生態系統",
+      "en": "Ant Group Ecosystem",
+      "c": -0.1,
+      "tv": 6034474284.0,
+      "leader": {
+        "c": "02628",
+        "zh": "CHINA LIFE",
+        "en": "CHINA LIFE",
+        "tv": 1035859198.0
+      }
+    },
+    {
+      "zh": "假期",
+      "en": "Holidays",
+      "c": 0.28,
+      "tv": 4844258290.0,
+      "leader": {
+        "c": "00357",
+        "zh": "MEILAN AIRPORT",
+        "en": "MEILAN AIRPORT",
+        "tv": 263800.0
+      }
+    },
+    {
+      "zh": "PCB概念",
+      "en": "PCB concept",
+      "c": 0.16,
+      "tv": 4297430920.0,
+      "leader": {
+        "c": "01989",
+        "zh": "DELTON",
+        "en": "DELTON",
+        "tv": 108297850.0
+      }
+    },
+    {
+      "zh": "5G",
+      "en": "5G",
+      "c": 0.12,
+      "tv": 3321805014.0,
+      "leader": {
+        "c": "01300",
+        "zh": "TRIGIANT",
+        "en": "TRIGIANT",
+        "tv": 17021000.0
+      }
+    },
+    {
+      "zh": "液冷",
+      "en": "Liquid cooling",
+      "c": 0.7,
+      "tv": 3057553114.0,
+      "leader": {
+        "c": "02018",
+        "zh": "AAC TECH",
+        "en": "AAC TECH",
+        "tv": 187085318.0
+      }
+    },
+    {
+      "zh": "大灣區",
+      "en": "Greater Bay Area",
+      "c": 1.11,
+      "tv": 2604620487.0,
+      "leader": {
+        "c": "01330",
+        "zh": "DYNAGREEN ENV",
+        "en": "DYNAGREEN ENV",
+        "tv": 28018395.0
+      }
+    },
+    {
+      "zh": "石油",
+      "en": "Petroleum",
+      "c": 0.05,
+      "tv": 1244804236.0,
+      "leader": {
+        "c": "02883",
+        "zh": "CHINA OILFIELD",
+        "en": "CHINA OILFIELD",
+        "tv": 21930085.0
+      }
+    },
+    {
+      "zh": "香港銀行",
+      "en": "Hong Kong Banks",
+      "c": -0.07,
+      "tv": 1244257251.0,
+      "leader": {
+        "c": "02388",
+        "zh": "BOC HONG KONG",
+        "en": "BOC HONG KONG",
+        "tv": 612714445.0
+      }
+    },
+    {
+      "zh": "世界盃概念股",
+      "en": "World Cup concept stocks",
+      "c": -0.1,
+      "tv": 1217850278.0,
+      "leader": {
+        "c": "02020",
+        "zh": "ANTA SPORTS",
+        "en": "ANTA SPORTS",
+        "tv": 205290967.0
+      }
+    },
+    {
+      "zh": "石油與天然氣",
+      "en": "Oil & Gas",
+      "c": 0.06,
+      "tv": 1211001933.0,
+      "leader": {
+        "c": "01555",
+        "zh": "MI能源",
+        "en": "MIE Holdings",
+        "tv": 842.0
+      }
     }
   ],
   "us3": {
@@ -80,5 +224,5 @@
     "v": 4.2,
     "c": 0.2
   },
-  "sbDays": 2
+  "sbDays": 3
 }
