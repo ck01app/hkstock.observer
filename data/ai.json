@@ -1,19 +1,19 @@
 {
-  "score": 35,
+  "score": 25,
   "lines": {
     "zh": [
-      "AI 綜合情緒偏淡（35/100）：恒指收報 25,415.72，跌 0.59%。",
-      "市場廣度：上升 25 家、下跌 43 家，拋壓仍待消化。",
-      "大市成交 95 億港元，氣氛觀望，資金入市意欲一般。",
-      "北水淨流入 HK$1.2B（連續 3 日），南向資金態度明確。",
+      "AI 綜合情緒偏淡（25/100）：恒指收報 25,247.20，跌 1.25%。",
+      "市場廣度：上升 20 家、下跌 72 家，拋壓仍待消化。",
+      "大市成交 940 億港元，氣氛觀望，資金入市意欲一般。",
+      "北水淨流入 HK$2.1B（連續 4 日），南向資金態度明確。",
       "期權牆：17,600 一帶見 Put 支撐，28,000 為短線 Call 牆阻力。",
       "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
     ],
     "en": [
-      "AI sentiment Bearish (35/100): HSI closed at 25,415.72, down 0.59%.",
-      "Breadth: 25 advancers vs 43 decliners — selling pressure still to digest.",
-      "Turnover HK$9.5B — cautious tone, modest participation.",
-      "Southbound net inflow of HK$1.2B (3-day streak) — persistent support.",
+      "AI sentiment Bearish (25/100): HSI closed at 25,247.20, down 1.25%.",
+      "Breadth: 20 advancers vs 72 decliners — selling pressure still to digest.",
+      "Turnover HK$94.0B — cautious tone, modest participation.",
+      "Southbound net inflow of HK$2.1B (4-day streak) — persistent support.",
       "Options wall: put support near 17,600; call resistance at 28,000.",
       "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
     ]
@@ -37,15 +37,15 @@
       },
       "date": "2026-09-01",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 73,
+      "conf": 68,
       "read": 6
     },
     {
       "sent": "bull",
       "zhT": "資金為王：北水連續淨流入提供底氣",
       "enT": "Flow is king: southbound streak underpins the market",
-      "zhA": "北水連續 3 日淨流入，為調整提供緩衝。資金之選與機構支撐板塊可望領先；若流入中斷，短線或需回調消化。",
-      "enA": "A 3-day southbound net-inflow streak cushions pullbacks. Capital picks and institutionally supported names should lead; an interruption would invite a short-term digestion.",
+      "zhA": "北水連續 4 日淨流入，為調整提供緩衝。資金之選與機構支撐板塊可望領先；若流入中斷，短線或需回調消化。",
+      "enA": "A 4-day southbound net-inflow streak cushions pullbacks. Capital picks and institutionally supported names should lead; an interruption would invite a short-term digestion.",
       "tags": {
         "zh": [
           "資金流向",
@@ -58,7 +58,7 @@
       },
       "date": "2026-09-01",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 75,
+      "conf": 70,
       "read": 4
     },
     {
@@ -79,7 +79,7 @@
       },
       "date": "2026-09-01",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 81,
+      "conf": 76,
       "read": 5
     }
   ]
