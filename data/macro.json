@@ -11,172 +11,196 @@
   "usdhkd": 7.8379,
   "usdcnh": 6.7197,
   "gold": {
-    "v": 4496.3,
-    "c": 0.4
+    "v": 4483.7,
+    "c": 1.2
   },
   "brent": {
-    "v": 88.73,
-    "c": -0.6
+    "v": 88.86,
+    "c": -1.8
   },
   "vix": {
     "v": 14.92,
     "c": 2.8
   },
   "dxy": {
-    "v": 99.47,
-    "c": 0.0
+    "v": 99.49,
+    "c": 0.1
   },
   "short": 20.0,
   "sbT": 21.4,
   "sbY": 4.2,
   "perf": {
     "HSI": {
-      "m1": -2.4,
-      "m3": 1.0,
-      "ytd": -4.1
+      "m1": -2.3,
+      "m3": 1.1,
+      "ytd": -4.0
     },
     "HSTECH": {
-      "m1": -5.6,
-      "m3": -6.7,
-      "ytd": -20.5
+      "m1": -5.3,
+      "m3": -6.4,
+      "ytd": -20.2
     },
     "HSCEI": {
-      "m1": -2.1,
-      "m3": 0.8,
-      "ytd": -8.1
+      "m1": -1.9,
+      "m3": 1.0,
+      "ytd": -7.9
     }
   },
   "sectors": [
     {
       "zh": "碳中和",
       "en": "Carbon Neutral",
-      "c": 0.81,
-      "tv": 3421602969.0,
+      "c": 0.86,
+      "tv": 4873929366.0,
       "leader": {
         "c": "00757",
-        "zh": "SOLARGIGA",
+        "zh": "陽光能源",
         "en": "SOLARGIGA",
-        "tv": 6942.0
+        "tv": 13142.0
+      }
+    },
+    {
+      "zh": "光學通訊",
+      "en": "Optical Communications",
+      "c": 0.32,
+      "tv": 4230308403.0,
+      "leader": {
+        "c": "01300",
+        "zh": "TRIGIANT",
+        "en": "TRIGIANT",
+        "tv": 21403670.0
       }
     },
     {
       "zh": "電動車",
       "en": "Electric Vehicles",
       "c": 0.8,
-      "tv": 2703421113.0,
+      "tv": 3798552215.0,
       "leader": {
         "c": "01211",
         "zh": "比亞迪股份",
         "en": "BYD",
-        "tv": 1157687375.0
+        "tv": 1545296712.0
       }
     },
     {
       "zh": "汽車",
       "en": "Automobile",
-      "c": 0.8,
-      "tv": 2690304035.0,
+      "c": 0.78,
+      "tv": 3777925951.0,
       "leader": {
         "c": "01211",
         "zh": "比亞迪股份",
         "en": "BYD",
-        "tv": 1157687375.0
+        "tv": 1545296712.0
       }
     },
     {
       "zh": "有色金屬",
       "en": "Nonferrous Metals",
       "c": 0.68,
-      "tv": 2390673719.0,
+      "tv": 3469854866.0,
       "leader": {
-        "c": "02259",
-        "zh": "ZIJIN GOLD INTL",
-        "en": "ZIJIN GOLD INTL",
-        "tv": 258384323.0
-      }
-    },
-    {
-      "zh": "阿里生態系統",
-      "en": "Alibaba Ecosystem",
-      "c": 0.31,
-      "tv": 2110993461.0,
-      "leader": {
-        "c": "02048",
-        "zh": "E-HOUSE ENT",
-        "en": "E-HOUSE ENT",
-        "tv": 707873.0
+        "c": "01208",
+        "zh": "MMG",
+        "en": "MMG",
+        "tv": 137670092.0
       }
     },
     {
       "zh": "短片",
       "en": "Short Videos",
-      "c": 2.97,
-      "tv": 1740724268.0,
+      "c": 3.53,
+      "tv": 2639390200.0,
       "leader": {
         "c": "01351",
-        "zh": "BRIGHT FUTURE",
+        "zh": "輝煌明天",
         "en": "BRIGHT FUTURE",
         "tv": 360.0
       }
     },
     {
-      "zh": "中國券商",
-      "en": "Chinese Brokers",
-      "c": 0.25,
-      "tv": 1591336473.0,
+      "zh": "阿里生態系統",
+      "en": "Alibaba Ecosystem",
+      "c": 0.19,
+      "tv": 2607520244.0,
       "leader": {
-        "c": "03678",
-        "zh": "HOLLY FUTURES",
-        "en": "HOLLY FUTURES",
-        "tv": 7540950.0
+        "c": "02048",
+        "zh": "易居企業控股",
+        "en": "E-HOUSE ENT",
+        "tv": 2933806.0
       }
     },
     {
-      "zh": "特斯拉生態系統",
-      "en": "Tesla Ecosystem",
-      "c": 1.69,
-      "tv": 1474996373.0,
+      "zh": "CRO",
+      "en": "CRO",
+      "c": 0.26,
+      "tv": 2353892315.0,
       "leader": {
-        "c": "01316",
-        "zh": "NEXTEER",
-        "en": "NEXTEER",
-        "tv": 26228277.0
+        "c": "01548",
+        "zh": "GENSCRIPT BIO",
+        "en": "GENSCRIPT BIO",
+        "tv": 995432898.0
       }
     },
     {
       "zh": "黃金",
       "en": "Gold",
-      "c": 0.85,
-      "tv": 1454304737.0,
+      "c": 0.37,
+      "tv": 2154528679.0,
       "leader": {
         "c": "02259",
-        "zh": "ZIJIN GOLD INTL",
+        "zh": "紫金黃金國際",
         "en": "ZIJIN GOLD INTL",
-        "tv": 258384323.0
+        "tv": 338449657.0
       }
     },
     {
-      "zh": "大灣區",
-      "en": "Greater Bay Area",
-      "c": 0.22,
-      "tv": 1372171414.0,
+      "zh": "特斯拉生態系統",
+      "en": "Tesla Ecosystem",
+      "c": 1.8,
+      "tv": 2026404118.0,
       "leader": {
-        "c": "01330",
-        "zh": "綠色動力環保",
-        "en": "DYNAGREEN ENV",
-        "tv": 12798800.0
+        "c": "01316",
+        "zh": "耐世特",
+        "en": "NEXTEER",
+        "tv": 30699646.0
+      }
+    },
+    {
+      "zh": "中國券商",
+      "en": "Chinese Brokers",
+      "c": 0.5,
+      "tv": 1902456466.0,
+      "leader": {
+        "c": "03678",
+        "zh": "弘業期貨",
+        "en": "HOLLY FUTURES",
+        "tv": 16874005.0
       }
     },
     {
       "zh": "銅礦概念股",
       "en": "Copper mining stocks",
-      "c": 0.81,
-      "tv": 1264323085.0,
+      "c": 0.78,
+      "tv": 1801976332.0,
       "leader": {
         "c": "03939",
-        "zh": "WANGUO GOLD GP",
+        "zh": "萬國黃金集團",
         "en": "WANGUO GOLD GP",
-        "tv": 227275983.0
+        "tv": 371416528.0
+      }
+    },
+    {
+      "zh": "世界盃概念股",
+      "en": "World Cup concept stocks",
+      "c": 0.22,
+      "tv": 1102199030.0,
+      "leader": {
+        "c": "02313",
+        "zh": "SHENZHOU INTL",
+        "en": "SHENZHOU INTL",
+        "tv": 114062086.0
       }
     }
   ],
