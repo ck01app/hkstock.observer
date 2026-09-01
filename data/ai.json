@@ -1,30 +1,30 @@
 {
-  "score": 45,
+  "score": 35,
   "lines": {
     "zh": [
-      "AI 綜合情緒審慎偏淡（45/100）：恒指收報 25,566.99，跌 0.07%。",
-      "市場廣度：上升 35 家、下跌 57 家，拋壓仍待消化。",
-      "大市成交 3,148 億港元，高於近期均值，資金參與度佳。",
+      "AI 綜合情緒偏淡（35/100）：恒指收報 25,415.72，跌 0.59%。",
+      "市場廣度：上升 25 家、下跌 43 家，拋壓仍待消化。",
+      "大市成交 95 億港元，氣氛觀望，資金入市意欲一般。",
       "北水淨流入 HK$1.2B（連續 3 日），南向資金態度明確。",
-      "期權牆：23,400 一帶見 Put 支撐，26,000 為短線 Call 牆阻力。",
+      "期權牆：17,600 一帶見 Put 支撐，28,000 為短線 Call 牆阻力。",
       "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
     ],
     "en": [
-      "AI sentiment Cautiously bearish (45/100): HSI closed at 25,566.99, down 0.07%.",
-      "Breadth: 35 advancers vs 57 decliners — selling pressure still to digest.",
-      "Turnover HK$314.8B — above recent average, healthy participation.",
+      "AI sentiment Bearish (35/100): HSI closed at 25,415.72, down 0.59%.",
+      "Breadth: 25 advancers vs 43 decliners — selling pressure still to digest.",
+      "Turnover HK$9.5B — cautious tone, modest participation.",
       "Southbound net inflow of HK$1.2B (3-day streak) — persistent support.",
-      "Options wall: put support near 23,400; call resistance at 26,000.",
+      "Options wall: put support near 17,600; call resistance at 28,000.",
       "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
     ]
   },
   "reports": [
     {
-      "sent": "neutral",
-      "zhT": "恒指區間震盪：等待方向選擇",
-      "enT": "HSI range-bound: awaiting directional cue",
-      "zhA": "指數於支撐與阻力之間徘徊，板塊輪動偏快。突破需見成交與資金共振；未突破前以區間思路操作，聚焦基本面穩健的龍頭。",
-      "enA": "The index oscillates between support and resistance with fast sector rotation. A breakout needs volume and flow confirmation; until then trade the range and focus on fundamentally solid leaders.",
+      "sent": "bear",
+      "zhT": "恒指承壓：先守支撐，再談反彈",
+      "enT": "HSI under pressure: defend support before talking rebound",
+      "zhA": "指數受制於中期均線，短線動能偏弱。若失守近日低點，或下探較深支撐；反彈需見成交配合與廣度修復，宜先以防守配置為主。",
+      "enA": "The index is capped by mid-term averages with weak short-term momentum. A break of the recent low opens deeper support; a rebound needs volume and breadth repair — stay defensive first.",
       "tags": {
         "zh": [
           "大市趨勢",
@@ -35,10 +35,10 @@
           "Technicals"
         ]
       },
-      "date": "2026-08-31",
+      "date": "2026-09-01",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 82,
-      "read": 5
+      "conf": 73,
+      "read": 6
     },
     {
       "sent": "bull",
@@ -56,17 +56,17 @@
           "Southbound"
         ]
       },
-      "date": "2026-08-31",
+      "date": "2026-09-01",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 84,
-      "read": 3
+      "conf": 75,
+      "read": 4
     },
     {
       "sent": "neutral",
-      "zhT": "期權牆解讀：26,000 為短線磁石",
-      "enT": "Options read: 26,000 as the near-term magnet",
-      "zhA": "Call 牆集中於 26,000，Put 支撐見於 23,400；指數大概率於兩牆之間運行，關注 OI 變化較快的一側所透露的多空態度。",
-      "enA": "Call wall clustered at 26,000, put support at 23,400. The index is likely to trade between the walls; watch which side's OI builds faster for directional clues.",
+      "zhT": "期權牆解讀：28,000 為短線磁石",
+      "enT": "Options read: 28,000 as the near-term magnet",
+      "zhA": "Call 牆集中於 28,000，Put 支撐見於 17,600；指數大概率於兩牆之間運行，關注 OI 變化較快的一側所透露的多空態度。",
+      "enA": "Call wall clustered at 28,000, put support at 17,600. The index is likely to trade between the walls; watch which side's OI builds faster for directional clues.",
       "tags": {
         "zh": [
           "期權牆",
@@ -77,10 +77,10 @@
           "Technicals"
         ]
       },
-      "date": "2026-08-31",
+      "date": "2026-09-01",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 76,
-      "read": 6
+      "conf": 81,
+      "read": 5
     }
   ]
 }
