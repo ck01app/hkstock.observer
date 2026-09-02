@@ -1,30 +1,30 @@
 {
-  "score": 45,
+  "score": 25,
   "lines": {
     "zh": [
-      "AI 綜合情緒審慎偏淡（45/100）：恒指收報 25,280.82，跌 0.19%。",
-      "市場廣度：上升 27 家、下跌 47 家，拋壓仍待消化。",
-      "大市成交 83 億港元，氣氛觀望，資金入市意欲一般。",
-      "北水淨流入 HK$2.1B（連續 4 日），南向資金態度明確。",
+      "AI 綜合情緒偏淡（25/100）：恒指收報 25,017.91，跌 1.23%。",
+      "市場廣度：上升 10 家、下跌 83 家，拋壓仍待消化。",
+      "大市成交 848 億港元，氣氛觀望，資金入市意欲一般。",
+      "北水淨流入 HK$7.8B（連續 5 日），南向資金態度明確。",
       "期權牆：17,600 一帶見 Put 支撐，28,000 為短線 Call 牆阻力。",
       "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
     ],
     "en": [
-      "AI sentiment Cautiously bearish (45/100): HSI closed at 25,280.82, down 0.19%.",
-      "Breadth: 27 advancers vs 47 decliners — selling pressure still to digest.",
-      "Turnover HK$8.3B — cautious tone, modest participation.",
-      "Southbound net inflow of HK$2.1B (4-day streak) — persistent support.",
+      "AI sentiment Bearish (25/100): HSI closed at 25,017.91, down 1.23%.",
+      "Breadth: 10 advancers vs 83 decliners — selling pressure still to digest.",
+      "Turnover HK$84.8B — cautious tone, modest participation.",
+      "Southbound net inflow of HK$7.8B (5-day streak) — persistent support.",
       "Options wall: put support near 17,600; call resistance at 28,000.",
       "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
     ]
   },
   "reports": [
     {
-      "sent": "neutral",
-      "zhT": "恒指區間震盪：等待方向選擇",
-      "enT": "HSI range-bound: awaiting directional cue",
-      "zhA": "指數於支撐與阻力之間徘徊，板塊輪動偏快。突破需見成交與資金共振；未突破前以區間思路操作，聚焦基本面穩健的龍頭。",
-      "enA": "The index oscillates between support and resistance with fast sector rotation. A breakout needs volume and flow confirmation; until then trade the range and focus on fundamentally solid leaders.",
+      "sent": "bear",
+      "zhT": "恒指承壓：先守支撐，再談反彈",
+      "enT": "HSI under pressure: defend support before talking rebound",
+      "zhA": "指數受制於中期均線，短線動能偏弱。若失守近日低點，或下探較深支撐；反彈需見成交配合與廣度修復，宜先以防守配置為主。",
+      "enA": "The index is capped by mid-term averages with weak short-term momentum. A break of the recent low opens deeper support; a rebound needs volume and breadth repair — stay defensive first.",
       "tags": {
         "zh": [
           "大市趨勢",
@@ -37,15 +37,15 @@
       },
       "date": "2026-09-02",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 77,
+      "conf": 67,
       "read": 3
     },
     {
       "sent": "bull",
       "zhT": "資金為王：北水連續淨流入提供底氣",
       "enT": "Flow is king: southbound streak underpins the market",
-      "zhA": "北水連續 4 日淨流入，為調整提供緩衝。資金之選與機構支撐板塊可望領先；若流入中斷，短線或需回調消化。",
-      "enA": "A 4-day southbound net-inflow streak cushions pullbacks. Capital picks and institutionally supported names should lead; an interruption would invite a short-term digestion.",
+      "zhA": "北水連續 5 日淨流入，為調整提供緩衝。資金之選與機構支撐板塊可望領先；若流入中斷，短線或需回調消化。",
+      "enA": "A 5-day southbound net-inflow streak cushions pullbacks. Capital picks and institutionally supported names should lead; an interruption would invite a short-term digestion.",
       "tags": {
         "zh": [
           "資金流向",
@@ -58,7 +58,7 @@
       },
       "date": "2026-09-02",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 86,
+      "conf": 76,
       "read": 5
     },
     {
@@ -79,7 +79,7 @@
       },
       "date": "2026-09-02",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 79,
+      "conf": 69,
       "read": 6
     }
   ]
