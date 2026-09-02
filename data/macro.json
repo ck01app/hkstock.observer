@@ -11,11 +11,11 @@
   "usdhkd": 7.841,
   "usdcnh": 6.7223,
   "gold": {
-    "v": 4349.3,
-    "c": 0.0
+    "v": 4356.8,
+    "c": 0.2
   },
   "brent": {
-    "v": 95.44,
+    "v": 95.37,
     "c": 0.8
   },
   "vix": {
@@ -23,7 +23,7 @@
     "c": 9.5
   },
   "dxy": {
-    "v": 99.8,
+    "v": 99.77,
     "c": 0.1
   },
   "short": 19.0,
@@ -31,104 +31,140 @@
   "sbY": 81.7,
   "perf": {
     "HSI": {
-      "m1": -3.5,
-      "m3": -0.4,
-      "ytd": -4.8
+      "m1": -3.2,
+      "m3": -0.1,
+      "ytd": -4.5
     },
     "HSTECH": {
-      "m1": -8.1,
-      "m3": -8.3,
-      "ytd": -21.9
+      "m1": -7.8,
+      "m3": -8.0,
+      "ytd": -21.6
     },
     "HSCEI": {
-      "m1": -3.3,
-      "m3": -0.7,
-      "ytd": -8.7
+      "m1": -3.0,
+      "m3": -0.3,
+      "ytd": -8.4
     }
   },
   "sectors": [
     {
+      "zh": "手機產業鏈",
+      "en": "Mobile phone industrial chain",
+      "c": -0.22,
+      "tv": 8773942236.0,
+      "leader": {
+        "c": "00148",
+        "zh": "KINGBOARD HLDG",
+        "en": "KINGBOARD HLDG",
+        "tv": 733330179.0
+      }
+    },
+    {
       "zh": "創新藥",
       "en": "Innovative drug",
-      "c": 0.29,
-      "tv": 5045078189.0,
+      "c": 0.56,
+      "tv": 5988293102.0,
       "leader": {
-        "c": "02637",
-        "zh": "HAIXI PHARMA",
-        "en": "HAIXI PHARMA",
-        "tv": 45881435.0
+        "c": "09688",
+        "zh": "ZAI LAB",
+        "en": "ZAI LAB",
+        "tv": 156758419.0
       }
     },
     {
       "zh": "中國大陸銀行",
       "en": "China Mainland Banks",
-      "c": -0.67,
-      "tv": 3550249423.0,
+      "c": -0.36,
+      "tv": 4319040170.0,
       "leader": {
         "c": "03866",
         "zh": "BQD",
         "en": "BQD",
-        "tv": 23259425.0
+        "tv": 24044685.0
       }
     },
     {
       "zh": "生物科技",
       "en": "Biotechnology",
-      "c": 0.65,
-      "tv": 2825253115.0,
+      "c": 1.08,
+      "tv": 3415765582.0,
       "leader": {
         "c": "09688",
         "zh": "ZAI LAB",
         "en": "ZAI LAB",
-        "tv": 119829571.0
+        "tv": 156758419.0
+      }
+    },
+    {
+      "zh": "數據儲存概念",
+      "en": "Data storage concept",
+      "c": 0.11,
+      "tv": 3357588960.0,
+      "leader": {
+        "c": "03986",
+        "zh": "GIGADEVICE",
+        "en": "GIGADEVICE",
+        "tv": 503995020.0
       }
     },
     {
       "zh": "5G",
       "en": "5G",
-      "c": -0.29,
-      "tv": 2666687612.0,
+      "c": -0.15,
+      "tv": 3134274965.0,
       "leader": {
         "c": "01888",
         "zh": "KB LAMINATES",
         "en": "KB LAMINATES",
-        "tv": 1905567259.0
+        "tv": 2268727304.0
       }
     },
     {
       "zh": "假期",
       "en": "Holidays",
-      "c": -0.62,
-      "tv": 2607229187.0,
+      "c": -0.4,
+      "tv": 3062262822.0,
       "leader": {
-        "c": "00357",
-        "zh": "MEILAN AIRPORT",
-        "en": "MEILAN AIRPORT",
-        "tv": 234570.0
+        "c": "00520",
+        "zh": "XIABUXIABU",
+        "en": "XIABUXIABU",
+        "tv": 52282.0
       }
     },
     {
       "zh": "小米生態系統",
       "en": "Xiaomi Ecosystem",
-      "c": 0.67,
-      "tv": 2156308096.0,
+      "c": 0.83,
+      "tv": 2351474065.0,
       "leader": {
         "c": "00698",
         "zh": "TONGDA GROUP",
         "en": "TONGDA GROUP",
-        "tv": 22886.0
+        "tv": 47902.0
       }
     },
     {
       "zh": "CRO",
       "en": "CRO",
-      "c": 0.34,
-      "tv": 1684155264.0,
+      "c": 0.96,
+      "tv": 2104133108.0,
       "leader": {
-        "c": "01521",
-        "zh": "FRONTAGE",
-        "en": "FRONTAGE",
-        "tv": 2580.0
+        "c": "06821",
+        "zh": "ASYMCHEM",
+        "en": "ASYMCHEM",
+        "tv": 113314665.0
+      }
+    },
+    {
+      "zh": "中國大陸房地產",
+      "en": "China Mainland Real Estate",
+      "c": 0.47,
+      "tv": 1968379754.0,
+      "leader": {
+        "c": "00884",
+        "zh": "CIFI HOLD GP",
+        "en": "CIFI HOLD GP",
+        "tv": 3295164.0
       }
     }
   ],
