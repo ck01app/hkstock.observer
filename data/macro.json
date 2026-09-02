@@ -11,19 +11,19 @@
   "usdhkd": 7.841,
   "usdcnh": 6.7223,
   "gold": {
-    "v": 4370.3,
-    "c": 0.5
+    "v": 4373.0,
+    "c": 0.6
   },
   "brent": {
-    "v": 95.61,
-    "c": 1.0
+    "v": 95.05,
+    "c": 0.4
   },
   "vix": {
-    "v": 16.34,
-    "c": 9.5
+    "v": 16.37,
+    "c": 0.2
   },
   "dxy": {
-    "v": 99.72,
+    "v": 99.76,
     "c": 0.1
   },
   "short": 19.0,
@@ -31,75 +31,75 @@
   "sbY": 81.7,
   "perf": {
     "HSI": {
-      "m1": -2.9,
-      "m3": 0.3,
-      "ytd": -4.1
+      "m1": -2.8,
+      "m3": 0.4,
+      "ytd": -4.0
     },
     "HSTECH": {
-      "m1": -7.6,
-      "m3": -7.7,
-      "ytd": -21.4
+      "m1": -7.4,
+      "m3": -7.6,
+      "ytd": -21.3
     },
     "HSCEI": {
-      "m1": -2.6,
+      "m1": -2.5,
       "m3": 0.1,
-      "ytd": -8.1
+      "ytd": -8.0
     }
   },
   "sectors": [
     {
       "zh": "港股通核心資產",
       "en": "Core Stock Connect Assets",
-      "c": -0.2,
-      "tv": 36428873282.0,
+      "c": -0.09,
+      "tv": 43730481281.0,
       "leader": {
         "c": "00688",
         "zh": "CHINA OVERSEAS",
         "en": "CHINA OVERSEAS",
-        "tv": 434010862.0
+        "tv": 579272033.0
       }
     },
     {
       "zh": "高股息",
       "en": "High Dividends",
-      "c": -0.15,
-      "tv": 11582730626.0,
+      "c": -0.1,
+      "tv": 13599260275.0,
       "leader": {
         "c": "01888",
         "zh": "KB LAMINATES",
         "en": "KB LAMINATES",
-        "tv": 2726051979.0
+        "tv": 2969049017.0
       }
     },
     {
       "zh": "穩定幣概念股",
       "en": "Stablecoin Stocks",
-      "c": -0.09,
-      "tv": 8576436703.0,
+      "c": 0.23,
+      "tv": 10069398019.0,
       "leader": {
         "c": "03887",
         "zh": "HASHKEY HLDGS",
         "en": "HASHKEY HLDGS",
-        "tv": 8469096.0
+        "tv": 8859030.0
       }
     },
     {
       "zh": "創新藥",
       "en": "Innovative drug",
       "c": 0.37,
-      "tv": 7317365603.0,
+      "tv": 8691430760.0,
       "leader": {
         "c": "02096",
         "zh": "SIMCERE PHARMA",
         "en": "SIMCERE PHARMA",
-        "tv": 125971430.0
+        "tv": 155205480.0
       }
     },
     {
       "zh": "中國大陸銀行",
       "en": "China Mainland Banks",
-      "c": 0.13,
-      "tv": 5207443865.0,
+      "c": 0.18,
+      "tv": 6066354595.0,
       "leader": {
         "c": "01216",
         "zh": "ZYBANK",
@@ -111,96 +111,108 @@
       "zh": "生物科技",
       "en": "Biotechnology",
       "c": 0.7,
-      "tv": 4261736357.0,
+      "tv": 4971107443.0,
       "leader": {
         "c": "09688",
         "zh": "ZAI LAB",
         "en": "ZAI LAB",
-        "tv": 168105215.0
+        "tv": 189115644.0
       }
     },
     {
       "zh": "假期",
       "en": "Holidays",
-      "c": 0.4,
-      "tv": 3923115246.0,
+      "c": 0.45,
+      "tv": 4946215116.0,
       "leader": {
         "c": "03690",
         "zh": "美團",
         "en": "Meituan",
-        "tv": 2776794655.0
+        "tv": 3466332969.0
       }
     },
     {
       "zh": "5G",
       "en": "5G",
       "c": 0.14,
-      "tv": 3819515225.0,
+      "tv": 4372464244.0,
       "leader": {
         "c": "01888",
         "zh": "KB LAMINATES",
         "en": "KB LAMINATES",
-        "tv": 2726051979.0
+        "tv": 2969049017.0
       }
     },
     {
       "zh": "小米生態系統",
       "en": "Xiaomi Ecosystem",
-      "c": 0.94,
-      "tv": 2726514702.0,
+      "c": 1.11,
+      "tv": 3304426134.0,
       "leader": {
-        "c": "08280",
-        "zh": "CDV HOLDINGS",
-        "en": "CDV HOLDINGS",
-        "tv": 152.0
+        "c": "00698",
+        "zh": "TONGDA GROUP",
+        "en": "TONGDA GROUP",
+        "tv": 303137.0
       }
     },
     {
       "zh": "CRO",
       "en": "CRO",
-      "c": 0.25,
-      "tv": 2653452765.0,
+      "c": 0.21,
+      "tv": 3081128322.0,
       "leader": {
         "c": "06821",
         "zh": "ASYMCHEM",
         "en": "ASYMCHEM",
-        "tv": 153654645.0
+        "tv": 176163855.0
       }
     },
     {
       "zh": "中國大陸房地產",
       "en": "China Mainland Real Estate",
-      "c": 1.04,
-      "tv": 2514949596.0,
+      "c": 1.26,
+      "tv": 3062366595.0,
       "leader": {
         "c": "00884",
         "zh": "CIFI HOLD GP",
         "en": "CIFI HOLD GP",
-        "tv": 3413650.0
+        "tv": 3753278.0
       }
     },
     {
       "zh": "香港銀行",
       "en": "Hong Kong Banks",
-      "c": 0.36,
-      "tv": 1275205895.0,
+      "c": 0.86,
+      "tv": 1811204136.0,
       "leader": {
         "c": "02356",
         "zh": "DAHSING BANKING",
         "en": "DAHSING BANKING",
-        "tv": 9544468.0
+        "tv": 12003636.0
       }
     },
     {
       "zh": "製藥公司",
       "en": "Pharmaceutical Companies",
-      "c": 1.53,
-      "tv": 1058941362.0,
+      "c": 1.59,
+      "tv": 1258256853.0,
       "leader": {
-        "c": "02500",
-        "zh": "VENUS MEDTECH-B",
-        "en": "VENUS MEDTECH-B",
-        "tv": 3222672.0
+        "c": "02315",
+        "zh": "BIOCYTOGEN-B",
+        "en": "BIOCYTOGEN-B",
+        "tv": 198779409.0
+      }
+    },
+    {
+      "zh": "電信",
+      "en": "Telecommunications",
+      "c": 0.06,
+      "tv": 1052840371.0,
+      "leader": {
+        "c": "00552",
+        "zh": "CHINACOMSERVICE",
+        "en": "CHINACOMSERVICE",
+        "tv": 48210772.0
       }
     }
   ],
