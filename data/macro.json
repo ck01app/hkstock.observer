@@ -11,220 +11,220 @@
   "usdhkd": 7.8425,
   "usdcnh": 6.7215,
   "gold": {
-    "v": 4470.4,
+    "v": 4471.3,
     "c": 2.4
   },
   "brent": {
-    "v": 94.16,
-    "c": -1.5
+    "v": 94.79,
+    "c": -0.9
   },
   "vix": {
-    "v": 15.2,
-    "c": -7.0
+    "v": 15.26,
+    "c": 0.4
   },
   "dxy": {
-    "v": 99.38,
-    "c": -0.2
+    "v": 99.23,
+    "c": -0.3
   },
   "short": 20.0,
   "sbT": 40.9,
   "sbY": 122.7,
   "perf": {
     "HSI": {
-      "m1": -2.2,
-      "m3": -0.5,
-      "ytd": -4.0
+      "m1": -2.6,
+      "m3": -0.9,
+      "ytd": -4.4
     },
     "HSTECH": {
-      "m1": -8.1,
-      "m3": -9.6,
-      "ytd": -21.7
+      "m1": -8.8,
+      "m3": -10.2,
+      "ytd": -22.3
     },
     "HSCEI": {
-      "m1": -1.9,
-      "m3": -1.2,
-      "ytd": -8.3
+      "m1": -2.4,
+      "m3": -1.6,
+      "ytd": -8.7
     }
   },
   "sectors": [
     {
       "zh": "創新藥",
       "en": "Innovative drug",
-      "c": 1.72,
-      "tv": 10291456065.0,
+      "c": 1.28,
+      "tv": 12113537836.0,
       "leader": {
         "c": "00013",
         "zh": "HUTCHMED",
         "en": "HUTCHMED",
-        "tv": 517757325.0
-      }
-    },
-    {
-      "zh": "光學通訊",
-      "en": "Optical Communications",
-      "c": 0.66,
-      "tv": 7233402567.0,
-      "leader": {
-        "c": "01879",
-        "zh": "XIZHI TECH-P",
-        "en": "XIZHI TECH-P",
-        "tv": 102126041.0
+        "tv": 681195585.0
       }
     },
     {
       "zh": "有色金屬",
       "en": "Nonferrous Metals",
-      "c": 3.09,
-      "tv": 6640754868.0,
+      "c": 2.89,
+      "tv": 7456528552.0,
       "leader": {
         "c": "02259",
         "zh": "紫金黃金國際",
         "en": "ZIJIN GOLD INTL",
-        "tv": 1135010737.0
+        "tv": 1273773804.0
       }
     },
     {
       "zh": "生物科技",
       "en": "Biotechnology",
-      "c": 1.27,
-      "tv": 6021717809.0,
+      "c": 0.76,
+      "tv": 6853636269.0,
       "leader": {
-        "c": "09926",
-        "zh": "AKESO",
-        "en": "AKESO",
-        "tv": 1254482660.0
+        "c": "02696",
+        "zh": "HENLIUS",
+        "en": "HENLIUS",
+        "tv": 18918947.0
       }
     },
     {
       "zh": "碳中和",
       "en": "Carbon Neutral",
-      "c": 0.77,
-      "tv": 5847766799.0,
+      "c": 0.51,
+      "tv": 6840914477.0,
       "leader": {
         "c": "01208",
         "zh": "MMG",
         "en": "MMG",
-        "tv": 332219057.0
+        "tv": 414198188.0
       }
     },
     {
       "zh": "黃金",
       "en": "Gold",
-      "c": 3.19,
-      "tv": 4626300014.0,
+      "c": 2.99,
+      "tv": 5132468949.0,
       "leader": {
         "c": "00340",
         "zh": "TONGGUAN GOLD",
         "en": "TONGGUAN GOLD",
-        "tv": 54025844.0
+        "tv": 65225318.0
       }
     },
     {
       "zh": "大灣區",
       "en": "Greater Bay Area",
-      "c": 1.02,
-      "tv": 3586164902.0,
+      "c": 0.58,
+      "tv": 4289505862.0,
       "leader": {
         "c": "02039",
         "zh": "CIMC",
         "en": "CIMC",
-        "tv": 23149381.0
+        "tv": 28523958.0
       }
     },
     {
       "zh": "CRO",
       "en": "CRO",
-      "c": 1.29,
-      "tv": 3581356019.0,
+      "c": 0.93,
+      "tv": 4020775324.0,
       "leader": {
         "c": "06821",
         "zh": "ASYMCHEM",
         "en": "ASYMCHEM",
-        "tv": 116981660.0
+        "tv": 128367690.0
       }
     },
     {
       "zh": "阿里生態系統",
       "en": "Alibaba Ecosystem",
-      "c": 2.51,
-      "tv": 2912016900.0,
+      "c": 2.04,
+      "tv": 3417647734.0,
       "leader": {
         "c": "08279",
         "zh": "亞博科技控股",
         "en": "AGTech Holdings",
-        "tv": 13392410.0
+        "tv": 16626670.0
       }
     },
     {
       "zh": "銅礦概念股",
       "en": "Copper mining stocks",
-      "c": 2.56,
-      "tv": 2826623823.0,
+      "c": 2.3,
+      "tv": 3204439596.0,
       "leader": {
         "c": "03939",
         "zh": "萬國黃金集團",
         "en": "WANGUO GOLD GP",
-        "tv": 450388833.0
+        "tv": 495907921.0
       }
     },
     {
       "zh": "中國大陸房地產",
       "en": "China Mainland Real Estate",
-      "c": 3.05,
-      "tv": 2466153010.0,
+      "c": 2.41,
+      "tv": 2817407430.0,
       "leader": {
-        "c": "03301",
-        "zh": "RONSHINECHINA",
-        "en": "RONSHINECHINA",
-        "tv": 46441.0
-      }
-    },
-    {
-      "zh": "香港銀行",
-      "en": "Hong Kong Banks",
-      "c": 0.69,
-      "tv": 2045317692.0,
-      "leader": {
-        "c": "02888",
-        "zh": "STANCHART",
-        "en": "STANCHART",
-        "tv": 118909375.0
+        "c": "00123",
+        "zh": "YUEXIU PROPERTY",
+        "en": "YUEXIU PROPERTY",
+        "tv": 61675912.0
       }
     },
     {
       "zh": "功率半導體",
       "en": "Power semiconductor",
-      "c": 1.96,
-      "tv": 1784488396.0,
+      "c": 1.25,
+      "tv": 2077762569.0,
       "leader": {
         "c": "00522",
         "zh": "ASMPT",
         "en": "ASMPT",
-        "tv": 251963983.0
-      }
-    },
-    {
-      "zh": "特斯拉生態系統",
-      "en": "Tesla Ecosystem",
-      "c": 0.71,
-      "tv": 1611403965.0,
-      "leader": {
-        "c": "06680",
-        "zh": "JLMAG",
-        "en": "JLMAG",
-        "tv": 27842040.0
+        "tv": 295510431.0
       }
     },
     {
       "zh": "中國券商",
       "en": "Chinese Brokers",
-      "c": 1.37,
-      "tv": 1253752298.0,
+      "c": 0.92,
+      "tv": 1447197656.0,
       "leader": {
         "c": "06058",
         "zh": "CISI FIN",
         "en": "CISI FIN",
-        "tv": 753640.0
+        "tv": 758700.0
+      }
+    },
+    {
+      "zh": "電機設備",
+      "en": "Electrical Equipment",
+      "c": 2.05,
+      "tv": 1154398667.0,
+      "leader": {
+        "c": "02338",
+        "zh": "WEICHAI POWER",
+        "en": "WEICHAI POWER",
+        "tv": 629789579.0
+      }
+    },
+    {
+      "zh": "電力公用事業",
+      "en": "Electric Utilities",
+      "c": 0.62,
+      "tv": 1152548874.0,
+      "leader": {
+        "c": "00902",
+        "zh": "HUANENG POWER",
+        "en": "HUANENG POWER",
+        "tv": 126896321.0
+      }
+    },
+    {
+      "zh": "製藥公司",
+      "en": "Pharmaceutical Companies",
+      "c": 0.94,
+      "tv": 1062595767.0,
+      "leader": {
+        "c": "02105",
+        "zh": "LAEKNA-B",
+        "en": "LAEKNA-B",
+        "tv": 10830895.0
       }
     }
   ],
