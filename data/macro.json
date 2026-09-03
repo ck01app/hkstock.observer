@@ -5,236 +5,80 @@
     "m3": 3.71
   },
   "us10": {
-    "v": 4.75,
-    "c": 0.4
+    "v": 4.79,
+    "c": 0.8
   },
-  "usdhkd": 7.841,
-  "usdcnh": 6.7223,
+  "usdhkd": 7.8425,
+  "usdcnh": 6.7215,
   "gold": {
-    "v": 4389.9,
-    "c": 1.0
+    "v": 4450.7,
+    "c": 2.4
   },
   "brent": {
-    "v": 94.38,
-    "c": -0.3
+    "v": 95.2,
+    "c": 0.6
   },
   "vix": {
-    "v": 16.2,
-    "c": -0.9
+    "v": 15.2,
+    "c": -7.0
   },
   "dxy": {
-    "v": 99.75,
-    "c": 0.1
+    "v": 99.54,
+    "c": -0.1
   },
   "short": 22.0,
   "sbT": 77.6,
   "sbY": 81.7,
   "perf": {
     "HSI": {
-      "m1": -2.7,
-      "m3": 0.5,
-      "ytd": -3.9
+      "m1": -1.4,
+      "m3": 0.3,
+      "ytd": -3.2
     },
     "HSTECH": {
-      "m1": -7.4,
-      "m3": -7.5,
-      "ytd": -21.3
+      "m1": -6.9,
+      "m3": -8.4,
+      "ytd": -20.7
     },
     "HSCEI": {
-      "m1": -2.3,
-      "m3": 0.3,
-      "ytd": -7.8
+      "m1": -0.7,
+      "m3": 0.1,
+      "ytd": -7.2
     }
   },
   "sectors": [
     {
-      "zh": "港股通核心資產",
-      "en": "Core Stock Connect Assets",
-      "c": 0.06,
-      "tv": 53276075517.0,
-      "leader": {
-        "c": "00688",
-        "zh": "CHINA OVERSEAS",
-        "en": "CHINA OVERSEAS",
-        "tv": 734105489.0
-      }
+      "zh": "資訊科技",
+      "en": "Info Tech",
+      "w": 25,
+      "c": 1.8
     },
     {
-      "zh": "高股息",
-      "en": "High Dividends",
-      "c": 0.11,
-      "tv": 16359503213.0,
-      "leader": {
-        "c": "01888",
-        "zh": "KB LAMINATES",
-        "en": "KB LAMINATES",
-        "tv": 3160295586.0
-      }
+      "zh": "金融業",
+      "en": "Financials",
+      "w": 28,
+      "c": -0.4
     },
     {
-      "zh": "穩定幣概念股",
-      "en": "Stablecoin Stocks",
-      "c": 0.39,
-      "tv": 12126972439.0,
-      "leader": {
-        "c": "03887",
-        "zh": "HASHKEY HLDGS",
-        "en": "HASHKEY HLDGS",
-        "tv": 9904296.0
-      }
+      "zh": "能源",
+      "en": "Energy",
+      "w": 6,
+      "c": 0.6
     },
     {
-      "zh": "創新藥",
-      "en": "Innovative drug",
-      "c": 0.56,
-      "tv": 10111564447.0,
-      "leader": {
-        "c": "02096",
-        "zh": "SIMCERE PHARMA",
-        "en": "SIMCERE PHARMA",
-        "tv": 171065325.0
-      }
-    },
-    {
-      "zh": "中國大陸銀行",
-      "en": "China Mainland Banks",
-      "c": 0.58,
-      "tv": 7582343971.0,
-      "leader": {
-        "c": "06138",
-        "zh": "HARBIN BANK",
-        "en": "HARBIN BANK",
-        "tv": 354960.0
-      }
-    },
-    {
-      "zh": "假期",
-      "en": "Holidays",
-      "c": 0.65,
-      "tv": 5860170570.0,
-      "leader": {
-        "c": "03690",
-        "zh": "美團",
-        "en": "Meituan",
-        "tv": 3961668555.0
-      }
-    },
-    {
-      "zh": "生物科技",
-      "en": "Biotechnology",
-      "c": 0.9,
-      "tv": 5739636387.0,
-      "leader": {
-        "c": "09688",
-        "zh": "ZAI LAB",
-        "en": "ZAI LAB",
-        "tv": 208955824.0
-      }
-    },
-    {
-      "zh": "5G",
-      "en": "5G",
-      "c": 0.09,
-      "tv": 4900163249.0,
-      "leader": {
-        "c": "01888",
-        "zh": "KB LAMINATES",
-        "en": "KB LAMINATES",
-        "tv": 3160295586.0
-      }
-    },
-    {
-      "zh": "小米生態系統",
-      "en": "Xiaomi Ecosystem",
-      "c": 1.25,
-      "tv": 3939565559.0,
-      "leader": {
-        "c": "00698",
-        "zh": "TONGDA GROUP",
-        "en": "TONGDA GROUP",
-        "tv": 324377.0
-      }
-    },
-    {
-      "zh": "大灣區",
-      "en": "Greater Bay Area",
-      "c": 0.19,
-      "tv": 3666015707.0,
-      "leader": {
-        "c": "01233",
-        "zh": "時代中國控股",
-        "en": "Times China",
-        "tv": 7231731.0
-      }
-    },
-    {
-      "zh": "CRO",
-      "en": "CRO",
-      "c": 0.3,
-      "tv": 3511286956.0,
-      "leader": {
-        "c": "06821",
-        "zh": "ASYMCHEM",
-        "en": "ASYMCHEM",
-        "tv": 186579740.0
-      }
-    },
-    {
-      "zh": "中國大陸房地產",
-      "en": "China Mainland Real Estate",
-      "c": 1.06,
-      "tv": 3496929540.0,
-      "leader": {
-        "c": "00884",
-        "zh": "CIFI HOLD GP",
-        "en": "CIFI HOLD GP",
-        "tv": 3913486.0
-      }
-    },
-    {
-      "zh": "香港銀行",
-      "en": "Hong Kong Banks",
-      "c": 1.15,
-      "tv": 2338272698.0,
-      "leader": {
-        "c": "00023",
-        "zh": "BANK OF E ASIA",
-        "en": "BANK OF E ASIA",
-        "tv": 55522886.0
-      }
-    },
-    {
-      "zh": "製藥公司",
-      "en": "Pharmaceutical Companies",
-      "c": 1.8,
-      "tv": 1397104358.0,
-      "leader": {
-        "c": "02315",
-        "zh": "BIOCYTOGEN-B",
-        "en": "BIOCYTOGEN-B",
-        "tv": 208584334.0
-      }
-    },
-    {
-      "zh": "電信",
-      "en": "Telecommunications",
-      "c": 0.04,
-      "tv": 1310262513.0,
-      "leader": {
-        "c": "00552",
-        "zh": "CHINACOMSERVICE",
-        "en": "CHINACOMSERVICE",
-        "tv": 56946380.0
-      }
+      "zh": "地產建築",
+      "en": "Properties",
+      "w": 8,
+      "c": -0.8
     }
   ],
   "us3": {
-    "v": 3.91,
+    "v": 3.92,
     "c": 0.3
   },
   "us2": {
-    "v": 4.34,
-    "c": 0.0
+    "v": 4.39,
+    "c": 1.2
   },
   "sbDays": 5
 }
