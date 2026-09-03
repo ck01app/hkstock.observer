@@ -11,19 +11,19 @@
   "usdhkd": 7.8425,
   "usdcnh": 6.7215,
   "gold": {
-    "v": 4477.2,
-    "c": 2.5
+    "v": 4472.8,
+    "c": 2.4
   },
   "brent": {
-    "v": 95.2,
-    "c": -0.4
+    "v": 94.82,
+    "c": -0.8
   },
   "vix": {
     "v": 15.2,
     "c": -7.0
   },
   "dxy": {
-    "v": 99.41,
+    "v": 99.42,
     "c": -0.1
   },
   "short": 20.0,
@@ -31,200 +31,164 @@
   "sbY": 122.7,
   "perf": {
     "HSI": {
-      "m1": -2.1,
-      "m3": -0.3,
-      "ytd": -3.9
+      "m1": -2.6,
+      "m3": -0.8,
+      "ytd": -4.4
     },
     "HSTECH": {
-      "m1": -8.1,
-      "m3": -9.5,
-      "ytd": -21.7
+      "m1": -8.6,
+      "m3": -10.1,
+      "ytd": -22.1
     },
     "HSCEI": {
-      "m1": -1.8,
-      "m3": -1.0,
-      "ytd": -8.1
+      "m1": -2.2,
+      "m3": -1.5,
+      "ytd": -8.6
     }
   },
   "sectors": [
     {
-      "zh": "AI相關新股",
-      "en": "AI-related newly listed stocks",
-      "c": 0.76,
-      "tv": 7593030782.0,
+      "zh": "創新藥",
+      "en": "Innovative drug",
+      "c": 0.44,
+      "tv": 8605866878.0,
       "leader": {
-        "c": "00068",
-        "zh": "MANYCORE TECH",
-        "en": "MANYCORE TECH",
-        "tv": 19460507.0
-      }
-    },
-    {
-      "zh": "光學通訊",
-      "en": "Optical Communications",
-      "c": 1.6,
-      "tv": 5216124662.0,
-      "leader": {
-        "c": "01879",
-        "zh": "XIZHI TECH-P",
-        "en": "XIZHI TECH-P",
-        "tv": 79044160.0
+        "c": "00013",
+        "zh": "HUTCHMED",
+        "en": "HUTCHMED",
+        "tv": 345903915.0
       }
     },
     {
       "zh": "有色金屬",
       "en": "Nonferrous Metals",
-      "c": 4.0,
-      "tv": 4989572714.0,
+      "c": 2.81,
+      "tv": 5709279814.0,
       "leader": {
         "c": "02259",
         "zh": "紫金黃金國際",
         "en": "ZIJIN GOLD INTL",
-        "tv": 808977639.0
+        "tv": 907008108.0
       }
     },
     {
       "zh": "碳中和",
       "en": "Carbon Neutral",
-      "c": 1.28,
-      "tv": 4173563434.0,
+      "c": 0.54,
+      "tv": 4925934619.0,
       "leader": {
-        "c": "00451",
-        "zh": "DYNASTY DIGITAL",
-        "en": "DYNASTY DIGITAL",
-        "tv": 1139556.0
-      }
-    },
-    {
-      "zh": "PCB概念",
-      "en": "PCB concept",
-      "c": 1.63,
-      "tv": 3635637478.0,
-      "leader": {
-        "c": "01888",
-        "zh": "KB LAMINATES",
-        "en": "KB LAMINATES",
-        "tv": 2044403897.0
+        "c": "01250",
+        "zh": "SDHS NEW ENERGY",
+        "en": "SDHS NEW ENERGY",
+        "tv": 94035.0
       }
     },
     {
       "zh": "黃金",
       "en": "Gold",
-      "c": 3.97,
-      "tv": 3435876496.0,
+      "c": 2.88,
+      "tv": 3928503935.0,
       "leader": {
         "c": "00340",
         "zh": "TONGGUAN GOLD",
         "en": "TONGGUAN GOLD",
-        "tv": 36867968.0
+        "tv": 45255229.0
       }
     },
     {
       "zh": "大灣區",
       "en": "Greater Bay Area",
-      "c": 1.37,
-      "tv": 2798646155.0,
+      "c": 1.04,
+      "tv": 3138030810.0,
       "leader": {
         "c": "02039",
         "zh": "CIMC",
         "en": "CIMC",
-        "tv": 15586174.0
+        "tv": 17805131.0
       }
     },
     {
       "zh": "阿里生態系統",
       "en": "Alibaba Ecosystem",
-      "c": 2.84,
-      "tv": 2306244337.0,
+      "c": 2.3,
+      "tv": 2561824144.0,
       "leader": {
         "c": "08279",
         "zh": "亞博科技控股",
         "en": "AGTech Holdings",
-        "tv": 9259380.0
-      }
-    },
-    {
-      "zh": "近期IPO",
-      "en": "Recent IPOs",
-      "c": 0.87,
-      "tv": 2263442797.0,
-      "leader": {
-        "c": "01879",
-        "zh": "XIZHI TECH-P",
-        "en": "XIZHI TECH-P",
-        "tv": 79044160.0
+        "tv": 11106530.0
       }
     },
     {
       "zh": "銅礦概念股",
       "en": "Copper mining stocks",
-      "c": 3.17,
-      "tv": 2186851980.0,
+      "c": 2.12,
+      "tv": 2469672818.0,
       "leader": {
         "c": "03939",
         "zh": "萬國黃金集團",
         "en": "WANGUO GOLD GP",
-        "tv": 380246923.0
+        "tv": 412536401.0
       }
     },
     {
       "zh": "中國大陸房地產",
       "en": "China Mainland Real Estate",
-      "c": 3.27,
-      "tv": 1993008795.0,
+      "c": 2.71,
+      "tv": 2163918042.0,
       "leader": {
-        "c": "00123",
-        "zh": "YUEXIU PROPERTY",
-        "en": "YUEXIU PROPERTY",
-        "tv": 43627826.0
-      }
-    },
-    {
-      "zh": "鋰電池",
-      "en": "Lithium Battery",
-      "c": 0.74,
-      "tv": 1691887174.0,
-      "leader": {
-        "c": "02465",
-        "zh": "LOPAL TECH",
-        "en": "LOPAL TECH",
-        "tv": 22934744.0
+        "c": "03301",
+        "zh": "RONSHINECHINA",
+        "en": "RONSHINECHINA",
+        "tv": 11512.0
       }
     },
     {
       "zh": "香港銀行",
       "en": "Hong Kong Banks",
-      "c": 0.89,
-      "tv": 1592616259.0,
+      "c": 0.22,
+      "tv": 1799912220.0,
       "leader": {
         "c": "02888",
         "zh": "STANCHART",
         "en": "STANCHART",
-        "tv": 98298494.0
+        "tv": 107764289.0
       }
     },
     {
       "zh": "功率半導體",
       "en": "Power semiconductor",
-      "c": 2.13,
-      "tv": 1082030668.0,
+      "c": 0.64,
+      "tv": 1372622364.0,
       "leader": {
         "c": "00522",
         "zh": "ASMPT",
         "en": "ASMPT",
-        "tv": 140641987.0
+        "tv": 176514778.0
+      }
+    },
+    {
+      "zh": "特斯拉生態系統",
+      "en": "Tesla Ecosystem",
+      "c": 0.25,
+      "tv": 1341415122.0,
+      "leader": {
+        "c": "01316",
+        "zh": "耐世特",
+        "en": "NEXTEER",
+        "tv": 31176710.0
       }
     },
     {
       "zh": "中國券商",
       "en": "Chinese Brokers",
-      "c": 2.35,
-      "tv": 1001974218.0,
+      "c": 1.33,
+      "tv": 1111719931.0,
       "leader": {
         "c": "06058",
         "zh": "CISI FIN",
         "en": "CISI FIN",
-        "tv": 399690.0
+        "tv": 729890.0
       }
     }
   ],
