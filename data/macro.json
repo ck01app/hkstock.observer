@@ -11,65 +11,161 @@
   "usdhkd": 7.8425,
   "usdcnh": 6.7215,
   "gold": {
-    "v": 4450.7,
-    "c": 2.4
+    "v": 4455.9,
+    "c": 2.5
   },
   "brent": {
-    "v": 95.2,
-    "c": 0.6
+    "v": 95.49,
+    "c": 0.9
   },
   "vix": {
     "v": 15.2,
     "c": -7.0
   },
   "dxy": {
-    "v": 99.54,
-    "c": -0.1
+    "v": 99.52,
+    "c": -0.0
   },
   "short": 22.0,
-  "sbT": 77.6,
-  "sbY": 81.7,
+  "sbT": 40.9,
+  "sbY": 122.7,
   "perf": {
     "HSI": {
-      "m1": -1.4,
-      "m3": 0.3,
-      "ytd": -3.2
+      "m1": -1.7,
+      "m3": 0.1,
+      "ytd": -3.5
     },
     "HSTECH": {
-      "m1": -6.9,
-      "m3": -8.4,
-      "ytd": -20.7
+      "m1": -7.6,
+      "m3": -9.1,
+      "ytd": -21.3
     },
     "HSCEI": {
-      "m1": -0.7,
-      "m3": 0.1,
-      "ytd": -7.2
+      "m1": -1.2,
+      "m3": -0.4,
+      "ytd": -7.6
     }
   },
   "sectors": [
     {
-      "zh": "資訊科技",
-      "en": "Info Tech",
-      "w": 25,
-      "c": 1.8
+      "zh": "AI相關新股",
+      "en": "AI-related newly listed stocks",
+      "c": 0.91,
+      "tv": 5582758396.0,
+      "leader": {
+        "c": "02706",
+        "zh": "HAIZHI TECH GP",
+        "en": "HAIZHI TECH GP",
+        "tv": 142230480.0
+      }
     },
     {
-      "zh": "金融業",
-      "en": "Financials",
-      "w": 28,
-      "c": -0.4
+      "zh": "創新藥",
+      "en": "Innovative drug",
+      "c": 0.95,
+      "tv": 4769083041.0,
+      "leader": {
+        "c": "01093",
+        "zh": "CSPC PHARMA",
+        "en": "CSPC PHARMA",
+        "tv": 669588188.0
+      }
     },
     {
-      "zh": "能源",
-      "en": "Energy",
-      "w": 6,
-      "c": 0.6
+      "zh": "有色金屬",
+      "en": "Nonferrous Metals",
+      "c": 3.75,
+      "tv": 3227994550.0,
+      "leader": {
+        "c": "02259",
+        "zh": "紫金黃金國際",
+        "en": "ZIJIN GOLD INTL",
+        "tv": 485530125.0
+      }
     },
     {
-      "zh": "地產建築",
-      "en": "Properties",
-      "w": 8,
-      "c": -0.8
+      "zh": "碳中和",
+      "en": "Carbon Neutral",
+      "c": 1.54,
+      "tv": 2697561195.0,
+      "leader": {
+        "c": "01208",
+        "zh": "MMG",
+        "en": "MMG",
+        "tv": 171408473.0
+      }
+    },
+    {
+      "zh": "黃金",
+      "en": "Gold",
+      "c": 3.85,
+      "tv": 2197062435.0,
+      "leader": {
+        "c": "00340",
+        "zh": "TONGGUAN GOLD",
+        "en": "TONGGUAN GOLD",
+        "tv": 24313696.0
+      }
+    },
+    {
+      "zh": "大灣區",
+      "en": "Greater Bay Area",
+      "c": 1.67,
+      "tv": 1873962356.0,
+      "leader": {
+        "c": "02039",
+        "zh": "CIMC",
+        "en": "CIMC",
+        "tv": 7831921.0
+      }
+    },
+    {
+      "zh": "阿里生態系統",
+      "en": "Alibaba Ecosystem",
+      "c": 3.31,
+      "tv": 1537204533.0,
+      "leader": {
+        "c": "00376",
+        "zh": "YUNFENG FIN",
+        "en": "YUNFENG FIN",
+        "tv": 2904990.0
+      }
+    },
+    {
+      "zh": "銅礦概念股",
+      "en": "Copper mining stocks",
+      "c": 3.12,
+      "tv": 1533015837.0,
+      "leader": {
+        "c": "03939",
+        "zh": "萬國黃金集團",
+        "en": "WANGUO GOLD GP",
+        "tv": 282604546.0
+      }
+    },
+    {
+      "zh": "中國大陸房地產",
+      "en": "China Mainland Real Estate",
+      "c": 2.92,
+      "tv": 1229838826.0,
+      "leader": {
+        "c": "02772",
+        "zh": "ZHONGLIANG HLDG",
+        "en": "ZHONGLIANG HLDG",
+        "tv": 83343.0
+      }
+    },
+    {
+      "zh": "鋰電池",
+      "en": "Lithium Battery",
+      "c": 1.5,
+      "tv": 1090132601.0,
+      "leader": {
+        "c": "06067",
+        "zh": "SENIOR MATERIAL",
+        "en": "SENIOR MATERIAL",
+        "tv": 4394677.0
+      }
     }
   ],
   "us3": {
@@ -80,5 +176,5 @@
     "v": 4.39,
     "c": 1.2
   },
-  "sbDays": 5
+  "sbDays": 6
 }

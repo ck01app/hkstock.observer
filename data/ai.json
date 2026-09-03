@@ -1,30 +1,30 @@
 {
-  "score": 75,
+  "score": 55,
   "lines": {
     "zh": [
-      "AI 綜合情緒偏多（75/100）：恒指收報 25,482.56，升 0.68%。",
-      "市場廣度：上升 68 家、下跌 7 家，買盤覆蓋較廣。",
-      "大市成交 31 億港元，氣氛觀望，資金入市意欲一般。",
-      "北水淨流入 HK$7.8B（連續 5 日），南向資金態度明確。",
+      "AI 綜合情緒審慎偏多（55/100）：恒指收報 25,408.55，升 0.38%。",
+      "市場廣度：上升 60 家、下跌 32 家，買盤覆蓋較廣。",
+      "大市成交 710 億港元，氣氛觀望，資金入市意欲一般。",
+      "北水淨流入 HK$4.1B（連續 6 日），南向資金態度明確。",
       "期權牆：17,600 一帶見 Put 支撐，28,000 為短線 Call 牆阻力。",
       "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
     ],
     "en": [
-      "AI sentiment Bullish (75/100): HSI closed at 25,482.56, up 0.68%.",
-      "Breadth: 68 advancers vs 7 decliners — broad buying coverage.",
-      "Turnover HK$3.1B — cautious tone, modest participation.",
-      "Southbound net inflow of HK$7.8B (5-day streak) — persistent support.",
+      "AI sentiment Cautiously bullish (55/100): HSI closed at 25,408.55, up 0.38%.",
+      "Breadth: 60 advancers vs 32 decliners — broad buying coverage.",
+      "Turnover HK$71.0B — cautious tone, modest participation.",
+      "Southbound net inflow of HK$4.1B (6-day streak) — persistent support.",
       "Options wall: put support near 17,600; call resistance at 28,000.",
       "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
     ]
   },
   "reports": [
     {
-      "sent": "bull",
-      "zhT": "恒指動能轉強：均線之上續看多",
-      "enT": "HSI momentum strengthens: bullish above the averages",
-      "zhA": "指數站穩短期均線，動量與廣度同步改善。若成交維持，有望挑戰近期高位；回踩不破前頂可視為健康換手，策略上傾向持股待漲。",
-      "enA": "The index holds above short-term averages with momentum and breadth improving together. Sustained turnover supports a test of recent highs; pullbacks holding prior resistance-turned-support are healthy — lean bullish.",
+      "sent": "neutral",
+      "zhT": "恒指區間震盪：等待方向選擇",
+      "enT": "HSI range-bound: awaiting directional cue",
+      "zhA": "指數於支撐與阻力之間徘徊，板塊輪動偏快。突破需見成交與資金共振；未突破前以區間思路操作，聚焦基本面穩健的龍頭。",
+      "enA": "The index oscillates between support and resistance with fast sector rotation. A breakout needs volume and flow confirmation; until then trade the range and focus on fundamentally solid leaders.",
       "tags": {
         "zh": [
           "大市趨勢",
@@ -37,15 +37,15 @@
       },
       "date": "2026-09-03",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 91,
+      "conf": 81,
       "read": 5
     },
     {
       "sent": "bull",
       "zhT": "資金為王：北水連續淨流入提供底氣",
       "enT": "Flow is king: southbound streak underpins the market",
-      "zhA": "北水連續 5 日淨流入，為調整提供緩衝。資金之選與機構支撐板塊可望領先；若流入中斷，短線或需回調消化。",
-      "enA": "A 5-day southbound net-inflow streak cushions pullbacks. Capital picks and institutionally supported names should lead; an interruption would invite a short-term digestion.",
+      "zhA": "北水連續 6 日淨流入，為調整提供緩衝。資金之選與機構支撐板塊可望領先；若流入中斷，短線或需回調消化。",
+      "enA": "A 6-day southbound net-inflow streak cushions pullbacks. Capital picks and institutionally supported names should lead; an interruption would invite a short-term digestion.",
       "tags": {
         "zh": [
           "資金流向",
@@ -58,7 +58,7 @@
       },
       "date": "2026-09-03",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 92,
+      "conf": 91,
       "read": 3
     },
     {
@@ -79,7 +79,7 @@
       },
       "date": "2026-09-03",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 92,
+      "conf": 86,
       "read": 5
     }
   ]
