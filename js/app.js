@@ -977,7 +977,9 @@ function renderFooterLinks() {
     var pages = [
         ['/about.html', L() === 'zh' ? '關於本站 · About' : 'About this site'],
         ['/methodology.html', L() === 'zh' ? '研究方法 · Methodology' : 'Methodology'],
-        ['/privacy.html', L() === 'zh' ? '私隱政策 · Privacy' : 'Privacy policy']
+        ['/privacy.html', L() === 'zh' ? '私隱政策 · Privacy' : 'Privacy policy'],
+        ['/notes/options-strike-wall.html', L() === 'zh' ? '解讀期權行使價牆' : 'Options Strike Wall'],
+        ['/notes/broker-queue.html', L() === 'zh' ? '經紀掛單因子' : 'Broker Queue Factor']
     ];
     $('#fLinks').innerHTML = TABS.map(function (id) {
         return '<li><a href="#' + id + '" data-goto="' + id + '">' + t('nav.' + id) + '</a></li>';
