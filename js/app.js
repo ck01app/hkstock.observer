@@ -873,26 +873,41 @@ function animateMdBars() {
 
 /* ---------- quotes ---------- */
 var QUOTES = [
-    { zh:'人棄我取,人取我予。', en:'Buy what others discard; sell what others chase.', zs:'司馬遷・《史記・貨殖列傳》', es:'Sima Qian · Records of the Grand Historian' },
-    { zh:'別人恐懼時我貪婪,別人貪婪時我恐懼。', en:'Be fearful when others are greedy, and greedy when others are fearful.', zs:'華倫・巴菲特', es:'Warren Buffett' },
-    { zh:'時間在市場中,勝過預測市場進出。', en:'Time in the market beats timing the market.', zs:'華爾街格言', es:'Wall Street maxim' },
-    { zh:'牛市在悲觀中誕生,在懷疑中成長,在樂觀中成熟,在狂熱中死亡。', en:'Bull markets are born on pessimism, grow on skepticism, mature on optimism, and die on euphoria.', zs:'鄧普頓爵士', es:'Sir John Templeton' },
-    { zh:'截斷虧損,讓利潤奔跑。', en:'Cut your losses short and let your profits run.', zs:'交易第一課', es:'Trading 101' },
-    { zh:'不要把所有雞蛋放在同一個籃子裡。', en:'Don\u2019t put all your eggs in one basket.', zs:'分散風險原則', es:'The diversification principle' },
-    { zh:'風險來自你不知道自己在做什麼。', en:'Risk comes from not knowing what you are doing.', zs:'華倫・巴菲特', es:'Warren Buffett' },
-    { zh:'市場保持非理性的時間,可以比你保持償付能力的時間更長。', en:'The market can stay irrational longer than you can stay solvent.', zs:'凱恩斯', es:'J. M. Keynes' },
-    { zh:'市場短期是投票機,長期是稱重機。', en:'In the short run, the market is a voting machine but in the long run, it is a weighing machine.', zs:'班傑明・葛拉漢', es:'Benjamin Graham' },
-    { zh:'賺大錢的功夫不在買賣,而在等待。', en:'The big money is not in the buying or the selling, but in the waiting.', zs:'查理・蒙格', es:'Charlie Munger' },
-    { zh:'知道你持有什麼,並且知道為什麼持有。', en:'Know what you own, and know why you own it.', zs:'彼得・林奇', es:'Peter Lynch' },
-    { zh:'投資者最大的問題,甚至最強的敵人,很可能就是他自己。', en:'The investor’s chief problem—and even his worst enemy—is likely to be himself.', zs:'班傑明・葛拉漢', es:'Benjamin Graham' }
+{ zh:'人棄我取,人取我予。', en:'Buy what others discard; sell what others chase.', zs:'司馬遷・《史記・貨殖列傳》', es:'Sima Qian · Records of the Grand Historian',
+  za:'這是最古老的逆向投資原則。當市場極度恐慌、資產被拋售至低於內在價值時，正是長線建倉良機；反之，當散戶盲目追高時，機構往往正在出貨。', ea:'The oldest contrarian principle. When panic drives assets below intrinsic value, it is time to accumulate; when retail blindly chases highs, institutions are often distributing.' },
+{ zh:'別人恐懼時我貪婪,別人貪婪時我恐懼。', en:'Be fearful when others are greedy, and greedy when others are fearful.', zs:'華倫・巴菲特', es:'Warren Buffett',
+  za:'巴菲特此語道破市場情緒的鐘擺效應。成功的投資不在於預測宏觀經濟，而在於利用群眾的非理性情緒，在定價錯誤時果斷出手。', ea:'Buffett captures the pendulum of market sentiment. Success lies not in predicting the macroeconomy, but in exploiting crowd irrationality to capitalize on mispricing.' },
+{ zh:'時間在市場中,勝過預測市場進出。', en:'Time in the market beats timing the market.', zs:'華爾街格言', es:'Wall Street maxim',
+  za:'頻繁進出市場不僅產生高昂的交易成本與稅項，更易錯失決定長期回報的少數「暴漲日」。複利的威力需要時間來展現。', ea:'Frequent trading incurs high costs and taxes, and easily misses the few "best days" that drive long-term returns. The power of compounding requires time to manifest.' },
+{ zh:'牛市在悲觀中誕生,在懷疑中成長,在樂觀中成熟,在狂熱中死亡。', en:'Bull markets are born on pessimism, grow on skepticism, mature on optimism, and die on euphoria.', zs:'鄧普頓爵士', es:'Sir John Templeton',
+  za:'牛市的生命週期與人類心理完美契合。最大的超額回報誕生於熊市末期的絕望中，而最大的風險則隱藏於牛市末期的狂熱裡。', ea:'The bull market lifecycle perfectly mirrors human psychology. The greatest alpha is born in the despair of a bear market\'s end, while the greatest risk hides in the euphoria of a bull market\'s peak.' },
+{ zh:'截斷虧損,讓利潤奔跑。', en:'Cut your losses short and let your profits run.', zs:'交易第一課', es:'Trading 101',
+  za:'這是趨勢跟蹤與風險管理的鐵律。讓虧損擴大是人性弱點（不願認錯），而截斷虧損則需要嚴格的紀律與停損機制。', ea:'The iron rule of trend-following and risk management. Letting losses run is a human flaw (reluctance to admit error); cutting them requires strict discipline and stop-loss mechanisms.' },
+{ zh:'不要把所有雞蛋放在同一個籃子裡。', en:'Don’t put all your eggs in one basket.', zs:'分散風險原則', es:'The diversification principle',
+  za:'現代投資組合理論的基石。分散投資於相關性低的資產（如不同板塊、股債配置），能在不顯著降低預期回報的情況下，大幅降低波動風險。', ea:'The cornerstone of modern portfolio theory. Diversifying across low-correlation assets drastically reduces volatility without significantly sacrificing expected returns.' },
+{ zh:'風險來自你不知道自己在做什麼。', en:'Risk comes from not knowing what you are doing.', zs:'華倫・巴菲特', es:'Warren Buffett',
+  za:'風險並非來自市場本身的波動，而是來自投資者對標的商業模式、護城河與財務狀況的無知。深入研究是消除風險的唯一途徑。', ea:'Risk stems not from market volatility, but from the investor\'s ignorance of the target\'s business model, moat, and financials. Deep research is the only way to eliminate risk.' },
+{ zh:'市場保持非理性的時間,可以比你保持償付能力的時間更長。', en:'The market can stay irrational longer than you can stay solvent.', zs:'凱恩斯', es:'J. M. Keynes',
+  za:'即使你正確判斷了資產泡沫，做空也極其危險，因為保證金要求與軋空風險可能讓你在泡沫破裂前破產。順勢而為往往比逆势做空更安全。', ea:'Even if you correctly identify a bubble, shorting is extremely dangerous; margin calls and short squeezes can bankrupt you before the bubble bursts. Trading with the trend is often safer than fighting it.' },
+{ zh:'市場短期是投票機,長期是稱重機。', en:'In the short run, the market is a voting machine but in the long run, it is a weighing machine.', zs:'班傑明・葛拉漢', es:'Benjamin Graham',
+  za:'短期價格由資金流與情緒（投票）決定，長期價格則由企業創造的真實自由現金流（稱重）決定。價值投資者只關注後者。', ea:'Short-term prices are driven by cash flows and sentiment (voting); long-term prices are driven by the actual free cash flow the business generates (weighing). Value investors focus only on the latter.' },
+{ zh:'賺大錢的功夫不在買賣,而在等待。', en:'The big money is not in the buying or the selling, but in the waiting.', zs:'查理・蒙格', es:'Charlie Munger',
+  za:'投資的大部分時間應該是無聊的。真正的獵手花費 90% 的時間在觀察與等待極端定價錯誤的機會，而非頻繁扣動扳機。', ea:'Investing should be boring most of the time. True hunters spend 90% of their time observing and waiting for extreme mispricings, rather than constantly pulling the trigger.' },
+{ zh:'知道你持有什麼,並且知道為什麼持有。', en:'Know what you own, and know why you own it.', zs:'彼得・林奇', es:'Peter Lynch',
+  za:'彼得・林奇強調「買你所懂」。如果你無法用三句話解釋一家公司如何賺錢及其核心競爭優勢，你就不應該持有它的股票。', ea:'Peter Lynch emphasizes "buy what you know". If you cannot explain how a company makes money and its core competitive advantage in three sentences, you should not own its stock.' },
+{ zh:'投資者最大的問題,甚至最強的敵人,很可能就是他自己。', en:'The investor’s chief problem—and even his worst enemy—is likely to be himself.', zs:'班傑明・葛拉漢', es:'Benjamin Graham',
+  za:'投資最大的敵人不是熊市，而是投資者的情緒：恐懼、貪婪、從眾與過度自信。建立系統化的交易規則，是為了戰勝自己的人性弱點。', ea:'The greatest enemy in investing is not the bear market, but the investor\'s emotions: fear, greed, herd mentality, and overconfidence. Systematic trading rules are built to defeat human frailty.' }
 ];
 var qIdx = 0, qTimer = null, QD = 7000;
 function showQuote(i) {
     qIdx = ((i % QUOTES.length) + QUOTES.length) % QUOTES.length;
     var q = QUOTES[qIdx];
-    $('#qText').textContent = '「' + q[L() === 'zh' ? 'zh' : 'en'] + '」';
-    $('#qEn').textContent = L() === 'zh' ? q.en : '「' + q.zh + '」';
-    $('#qSrc').textContent = '— ' + (L() === 'zh' ? q.zs : q.es);
+    var isZh = L() === 'zh';
+    $('#qText').textContent = '「' + (isZh ? q.zh : q.en) + '」';
+    $('#qEn').textContent = isZh ? q.en : '「' + q.zh + '」';
+    $('#qSrc').textContent = '— ' + (isZh ? q.zs : q.es);
+    var analysisEl = document.getElementById('qAnalysis');
+    if (analysisEl) analysisEl.textContent = isZh ? q.za : q.ea;
     var p = $('#qProg');
     p.classList.remove('run'); void p.offsetWidth; p.style.setProperty('--qd', QD + 'ms');
     if (!RM) { p.classList.add('run'); clearTimeout(qTimer); qTimer = setTimeout(function () { showQuote(qIdx + 1); }, QD); }

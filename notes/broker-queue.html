@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Why the Broker Queue Matters · 為什麼經紀掛單如此重要 — hkstock.observer
+        </title>
+        <meta name="description" content="Understanding the Broker Queue factor in the hkstock.observer 5-factor model. 了解 hkstock.observer 五因子模型中的經紀掛單因子。">
+        <link rel="canonical" href="https://hkstock.observer/notes/broker-queue.html">
+        <link rel="stylesheet" href="../css/style.css">
+<script>try{var t=localStorage.getItem('hkp-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;}catch(e){}</script>
+    </head>
+    <body>
+        <div class="bgfx" aria-hidden="true">
+        </div>
+        <main class="wrap" style="position:relative;z-index:2;padding:32px 22px 70px">
+            <p style="margin-bottom:18px">
+                <a href="/">&larr; hkstock.observer</a>
+            </p>
+            <div class="card" style="padding:28px;line-height:1.85">
+                <h1 style="font-size:28px;font-weight:900;margin-bottom:4px">Why the Broker Queue Matters · 為什麼經紀掛單如此重要</h1>
+                <p class="asof" style="margin-bottom:24px">Research Note · 研究筆記
+                </p>
+                <p>In the Hong Kong stock market, the order book is uniquely transparent. Unlike many global markets where dark pools hide institutional flow, HKEX publishes the top 10 bid and ask queues by broker ID in real time. Our <strong>Broker Queue (經紀掛單)</strong> factor leverages this transparency to track "smart money" positioning.
+                </p>
+                <p>在港股市場，訂單簿具有獨特的透明度。與許多隱藏機構流量的全球市場不同，港交所即時公佈前十大買賣經紀代號。我們的<strong>經紀掛單</strong>因子正是利用這種透明度來追蹤「聰明錢」的佈局。
+                </p>
+                <h2 style="margin-top:24px;font-size:20px;color:var(--gold)">Institutional vs. Retail Brokers · 機構與散戶經紀</h2>
+                <p>Market participants generally categorize brokers into two groups:
+                </p>
+                <ul style="padding-left:20px;display:grid;gap:8px">
+                    <li><strong>Institutional Brokers (e.g., 1274, 1275, 1220):</strong> These IDs typically represent large investment banks, sovereign wealth funds, and northbound/southbound capital flows. Their positioning reflects long-term conviction or macro hedging.
+                    </li>
+                    <li><strong>Retail Brokers (e.g., 0001, 0002, 0003):</strong> These IDs represent local retail brokerages. When retail queues are heavily bid while institutional queues are offering, it often signals a local top or "dumb money" trap.
+                    </li>
+                </ul>
+                <p>
+                    <em>市場參與者通常將經紀分為兩類：<strong>機構經紀</strong>（代表大型投行、主權基金、南北水）反映長線信念或宏觀對沖；<strong>散戶經紀</strong>（代表本地證券商）。當散戶大舉掛單買入而機構出貨時，往往預示短線見頂。
+                    </em>
+                </p>
+                <h2 style="margin-top:24px;font-size:20px;color:var(--gold)">How We Score It · 我們如何評分</h2>
+                <p>Our algorithm scans the top 10 bid and ask queues for every HSI constituent. If institutional brokers dominate the bid side (net accumulation) while retail brokers dominate the ask side (distribution), the stock receives a high Broker Queue score (8-10). This often precedes price breakouts by 1 to 3 sessions.
+                </p>
+                <p>我們的算法掃描每隻恒指成份股的前十大買賣掛單。若機構經紀主導買盤（淨吸納），而散戶經紀主導賣盤（出貨），該股將獲得高經紀掛單評分（8-10）。這往往領先價格突破 1 至 3 個交易日。
+                </p>
+            </div>
+        </main>
+    </body>
+</html>
