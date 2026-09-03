@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Methodology · 研究方法 — hkstock.observer
+        </title>
+        <meta name="description" content="How we score HSI constituents across five factors, compute the verdict banner, and generate AI research briefs. 五因子評分、大市判決與 AI 研究摘要方法論。">
+        <link rel="canonical" href="https://hkstock.observer/methodology.html">
+        <link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem('hkp-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;}catch(e){}</script>
+    </head>
+    <body>
+        <div class="bgfx" aria-hidden="true">
+        </div>
+        <main class="wrap" style="position:relative;z-index:2;padding:32px 22px 70px">
+            <p style="margin-bottom:18px">
+                <a href="/">&larr; hkstock.observer</a>
+            </p>
+            <div class="card" style="padding:28px;line-height:1.85">
+                <h1 style="font-size:30px;font-weight:900;margin-bottom:4px">Methodology · 研究方法</h1>
+                <p class="asof" style="margin-bottom:24px">Last updated · 最後更新：2026-09-03
+                </p>
+                <p>This page explains every quantitative method on hkstock.observer. Transparency is our editorial standard: every score, signal and sentiment reading you see on the dashboard is produced by the rules described below, applied uniformly to every trading session.
+                </p>
+                <p>本頁說明 hkstock.observer 每一項量化方法。透明是我們的核心編輯準則：儀表板上的每一項評分、信號與情緒判斷，皆由以下規則統一計算。
+                </p>
+                <h2 style="margin-top:24px;font-size:22px;color:var(--gold)">1. Five-Factor Constituent Scoring · 五因子成份股評分</h2>
+                <p>Each Hang Seng Index constituent is scored 0–10 on five dimensions, then combined into a weighted composite:
+                </p>
+                <table style="width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:14px">
+                    <thead>
+                        <tr style="border-bottom:2px solid var(--gold)">
+                            <th style="text-align:left;padding:8px">Factor · 因子
+                            </th>
+                            <th style="text-align:center;padding:8px">Weight · 權重
+                            </th>
+                            <th style="text-align:left;padding:8px">What we measure · 量度內容
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom:1px solid var(--line)">
+                            <td style="padding:8px"><b>Capital Flow</b>
+                                <br>資金流向</td>
+                            <td style="text-align:center">30%</td>
+                            <td style="padding:8px">Net institutional order-flow direction over the session — large-block buy vs sell pressure inferred from the broker queue and large-trade tape.</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--line)">
+                            <td style="padding:8px"><b>Broker Queue</b>
+                                <br>經紀掛單</td>
+                            <td style="text-align:center">20%</td>
+                            <td style="padding:8px">Order-book asymmetry among the top ten brokers — whether institutional houses are net-bid or net-offer at the best quotes.</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--line)">
+                            <td style="padding:8px"><b>Fundamentals</b>
+                                <br>基本面</td>
+                            <td style="text-align:center">20%</td>
+                            <td style="padding:8px">Trailing twelve-month revenue trajectory, ROE, free cash flow and leverage ratio relative to sector peers.</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--line)">
+                            <td style="padding:8px"><b>Technicals</b>
+                                <br>技術面</td>
+                            <td style="text-align:center">20%</td>
+                            <td style="padding:8px">Position relative to 20/50/200-day moving averages, RSI regime and recent consolidation breakouts.</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:8px"><b>Volume-Price</b>
+                                <br>量價形態</td>
+                            <td style="text-align:center">10%</td>
+                            <td style="padding:8px">Turnover expansion on up-days vs down-days and divergence between price action and volume — classic Wyckoff-style confirmation.</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Filters (
+                    <em>Capital Picks
+                    </em>, 
+                    <em>Inst. Support
+                    </em>, 
+                    <em>Value Picks
+                    </em>, 
+                    <em>Trend Breakouts
+                    </em>, 
+                    <em>Vol-Price Anomaly
+                    </em>) isolate the top ten constituents by each single factor. Clicking a row opens its five-axis radar chart plus the triggered signals computed from cross-factor interactions.
+                </p>
+                <p>篩選鈕（
+                    <em>資金之選
+                    </em>、
+                    <em>機構支撐
+                    </em>、
+                    <em>價值首選
+                    </em>、
+                    <em>趨勢突破
+                    </em>、
+                    <em>量價異動
+                    </em>）分別抽出單一因子最高的十隻成份股。點擊該行可開啟五軸雷達圖及觸發信號。
+                </p>
+                <h2 style="margin-top:24px;font-size:22px;color:var(--gold)">2. Verdict Banner (HSI Score) · 大市判決</h2>
+                <p>The top-of-factors banner shows a single HSI score (typically between −1 and +1) and a verdict label (Bullish / Neutral / Bearish). The score is the weighted average of the fifty constituents' composite scores, centred on five and normalised. The verdict follows hard thresholds: score ≥ +0.5 → Bullish; ≤ −0.5 → Bearish; otherwise Neutral. The emoji (🟢 / 🟡 / 🔴) is deterministic from the verdict, not an LLM judgement.
+                </p>
+                <p>頂部的大市判決顯示單一 HSI 分數（通常介乎 −1 至 +1）與判決標籤（偏多／中性／偏淡）。分數為五十隻成份股加權綜合分的平均值，以五為中心正規化。判決按硬門檻：≥ +0.5 偏多；≤ −0.5 偏淡；否則中性。表情符號由判決確定，並非模型判斷。
+                </p>
+                <h2 style="margin-top:24px;font-size:22px;color:var(--gold)">3. Southbound Streak · 北水連續淨流入</h2>
+                <p>The streak counter counts consecutive sessions of positive net southbound flow, resetting to zero on any net-outflow day. The YTD figure sums all daily net flows in the current calendar year. Source data is scraped from the BNP Paribas warrant research page via a rendering proxy, deduplicated by date and by identical data under a rolled-forward timestamp (safe for our 3×/day refresh).
+                </p>
+                <p>連續淨流入日數計算正淨流入的連續交易日，任何淨流出日均重置為零。年初至今為本年每日淨流入總和。數據經渲染代理從 BNP 法巴權證研究頁抓取，並按日期與相同數據捲動去重（適合每日三次更新節奏）。
+                </p>
+                <h2 style="margin-top:24px;font-size:22px;color:var(--gold)">4. AI Research Pipeline · AI 研究流程</h2>
+                <p>The three daily reports in the AI tab are produced as follows:
+                </p>
+                <ol style="padding-left:20px;display:grid;gap:8px">
+                    <li><b>Context build.</b> A structured bilingual brief is assembled from 
+                    <em>overview.json
+                    </em> (HSI, breadth, turnover, options wall) and 
+                    <em>macro.json
+                    </em> (southbound flow &amp; streak). 從 overview.json 與 macro.json 整合雙語市場簡報。
+                    </li>
+                    <li><b>LLM pass (primary).</b> The brief is sent to a Gemini-family model via OpenRouter, asked to return a strict JSON schema: five to six one-liners plus three labelled reports (Trend, Flows, Options). 透過 OpenRouter 呼叫 Gemini 系列模型，要求返回嚴格 JSON：五至六句短句與三篇標註報告。
+                    </li>
+                    <li><b>Cascade to paid model.</b> If the free tier returns 401/402/429/timeout/bad-JSON, the same prompt retries against DeepSeek. 若免費層失敗（401/402/429/超時/壞 JSON），以 DeepSeek 重試。
+                    </li>
+                    <li><b>Rule-based fallback (last resort).</b> When both models are unreachable, clearly-labelled template reports are generated from the same day's numbers. The 
+                    <code>model
+                    </code> badge on the card reads 
+                    <em>HK-Observer-v2 (rule-based)
+                    </em> so readers can tell machine-written from template-written at a glance. 兩個模型皆不可用時，以清楚標註的規則模板生成報告；卡片上的 model 標籤會顯示 HK-Observer-v2 (rule-based)，讓讀者一眼分辨。
+                    </li>
+                </ol>
+                <p>A deterministic sentiment gauge (0–100) is computed from HSI change and breadth ratio independently of the LLM, so the headline reading never depends on model availability.
+                </p>
+                <p>情緒儀表（0–100）由 HSI 升跌與廣度比例獨立計算，不依賴模型，確保標題情緒永不因模型不可用而失靈。
+                </p>
+                <h2 style="margin-top:24px;font-size:22px;color:var(--gold)">5. Options Strike Wall · 期權行使價牆</h2>
+                <p>For each of the next three HSI options expiry months we plot the single largest put open-interest strike and the single largest call open-interest strike, with the daily change in OI shown beside each. The HSI spot sits at the 50% mark on a symmetric scale. These walls represent the levels where the largest option writers have concentrated exposure and where price is statistically most likely to pin or reverse near expiry.
+                </p>
+                <p>就未來三個恒指期權到期月，分別標示最大 Put 與最大 Call 未平倉合約行使價，並附未平倉合約每日變動。恒指現貨於對稱刻度中位。此等行使價牆代表最大期權賣方集中風險之處，亦即臨近到期時價格最可能釘住或反轉之處。
+                </p>
+                <h2 style="margin-top:24px;font-size:22px;color:var(--gold)">6. Macro Sources · 宏觀數據來源</h2>
+                <table style="width:100%;border-collapse:collapse;font-size:14px">
+                    <tbody>
+                        <tr style="border-bottom:1px solid var(--line)">
+                            <td style="padding:8px">HIBOR</td>
+                            <td style="padding:8px">HKMA public interest-rate feed; Public Bank HK as backup.</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--line)">
+                            <td style="padding:8px">US Treasury yields</td>
+                            <td style="padding:8px">FRED (Federal Reserve Economic Data) daily CSV, no API key.</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--line)">
+                            <td style="padding:8px">FX (USD/HKD, USD/CNH, USD/JPY)</td>
+                            <td style="padding:8px">Yahoo Finance chart API with prior-session carry-forward.</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid var(--line)">
+                            <td style="padding:8px">Gold, Brent, VIX, DXY</td>
+                            <td style="padding:8px">Yahoo Finance chart API (futures symbols where available).</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:8px">Short-selling ratio
