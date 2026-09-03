@@ -978,15 +978,15 @@ function renderFooterLinks() {
         ['/about.html', L() === 'zh' ? '關於本站 · About' : 'About this site'],
         ['/methodology.html', L() === 'zh' ? '研究方法 · Methodology' : 'Methodology'],
         ['/privacy.html', L() === 'zh' ? '私隱政策 · Privacy' : 'Privacy policy'],
-        ['/notes/options-strike-wall.html', L() === 'zh' ? '解讀期權行使價牆' : 'Options Strike Wall'],
-        ['/notes/broker-queue.html', L() === 'zh' ? '經紀掛單因子' : 'Broker Queue Factor']
+        ['/notes/options-strike-wall.html', L() === 'zh' ? '研究筆記:期權行使價牆' : 'Note: Options Strike Wall'],
+        ['/notes/broker-queue.html', L() === 'zh' ? '研究筆記:經紀掛單' : 'Note: Broker Queue']
     ];
     $('#fLinks').innerHTML = TABS.map(function (id) {
         return '<li><a href="#' + id + '" data-goto="' + id + '">' + t('nav.' + id) + '</a></li>';
     }).join('') +
     pages.map(function (p) { return '<li><a href="' + p[0] + '">' + p[1] + '</a></li>'; }).join('') +
     '<a href="#" id="lnDisc">' + t('f.disc') + '</a>\n';
-   $('#lnDisc').onclick = function (e) { e.preventDefault(); openModal('#modalDisc'); };
+    $('#lnDisc').onclick = function (e) { e.preventDefault(); openModal('#modalDisc'); };
 }
 
 function odo(el, val) {
@@ -1117,7 +1117,6 @@ function bindEvents() {
         if (e.key === 'Escape') $$('.mback.open').forEach(closeModal);
     });
     $('#btnDisc').onclick = function () { openModal('#modalDisc'); };
-    $('#lnPriv').onclick = function (e) { e.preventDefault(); openModal('#modalPriv'); };
     /* back to top */
     addEventListener('scroll', function () { $('#toTop').classList.toggle('show', scrollY > 600); }, { passive: true });
     $('#toTop').onclick = function () { scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' }); };
