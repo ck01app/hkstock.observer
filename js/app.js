@@ -959,10 +959,16 @@ function renderDugu() {
 
 /* ---------- footer / counter / modals / toast ---------- */
 function renderFooterLinks() {
+    var pages = [
+        ['/about.html', L() === 'zh' ? '關於本站 · About' : 'About this site'],
+        ['/methodology.html', L() === 'zh' ? '研究方法 · Methodology' : 'Methodology'],
+        ['/privacy.html', L() === 'zh' ? '私隱政策 · Privacy' : 'Privacy policy']
+    ];
     $('#fLinks').innerHTML = TABS.map(function (id) {
         return '<li><a href="#' + id + '" data-goto="' + id + '">' + t('nav.' + id) + '</a></li>';
     }).join('') +
-   '<a href="#" id="lnDisc">' + t('f.disc') + '</a>\n';
+    pages.map(function (p) { return '<li><a href="' + p[0] + '">' + p[1] + '</a></li>'; }).join('') +
+    '<a href="#" id="lnDisc">' + t('f.disc') + '</a>\n';
    $('#lnDisc').onclick = function (e) { e.preventDefault(); openModal('#modalDisc'); };
 }
 
