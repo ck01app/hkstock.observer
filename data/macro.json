@@ -11,11 +11,11 @@
   "usdhkd": 7.8414,
   "usdcnh": 6.7191,
   "gold": {
-    "v": 4521.0,
-    "c": 3.5
+    "v": 4522.7,
+    "c": 3.6
   },
   "brent": {
-    "v": 95.84,
+    "v": 95.82,
     "c": 0.2
   },
   "vix": {
@@ -23,53 +23,209 @@
     "c": -5.8
   },
   "dxy": {
-    "v": 99.0,
-    "c": -0.6
+    "v": 98.99,
+    "c": -0.0
   },
   "short": 21.0,
-  "sbT": 40.9,
-  "sbY": 122.7,
+  "sbT": 34.0,
+  "sbY": 156.6,
   "perf": {
     "HSI": {
-      "m1": -1.5,
-      "m3": -2.0,
-      "ytd": -3.1
+      "m1": -0.7,
+      "m3": -1.2,
+      "ytd": -2.3
     },
     "HSTECH": {
-      "m1": -8.1,
-      "m3": -12.8,
-      "ytd": -21.0
+      "m1": -6.9,
+      "m3": -11.6,
+      "ytd": -19.9
     },
     "HSCEI": {
-      "m1": -1.4,
-      "m3": -3.2,
-      "ytd": -7.5
+      "m1": -0.3,
+      "m3": -2.1,
+      "ytd": -6.5
     }
   },
   "sectors": [
     {
-      "zh": "資訊科技",
-      "en": "Info Tech",
-      "w": 25,
-      "c": 1.8
+      "zh": "人工智能",
+      "en": "Artificial Intelligence",
+      "c": 2.54,
+      "tv": 30337768527.0,
+      "leader": {
+        "c": "09678",
+        "zh": "UNISOUND",
+        "en": "UNISOUND",
+        "tv": 396413302.0
+      }
     },
     {
-      "zh": "金融業",
-      "en": "Financials",
-      "w": 28,
-      "c": -0.4
+      "zh": "AI應用概念股",
+      "en": "AI applications stocks",
+      "c": 3.47,
+      "tv": 21916636707.0,
+      "leader": {
+        "c": "01384",
+        "zh": "DEEPEXI TECH",
+        "en": "DEEPEXI TECH",
+        "tv": 224128033.0
+      }
     },
     {
-      "zh": "能源",
-      "en": "Energy",
-      "w": 6,
-      "c": 0.6
+      "zh": "OpenClaw概念股",
+      "en": "OpenClaw Concept Stocks",
+      "c": 3.29,
+      "tv": 16672262862.0,
+      "leader": {
+        "c": "00100",
+        "zh": "MINIMAX-W",
+        "en": "MINIMAX-W",
+        "tv": 3602431787.0
+      }
     },
     {
-      "zh": "地產建築",
-      "en": "Properties",
-      "w": 8,
-      "c": -0.8
+      "zh": "智能駕駛概念股",
+      "en": "Intelligent driving concept stocks",
+      "c": 2.48,
+      "tv": 11946301978.0,
+      "leader": {
+        "c": "02431",
+        "zh": "MINIEYE",
+        "en": "MINIEYE",
+        "tv": 54030569.0
+      }
+    },
+    {
+      "zh": "明星科技股",
+      "en": "Star Tech Companies",
+      "c": 3.13,
+      "tv": 11765804577.0,
+      "leader": {
+        "c": "09888",
+        "zh": "百度集團",
+        "en": "Baidu",
+        "tv": 383916602.0
+      }
+    },
+    {
+      "zh": "元宇宙",
+      "en": "Metaverse",
+      "c": 3.03,
+      "tv": 10540216669.0,
+      "leader": {
+        "c": "00020",
+        "zh": "SENSETIME-W",
+        "en": "SENSETIME-W",
+        "tv": 562460217.0
+      }
+    },
+    {
+      "zh": "雙十一銷售",
+      "en": "Singles Day Sales",
+      "c": 2.51,
+      "tv": 9101045133.0,
+      "leader": {
+        "c": "09988",
+        "zh": "阿里巴巴",
+        "en": "Alibaba",
+        "tv": 3230628400.0
+      }
+    },
+    {
+      "zh": "AI相關新股",
+      "en": "AI-related newly listed stocks",
+      "c": 3.32,
+      "tv": 8978937779.0,
+      "leader": {
+        "c": "01384",
+        "zh": "DEEPEXI TECH",
+        "en": "DEEPEXI TECH",
+        "tv": 224128033.0
+      }
+    },
+    {
+      "zh": "雲端運算",
+      "en": "Cloud Computing",
+      "c": 3.06,
+      "tv": 7243742439.0,
+      "leader": {
+        "c": "00268",
+        "zh": "KINGDEE INT'L",
+        "en": "KINGDEE INT'L",
+        "tv": 244342441.0
+      }
+    },
+    {
+      "zh": "遠端工作",
+      "en": "Remote Work",
+      "c": 3.08,
+      "tv": 6550398749.0,
+      "leader": {
+        "c": "00268",
+        "zh": "KINGDEE INT'L",
+        "en": "KINGDEE INT'L",
+        "tv": 244342441.0
+      }
+    },
+    {
+      "zh": "港交所第二上市",
+      "en": "HKEX Secondary Listings",
+      "c": 3.03,
+      "tv": 6419729017.0,
+      "leader": {
+        "c": "03896",
+        "zh": "KINGSOFT CLOUD",
+        "en": "KINGSOFT CLOUD",
+        "tv": 304489500.0
+      }
+    },
+    {
+      "zh": "穩定幣概念股",
+      "en": "Stablecoin Stocks",
+      "c": 2.88,
+      "tv": 5667046740.0,
+      "leader": {
+        "c": "06682",
+        "zh": "PHANCY",
+        "en": "PHANCY",
+        "tv": 245310426.0
+      }
+    },
+    {
+      "zh": "虛擬實境",
+      "en": "Virtual Reality",
+      "c": 2.7,
+      "tv": 5628117645.0,
+      "leader": {
+        "c": "06651",
+        "zh": "51WORLD",
+        "en": "51WORLD",
+        "tv": 83819710.0
+      }
+    },
+    {
+      "zh": "螞蟻集團生態系統",
+      "en": "Ant Group Ecosystem",
+      "c": 3.57,
+      "tv": 4597326005.0,
+      "leader": {
+        "c": "00376",
+        "zh": "YUNFENG FIN",
+        "en": "YUNFENG FIN",
+        "tv": 9015816.0
+      }
+    },
+    {
+      "zh": "騰訊生態系統",
+      "en": "Tencent Ecosystem",
+      "c": 2.93,
+      "tv": 4135319855.0,
+      "leader": {
+        "c": "00772",
+        "zh": "CHINA LIT",
+        "en": "CHINA LIT",
+        "tv": 176185064.0
+      }
     }
   ],
   "us3": {
@@ -80,5 +236,5 @@
     "v": 4.39,
     "c": 0.0
   },
-  "sbDays": 6
+  "sbDays": 7
 }
