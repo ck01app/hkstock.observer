@@ -11,19 +11,19 @@
   "usdhkd": 7.8414,
   "usdcnh": 6.7191,
   "gold": {
-    "v": 4522.7,
-    "c": 3.6
+    "v": 4520.3,
+    "c": 0.6
   },
   "brent": {
-    "v": 95.82,
-    "c": 0.2
+    "v": 95.87,
+    "c": 0.4
   },
   "vix": {
     "v": 14.32,
     "c": -5.8
   },
   "dxy": {
-    "v": 98.99,
+    "v": 99.0,
     "c": -0.0
   },
   "short": 21.0,
@@ -32,199 +32,199 @@
   "perf": {
     "HSI": {
       "m1": -0.7,
-      "m3": -1.2,
+      "m3": -1.1,
       "ytd": -2.3
     },
     "HSTECH": {
-      "m1": -6.9,
-      "m3": -11.6,
-      "ytd": -19.9
+      "m1": -7.0,
+      "m3": -11.8,
+      "ytd": -20.0
     },
     "HSCEI": {
       "m1": -0.3,
-      "m3": -2.1,
+      "m3": -2.2,
       "ytd": -6.5
     }
   },
   "sectors": [
     {
-      "zh": "人工智能",
-      "en": "Artificial Intelligence",
-      "c": 2.54,
-      "tv": 30337768527.0,
-      "leader": {
-        "c": "09678",
-        "zh": "UNISOUND",
-        "en": "UNISOUND",
-        "tv": 396413302.0
-      }
-    },
-    {
       "zh": "AI應用概念股",
       "en": "AI applications stocks",
-      "c": 3.47,
-      "tv": 21916636707.0,
+      "c": 3.32,
+      "tv": 30842870295.0,
       "leader": {
-        "c": "01384",
-        "zh": "DEEPEXI TECH",
-        "en": "DEEPEXI TECH",
-        "tv": 224128033.0
+        "c": "06682",
+        "zh": "PHANCY",
+        "en": "PHANCY",
+        "tv": 445786464.0
       }
     },
     {
       "zh": "OpenClaw概念股",
       "en": "OpenClaw Concept Stocks",
-      "c": 3.29,
-      "tv": 16672262862.0,
+      "c": 3.15,
+      "tv": 23558171412.0,
       "leader": {
-        "c": "00100",
-        "zh": "MINIMAX-W",
-        "en": "MINIMAX-W",
-        "tv": 3602431787.0
-      }
-    },
-    {
-      "zh": "智能駕駛概念股",
-      "en": "Intelligent driving concept stocks",
-      "c": 2.48,
-      "tv": 11946301978.0,
-      "leader": {
-        "c": "02431",
-        "zh": "MINIEYE",
-        "en": "MINIEYE",
-        "tv": 54030569.0
+        "c": "03896",
+        "zh": "KINGSOFT CLOUD",
+        "en": "KINGSOFT CLOUD",
+        "tv": 403874967.0
       }
     },
     {
       "zh": "明星科技股",
       "en": "Star Tech Companies",
-      "c": 3.13,
-      "tv": 11765804577.0,
+      "c": 3.19,
+      "tv": 16443736205.0,
       "leader": {
-        "c": "09888",
-        "zh": "百度集團",
-        "en": "Baidu",
-        "tv": 383916602.0
+        "c": "03690",
+        "zh": "美團",
+        "en": "Meituan",
+        "tv": 1833720957.0
+      }
+    },
+    {
+      "zh": "智能駕駛概念股",
+      "en": "Intelligent driving concept stocks",
+      "c": 2.52,
+      "tv": 16410343567.0,
+      "leader": {
+        "c": "02431",
+        "zh": "MINIEYE",
+        "en": "MINIEYE",
+        "tv": 60219968.0
       }
     },
     {
       "zh": "元宇宙",
       "en": "Metaverse",
-      "c": 3.03,
-      "tv": 10540216669.0,
+      "c": 3.08,
+      "tv": 14535579833.0,
       "leader": {
-        "c": "00020",
-        "zh": "SENSETIME-W",
-        "en": "SENSETIME-W",
-        "tv": 562460217.0
+        "c": "09911",
+        "zh": "NEWBORNTOWN",
+        "en": "NEWBORNTOWN",
+        "tv": 93148365.0
       }
     },
     {
       "zh": "雙十一銷售",
       "en": "Singles Day Sales",
-      "c": 2.51,
-      "tv": 9101045133.0,
+      "c": 2.63,
+      "tv": 12600715782.0,
       "leader": {
-        "c": "09988",
-        "zh": "阿里巴巴",
-        "en": "Alibaba",
-        "tv": 3230628400.0
-      }
-    },
-    {
-      "zh": "AI相關新股",
-      "en": "AI-related newly listed stocks",
-      "c": 3.32,
-      "tv": 8978937779.0,
-      "leader": {
-        "c": "01384",
-        "zh": "DEEPEXI TECH",
-        "en": "DEEPEXI TECH",
-        "tv": 224128033.0
+        "c": "09618",
+        "zh": "京東集團",
+        "en": "JD.com",
+        "tv": 338963726.0
       }
     },
     {
       "zh": "雲端運算",
       "en": "Cloud Computing",
-      "c": 3.06,
-      "tv": 7243742439.0,
+      "c": 3.12,
+      "tv": 10381173596.0,
       "leader": {
         "c": "00268",
         "zh": "KINGDEE INT'L",
         "en": "KINGDEE INT'L",
-        "tv": 244342441.0
+        "tv": 320288608.0
       }
     },
     {
       "zh": "遠端工作",
       "en": "Remote Work",
-      "c": 3.08,
-      "tv": 6550398749.0,
+      "c": 3.17,
+      "tv": 9444116686.0,
       "leader": {
         "c": "00268",
         "zh": "KINGDEE INT'L",
         "en": "KINGDEE INT'L",
-        "tv": 244342441.0
+        "tv": 320288608.0
       }
     },
     {
       "zh": "港交所第二上市",
       "en": "HKEX Secondary Listings",
-      "c": 3.03,
-      "tv": 6419729017.0,
+      "c": 2.95,
+      "tv": 8713032907.0,
       "leader": {
         "c": "03896",
         "zh": "KINGSOFT CLOUD",
         "en": "KINGSOFT CLOUD",
-        "tv": 304489500.0
+        "tv": 403874967.0
       }
     },
     {
       "zh": "穩定幣概念股",
       "en": "Stablecoin Stocks",
-      "c": 2.88,
-      "tv": 5667046740.0,
+      "c": 2.79,
+      "tv": 8073317541.0,
       "leader": {
         "c": "06682",
         "zh": "PHANCY",
         "en": "PHANCY",
-        "tv": 245310426.0
+        "tv": 445786464.0
       }
     },
     {
       "zh": "虛擬實境",
       "en": "Virtual Reality",
-      "c": 2.7,
-      "tv": 5628117645.0,
+      "c": 2.91,
+      "tv": 7900776463.0,
       "leader": {
-        "c": "06651",
-        "zh": "51WORLD",
-        "en": "51WORLD",
-        "tv": 83819710.0
-      }
-    },
-    {
-      "zh": "螞蟻集團生態系統",
-      "en": "Ant Group Ecosystem",
-      "c": 3.57,
-      "tv": 4597326005.0,
-      "leader": {
-        "c": "00376",
-        "zh": "YUNFENG FIN",
-        "en": "YUNFENG FIN",
-        "tv": 9015816.0
+        "c": "02400",
+        "zh": "XD INC",
+        "en": "XD INC",
+        "tv": 77017116.0
       }
     },
     {
       "zh": "騰訊生態系統",
       "en": "Tencent Ecosystem",
-      "c": 2.93,
-      "tv": 4135319855.0,
+      "c": 3.11,
+      "tv": 6404821861.0,
       "leader": {
         "c": "00772",
         "zh": "CHINA LIT",
         "en": "CHINA LIT",
-        "tv": 176185064.0
+        "tv": 283812355.0
+      }
+    },
+    {
+      "zh": "螞蟻集團生態系統",
+      "en": "Ant Group Ecosystem",
+      "c": 3.24,
+      "tv": 6193894531.0,
+      "leader": {
+        "c": "00376",
+        "zh": "YUNFENG FIN",
+        "en": "YUNFENG FIN",
+        "tv": 11750806.0
+      }
+    },
+    {
+      "zh": "手機遊戲",
+      "en": "Mobile Gaming",
+      "c": 2.99,
+      "tv": 5550707638.0,
+      "leader": {
+        "c": "00434",
+        "zh": "BOYAA",
+        "en": "BOYAA",
+        "tv": 14558025.0
+      }
+    },
+    {
+      "zh": "假期",
+      "en": "Holidays",
+      "c": 2.9,
+      "tv": 2871523455.0,
+      "leader": {
+        "c": "03690",
+        "zh": "美團",
+        "en": "Meituan",
+        "tv": 1833720957.0
       }
     }
   ],
