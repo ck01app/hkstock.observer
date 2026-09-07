@@ -23,53 +23,161 @@
     "c": 1.5
   },
   "dxy": {
-    "v": 99.11,
-    "c": -0.1
+    "v": 99.19,
+    "c": 0.0
   },
   "short": 17.0,
   "sbT": 34.0,
   "sbY": 156.6,
   "perf": {
     "HSI": {
-      "m1": 0.5,
-      "m3": 0.1,
-      "ytd": -2.6
+      "m1": -0.4,
+      "m3": -0.8,
+      "ytd": -3.5
     },
     "HSTECH": {
-      "m1": -5.4,
-      "m3": -9.9,
-      "ytd": -20.5
+      "m1": -6.1,
+      "m3": -10.5,
+      "ytd": -21.1
     },
     "HSCEI": {
-      "m1": 0.6,
-      "m3": -0.6,
-      "ytd": -6.8
+      "m1": -0.7,
+      "m3": -1.9,
+      "ytd": -8.0
     }
   },
   "sectors": [
     {
-      "zh": "資訊科技",
-      "en": "Info Tech",
-      "w": 25,
-      "c": 1.8
+      "zh": "AI相關新股",
+      "en": "AI-related newly listed stocks",
+      "c": 1.47,
+      "tv": 9674902587.0,
+      "leader": {
+        "c": "02526",
+        "zh": "DIAGENS-B",
+        "en": "DIAGENS-B",
+        "tv": 89445317.0
+      }
     },
     {
-      "zh": "金融業",
-      "en": "Financials",
-      "w": 28,
-      "c": -0.4
+      "zh": "光學通訊",
+      "en": "Optical Communications",
+      "c": 8.06,
+      "tv": 7370318736.0,
+      "leader": {
+        "c": "06166",
+        "zh": "CIG",
+        "en": "CIG",
+        "tv": 1429983147.0
+      }
     },
     {
-      "zh": "能源",
-      "en": "Energy",
-      "w": 6,
-      "c": 0.6
+      "zh": "半導體",
+      "en": "Semiconductors",
+      "c": 2.01,
+      "tv": 6002700231.0,
+      "leader": {
+        "c": "09630",
+        "zh": "CFMEE",
+        "en": "CFMEE",
+        "tv": 124597760.0
+      }
     },
     {
-      "zh": "地產建築",
-      "en": "Properties",
-      "w": 8,
-      "c": -0.8
+      "zh": "近期IPO",
+      "en": "Recent IPOs",
+      "c": 4.54,
+      "tv": 4867942700.0,
+      "leader": {
+        "c": "02526",
+        "zh": "DIAGENS-B",
+        "en": "DIAGENS-B",
+        "tv": 89445317.0
+      }
+    },
+    {
+      "zh": "短片",
+      "en": "Short Videos",
+      "c": 0.66,
+      "tv": 4147623250.0,
+      "leader": {
+        "c": "01351",
+        "zh": "輝煌明天",
+        "en": "BRIGHT FUTURE",
+        "tv": 58168.0
+      }
+    },
+    {
+      "zh": "數據儲存概念",
+      "en": "Data storage concept",
+      "c": 5.61,
+      "tv": 3571207417.0,
+      "leader": {
+        "c": "07709",
+        "zh": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
+        "en": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
+        "tv": 2119031593.0
+      }
+    },
+    {
+      "zh": "PCB概念",
+      "en": "PCB concept",
+      "c": 7.22,
+      "tv": 3034488786.0,
+      "leader": {
+        "c": "01989",
+        "zh": "DELTON",
+        "en": "DELTON",
+        "tv": 144717684.0
+      }
+    },
+    {
+      "zh": "功率半導體",
+      "en": "Power semiconductor",
+      "c": 3.4,
+      "tv": 2166327224.0,
+      "leader": {
+        "c": "01347",
+        "zh": "HUA HONG GRACE",
+        "en": "HUA HONG GRACE",
+        "tv": 1762623599.0
+      }
+    },
+    {
+      "zh": "香港銀行",
+      "en": "Hong Kong Banks",
+      "c": 0.26,
+      "tv": 2008653287.0,
+      "leader": {
+        "c": "00005",
+        "zh": "HSBC HOLDINGS",
+        "en": "HSBC HOLDINGS",
+        "tv": 1700043855.0
+      }
+    },
+    {
+      "zh": "CRO",
+      "en": "CRO",
+      "c": 0.47,
+      "tv": 1141588235.0,
+      "leader": {
+        "c": "02269",
+        "zh": "藥明生物",
+        "en": "WuXi Bio",
+        "tv": 554962484.0
+      }
+    },
+    {
+      "zh": "Physical AI",
+      "en": "Physical AI",
+      "c": 0.34,
+      "tv": 1061987203.0,
+      "leader": {
+        "c": "02590",
+        "zh": "GEEKPLUS-W",
+        "en": "GEEKPLUS-W",
+        "tv": 82261993.0
+      }
     }
   ],
   "us3": {

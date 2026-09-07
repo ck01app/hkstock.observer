@@ -7,31 +7,31 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://hkstock.observer/about.html</loc>
+    <loc>https://hkstock.observer/about</loc>
     <lastmod>2026-09-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://hkstock.observer/privacy.html</loc>
+    <loc>https://hkstock.observer/privacy</loc>
     <lastmod>2026-09-07</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://hkstock.observer/methodology.html</loc>
+    <loc>https://hkstock.observer/methodology</loc>
     <lastmod>2026-09-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://hkstock.observer/notes/options-strike-wall.html</loc>
+    <loc>https://hkstock.observer/notes/options-strike-wall</loc>
     <lastmod>2026-09-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hkstock.observer/notes/broker-queue.html</loc>
+    <loc>https://hkstock.observer/notes/broker-queue</loc>
     <lastmod>2026-09-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
