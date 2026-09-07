@@ -2,18 +2,18 @@
   "score": 25,
   "lines": {
     "zh": [
-      "AI 綜合情緒偏淡（25/100）：恒指收報 25,390.53，跌 1.01%。",
-      "市場廣度：上升 29 家、下跌 65 家，拋壓仍待消化。",
-      "大市成交 1,164 億港元，氣氛觀望，資金入市意欲一般。",
-      "北水淨流入 HK$3.4B（連續 7 日），南向資金態度明確。",
+      "AI 綜合情緒偏淡（25/100）：恒指收報 25,402.73，跌 0.97%。",
+      "市場廣度：上升 31 家、下跌 64 家，拋壓仍待消化。",
+      "大市成交 1,230 億港元，氣氛觀望，資金入市意欲一般。",
+      "北水淨流出 HK$10.0B，南向資金態度觀望。",
       "期權牆：17,600 一帶見 Put 支撐，28,000 為短線 Call 牆阻力。",
       "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
     ],
     "en": [
-      "AI sentiment Bearish (25/100): HSI closed at 25,390.53, down 1.01%.",
-      "Breadth: 29 advancers vs 65 decliners — selling pressure still to digest.",
-      "Turnover HK$116.4B — cautious tone, modest participation.",
-      "Southbound net inflow of HK$3.4B (7-day streak) — persistent support.",
+      "AI sentiment Bearish (25/100): HSI closed at 25,402.73, down 0.97%.",
+      "Breadth: 31 advancers vs 64 decliners — selling pressure still to digest.",
+      "Turnover HK$123.0B — cautious tone, modest participation.",
+      "Southbound net outflow of HK$10.0B — cautious flows.",
       "Options wall: put support near 17,600; call resistance at 28,000.",
       "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
     ]
@@ -41,11 +41,11 @@
       "read": 5
     },
     {
-      "sent": "bull",
-      "zhT": "資金為王：北水連續淨流入提供底氣",
-      "enT": "Flow is king: southbound streak underpins the market",
-      "zhA": "北水連續 7 日淨流入，為調整提供緩衝。資金之選與機構支撐板塊可望領先；若流入中斷，短線或需回調消化。",
-      "enA": "A 7-day southbound net-inflow streak cushions pullbacks. Capital picks and institutionally supported names should lead; an interruption would invite a short-term digestion.",
+      "sent": "caut",
+      "zhT": "資金觀望：北水節奏決定反彈高度",
+      "enT": "Flows on the sideline: southbound pace caps the rebound",
+      "zhA": "南向資金今日淨流出 100.2 億，反彈缺乏持續買盤；留意北水能否重新加速，以及機構掛單是否轉為淨支撐。",
+      "enA": "Southbound recorded a HK$10.0B net outflow today; rebounds lack lasting demand. Watch whether net inflows re-accelerate and broker queues turn to net support.",
       "tags": {
         "zh": [
           "資金流向",

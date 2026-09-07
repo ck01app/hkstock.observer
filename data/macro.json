@@ -23,12 +23,12 @@
     "c": 1.5
   },
   "dxy": {
-    "v": 99.17,
+    "v": 99.18,
     "c": 0.0
   },
-  "short": 17.0,
-  "sbT": 34.0,
-  "sbY": 156.6,
+  "short": 13.0,
+  "sbT": -100.2,
+  "sbY": 56.4,
   "perf": {
     "HSI": {
       "m1": -0.5,
@@ -37,8 +37,8 @@
     },
     "HSTECH": {
       "m1": -6.2,
-      "m3": -10.6,
-      "ytd": -21.2
+      "m3": -10.5,
+      "ytd": -21.1
     },
     "HSCEI": {
       "m1": -0.9,
@@ -50,109 +50,109 @@
     {
       "zh": "AI相關新股",
       "en": "AI-related newly listed stocks",
-      "c": 0.99,
-      "tv": 12745798653.0,
+      "c": 0.97,
+      "tv": 13798819522.0,
       "leader": {
         "c": "00068",
         "zh": "MANYCORE TECH",
         "en": "MANYCORE TECH",
-        "tv": 340354323.0
+        "tv": 366930833.0
       }
     },
     {
       "zh": "光學通訊",
       "en": "Optical Communications",
-      "c": 9.93,
-      "tv": 9388917324.0,
+      "c": 10.01,
+      "tv": 9922270958.0,
       "leader": {
         "c": "06166",
         "zh": "CIG",
         "en": "CIG",
-        "tv": 1927239365.0
+        "tv": 2048974701.0
       }
     },
     {
       "zh": "半導體",
       "en": "Semiconductors",
-      "c": 2.13,
-      "tv": 7754823475.0,
+      "c": 2.31,
+      "tv": 8141809966.0,
       "leader": {
         "c": "09630",
         "zh": "CFMEE",
         "en": "CFMEE",
-        "tv": 146342890.0
+        "tv": 152126030.0
       }
     },
     {
       "zh": "近期IPO",
       "en": "Recent IPOs",
-      "c": 5.04,
-      "tv": 6347238551.0,
+      "c": 5.08,
+      "tv": 6882399212.0,
       "leader": {
         "c": "00068",
         "zh": "MANYCORE TECH",
         "en": "MANYCORE TECH",
-        "tv": 340354323.0
+        "tv": 366930833.0
       }
     },
     {
       "zh": "數據儲存概念",
       "en": "Data storage concept",
-      "c": 6.06,
-      "tv": 4998108209.0,
+      "c": 6.28,
+      "tv": 5397745693.0,
       "leader": {
         "c": "07709",
         "zh": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
         "en": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "tv": 3065546555.0
-      }
-    },
-    {
-      "zh": "短片",
-      "en": "Short Videos",
-      "c": 0.18,
-      "tv": 4374222689.0,
-      "leader": {
-        "c": "01351",
-        "zh": "輝煌明天",
-        "en": "BRIGHT FUTURE",
-        "tv": 123104.0
+        "tv": 3325953180.0
       }
     },
     {
       "zh": "PCB概念",
       "en": "PCB concept",
-      "c": 8.25,
-      "tv": 4252801094.0,
+      "c": 8.79,
+      "tv": 4541617921.0,
       "leader": {
         "c": "01989",
         "zh": "DELTON",
         "en": "DELTON",
-        "tv": 178626571.0
+        "tv": 193938051.0
+      }
+    },
+    {
+      "zh": "短片",
+      "en": "Short Videos",
+      "c": 0.37,
+      "tv": 4446662688.0,
+      "leader": {
+        "c": "01351",
+        "zh": "輝煌明天",
+        "en": "BRIGHT FUTURE",
+        "tv": 123812.0
       }
     },
     {
       "zh": "功率半導體",
       "en": "Power semiconductor",
-      "c": 3.61,
-      "tv": 2649465160.0,
+      "c": 3.88,
+      "tv": 2786877453.0,
       "leader": {
         "c": "01347",
         "zh": "HUA HONG GRACE",
         "en": "HUA HONG GRACE",
-        "tv": 2141587319.0
+        "tv": 2230028464.0
       }
     },
     {
       "zh": "香港銀行",
       "en": "Hong Kong Banks",
-      "c": 0.09,
-      "tv": 2319686512.0,
+      "c": 0.2,
+      "tv": 2419800681.0,
       "leader": {
         "c": "02888",
         "zh": "STANCHART",
         "en": "STANCHART",
-        "tv": 64810476.0
+        "tv": 74198702.0
       }
     }
   ],
@@ -164,5 +164,5 @@
     "v": 4.34,
     "c": -1.1
   },
-  "sbDays": 7
+  "sbDays": 0
 }
