@@ -975,11 +975,11 @@ function renderDugu() {
 /* ---------- footer / counter / modals / toast ---------- */
 function renderFooterLinks() {
     var pages = [
-        ['/about.html', L() === 'zh' ? '關於本站 · About' : 'About this site'],
-        ['/methodology.html', L() === 'zh' ? '研究方法 · Methodology' : 'Methodology'],
-        ['/privacy.html', L() === 'zh' ? '私隱政策 · Privacy' : 'Privacy policy'],
-        ['/notes/options-strike-wall.html', L() === 'zh' ? '研究筆記:期權行使價牆' : 'Note: Options Strike Wall'],
-        ['/notes/broker-queue.html', L() === 'zh' ? '研究筆記:經紀掛單' : 'Note: Broker Queue']
+        ['/about', L() === 'zh' ? '關於本站 · About' : 'About this site'],
+        ['/methodology', L() === 'zh' ? '研究方法 · Methodology' : 'Methodology'],
+        ['/privacy', L() === 'zh' ? '私隱政策 · Privacy' : 'Privacy policy'],
+        ['/notes/options-strike-wall', L() === 'zh' ? '研究筆記:期權行使價牆' : 'Note: Options Strike Wall'],
+        ['/notes/broker-queue', L() === 'zh' ? '研究筆記:經紀掛單' : 'Note: Broker Queue']
     ];
     $('#fLinks').innerHTML = TABS.map(function (id) {
         return '<li><a href="#' + id + '" data-goto="' + id + '">' + t('nav.' + id) + '</a></li>';
