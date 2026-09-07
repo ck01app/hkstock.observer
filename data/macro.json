@@ -19,11 +19,11 @@
     "c": 0.0
   },
   "vix": {
-    "v": 14.53,
-    "c": 1.5
+    "v": 15.02,
+    "c": 3.4
   },
   "dxy": {
-    "v": 99.12,
+    "v": 99.11,
     "c": -0.0
   },
   "short": 13.0,
@@ -33,114 +33,150 @@
     "HSI": {
       "m1": -0.4,
       "m3": -0.8,
-      "ytd": -3.4
+      "ytd": -3.5
     },
     "HSTECH": {
-      "m1": -6.1,
-      "m3": -10.5,
-      "ytd": -21.1
+      "m1": -6.0,
+      "m3": -10.4,
+      "ytd": -21.0
     },
     "HSCEI": {
-      "m1": -0.7,
-      "m3": -1.8,
-      "ytd": -7.9
+      "m1": -0.8,
+      "m3": -1.9,
+      "ytd": -8.0
     }
   },
   "sectors": [
     {
       "zh": "手機產業鏈",
       "en": "Mobile phone industrial chain",
-      "c": 0.35,
-      "tv": 13892125269.0,
+      "c": 0.48,
+      "tv": 16062117286.0,
       "leader": {
-        "c": "00522",
-        "zh": "ASMPT",
-        "en": "ASMPT",
-        "tv": 451870287.0
+        "c": "00285",
+        "zh": "比亞迪電子",
+        "en": "BYD ELECTRONIC",
+        "tv": 412670146.0
       }
     },
     {
       "zh": "光學通訊",
       "en": "Optical Communications",
-      "c": 12.11,
-      "tv": 13605148808.0,
+      "c": 13.01,
+      "tv": 15063442293.0,
       "leader": {
         "c": "06166",
         "zh": "CIG",
         "en": "CIG",
-        "tv": 2479322945.0
+        "tv": 2692108802.0
       }
     },
     {
       "zh": "半導體",
       "en": "Semiconductors",
-      "c": 2.31,
-      "tv": 11734815059.0,
+      "c": 2.29,
+      "tv": 13445949713.0,
       "leader": {
         "c": "09630",
         "zh": "CFMEE",
         "en": "CFMEE",
-        "tv": 214662810.0
+        "tv": 226070630.0
       }
     },
     {
       "zh": "近期IPO",
       "en": "Recent IPOs",
-      "c": 5.88,
-      "tv": 9391048841.0,
+      "c": 6.45,
+      "tv": 10739165410.0,
       "leader": {
         "c": "00068",
         "zh": "MANYCORE TECH",
         "en": "MANYCORE TECH",
-        "tv": 446041383.0
+        "tv": 509091703.0
       }
     },
     {
       "zh": "數據儲存概念",
       "en": "Data storage concept",
-      "c": 6.38,
-      "tv": 8632404707.0,
+      "c": 6.76,
+      "tv": 9426698319.0,
       "leader": {
         "c": "07709",
         "zh": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
         "en": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "tv": 5689368983.0
+        "tv": 6275175193.0
       }
     },
     {
       "zh": "PCB概念",
       "en": "PCB concept",
-      "c": 8.56,
-      "tv": 6797478172.0,
+      "c": 8.51,
+      "tv": 7500177913.0,
       "leader": {
         "c": "01989",
         "zh": "DELTON",
         "en": "DELTON",
-        "tv": 299632230.0
+        "tv": 320125200.0
+      }
+    },
+    {
+      "zh": "短片",
+      "en": "Short Videos",
+      "c": 1.07,
+      "tv": 5352877745.0,
+      "leader": {
+        "c": "06988",
+        "zh": "JOY SPREADER",
+        "en": "JOY SPREADER",
+        "tv": 884897.0
       }
     },
     {
       "zh": "功率半導體",
       "en": "Power semiconductor",
-      "c": 4.02,
-      "tv": 3616977859.0,
+      "c": 3.87,
+      "tv": 4236546082.0,
       "leader": {
         "c": "00117",
         "zh": "TIANLI HOLDINGS",
         "en": "TIANLI HOLDINGS",
-        "tv": 3492890.0
+        "tv": 4038680.0
+      }
+    },
+    {
+      "zh": "液冷",
+      "en": "Liquid cooling",
+      "c": 0.24,
+      "tv": 3936287060.0,
+      "leader": {
+        "c": "00285",
+        "zh": "比亞迪電子",
+        "en": "BYD ELECTRONIC",
+        "tv": 412670146.0
+      }
+    },
+    {
+      "zh": "香港銀行",
+      "en": "Hong Kong Banks",
+      "c": 0.22,
+      "tv": 3190331711.0,
+      "leader": {
+        "c": "02888",
+        "zh": "STANCHART",
+        "en": "STANCHART",
+        "tv": 122155082.0
       }
     },
     {
       "zh": "電機設備",
       "en": "Electrical Equipment",
-      "c": 0.91,
-      "tv": 1247884330.0,
+      "c": 0.99,
+      "tv": 1413074618.0,
       "leader": {
         "c": "00658",
         "zh": "C TRANSMISSION",
         "en": "C TRANSMISSION",
-        "tv": 16440.0
+        "tv": 19785.0
       }
     }
   ],
