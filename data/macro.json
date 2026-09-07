@@ -23,17 +23,17 @@
     "c": 1.5
   },
   "dxy": {
-    "v": 99.18,
-    "c": 0.0
+    "v": 99.12,
+    "c": -0.0
   },
   "short": 13.0,
   "sbT": -100.2,
   "sbY": 56.4,
   "perf": {
     "HSI": {
-      "m1": -0.5,
-      "m3": -0.9,
-      "ytd": -3.5
+      "m1": -0.4,
+      "m3": -0.8,
+      "ytd": -3.4
     },
     "HSTECH": {
       "m1": -6.1,
@@ -41,118 +41,106 @@
       "ytd": -21.1
     },
     "HSCEI": {
-      "m1": -0.8,
-      "m3": -2.0,
-      "ytd": -8.1
+      "m1": -0.7,
+      "m3": -1.8,
+      "ytd": -7.9
     }
   },
   "sectors": [
     {
-      "zh": "AI相關新股",
-      "en": "AI-related newly listed stocks",
-      "c": 0.28,
-      "tv": 17513785518.0,
-      "leader": {
-        "c": "00068",
-        "zh": "MANYCORE TECH",
-        "en": "MANYCORE TECH",
-        "tv": 396349548.0
-      }
-    },
-    {
       "zh": "手機產業鏈",
       "en": "Mobile phone industrial chain",
-      "c": 0.53,
-      "tv": 11985571120.0,
+      "c": 0.35,
+      "tv": 13892125269.0,
       "leader": {
-        "c": "00148",
-        "zh": "KINGBOARD HLDG",
-        "en": "KINGBOARD HLDG",
-        "tv": 906685235.0
+        "c": "00522",
+        "zh": "ASMPT",
+        "en": "ASMPT",
+        "tv": 451870287.0
       }
     },
     {
       "zh": "光學通訊",
       "en": "Optical Communications",
-      "c": 12.25,
-      "tv": 11716224448.0,
+      "c": 12.11,
+      "tv": 13605148808.0,
       "leader": {
         "c": "06166",
         "zh": "CIG",
         "en": "CIG",
-        "tv": 2245839797.0
+        "tv": 2479322945.0
       }
     },
     {
       "zh": "半導體",
       "en": "Semiconductors",
-      "c": 2.98,
-      "tv": 9953542205.0,
+      "c": 2.31,
+      "tv": 11734815059.0,
       "leader": {
         "c": "09630",
         "zh": "CFMEE",
         "en": "CFMEE",
-        "tv": 184680190.0
+        "tv": 214662810.0
       }
     },
     {
       "zh": "近期IPO",
       "en": "Recent IPOs",
-      "c": 6.17,
-      "tv": 7986947222.0,
+      "c": 5.88,
+      "tv": 9391048841.0,
       "leader": {
         "c": "00068",
         "zh": "MANYCORE TECH",
         "en": "MANYCORE TECH",
-        "tv": 396349548.0
+        "tv": 446041383.0
       }
     },
     {
       "zh": "數據儲存概念",
       "en": "Data storage concept",
-      "c": 7.56,
-      "tv": 6962413871.0,
+      "c": 6.38,
+      "tv": 8632404707.0,
       "leader": {
         "c": "07709",
         "zh": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
         "en": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "tv": 4423207652.0
+        "tv": 5689368983.0
       }
     },
     {
       "zh": "PCB概念",
       "en": "PCB concept",
-      "c": 9.89,
-      "tv": 5979052425.0,
+      "c": 8.56,
+      "tv": 6797478172.0,
       "leader": {
         "c": "01989",
         "zh": "DELTON",
         "en": "DELTON",
-        "tv": 236025530.0
+        "tv": 299632230.0
       }
     },
     {
       "zh": "功率半導體",
       "en": "Power semiconductor",
-      "c": 4.55,
-      "tv": 3246042753.0,
+      "c": 4.02,
+      "tv": 3616977859.0,
       "leader": {
-        "c": "01347",
-        "zh": "HUA HONG GRACE",
-        "en": "HUA HONG GRACE",
-        "tv": 2566978638.0
+        "c": "00117",
+        "zh": "TIANLI HOLDINGS",
+        "en": "TIANLI HOLDINGS",
+        "tv": 3492890.0
       }
     },
     {
       "zh": "電機設備",
       "en": "Electrical Equipment",
-      "c": 1.36,
-      "tv": 1094859457.0,
+      "c": 0.91,
+      "tv": 1247884330.0,
       "leader": {
-        "c": "01608",
-        "zh": "VPOWER GROUP",
-        "en": "VPOWER GROUP",
-        "tv": 61935.0
+        "c": "00658",
+        "zh": "C TRANSMISSION",
+        "en": "C TRANSMISSION",
+        "tv": 16440.0
       }
     }
   ],
