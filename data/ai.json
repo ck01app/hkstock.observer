@@ -1,19 +1,19 @@
 {
-  "score": 25,
+  "score": 35,
   "lines": {
     "zh": [
-      "AI 綜合情緒偏淡（25/100）：恒指收報 25,252.07，跌 0.63%。",
-      "市場廣度：上升 10 家、下跌 61 家，拋壓仍待消化。",
-      "大市成交 17 億港元，氣氛觀望，資金入市意欲一般。",
-      "北水淨流出 HK$10.0B，南向資金態度觀望。",
+      "AI 綜合情緒偏淡（35/100）：恒指收報 25,282.49，跌 0.51%。",
+      "市場廣度：上升 32 家、下跌 59 家，拋壓仍待消化。",
+      "大市成交 706 億港元，氣氛觀望，資金入市意欲一般。",
+      "北水淨流入 HK$1.3B（連續 1 日），南向資金態度明確。",
       "期權牆：17,600 一帶見 Put 支撐，28,000 為短線 Call 牆阻力。",
       "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
     ],
     "en": [
-      "AI sentiment Bearish (25/100): HSI closed at 25,252.07, down 0.63%.",
-      "Breadth: 10 advancers vs 61 decliners — selling pressure still to digest.",
-      "Turnover HK$1.7B — cautious tone, modest participation.",
-      "Southbound net outflow of HK$10.0B — cautious flows.",
+      "AI sentiment Bearish (35/100): HSI closed at 25,282.49, down 0.51%.",
+      "Breadth: 32 advancers vs 59 decliners — selling pressure still to digest.",
+      "Turnover HK$70.6B — cautious tone, modest participation.",
+      "Southbound net inflow of HK$1.3B (1-day streak) — persistent support.",
       "Options wall: put support near 17,600; call resistance at 28,000.",
       "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
     ]
@@ -37,15 +37,15 @@
       },
       "date": "2026-09-08",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 71,
+      "conf": 76,
       "read": 6
     },
     {
-      "sent": "caut",
-      "zhT": "資金觀望：北水節奏決定反彈高度",
-      "enT": "Flows on the sideline: southbound pace caps the rebound",
-      "zhA": "南向資金今日淨流出 100.2 億，反彈缺乏持續買盤；留意北水能否重新加速，以及機構掛單是否轉為淨支撐。",
-      "enA": "Southbound recorded a HK$10.0B net outflow today; rebounds lack lasting demand. Watch whether net inflows re-accelerate and broker queues turn to net support.",
+      "sent": "bull",
+      "zhT": "資金為王：北水連續淨流入提供底氣",
+      "enT": "Flow is king: southbound streak underpins the market",
+      "zhA": "北水連續 1 日淨流入，為調整提供緩衝。資金之選與機構支撐板塊可望領先；若流入中斷，短線或需回調消化。",
+      "enA": "A 1-day southbound net-inflow streak cushions pullbacks. Capital picks and institutionally supported names should lead; an interruption would invite a short-term digestion.",
       "tags": {
         "zh": [
           "資金流向",
@@ -58,7 +58,7 @@
       },
       "date": "2026-09-08",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 76,
+      "conf": 81,
       "read": 3
     },
     {
@@ -79,7 +79,7 @@
       },
       "date": "2026-09-08",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 74,
+      "conf": 79,
       "read": 6
     }
   ]
