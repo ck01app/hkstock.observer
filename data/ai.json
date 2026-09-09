@@ -1,85 +1,89 @@
 {
-  "score": 50,
+  "score": 45,
   "lines": {
     "zh": [
-      "AI 綜合情緒中性（50/100）：恒指收報 25,317.18，跌 0.38%。",
-      "市場廣度：上升 45 家、下跌 46 家，拋壓仍待消化。",
-      "大市成交 2,062 億港元，高於近期均值，資金參與度佳。",
-      "北水淨流入 HK$1.3B（連續 1 日），南向資金態度明確。",
-      "期權牆：17,600 一帶見 Put 支撐，28,000 為短線 Call 牆阻力。",
-      "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
+      "恒指微升0.04%收報25328點，盤面變化極小",
+      "下跌股數40家多於上升29家，市場廣度偏弱",
+      "大市成交僅HK$64億，量能維持相對低位",
+      "北水淨流入HK$1.3B，連續1日淨買入",
+      "期權牆Put 17600與Call 28000均遠離現價"
     ],
     "en": [
-      "AI sentiment Neutral (50/100): HSI closed at 25,317.18, down 0.38%.",
-      "Breadth: 45 advancers vs 46 decliners — selling pressure still to digest.",
-      "Turnover HK$206.2B — above recent average, healthy participation.",
-      "Southbound net inflow of HK$1.3B (1-day streak) — persistent support.",
-      "Options wall: put support near 17,600; call resistance at 28,000.",
-      "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
+      "HSI edged up 0.04% to close at 25,328, showing minimal change",
+      "Declining stocks outnumbered gainers 40 to 29, breadth weak",
+      "Turnover at HK$64B remained at a relatively light level",
+      "Southbound net inflow of HK$1.3B marked a 1-day streak",
+      "Options wall Put 17,600 and Call 28,000 both far from spot"
     ]
   },
   "reports": [
     {
+      "zhT": "恒指窄幅整理，技術面呈膠著格局",
+      "enT": "HSI Range-Bound, Technicals Stuck in Neutral",
+      "zhA": "恒指全日僅升0.04%，幾乎持平，顯示多空力量均衡。下跌股數多於上升股數，市場廣度偏弱，短期缺乏明確方向指引。",
+      "enA": "HSI rose just 0.04% to close nearly flat, indicating balanced buying and selling pressure. Declining stocks outnumbered gainers, reflecting weak breadth and a lack of clear directional momentum in the near term.",
+      "tags": {
+        "zh": [
+          "恒生指數",
+          "技術分析",
+          "市場廣度"
+        ],
+        "en": [
+          "HSI",
+          "Technical Analysis",
+          "Market Breadth"
+        ]
+      },
       "sent": "neutral",
-      "zhT": "恒指區間震盪：等待方向選擇",
-      "enT": "HSI range-bound: awaiting directional cue",
-      "zhA": "指數於支撐與阻力之間徘徊，板塊輪動偏快。突破需見成交與資金共振；未突破前以區間思路操作，聚焦基本面穩健的龍頭。",
-      "enA": "The index oscillates between support and resistance with fast sector rotation. A breakout needs volume and flow confirmation; until then trade the range and focus on fundamentally solid leaders.",
-      "tags": {
-        "zh": [
-          "大市趨勢",
-          "技術分析"
-        ],
-        "en": [
-          "Market Trend",
-          "Technicals"
-        ]
-      },
-      "date": "2026-09-08",
-      "model": "HK-Observer-v2 (rule-based)",
-      "conf": 84,
-      "read": 6
-    },
-    {
-      "sent": "bull",
-      "zhT": "資金為王：北水連續淨流入提供底氣",
-      "enT": "Flow is king: southbound streak underpins the market",
-      "zhA": "北水連續 1 日淨流入，為調整提供緩衝。資金之選與機構支撐板塊可望領先；若流入中斷，短線或需回調消化。",
-      "enA": "A 1-day southbound net-inflow streak cushions pullbacks. Capital picks and institutionally supported names should lead; an interruption would invite a short-term digestion.",
-      "tags": {
-        "zh": [
-          "資金流向",
-          "北水"
-        ],
-        "en": [
-          "Capital Flow",
-          "Southbound"
-        ]
-      },
-      "date": "2026-09-08",
-      "model": "HK-Observer-v2 (rule-based)",
-      "conf": 89,
+      "date": "2026-09-09",
+      "model": "inclusionai/ling-3.0-flash-fin:free",
+      "conf": 68,
       "read": 3
     },
     {
-      "sent": "neutral",
-      "zhT": "期權牆解讀：28,000 為短線磁石",
-      "enT": "Options read: 28,000 as the near-term magnet",
-      "zhA": "Call 牆集中於 28,000，Put 支撐見於 17,600；指數大概率於兩牆之間運行，關注 OI 變化較快的一側所透露的多空態度。",
-      "enA": "Call wall clustered at 28,000, put support at 17,600. The index is likely to trade between the walls; watch which side's OI builds faster for directional clues.",
+      "zhT": "北水連續淨流入，支撐力度仍偏溫和",
+      "enT": "Southbound Inflow Continues, Support Modest",
+      "zhA": "北水錄得HK$1.3B淨流入，連續1日淨買入，為市場提供有限支撐。成交額維持HK$64億低位，資金參與度不高。",
+      "enA": "Southbound capital recorded a net inflow of HK$1.3B, marking a 1-day streak that provides modest support. Turnover remained at a low HK$64B, indicating limited investor participation.",
       "tags": {
         "zh": [
-          "期權牆",
-          "技術分析"
+          "南向資金",
+          "資金流向",
+          "成交額"
         ],
         "en": [
-          "Options Wall",
-          "Technicals"
+          "Southbound Capital",
+          "Capital Flows",
+          "Turnover"
         ]
       },
-      "date": "2026-09-08",
-      "model": "HK-Observer-v2 (rule-based)",
-      "conf": 87,
+      "sent": "bull",
+      "date": "2026-09-09",
+      "model": "inclusionai/ling-3.0-flash-fin:free",
+      "conf": 67,
+      "read": 3
+    },
+    {
+      "zhT": "期權牆遠離現價，隱含大幅波動預期",
+      "enT": "Options Wall Far From Spot, Implies Volatility Expectations",
+      "zhA": "Put牆位於17,600、Call牆位於28,000，均大幅偏離恒指現價25,328，反映市場對尾部風險有所防備，短期波動預期有限但下行保護需求存在。",
+      "enA": "The Put wall at 17,600 and Call wall at 28,000 are both significantly away from the HSI spot of 25,328, suggesting the market is hedging against tail risks. Near-term volatility expectations are limited, but downside protection demand persists.",
+      "tags": {
+        "zh": [
+          "期權",
+          "隱含波動",
+          "風險對沖"
+        ],
+        "en": [
+          "Options",
+          "Implied Volatility",
+          "Risk Hedging"
+        ]
+      },
+      "sent": "caut",
+      "date": "2026-09-09",
+      "model": "inclusionai/ling-3.0-flash-fin:free",
+      "conf": 65,
       "read": 6
     }
   ]
