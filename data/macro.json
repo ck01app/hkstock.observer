@@ -11,220 +11,220 @@
   "usdhkd": 7.8412,
   "usdcnh": 6.7105,
   "gold": {
-    "v": 4449.0,
-    "c": 1.3
+    "v": 4447.0,
+    "c": 1.2
   },
   "brent": {
-    "v": 100.05,
-    "c": 2.2
+    "v": 99.68,
+    "c": 1.8
   },
   "vix": {
-    "v": 15.65,
-    "c": -0.4
+    "v": 15.73,
+    "c": 0.1
   },
   "dxy": {
-    "v": 98.67,
-    "c": -0.2
+    "v": 98.72,
+    "c": -0.1
   },
-  "short": 18.0,
+  "short": 20.0,
   "sbT": 61.3,
   "sbY": 130.4,
   "perf": {
     "HSI": {
       "m1": -2.6,
-      "m3": 1.2,
-      "ytd": -4.1
+      "m3": 1.3,
+      "ytd": -4.0
     },
     "HSTECH": {
-      "m1": -10.2,
+      "m1": -10.1,
       "m3": -9.6,
-      "ytd": -23.0
+      "ytd": -22.9
     },
     "HSCEI": {
-      "m1": -3.0,
-      "m3": -0.9,
-      "ytd": -8.8
+      "m1": -2.9,
+      "m3": -0.8,
+      "ytd": -8.7
     }
   },
   "sectors": [
     {
       "zh": "中國國有企業",
       "en": "Chinese SOEs",
-      "c": 0.59,
-      "tv": 28407485712.0,
+      "c": 0.68,
+      "tv": 33846135205.0,
       "leader": {
         "c": "00969",
         "zh": "HUA LIEN INT'L",
         "en": "HUA LIEN INT'L",
-        "tv": 8424374.0
+        "tv": 8738584.0
+      }
+    },
+    {
+      "zh": "高股息",
+      "en": "High Dividends",
+      "c": 0.58,
+      "tv": 16767591870.0,
+      "leader": {
+        "c": "01888",
+        "zh": "KB LAMINATES",
+        "en": "KB LAMINATES",
+        "tv": 2995740148.0
       }
     },
     {
       "zh": "光學通訊",
       "en": "Optical Communications",
-      "c": 1.69,
-      "tv": 14149235640.0,
+      "c": 1.93,
+      "tv": 15175186029.0,
       "leader": {
         "c": "01879",
         "zh": "XIZHI TECH-P",
         "en": "XIZHI TECH-P",
-        "tv": 553789071.0
+        "tv": 599050251.0
       }
     },
     {
       "zh": "手機產業鏈",
       "en": "Mobile phone industrial chain",
-      "c": 0.74,
-      "tv": 12059621302.0,
+      "c": 0.93,
+      "tv": 13816635234.0,
       "leader": {
-        "c": "00992",
-        "zh": "LENOVO GROUP",
-        "en": "LENOVO GROUP",
-        "tv": 2720388050.0
+        "c": "06088",
+        "zh": "FIT HON TENG",
+        "en": "FIT HON TENG",
+        "tv": 214695161.0
       }
     },
     {
       "zh": "碳中和",
       "en": "Carbon Neutral",
-      "c": 1.26,
-      "tv": 7815958055.0,
+      "c": 1.19,
+      "tv": 9520634843.0,
       "leader": {
         "c": "00182",
         "zh": "CONCORD NE",
         "en": "CONCORD NE",
-        "tv": 6119000.0
+        "tv": 6681350.0
       }
     },
     {
       "zh": "近期IPO",
       "en": "Recent IPOs",
       "c": 0.81,
-      "tv": 7169313101.0,
+      "tv": 7809149328.0,
       "leader": {
         "c": "01879",
         "zh": "XIZHI TECH-P",
         "en": "XIZHI TECH-P",
-        "tv": 553789071.0
+        "tv": 599050251.0
       }
     },
     {
       "zh": "有色金屬",
       "en": "Nonferrous Metals",
-      "c": 1.96,
-      "tv": 6584885500.0,
+      "c": 1.76,
+      "tv": 7623371643.0,
       "leader": {
         "c": "01378",
         "zh": "中國宏橋",
         "en": "China Hongqiao",
-        "tv": 805783688.0
-      }
-    },
-    {
-      "zh": "PCB概念",
-      "en": "PCB concept",
-      "c": 1.8,
-      "tv": 4991435520.0,
-      "leader": {
-        "c": "01888",
-        "zh": "KB LAMINATES",
-        "en": "KB LAMINATES",
-        "tv": 2780499788.0
+        "tv": 928619352.0
       }
     },
     {
       "zh": "巴以衝突",
       "en": "Israel-Palestine Conflict",
-      "c": 0.76,
-      "tv": 4887086224.0,
+      "c": 0.78,
+      "tv": 5745833812.0,
       "leader": {
         "c": "02099",
         "zh": "CHINAGOLDINTL",
         "en": "CHINAGOLDINTL",
-        "tv": 491076166.0
+        "tv": 575280677.0
+      }
+    },
+    {
+      "zh": "PCB概念",
+      "en": "PCB concept",
+      "c": 1.75,
+      "tv": 5392276761.0,
+      "leader": {
+        "c": "01888",
+        "zh": "KB LAMINATES",
+        "en": "KB LAMINATES",
+        "tv": 2995740148.0
       }
     },
     {
       "zh": "液冷",
       "en": "Liquid cooling",
-      "c": 1.96,
-      "tv": 4466401470.0,
+      "c": 2.11,
+      "tv": 5148098041.0,
       "leader": {
-        "c": "00992",
-        "zh": "LENOVO GROUP",
-        "en": "LENOVO GROUP",
-        "tv": 2720388050.0
+        "c": "06088",
+        "zh": "FIT HON TENG",
+        "en": "FIT HON TENG",
+        "tv": 214695161.0
       }
     },
     {
       "zh": "黃金",
       "en": "Gold",
-      "c": 1.98,
-      "tv": 3970478553.0,
+      "c": 1.62,
+      "tv": 4607837532.0,
       "leader": {
         "c": "02099",
         "zh": "CHINAGOLDINTL",
         "en": "CHINAGOLDINTL",
-        "tv": 491076166.0
+        "tv": 575280677.0
       }
     },
     {
       "zh": "銅礦概念股",
       "en": "Copper mining stocks",
-      "c": 2.1,
-      "tv": 3468179928.0,
+      "c": 1.8,
+      "tv": 4101956149.0,
       "leader": {
         "c": "02099",
         "zh": "CHINAGOLDINTL",
         "en": "CHINAGOLDINTL",
-        "tv": 491076166.0
+        "tv": 575280677.0
       }
     },
     {
       "zh": "功率半導體",
       "en": "Power semiconductor",
-      "c": 1.35,
-      "tv": 2326275213.0,
+      "c": 1.62,
+      "tv": 2614324202.0,
       "leader": {
         "c": "00117",
         "zh": "天利控股集團",
         "en": "TIANLI HOLDINGS",
-        "tv": 6671010.0
+        "tv": 9052630.0
       }
     },
     {
       "zh": "一帶一路倡議",
       "en": "Belt & Road Initiative",
-      "c": 0.73,
-      "tv": 1998457998.0,
+      "c": 1.15,
+      "tv": 2442368079.0,
       "leader": {
         "c": "02338",
         "zh": "WEICHAI POWER",
         "en": "WEICHAI POWER",
-        "tv": 581002357.0
-      }
-    },
-    {
-      "zh": "氫能",
-      "en": "Hydrogen Energy",
-      "c": 1.65,
-      "tv": 1627609999.0,
-      "leader": {
-        "c": "02338",
-        "zh": "WEICHAI POWER",
-        "en": "WEICHAI POWER",
-        "tv": 581002357.0
+        "tv": 707935277.0
       }
     },
     {
       "zh": "電力公用事業",
       "en": "Electric Utilities",
-      "c": 1.7,
-      "tv": 1604356817.0,
+      "c": 1.86,
+      "tv": 2090354446.0,
       "leader": {
         "c": "00991",
         "zh": "DATANG POWER",
         "en": "DATANG POWER",
-        "tv": 207686017.0
+        "tv": 220043897.0
       }
     }
   ],
