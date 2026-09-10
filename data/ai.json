@@ -2,38 +2,36 @@
   "score": 25,
   "lines": {
     "zh": [
-      "恒生指數收報24,917.76點，單日跌幅達1.41%，市場情緒偏弱。",
-      "市場廣度極弱，上升僅13家，下跌高達80家，個股表現慘淡，整體氣氛低迷。",
-      "大市成交額錄得HK$988億，量能偏縮，顯示投資者觀望態度濃厚。",
-      "南向資金淨流入HK$37億，連續3日湧入，為市場提供穀定支撐。",
-      "期權行使價牆顯示Put 17,600及Call 28,000，隱含市場預期。",
-      "下跌股數遠超上升，市場風險偏好低迷，短期調整壓力顯著加劇中。"
+      "恒指收跌1.29%至24,949點，跌破二萬五心理關口",
+      "下跌股數達78家，上升僅16家，市場廣度極弱",
+      "大市成交縮至HK$105.9億，買盤動力不足",
+      "北水連續3日淨流入累計HK$3.7億，逢低吸納",
+      "期權Put牆位於17,600點，下行對沖需求偏高",
+      "Call牆位於28,000點，上行空間短期受限"
     ],
     "en": [
-      "HSI closed at 24,917.76, down 1.41%, market under pressure.",
-      "Breadth extremely weak, only 13 stocks rose, 80 fell.",
-      "Turnover HK$98.8B, volume contracted, investors cautious.",
-      "Southbound net inflow HK$3.7B, 3-day streak, supports market.",
-      "Options wall at Put 17,600 and Call 28,000, implied volatility.",
-      "Declining stocks far exceed risers, risk appetite low, pressure."
+      "HSI fell 1.29% to 24,949, breaking below the 25,000 psychological level",
+      "Breadth deteriorated sharply with 78 declines vs only 16 advances",
+      "Turnover shrank to HK$105.9B, signaling weak buying momentum",
+      "Southbound net inflows of HK$3.7B marked a 3-day consecutive streak",
+      "Put wall at 17,600 indicates elevated downside hedging demand",
+      "Call wall at 28,000 caps near-term upside potential"
     ]
   },
   "reports": [
     {
-      "zhT": "恒生指數技術走勢分析",
-      "enT": "HSI Technical Trend Analysis",
-      "zhA": "恒生指數收報24,917點，跌1.41%，市場廣度極弱，上升僅13家，下跌80家，顯示短期調整壓力大。",
-      "enA": "HSI closed at 24,917.76, down 1.41%, with extremely weak breadth of 13 up and 80 down, indicating significant short-term correction pressure.",
+      "zhT": "恒指失守二萬五關口，技術面偏弱",
+      "enT": "HSL Breaks Below 25,000 as Technicals Weaken",
+      "zhA": "恒指跌1.29%收報24,949點，市場廣度極弱，78家下跌僅16家上升。成交萎縮反映買盤謹慎，短期技術面承壓，需關注下方支撐能否守住。",
+      "enA": "HSI declined 1.29% to close at 24,949 with extremely weak breadth of 78 declines vs 16 advances. Shrinking turnover signals cautious buying, and near-term technical pressure mounts as support levels come into focus.",
       "tags": {
         "zh": [
           "技術分析",
-          "市場廣度",
-          "調整壓力"
+          "市場廣度"
         ],
         "en": [
-          "Technical Analysis",
-          "Market Breadth",
-          "Correction Pressure"
+          "Technical",
+          "Breadth"
         ]
       },
       "sent": "bear",
@@ -43,20 +41,18 @@
       "read": 6
     },
     {
-      "zhT": "南向資金流向與支撐",
-      "enT": "Southbound Capital Flows and Support",
-      "zhA": "北水淨流入HK$37億，連續3日湧入，為市場提供穀定支撐，但大市成交額僅HK$988億，量能偏縮。",
-      "enA": "Southbound net inflow reached HK$3.7B, a 3-day streak, providing stable support to the market, but turnover was only HK$98.8B, indicating contracted volume.",
+      "zhT": "北水連續三日淨流入，逢低吸納態度明確",
+      "enT": "Southbound Inflows Streak at 3 Days, Buying on Dips",
+      "zhA": "南向資金淨流入HK$3.7億，連續第三日錄得淨買入。儘管大市下跌，內地資金仍維持逢低佈局姿態，提供一定底部支撐訊號。",
+      "enA": "Southbound capital recorded HK$3.7B net inflow, the third consecutive day of net buying. Despite market weakness, mainland investors maintain a dip-buying stance, providing a modest floor signal.",
       "tags": {
         "zh": [
           "南向資金",
-          "淨流入",
-          "成交量"
+          "資金流向"
         ],
         "en": [
-          "Southbound Capital",
-          "Net Inflow",
-          "Turnover"
+          "Southbound",
+          "Flows"
         ]
       },
       "sent": "bull",
@@ -66,20 +62,18 @@
       "read": 6
     },
     {
-      "zhT": "期權牆與隱含波動分析",
-      "enT": "Options Wall and Implied Volatility Analysis",
-      "zhA": "期權行使價牆顯示Put 17,600及Call 28,000，隱含市場預期大幅波動，投資者應關注風險。",
-      "enA": "The options wall shows Put 17,600 and Call 28,000, implying market expectations of significant volatility, investors should monitor risks.",
+      "zhT": "期權牆顯示上下兩難，短期維持區間震盪",
+      "enT": "Options Walls Suggest Range-Bound, Upside and Downside Both Capped",
+      "zhA": "Put牆17,600與Call牆28,000形成寬幅區間，反映市場對後市方向分歧顯著。當前指數位置上下空間均受限，短期或維持區間整理格局。",
+      "enA": "The put wall at 17,600 and call wall at 28,000 form a wide range, reflecting significant market disagreement on direction. With the index sandwiched between both walls, near-term trading likely remains range-bound.",
       "tags": {
         "zh": [
           "期權",
-          "隱含波動",
-          "風險"
+          "區間震盪"
         ],
         "en": [
           "Options",
-          "Implied Volatility",
-          "Risk"
+          "Range-bound"
         ]
       },
       "sent": "caut",
