@@ -11,19 +11,19 @@
   "usdhkd": 7.8423,
   "usdcnh": 6.7078,
   "gold": {
-    "v": 4457.1,
-    "c": 0.9
+    "v": 4461.9,
+    "c": 1.0
   },
   "brent": {
-    "v": 101.03,
-    "c": -0.2
+    "v": 100.92,
+    "c": -0.3
   },
   "vix": {
     "v": 16.46,
     "c": 4.7
   },
   "dxy": {
-    "v": 98.73,
+    "v": 98.74,
     "c": -0.0
   },
   "short": 20.0,
@@ -50,181 +50,181 @@
     {
       "zh": "港股通核心資產",
       "en": "Core Stock Connect Assets",
-      "c": -0.3,
-      "tv": 22423472104.0,
+      "c": -0.32,
+      "tv": 26441467426.0,
       "leader": {
-        "c": "00762",
-        "zh": "CHINA UNICOM",
-        "en": "CHINA UNICOM",
-        "tv": 318209018.0
+        "c": "02628",
+        "zh": "中國人壽",
+        "en": "CHINA LIFE",
+        "tv": 622978833.0
       }
     },
     {
       "zh": "中國國有企業",
       "en": "Chinese SOEs",
-      "c": 0.05,
-      "tv": 15016552359.0,
+      "c": 0.02,
+      "tv": 17191465786.0,
       "leader": {
         "c": "00181",
-        "zh": "FUJIAN HOLDINGS",
+        "zh": "閩港控股",
         "en": "FUJIAN HOLDINGS",
-        "tv": 9000.0
+        "tv": 10800.0
       }
     },
     {
       "zh": "高股息",
       "en": "High Dividends",
-      "c": 0.43,
-      "tv": 8629321013.0,
+      "c": 0.38,
+      "tv": 9722910159.0,
       "leader": {
         "c": "01888",
-        "zh": "KB LAMINATES",
+        "zh": "建滔積層板",
         "en": "KB LAMINATES",
-        "tv": 2389147201.0
+        "tv": 2542014707.0
       }
     },
     {
       "zh": "半導體",
       "en": "Semiconductors",
-      "c": -0.56,
-      "tv": 5015829397.0,
+      "c": -0.78,
+      "tv": 5710655939.0,
       "leader": {
         "c": "03625",
-        "zh": "FOURSEMI",
+        "zh": "傅里葉",
         "en": "FOURSEMI",
-        "tv": 25158065.0
+        "tv": 65612685.0
       }
     },
     {
       "zh": "數據儲存概念",
       "en": "Data storage concept",
-      "c": 1.03,
-      "tv": 4206448331.0,
+      "c": 0.81,
+      "tv": 4704463076.0,
       "leader": {
         "c": "09976",
-        "zh": "LONGSYS",
+        "zh": "江波龍",
         "en": "LONGSYS",
-        "tv": 220467916.0
-      }
-    },
-    {
-      "zh": "PCB概念",
-      "en": "PCB concept",
-      "c": -0.06,
-      "tv": 3659053711.0,
-      "leader": {
-        "c": "01888",
-        "zh": "KB LAMINATES",
-        "en": "KB LAMINATES",
-        "tv": 2389147201.0
+        "tv": 222809762.0
       }
     },
     {
       "zh": "5G",
       "en": "5G",
-      "c": 0.45,
-      "tv": 3415758836.0,
+      "c": 0.38,
+      "tv": 3720607749.0,
       "leader": {
         "c": "01300",
-        "zh": "TRIGIANT",
+        "zh": "俊知集團",
         "en": "TRIGIANT",
-        "tv": 18163090.0
+        "tv": 19179680.0
       }
     },
     {
       "zh": "巴以衝突",
       "en": "Israel-Palestine Conflict",
-      "c": 0.34,
-      "tv": 2935456301.0,
+      "c": 0.43,
+      "tv": 3280988815.0,
       "leader": {
         "c": "02883",
-        "zh": "CHINA OILFIELD",
+        "zh": "中海油田服務",
         "en": "CHINA OILFIELD",
-        "tv": 247149162.0
+        "tv": 259372511.0
       }
     },
     {
       "zh": "中國大陸銀行",
       "en": "China Mainland Banks",
-      "c": 0.54,
-      "tv": 2634380564.0,
+      "c": 0.44,
+      "tv": 3056818658.0,
       "leader": {
         "c": "01963",
-        "zh": "BCQ",
+        "zh": "重慶銀行",
         "en": "BCQ",
-        "tv": 14369367.0
+        "tv": 15110612.0
+      }
+    },
+    {
+      "zh": "小米生態系統",
+      "en": "Xiaomi Ecosystem",
+      "c": -0.67,
+      "tv": 2445918772.0,
+      "leader": {
+        "c": "00833",
+        "zh": "華訊",
+        "en": "ALLTRONICS",
+        "tv": 240180.0
       }
     },
     {
       "zh": "石油",
       "en": "Petroleum",
       "c": 0.76,
-      "tv": 1978246090.0,
+      "tv": 2212673835.0,
       "leader": {
         "c": "02883",
-        "zh": "CHINA OILFIELD",
+        "zh": "中海油田服務",
         "en": "CHINA OILFIELD",
-        "tv": 247149162.0
+        "tv": 259372511.0
       }
     },
     {
       "zh": "液冷",
       "en": "Liquid cooling",
       "c": -0.72,
-      "tv": 1853099061.0,
+      "tv": 2177404021.0,
       "leader": {
         "c": "01688",
-        "zh": "LINGYI ITECH",
+        "zh": "領益智造",
         "en": "LINGYI ITECH",
-        "tv": 214642586.0
+        "tv": 245492586.0
       }
     },
     {
       "zh": "石油與天然氣",
       "en": "Oil & Gas",
-      "c": 0.75,
-      "tv": 1726308449.0,
+      "c": 0.76,
+      "tv": 1945544777.0,
       "leader": {
         "c": "01555",
-        "zh": "MIE HOLDINGS",
+        "zh": "ＭＩ能源",
         "en": "MIE HOLDINGS",
-        "tv": 3923568.0
+        "tv": 4045004.0
       }
     },
     {
       "zh": "大灣區",
       "en": "Greater Bay Area",
-      "c": -0.39,
-      "tv": 1611062174.0,
+      "c": -0.52,
+      "tv": 1773471247.0,
       "leader": {
-        "c": "03883",
-        "zh": "CHINA AOYUAN",
-        "en": "CHINA AOYUAN",
-        "tv": 55171.0
+        "c": "01233",
+        "zh": "時代中國控股",
+        "en": "TIMES CHINA",
+        "tv": 378806.0
       }
     },
     {
       "zh": "一帶一路倡議",
       "en": "Belt & Road Initiative",
-      "c": -0.45,
-      "tv": 1333193520.0,
+      "c": -0.38,
+      "tv": 1565434223.0,
       "leader": {
         "c": "00857",
-        "zh": "PETROCHINA",
+        "zh": "中國石油股份",
         "en": "PETROCHINA",
-        "tv": 551207466.0
+        "tv": 646964406.0
       }
     },
     {
       "zh": "世界盃概念股",
       "en": "World Cup concept stocks",
-      "c": -0.3,
-      "tv": 1238863923.0,
+      "c": -0.26,
+      "tv": 1350869450.0,
       "leader": {
         "c": "00941",
-        "zh": "CHINA MOBILE",
+        "zh": "中國移動",
         "en": "CHINA MOBILE",
-        "tv": 359374845.0
+        "tv": 403570379.0
       }
     }
   ],
