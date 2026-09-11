@@ -2,65 +2,61 @@
   "score": 25,
   "lines": {
     "zh": [
-      "恒指收跌0.60%报24,805点，市场广度偏弱，下跌70家对上升25家。",
-      "大市成交额约196亿港元，交投偏淡，反映投资者观望情绪较浓。",
-      "北水连续4个交易日净流入，南向资金持续为港股市场提供支撑。",
-      "期权Put墙位于17,600点水平，指数下方支撑预期较为明确。",
-      "期权Call墙位于28,000点，上方阻力明显，短期突破难度较大。",
-      "下跌家数远超上升家数，短期市场承压格局尚未改善。"
+      "恒生指數今日收報24,805.63點，較前日下跌0.60%，大市氣氛偏淡。",
+      "今日市場廣度表現持續疲弱，上升股份僅24家，下跌股份卻高達70家。",
+      "大市全日成交額錄得HK$228.4億，量能偏低反映投資者持觀望態度。",
+      "北水已連續4個交易日錄得淨流入，累計金額達HK$4.5B，顯示南向資金持續流入。",
+      "期權牆顯示Put行使價17,600點，Call行使價28,000點，隱含波幅分化。",
+      "恒指現處於期權牆Put與Call之間，短期風險偏好受限，須留意下方支撐力度。"
     ],
     "en": [
-      "HSI fell 0.60% to close at 24,805, breadth weak with 70 down vs 25 up.",
-      "Turnover around HK$196.1B, light trading reflects investor caution.",
-      "Southbound net inflow marks a 4-day streak, continuously supporting HK stocks.",
-      "Put wall at 17,600 suggests strong downside support expectations.",
-      "Call wall at 28,000 indicates significant overhead resistance ahead.",
-      "Decliners far outnumber gainers, short-term pressure persists."
+      "HSI closed at 24,805.63, down 0.60%, market sentiment turned cautious.",
+      "Market breadth weakened with only 24 gainers versus 70 losers.",
+      "Turnover reached HK$228.4B, reflecting low trading volume and caution.",
+      "Southbound net inflows totaled HK$4.5B over 4 days, showing sustained buying interest.",
+      "Options wall shows Put at 17,600 and Call at 28,000, reflecting skewed hedging.",
+      "HSI trapped between option strikes, short-term risk appetite constrained."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指窄幅回调，广度疲弱暗示短期承压",
-      "enT": "HSI Edges Lower, Weak Breadth Signals Short-Term Pressure",
-      "zhA": "恒指收跌0.60%报24,805点，市场广度极弱，上升仅25家而下跌达70家，空头主导格局明显。期权墙显示下方17,600有支撑、上方28,000阻力较大，指数短期或维持区间震荡整理。",
-      "enA": "HSI declined 0.60% to 24,805, with extremely weak breadth of 25 gainers versus 70 losers, indicating bearish dominance. The options wall shows support at 17,600 and resistance at 28,000, suggesting the index may consolidate within this range in the near term.",
+      "zhT": "恒指技術走勢分析",
+      "enT": "HSI Technical Trend Analysis",
+      "zhA": "恒生指數收報24,805.63點，下跌0.60%，市場廣度偏弱，上升股份僅24家。指數處於期權牆之間，短期走勢受制於上方阻力與下方支撐。技術面顯示市場處於調整階段，需關注後續量能變化。",
+      "enA": "The HSI closed at 24,805.63, down 0.60%, with weak market breadth as only 24 stocks advanced. The index is trapped between option strikes, with short-term movement constrained by overhead resistance and underlying support. Technical indicators suggest a consolidation phase, warranting close monitoring of volume dynamics.",
       "tags": {
         "zh": [
-          "恒指",
-          "技术面",
-          "市场广度",
-          "区间震荡"
+          "技術分析",
+          "市場廣度",
+          "恒生指數"
         ],
         "en": [
-          "HSI",
-          "Technicals",
-          "Breadth",
-          "Range-bound"
+          "Technical Analysis",
+          "Market Breadth",
+          "HSI"
         ]
       },
-      "sent": "bear",
+      "sent": "neutral",
       "date": "2026-09-11",
       "model": "inclusionai/ling-3.0-flash-fin:free",
       "conf": 66,
       "read": 5
     },
     {
-      "zhT": "北水连续4日净流入，南向资金托底港股",
-      "enT": "Southbound Inflow Streak Continues, HK Mainland Capital Supports Market",
-      "zhA": "南向资金连续4个交易日净流入，单日净买入约45亿港元，内地资金持续加仓反映对港股当前估值的认可。北水支撑为市场提供底部韧性，但需关注后续流入能否延续。",
-      "enA": "Southbound capital recorded net inflows for the fourth consecutive day, with daily net buying of approximately HK$4.5B. Mainland investors' continued accumulation reflects valuation recognition of HK stocks, providing a floor for the market, though sustainability of inflows warrants monitoring.",
+      "zhT": "南向資金流向追蹤",
+      "enT": "Southbound Capital Flow Tracker",
+      "zhA": "北水已連續4個交易日錄得淨流入，累計達HK$4.5B，顯示南向資金對港股持續看好。儘管大市下跌，但南向資金逆勢流入，為市場提供一定支撐。投資者可關注後續資金動向是否延續。",
+      "enA": "Southbound capital has recorded net inflows for 4 consecutive trading days, totaling HK$4.5B, indicating sustained optimism toward HK stocks from mainland investors. Despite market declines, southbound flows moved counter-trend, providing underlying support. Investors should monitor whether this capital momentum continues.",
       "tags": {
         "zh": [
-          "南向资金",
+          "南向資金",
           "北水",
-          "资金流向",
-          "估值"
+          "資金流向"
         ],
         "en": [
-          "Southbound",
-          "Mainland Capital",
-          "Flows",
-          "Valuation"
+          "Southbound Capital",
+          "Northbound Flows",
+          "Capital Flows"
         ]
       },
       "sent": "bull",
@@ -70,25 +66,23 @@
       "read": 5
     },
     {
-      "zhT": "期权墙分化明显，上下区间界定短期波动范围",
-      "enT": "Options Wall Divergence Defines Short-Term Trading Range",
-      "zhA": "Put墙17,600与Call墙28,000形成逾万点区间，暗示市场预期短期波动有限。下方支撑较强但上方阻力明显，指数大概率在此区间内震荡整理，方向性突破仍需催化剂。",
-      "enA": "The Put wall at 17,600 and Call wall at 28,000 form a range of over 10,000 points, suggesting limited near-term volatility expectations. Strong downside support but clear overhead resistance imply the index will likely consolidate within this range, with directional breakout requiring a catalyst.",
+      "zhT": "期權牆與估值分析",
+      "enT": "Options Wall and Valuation Analysis",
+      "zhA": "期權牆顯示Put行使價17,600點，Call行使價28,000點，當前恒指位於兩者之間。下方Put牆較近，暗示市場對下行風險對沖需求較高。整體估值處於中性水平，短期波動風險需留意。",
+      "enA": "The options wall shows Put strike at 17,600 and Call strike at 28,000, with the HSI currently positioned between them. The closer Put wall suggests higher demand for downside protection. Overall valuation sits at neutral levels, with short-term volatility risks warranting attention.",
       "tags": {
         "zh": [
-          "期权",
-          "波动率",
-          "支撑阻力",
-          "区间"
+          "期權",
+          "估值",
+          "風險對沖"
         ],
         "en": [
           "Options",
-          "Volatility",
-          "Support/Resistance",
-          "Range"
+          "Valuation",
+          "Hedging Risk"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-09-11",
       "model": "inclusionai/ling-3.0-flash-fin:free",
       "conf": 74,
