@@ -2,38 +2,40 @@
   "score": 25,
   "lines": {
     "zh": [
-      "恒生指數收報24,807點，跌0.59%，市場觀望情緒濃厚。",
-      "市場廣度表現相當疲弱，上升30家下跌64家，空頭力量明顯佔據主導優勢。",
-      "大市成交額為HK$169.1B，整體資金參與度表現得較為平淡。",
-      "北水淨流入HK$4.5B，連續4日持續流入為大市提供穩定支撐。",
-      "期權行使價牆顯示Put 17,600及Call 28,000，形成明確的支撐與阻力。",
-      "短線市場風險偏好有所下移，投資者需留意下方支撐及上方阻力區間位置。"
+      "恒指收跌0.60%报24,805点，市场广度偏弱，下跌70家对上升25家。",
+      "大市成交额约196亿港元，交投偏淡，反映投资者观望情绪较浓。",
+      "北水连续4个交易日净流入，南向资金持续为港股市场提供支撑。",
+      "期权Put墙位于17,600点水平，指数下方支撑预期较为明确。",
+      "期权Call墙位于28,000点，上方阻力明显，短期突破难度较大。",
+      "下跌家数远超上升家数，短期市场承压格局尚未改善。"
     ],
     "en": [
-      "HSI closed at 24,807.91, down 0.59%, market sentiment cautious.",
-      "Market breadth weak with 30 up and 64 down, bears taking control.",
-      "Turnover reached HK$169.1B, showing average capital participation.",
-      "Southbound net inflow of HK$4.5B marks a 4-day streak, supporting.",
-      "Options wall shows Put 17,600 and Call 28,000, defining key levels.",
-      "Short-term risk appetite is declining, watch support and resistance."
+      "HSI fell 0.60% to close at 24,805, breadth weak with 70 down vs 25 up.",
+      "Turnover around HK$196.1B, light trading reflects investor caution.",
+      "Southbound net inflow marks a 4-day streak, continuously supporting HK stocks.",
+      "Put wall at 17,600 suggests strong downside support expectations.",
+      "Call wall at 28,000 indicates significant overhead resistance ahead.",
+      "Decliners far outnumber gainers, short-term pressure persists."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指技術走勢偏弱，短期面臨調整壓力",
-      "enT": "HSI Technical Trend Weak, Facing Short-term Correction Pressure",
-      "zhA": "恒生指數今日下跌0.59%，市場廣度顯示下跌家數遠多於上升家數，反映短期賣壓較重。指數在24,800點附近徘徊，需關注下方支撐是否有效。",
-      "enA": "The HSI fell 0.59% today, and market breadth shows significantly more declining stocks than advancing ones, indicating heavy short-term selling pressure. The index is hovering around 24,800, and attention must be paid to whether the underlying support remains effective.",
+      "zhT": "恒指窄幅回调，广度疲弱暗示短期承压",
+      "enT": "HSI Edges Lower, Weak Breadth Signals Short-Term Pressure",
+      "zhA": "恒指收跌0.60%报24,805点，市场广度极弱，上升仅25家而下跌达70家，空头主导格局明显。期权墙显示下方17,600有支撑、上方28,000阻力较大，指数短期或维持区间震荡整理。",
+      "enA": "HSI declined 0.60% to 24,805, with extremely weak breadth of 25 gainers versus 70 losers, indicating bearish dominance. The options wall shows support at 17,600 and resistance at 28,000, suggesting the index may consolidate within this range in the near term.",
       "tags": {
         "zh": [
-          "恒生指數",
-          "技術分析",
-          "市場廣度"
+          "恒指",
+          "技术面",
+          "市场广度",
+          "区间震荡"
         ],
         "en": [
           "HSI",
-          "Technical Analysis",
-          "Market Breadth"
+          "Technicals",
+          "Breadth",
+          "Range-bound"
         ]
       },
       "sent": "bear",
@@ -43,43 +45,47 @@
       "read": 5
     },
     {
-      "zhT": "北水持續淨流入，連續四日提供資金支撐",
-      "enT": "Southbound Capital Continues Inflow, Providing Support for Four Consecutive Days",
-      "zhA": "北水淨流入達HK$4.5B，已連續4日呈現淨流入狀態，為大市提供一定的資金支撐。然而大市成交額僅HK$169.1B，顯示整體交投不算活躍。",
-      "enA": "Southbound net inflow reached HK$4.5B, showing net inflow for 4 consecutive days, providing some capital support for the market. However, the total turnover was only HK$169.1B, indicating that overall trading activity is not very active.",
+      "zhT": "北水连续4日净流入，南向资金托底港股",
+      "enT": "Southbound Inflow Streak Continues, HK Mainland Capital Supports Market",
+      "zhA": "南向资金连续4个交易日净流入，单日净买入约45亿港元，内地资金持续加仓反映对港股当前估值的认可。北水支撑为市场提供底部韧性，但需关注后续流入能否延续。",
+      "enA": "Southbound capital recorded net inflows for the fourth consecutive day, with daily net buying of approximately HK$4.5B. Mainland investors' continued accumulation reflects valuation recognition of HK stocks, providing a floor for the market, though sustainability of inflows warrants monitoring.",
       "tags": {
         "zh": [
+          "南向资金",
           "北水",
-          "南向資金",
-          "成交量"
+          "资金流向",
+          "估值"
         ],
         "en": [
           "Southbound",
-          "Southbound Capital",
-          "Turnover"
+          "Mainland Capital",
+          "Flows",
+          "Valuation"
         ]
       },
-      "sent": "neutral",
+      "sent": "bull",
       "date": "2026-09-11",
       "model": "inclusionai/ling-3.0-flash-fin:free",
       "conf": 74,
       "read": 5
     },
     {
-      "zhT": "期權牆顯示明確支撐阻力，隱含波動率或受限",
-      "enT": "Options Wall Shows Clear Support and Resistance, Implied Volatility May Be Capped",
-      "zhA": "期權行使價牆在Put 17,600及Call 28,000形成明確的支撐與阻力區間，限制了指數的波動空間。投資者可利用這些關鍵位進行風險管理。",
-      "enA": "The options wall at Put 17,600 and Call 28,000 forms clear support and resistance zones, limiting the index's volatility range. Investors can use these key levels for risk management.",
+      "zhT": "期权墙分化明显，上下区间界定短期波动范围",
+      "enT": "Options Wall Divergence Defines Short-Term Trading Range",
+      "zhA": "Put墙17,600与Call墙28,000形成逾万点区间，暗示市场预期短期波动有限。下方支撑较强但上方阻力明显，指数大概率在此区间内震荡整理，方向性突破仍需催化剂。",
+      "enA": "The Put wall at 17,600 and Call wall at 28,000 form a range of over 10,000 points, suggesting limited near-term volatility expectations. Strong downside support but clear overhead resistance imply the index will likely consolidate within this range, with directional breakout requiring a catalyst.",
       "tags": {
         "zh": [
-          "期權",
-          "行使價牆",
-          "風險管理"
+          "期权",
+          "波动率",
+          "支撑阻力",
+          "区间"
         ],
         "en": [
           "Options",
-          "Strike Wall",
-          "Risk Management"
+          "Volatility",
+          "Support/Resistance",
+          "Range"
         ]
       },
       "sent": "neutral",
