@@ -2,38 +2,36 @@
   "score": 35,
   "lines": {
     "zh": [
-      "恒指微跌0.08%收報24,896點，逾六成個股下跌，市場偏謹慎。",
-      "大市全日成交額錄得658億港元，量能偏低限制了指數的反彈空間。",
-      "北水連續第5日淨流入45億港元，南向資金延續逢低布局態勢。",
-      "期權行使價牆顯示Put 17,600及Call 28,000，隱含大幅波動預期。",
-      "市場廣度疲弱，上升僅27家對下跌67家，空頭主導短期走勢。",
-      "恒指在24,896點附近窄幅震盪，下方支撐與上方阻力均明顯。"
+      "恒生指數收報24,829點，全日跌0.35%，短線技術動能偏弱格局未變。",
+      "市場廣度極度疲弱，上升股份僅24家，下跌高達71家，個股普跌。",
+      "大市總成交額約HK$903億，量能維持中等水平，未見顯著放量跡象。",
+      "南向資金連續第5個交易日淨流入HK$4.5B，逢低吸納意願持續。",
+      "期權行使價牆Put 17,600與Call 28,000相距甚遠，隱含寬幅震盪區間。"
     ],
     "en": [
-      "HSI edged down 0.08% to close at 24,896.82, with over 60% stocks declining, signaling cautious sentiment.",
-      "Total market turnover was HK$65.8B, a relatively low volume that limits near-term upside momentum.",
-      "Southbound net inflows reached HK$4.5B for the fifth consecutive day, reflecting continued dip-buying.",
-      "Options walls at Put 17,600 and Call 28,000 imply the market expects significant range-bound movement.",
-      "Market breadth was weak with only 27 advancers against 67 decliners, bearish forces dominating.",
-      "HSI hovered near 24,896 in narrow range, with clear support and resistance levels evident."
+      "HSI closed at 24,829, down 0.35%, short-term technical momentum remains weak.",
+      "Market breadth extremely weak, only 24 stocks rose while 71 declined.",
+      "Total turnover at HK$90.3B, moderate volume with no significant expansion.",
+      "Southbound capital net inflow HK$4.5B for 5th straight day, dip-buying persists.",
+      "Options wall Put 17,600 vs Call 28,000 implies a wide implied trading range."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指窄幅整固 廣度偏弱待方向突破",
-      "enT": "HSI Consolidates in Narrow Range as Weak Breadth Awaits Directional Breakout",
-      "zhA": "恒指微跌0.08%收報24,896點，市場廣度極弱，27升67跌顯示空頭主導短期格局。成交658億偏低，量能不足制約反彈動力。指數在窄幅區間震盪，等待催化因素打破僵局。",
-      "enA": "HSI slipped 0.08% to close at 24,896.82, with market breadth extremely weak as only 27 stocks rose against 67 decliners. Turnover of HK$65.8B was subdued, limiting upside momentum. The index remains range-bound awaiting a directional catalyst.",
+      "zhT": "恒指窄幅收跌，技術面偏弱但未脫區間",
+      "enT": "HSI Edges Lower, Technicals Weak but Range-Bound",
+      "zhA": "恒指收跌0.35%至24,829點，跌幅有限但市場廣度極弱，71家下跌僅24家上升。指數仍處於近期區間內，短期支持位看17,600期權牆附近，上行阻力則在28,000水平。",
+      "enA": "The HSI closed down 0.35% at 24,829, a modest decline but market breadth was extremely weak with 71 losers versus 24 gainers. The index remains within its recent range, with near-term support around the 17,600 put wall and resistance at the 28,000 call level.",
       "tags": {
         "zh": [
-          "趨勢",
           "技術分析",
-          "市場廣度"
+          "市場廣度",
+          "區間震盪"
         ],
         "en": [
-          "Trend",
-          "Technicals",
-          "Market Breadth"
+          "Technical",
+          "Breadth",
+          "Range-bound"
         ]
       },
       "sent": "neutral",
@@ -43,20 +41,20 @@
       "read": 5
     },
     {
-      "zhT": "北水連續五日淨流入 逢低布局意願明確",
-      "enT": "Southbound Inflows Streak Five Straight Days, Signaling Clear Dip-Buying Intent",
-      "zhA": "南向資金單日淨買入45億港元，連續第五日流入，累計為市場提供支撐。儘管大市偏弱，南向資金延續逢低吸納策略，顯示對港股中長期估值信心未減。",
-      "enA": "Southbound capital net purchased HK$4.5B in a single day, marking the fifth consecutive day of inflows and providing cumulative support to the market. Despite broad weakness, southbound funds continued their dip-buying strategy, reflecting sustained confidence in Hong Kong equities' medium-to-long-term valuation.",
+      "zhT": "北水連續5日淨流入，逢低買盤提供支撐",
+      "enT": "Southbound Inflows Streak at 5 Days, Dip-Buying Supports Market",
+      "zhA": "北水連續第5日淨流入HK$4.5B，顯示內地資金持續逢低吸納。儘管大市偏弱，南向資金仍維持淨買入格局，為市場提供流動性支撐。累計流入規模反映內地投資者對港股中長期估值認可。",
+      "enA": "Southbound capital recorded net inflows for the 5th consecutive day at HK$4.5B, indicating mainland investors continue to buy on dips. Despite market weakness, southbound flows maintained a net buying pattern, providing liquidity support. The cumulative inflow reflects mainland investors' recognition of Hong Kong equities' medium-to-long-term valuation.",
       "tags": {
         "zh": [
+          "南向資金",
           "北水",
-          "資金流向",
-          "南向資金"
+          "資金流向"
         ],
         "en": [
           "Southbound",
-          "Capital Flows",
-          "Mainland Investors"
+          "Capital Flow",
+          "Mainland"
         ]
       },
       "sent": "bull",
@@ -66,23 +64,23 @@
       "read": 5
     },
     {
-      "zhT": "期權牆跨度寬幅 隱含大幅波動預期",
-      "enT": "Wide Options Wall Span Suggests Significant Volatility Expectations",
-      "zhA": "Put 17,600與Call 28,000形成約萬點寬幅區間，反映市場對後市方向存在顯著分歧。下方Put牆提供下行保護訊號，上方Call牆則顯示強阻力預期，整體氛圍偏謹慎。",
-      "enA": "The Put wall at 17,600 and Call wall at 28,000 form a roughly 10,000-point wide range, reflecting significant disagreement on market direction. The lower Put wall signals downside protection demand, while the upper Call wall indicates strong resistance expectations, resulting in an overall cautious tone.",
+      "zhT": "期權牆顯示寬幅區間，市場預期波動空間大",
+      "enT": "Options Wall Indicates Wide Range, Market Expects Large Price Swings",
+      "zhA": "期權行使價牆Put 17,600與Call 28,000相距甚遠，隱含市場預期指數將在寬幅區間內波動。當前恒指24,829點位於區間中段，短期方向待選擇。Put牆遠低於現價，顯示市場對下行風險有一定緩衝空間。",
+      "enA": "The options wall at Put 17,600 and Call 28,000 are far apart, implying the market expects the index to trade within a wide range. At the current 24,829 level, the HSI sits mid-range with direction yet to be confirmed. The put wall well below spot suggests some buffer against downside risk.",
       "tags": {
         "zh": [
           "期權",
-          "估值",
-          "隱含波動"
+          "隱含波動",
+          "估值區間"
         ],
         "en": [
           "Options",
-          "Valuation",
-          "Implied Volatility"
+          "Implied Vol",
+          "Valuation Range"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-09-15",
       "model": "inclusionai/ling-3.0-flash-fin:free",
       "conf": 70,
