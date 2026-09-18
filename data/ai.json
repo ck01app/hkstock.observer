@@ -2,37 +2,35 @@
   "score": 75,
   "lines": {
     "zh": [
-      "恒指收報24,801點升0.80%，多頭格局延續。",
-      "上升65家對下跌29家，市場廣度偏多格局明確。",
-      "大市成交HK$125.9億，量能溫和配合漲勢。",
-      "北水連續8日淨流入，累計支撐港股買氣。",
-      "期權牆Put 17,600/Call 28,000，顯示區間預期。",
-      "下方17,600有Put支撐，上方28,000為Call阻力。"
+      "恒生指數收報24,829.64點，全日升幅達0.92%，大盤走勢穩健",
+      "市場廣度表現正面，上升69家下跌26家，無平盤個股",
+      "北水淨流入達34億港元，已連續8個交易日維持淨買入",
+      "大市成交額約1520億港元，交投活躍度保持良好水平",
+      "期權行使價牆顯示Put 17,600與Call 28,000為關鍵支撐阻力位",
+      "恒指站穩24,800點上方，短期技術面偏向多頭格局"
     ],
     "en": [
-      "HSI closed at 24,801, up 0.80%, bullish trend continues.",
-      "65 stocks rose vs 29 fell, breadth strongly favors bulls.",
-      "Turnover HK$125.9B, moderate volume supports the rally.",
-      "Southbound net inflows streak at 8 days, supporting HK stocks.",
-      "Options wall Put 17,600/Call 28,000 signals range-bound outlook.",
-      "Put support at 17,600, Call resistance at 28,000 frame the range."
+      "HSI closed at 24,829.64, gaining 0.92%, overall market tone remains firm",
+      "Market breadth positive with 69 advancers versus 26 decliners, no flat stocks",
+      "Southbound net inflow of HK$3.4B marks the 8th consecutive day of buying",
+      "Total market turnover reached HK$152.0B, maintaining active trading levels",
+      "Options wall shows Put at 17,600 and Call at 28,000 as key support-resistance",
+      "HSI holds above 24,800 level, short-term technical bias favors bulls"
     ]
   },
   "reports": [
     {
-      "zhT": "恒指技術面偏多，廣度支撐上漲格局",
-      "enT": "HSI Technicals Bullish, Breadth Supports Uptrend",
-      "zhA": "恒指收報24,801點升0.80%，上升65家對下跌29家，廣度強勁。短期趨勢偏多，均線系統呈多頭排列。",
-      "enA": "HSI closed at 24,801, up 0.80%, with 65 stocks rising vs 29 falling. Breadth is strong, suggesting the short-term trend remains bullish.",
+      "zhT": "恒指技術面偏多，短期趨勢向上",
+      "enT": "HSI Technicals Turn Bullish, Short-Term Trend Upward",
+      "zhA": "恒指收報24,829點，升0.92%，站穩24,800關口。市場廣度理想，上升69家對下跌26家，顯示多頭主導。短期技術面偏多，上方留意期權Call 28,000阻力。",
+      "enA": "HSI closed at 24,829, up 0.92%, holding above the 24,800 level. Market breadth is healthy with 69 advancers versus 26 decliners, indicating bull dominance. Short-term technical bias favors upside, with the Call wall at 28,000 as overhead resistance.",
       "tags": {
         "zh": [
-          "技術面",
-          "趨勢",
-          "恒指"
+          "技術分析",
+          "恒生指數"
         ],
         "en": [
-          "Technicals",
-          "Trend",
+          "Technical",
           "HSI"
         ]
       },
@@ -43,20 +41,18 @@
       "read": 6
     },
     {
-      "zhT": "北水連續8日淨流入，資金持續湧入港股",
-      "enT": "Southbound Inflows Streak at 8 Days, Capital Keeps Pouring In",
-      "zhA": "北水淨流入HK$3.4億，連續8日累計支撐港股。內地資金持續配置港股，反映對中資股估值認可。",
-      "enA": "Southbound net inflow of HK$3.4B marks an 8-day streak supporting the market. Mainland capital continues to allocate to HK stocks, reflecting valuation recognition.",
+      "zhT": "北水連續8日淨流入，資金面持續支撐",
+      "enT": "Southbound Inflow Streak Continues, Capital Flows Supportive",
+      "zhA": "北水淨流入HK$3.4B，連續8日維持淨買入，顯示內地資金持續配置港股。資金面延續強勁，為市場提供穩定支撐，有利後市表現。",
+      "enA": "Southbound net inflow reached HK$3.4B, marking the 8th consecutive day of net buying, indicating sustained mainland capital allocation into HK stocks. The persistent inflow provides stable market support and favors further upside.",
       "tags": {
         "zh": [
-          "北水",
-          "資金流向",
-          "港股通"
+          "南向資金",
+          "資金流向"
         ],
         "en": [
           "Southbound",
-          "Capital Flow",
-          "HK Stock Connect"
+          "Flows"
         ]
       },
       "sent": "bull",
@@ -66,23 +62,21 @@
       "read": 4
     },
     {
-      "zhT": "期權牆顯示區間預期，上下風險並存",
-      "enT": "Options Wall Indicates Range-Bound Expectations, Risks on Both Sides",
-      "zhA": "Put牆17,600與Call牆28,000形成寬幅區間，隱含市場預期短期波動有限。下方支撐與上方阻力均較遠，需關注突破風險。",
-      "enA": "Put wall at 17,600 and Call wall at 28,000 form a wide range, implying limited near-term volatility expectations. Both support and resistance are far, requiring attention to breakout risks.",
+      "zhT": "期權牆顯示上下方關鍵位，估值區間明確",
+      "enT": "Options Wall Defines Key Levels, Valuation Range Clear",
+      "zhA": "期權Put牆位於17,600，Call牆位於28,000，界定當前估值區間。恒指現價處於區間中段，上下行空間均衡，短期維持區間震盪格局。",
+      "enA": "The Put wall sits at 17,600 and the Call wall at 28,000, defining the current valuation range. HSI is trading in the mid-range, with balanced upside and downside potential, suggesting a short-term range-bound pattern.",
       "tags": {
         "zh": [
           "期權",
-          "風險",
           "估值"
         ],
         "en": [
           "Options",
-          "Risk",
           "Valuation"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-09-18",
       "model": "inclusionai/ling-3.0-flash-fin:free",
       "conf": 78,
