@@ -11,65 +11,221 @@
   "usdhkd": 7.8452,
   "usdcnh": 6.7075,
   "gold": {
-    "v": 4396.5,
-    "c": 0.2
+    "v": 4386.7,
+    "c": -0.0
   },
   "brent": {
-    "v": 103.91,
-    "c": -1.8
+    "v": 104.08,
+    "c": -1.7
   },
   "vix": {
     "v": 15.44,
     "c": -12.8
   },
   "dxy": {
-    "v": 100.23,
-    "c": -0.1
+    "v": 100.22,
+    "c": 0.0
   },
   "short": 21.0,
   "sbT": 33.6,
   "sbY": 321.3,
   "perf": {
     "HSI": {
-      "m1": -3.0,
-      "m3": 0.9,
-      "ytd": -6.1
+      "m1": -2.8,
+      "m3": 1.2,
+      "ytd": -5.9
     },
     "HSTECH": {
-      "m1": -7.6,
-      "m3": -7.1,
-      "ytd": -24.5
+      "m1": -7.0,
+      "m3": -6.6,
+      "ytd": -24.1
     },
     "HSCEI": {
-      "m1": -3.2,
-      "m3": -0.5,
-      "ytd": -10.5
+      "m1": -2.9,
+      "m3": -0.2,
+      "ytd": -10.3
     }
   },
   "sectors": [
     {
-      "zh": "資訊科技",
-      "en": "Info Tech",
-      "w": 25,
-      "c": 1.8
+      "zh": "人工智能",
+      "en": "Artificial Intelligence",
+      "c": 1.16,
+      "tv": 22397245530.0,
+      "leader": {
+        "c": "00600",
+        "zh": "愛芯元智",
+        "en": "AXERA",
+        "tv": 32320526.0
+      }
     },
     {
-      "zh": "金融業",
-      "en": "Financials",
-      "w": 28,
-      "c": -0.4
+      "zh": "AI應用概念股",
+      "en": "AI applications stocks",
+      "c": 0.98,
+      "tv": 12490204599.0,
+      "leader": {
+        "c": "00100",
+        "zh": "MINIMAX-W",
+        "en": "MINIMAX-W",
+        "tv": 1449089643.0
+      }
     },
     {
-      "zh": "能源",
-      "en": "Energy",
-      "w": 6,
-      "c": 0.6
+      "zh": "OpenClaw概念股",
+      "en": "OpenClaw Concept Stocks",
+      "c": 0.97,
+      "tv": 10377311694.0,
+      "leader": {
+        "c": "00100",
+        "zh": "MINIMAX-W",
+        "en": "MINIMAX-W",
+        "tv": 1449089643.0
+      }
     },
     {
-      "zh": "地產建築",
-      "en": "Properties",
-      "w": 8,
-      "c": -0.8
+      "zh": "AI相關新股",
+      "en": "AI-related newly listed stocks",
+      "c": 3.6,
+      "tv": 7436364558.0,
+      "leader": {
+        "c": "00600",
+        "zh": "愛芯元智",
+        "en": "AXERA",
+        "tv": 32320526.0
+      }
+    },
+    {
+      "zh": "手機產業鏈",
+      "en": "Mobile phone industrial chain",
+      "c": 1.52,
+      "tv": 5100915133.0,
+      "leader": {
+        "c": "00992",
+        "zh": "聯想集團",
+        "en": "LENOVO GROUP",
+        "tv": 1443764177.0
+      }
+    },
+    {
+      "zh": "創新藥",
+      "en": "Innovative drug",
+      "c": 1.5,
+      "tv": 4790593608.0,
+      "leader": {
+        "c": "02228",
+        "zh": "晶泰控股",
+        "en": "XTALPI",
+        "tv": 395029705.0
+      }
+    },
+    {
+      "zh": "港交所第二上市",
+      "en": "HKEX Secondary Listings",
+      "c": 1.41,
+      "tv": 4755080959.0,
+      "leader": {
+        "c": "09688",
+        "zh": "再鼎醫藥",
+        "en": "ZAI LAB",
+        "tv": 47857672.0
+      }
+    },
+    {
+      "zh": "雲端運算",
+      "en": "Cloud Computing",
+      "c": 0.89,
+      "tv": 4684781186.0,
+      "leader": {
+        "c": "00596",
+        "zh": "浪潮數字企業",
+        "en": "INSPUR DIGI ENT",
+        "tv": 526952.0
+      }
+    },
+    {
+      "zh": "半導體",
+      "en": "Semiconductors",
+      "c": 2.86,
+      "tv": 4369562270.0,
+      "leader": {
+        "c": "00600",
+        "zh": "愛芯元智",
+        "en": "AXERA",
+        "tv": 32320526.0
+      }
+    },
+    {
+      "zh": "遠端工作",
+      "en": "Remote Work",
+      "c": 1.04,
+      "tv": 4306401125.0,
+      "leader": {
+        "c": "09988",
+        "zh": "阿里巴巴－Ｗ",
+        "en": "BABA-W",
+        "tv": 2330927351.0
+      }
+    },
+    {
+      "zh": "穩定幣概念股",
+      "en": "Stablecoin Stocks",
+      "c": 1.95,
+      "tv": 3121568471.0,
+      "leader": {
+        "c": "03887",
+        "zh": "HASHKEY HLDGS",
+        "en": "HASHKEY HLDGS",
+        "tv": 5229134.0
+      }
+    },
+    {
+      "zh": "生物科技",
+      "en": "Biotechnology",
+      "c": 1.28,
+      "tv": 3118726357.0,
+      "leader": {
+        "c": "01548",
+        "zh": "金斯瑞生物科技",
+        "en": "GENSCRIPT BIO",
+        "tv": 872784876.0
+      }
+    },
+    {
+      "zh": "近期IPO",
+      "en": "Recent IPOs",
+      "c": 1.56,
+      "tv": 2915534703.0,
+      "leader": {
+        "c": "07630",
+        "zh": "英派藥業－Ｂ",
+        "en": "IMPACT THERAP-B",
+        "tv": 142224708.0
+      }
+    },
+    {
+      "zh": "螞蟻集團生態系統",
+      "en": "Ant Group Ecosystem",
+      "c": 2.77,
+      "tv": 2906974953.0,
+      "leader": {
+        "c": "02628",
+        "zh": "中國人壽",
+        "en": "CHINA LIFE",
+        "tv": 397204930.0
+      }
+    },
+    {
+      "zh": "CRO",
+      "en": "CRO",
+      "c": 1.91,
+      "tv": 2566088109.0,
+      "leader": {
+        "c": "06127",
+        "zh": "昭衍新藥",
+        "en": "JOINN",
+        "tv": 159281682.0
+      }
     }
   ],
   "us3": {
