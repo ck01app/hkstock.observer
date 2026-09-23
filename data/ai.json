@@ -2,36 +2,36 @@
   "score": 35,
   "lines": {
     "zh": [
-      "恒指收跌0.74%報24,901點，失守25,000心理關口。",
-      "下跌股數54家多於上升40家，市場內部動力不足。",
-      "北水淨流入127億連續11日，資金面持續提供支撐。",
-      "大市成交667億，量能偏低反映觀望情緒。",
-      "期權牆Put 17,600/Call 28,000，隱含波動區間寬。",
-      "跌市加上廣度偏弱，短期風險偏好下降。"
+      "恒生指數今日收報24884.08點，跌幅達0.81%，反映投資者態度審慎。",
+      "市場廣度表現疲弱，上升股份僅31家，下跌股份達57家，空頭主導。",
+      "大市成交額為926億港元，量能未能有效放大，對後市支撐力度有限。",
+      "北水淨流入127億港元，已連續11日流入，為市場提供持續資金支撐。",
+      "期權行使價牆顯示Put 17600與Call 28000，隱含下方支撐與上方阻力。",
+      "下跌股數遠超上升股數，短期風險偏好下降，須防範大盤回調壓力。"
     ],
     "en": [
-      "HSI fell 0.74% to 24,901, losing the 25,000 psychological level.",
-      "Decliners outnumbered advancers 54 to 40, showing weak internal momentum.",
-      "Southbound net inflow HK$12.7B for 11 straight days, providing support.",
-      "Turnover HK$66.7B, relatively low volume reflecting cautious sentiment.",
-      "Options wall Put 17,600/Call 28,000, implying wide volatility range.",
-      "Decline with weak breadth, short-term risk appetite declining."
+      "The HSI closed at 24884.08, down 0.81%, reflecting a soft market and cautious investors.",
+      "Market breadth is weak with 31 stocks rising and 57 falling, indicating bears are dominating.",
+      "Turnover stands at HK$92.6 billion, lacking volume expansion and providing limited support.",
+      "Southbound net inflow reached HK$12.7 billion, marking an 11-day streak that supports the market.",
+      "The options wall shows Put 17600 and Call 28000, implying support below and resistance above.",
+      "Declining stocks far outnumber advancing ones, risk appetite is dropping and pullback risk rises."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指技術走勢偏弱",
-      "enT": "HSI Technicals Turn Weak",
-      "zhA": "恒指失守25,000點關口，短期走勢轉趨保守。下跌股數多於上升，顯示市場內部動力不足。",
-      "enA": "HSI lost the 25,000 level, short-term outlook turning cautious. Decliners outnumbered advancers, showing weak internal momentum.",
+      "zhT": "恒指技術走勢偏軟",
+      "enT": "HSI Technical Trend Weakens",
+      "zhA": "恒生指數今日下跌0.81%，市場廣度極差，上升股份遠少於下跌股份。成交額未能放大，顯示買盤不足，短期技術面承壓。",
+      "enA": "The HSI fell 0.81% today with poor market breadth, as advancing stocks far lagged decliners. Turnover lacked expansion, indicating insufficient buying pressure and short-term technical stress.",
       "tags": {
         "zh": [
           "技術分析",
-          "恒指走勢"
+          "市場廣度"
         ],
         "en": [
-          "Technicals",
-          "HSI Trend"
+          "Technical Analysis",
+          "Market Breadth"
         ]
       },
       "sent": "bear",
@@ -41,18 +41,18 @@
       "read": 5
     },
     {
-      "zhT": "北水持續流入提供支撐",
-      "enT": "Southbound Inflows Provide Support",
-      "zhA": "北水連續11日淨流入累計支撐港股，資金面偏強。儘管大市下跌，但南向資金持續吸納。",
-      "enA": "Southbound net inflows for 11 days cumulatively support HK stocks, capital flow strong. Despite market decline, southbound funds continue to accumulate.",
+      "zhT": "南向資金持續湧入",
+      "enT": "Southbound Capital Continues Inflow",
+      "zhA": "北水淨流入達127億港元，已連續11日錄得淨流入。儘管大市下跌，但南向資金持續買入，為港股提供了一定的資金面支撐。",
+      "enA": "Southbound net inflow reached HK$12.7 billion, marking an 11-day streak. Despite the market decline, continuous southbound buying provides a degree of capital support for Hong Kong stocks.",
       "tags": {
         "zh": [
-          "資金流向",
-          "北水"
+          "南向資金",
+          "資金流向"
         ],
         "en": [
-          "Capital Flows",
-          "Southbound"
+          "Southbound Capital",
+          "Capital Flows"
         ]
       },
       "sent": "bull",
@@ -62,10 +62,10 @@
       "read": 6
     },
     {
-      "zhT": "期權牆顯示波動區間寬",
-      "enT": "Options Wall Indicates Wide Volatility Range",
-      "zhA": "Put 17,600與Call 28,000形成寬幅區間，隱含市場預期波動。成交偏低反映觀望情緒濃厚。",
-      "enA": "Put 17,600 and Call 28,000 form a wide range, implying market expects volatility. Low turnover reflects strong wait-and-see sentiment.",
+      "zhT": "期權牆顯示區間震盪",
+      "enT": "Options Wall Indicates Range-Bound Trading",
+      "zhA": "期權行使價牆顯示下方Put 17600與上方Call 28000，隱含市場預期指數在短期內將於此區間內震盪，估值面缺乏突破催化劑。",
+      "enA": "The options wall shows Put 17600 below and Call 28000 above, implying the market expects the index to oscillate within this range short-term, with valuation lacking a breakout catalyst.",
       "tags": {
         "zh": [
           "期權",
