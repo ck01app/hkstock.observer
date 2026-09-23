@@ -1,92 +1,92 @@
 {
-  "score": 35,
+  "score": 55,
   "lines": {
     "zh": [
-      "恒指收報25,087.75點，升0.18%，指數靠穩但升幅溫和。",
-      "市場廣度偏弱，上升28家、下跌61家，指數升勢未獲個股全面配合。",
-      "大市成交HK$249.2B，量能未見明顯放大，上升動能仍需觀察。",
-      "北水淨流入HK$12.7B，連續11日淨買入，南向資金持續提供支撐。",
-      "期權行使價牆為Put 17,600／Call 28,000，兩端距現貨甚遠，短線缺乏近價牽引。",
-      "指數與廣度背馳，若北水流向逆轉，回調風險值得留意。"
+      "恒生指數收報25,064.84點，微跌0.09%，全日盤面幾近平收。",
+      "市場廣度偏多，上升37家多於下跌27家，多空力量大致均衡。",
+      "大市成交僅HK$24億，量能偏低顯示觀望氣氛濃厚。",
+      "北水連續11日淨流入達HK$12.7億，資金持續支撐港股。",
+      "期權行使價牆顯示Put 17,600與Call 28,000形成寬幅防線。",
+      "指數處於Put與Call行使價區間內，短期突破方向仍待觀察。"
     ],
     "en": [
-      "HSI closed at 25,087.75, up 0.18%, holding steady but with a modest gain.",
-      "Breadth was weak at 28 up versus 61 down, so the index rise lacked broad participation.",
-      "Turnover reached HK$249.2B, with no clear volume expansion to confirm momentum.",
-      "Southbound net inflow was HK$12.7B, an 11th straight day of net buying.",
-      "The options wall sits at Put 17,600 / Call 28,000, both far from spot, offering little near-price pinning.",
-      "Index gains diverged from weak breadth; a reversal in southbound flows would raise pullback risk."
+      "HSI closed at 25,064.84, down 0.09%, essentially flat for the session.",
+      "Market breadth slightly positive with 37 gainers vs 27 losers, roughly balanced.",
+      "Turnover was only HK$24B, indicating thin trading and cautious sentiment.",
+      "Southbound net inflow of HK$12.7B marks an 11-day streak, supporting the market.",
+      "Options wall at Put 17,600 and Call 28,000 forms a wide strike range.",
+      "Index sits between the two option strikes, with breakout direction awaiting confirmation."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指微升但廣度背馳，技術面偏窄",
-      "enT": "HSI Edges Up but Breadth Diverges, Technicals Look Narrow",
-      "zhA": "恒指收報25,087.75，升0.18%，但上升28家對下跌61家，升勢集中而非全面。成交HK$249.2B，未見資金同步放大，指數靠穩惟內部結構偏弱，短線需防背馳延續。",
-      "enA": "The HSI closed at 25,087.75, up 0.18%, yet breadth stood at 28 up against 61 down, so gains were concentrated rather than broad. Turnover of HK$249.2B showed no matching expansion in participation, leaving the index steady on the surface but weak underneath.",
+      "zhT": "恒指窄幅整理 技術面偏中性",
+      "enT": "HSI Range-Bound, Technicals Neutral",
+      "zhA": "恒指收微跌0.09%，幾乎平收，顯示多空拉鋸。上升37家對下跌27家，廣度略偏多但力度有限。成交HK$24億偏低，量能不足制約上行空間。",
+      "enA": "HSI closed nearly flat at -0.09%, reflecting balanced buying and selling pressure. Breadth of 37 gainers vs 27 losers is slightly positive but lacks conviction. Low turnover of HK$24B limits upside potential.",
       "tags": {
         "zh": [
-          "恒指",
+          "技術面",
           "市場廣度",
-          "技術面"
+          "成交"
         ],
         "en": [
-          "HSI",
+          "Technicals",
           "Breadth",
-          "Technicals"
+          "Turnover"
         ]
       },
-      "sent": "caut",
-      "date": "2026-09-22",
-      "model": "deepseek-flash",
-      "conf": 67,
-      "read": 4
+      "sent": "neutral",
+      "date": "2026-09-23",
+      "model": "inclusionai/ling-3.0-flash-fin:free",
+      "conf": 70,
+      "read": 5
     },
     {
-      "zhT": "北水連續11日淨流入，成主要承接力",
-      "enT": "Southbound Extends 11-Day Inflow Streak as Key Support",
-      "zhA": "南向資金今日淨流入HK$12.7B，連續11個交易日淨買入，在廣度偏弱的市況下成為主要承接力量。若流入節奏維持，對指數下方支撐有幫助；一旦轉向，則需重新評估。",
-      "enA": "Southbound net inflow reached HK$12.7B today, marking 11 consecutive sessions of net buying and acting as the main source of support amid weak breadth. A sustained pace would help underpin the index; any reversal would require a reassessment.",
+      "zhT": "北水11日連續流入 資金面支撐港股",
+      "enT": "Southbound 11-Day Streak Supports HK Market",
+      "zhA": "北水淨流入HK$12.7億，連續11日流入，累計規模可觀。持續南向資金為港股提供流動性支撐，反映內地投資者對港股配置意願仍強。",
+      "enA": "Southbound net inflow of HK$12.7B marks the 11th consecutive day, accumulating significant buying power. Sustained southbound flows provide liquidity support, reflecting strong mainland investor appetite for HK equities.",
       "tags": {
         "zh": [
           "北水",
-          "南向資金",
-          "資金流"
+          "資金流向",
+          "南向交易"
         ],
         "en": [
           "Southbound",
           "Capital Flows",
-          "Liquidity"
+          "Southbound Trading"
         ]
       },
       "sent": "bull",
-      "date": "2026-09-22",
-      "model": "deepseek-flash",
-      "conf": 66,
-      "read": 3
+      "date": "2026-09-23",
+      "model": "inclusionai/ling-3.0-flash-fin:free",
+      "conf": 75,
+      "read": 6
     },
     {
-      "zhT": "期權價牆17,600／28,000，區間極寬",
-      "enT": "Options Walls at 17,600 / 28,000 Point to a Very Wide Range",
-      "zhA": "期權行使價牆顯示Put在17,600、Call在28,000，兩端距現貨25,087.75甚遠，短線缺乏近價行使價牽引。此結構意味市場對大幅單邊行情的定價偏低，指數或維持區間運行。",
-      "enA": "The options wall shows Put at 17,600 and Call at 28,000, both far from the 25,087.75 spot, leaving little near-price pinning in the short term. The structure suggests the market is pricing a low probability of a large one-way move, favouring range-bound trading.",
+      "zhT": "期權牆寬幅區間 隱含大幅波動預期",
+      "enT": "Wide Options Wall Suggests Elevated Uncertainty",
+      "zhA": "Put 17,600與Call 28,000形成寬幅行使價區間，距離現價較遠，隱含市場對大幅波動的預期或大型對沖需求。指數處於區間中段，突破方向待確認。",
+      "enA": "Put 17,600 and Call 28,000 form a wide strike range far from current levels, implying either expectations of significant volatility or large hedging demand. The index sits mid-range, with breakout direction yet to be confirmed.",
       "tags": {
         "zh": [
           "期權",
-          "行使價牆",
-          "估值區間"
+          "隱含波動",
+          "風險"
         ],
         "en": [
           "Options",
-          "Strike Wall",
-          "Valuation Range"
+          "Implied Volatility",
+          "Risk"
         ]
       },
-      "sent": "neutral",
-      "date": "2026-09-22",
-      "model": "deepseek-flash",
-      "conf": 72,
-      "read": 4
+      "sent": "caut",
+      "date": "2026-09-23",
+      "model": "inclusionai/ling-3.0-flash-fin:free",
+      "conf": 74,
+      "read": 6
     }
   ]
 }
