@@ -1,62 +1,58 @@
 {
-  "score": 65,
+  "score": 75,
   "lines": {
     "zh": [
-      "恒指微升0.18%收報24554點，窄幅上落缺乏方向感",
-      "市場廣度偏正面，上升股41家領先下跌19家",
-      "大市成交僅HK$16億，交投清淡反映觀望情緒",
-      "北水連續13日淨流入，累計支撐港股買盤",
-      "期權牆顯示Put 18300與Call 28000形成雙向防線",
-      "指數距Put牆較近，下行對沖需求仍存"
+      "恒生指數今日收報24,685點，上漲0.72%，市場氣氛偏暖。",
+      "市場廣度表現良好，上升71家下跌22家，買盤佔優勢。",
+      "大市成交額達HK$132.4億元，交投活躍度維持穩定水平。",
+      "南向資金淨流入HK$2.9B，連續13個交易日呈現淨買入。",
+      "期權行使價牆顯示Put 18,300與Call 28,000，隱含區間寬廣。",
+      "恒指在期權牆區間內運行，短期下行風險相對可控。"
     ],
     "en": [
-      "HSI edged up 0.18% to 24,554, trading in a narrow range",
-      "Market breadth mildly positive with 41 advancers vs 19 decliners",
-      "Turnover of HK$16B remains thin, reflecting cautious sentiment",
-      "Southbound inflows hit HK$2.9B, marking a 13-day buying streak",
-      "Options wall at Put 18,300 and Call 28,000 brackets the index",
-      "Proximity to put strike suggests ongoing downside hedging demand"
+      "HSI closed at 24,685.56, up 0.72%, market sentiment is warm.",
+      "Breadth is positive with 71 up, 22 down, buyers in control.",
+      "Turnover reached HK$132.4B, trading activity remains stable.",
+      "Southbound net inflow of HK$2.9B marks a 13-day streak.",
+      "Options wall shows Put 18,300 and Call 28,000, wide range.",
+      "HSI trading within options wall range, downside risk contained."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指窄幅整理，技術面偏中性",
-      "enT": "HSI Range-Bound, Technicals Neutral",
-      "zhA": "恒生指數微升0.18%收報24,554點，窄幅上落缺乏明確方向。市場廣度輕微正面，上升41家對下跌19家，但成交僅HK$16億偏低，顯示投資者觀望情緒濃厚。",
-      "enA": "The HSI inched up 0.18% to close at 24,554, trading in a tight range without clear direction. Breadth was mildly positive at 41 up versus 19 down, but turnover of HK$16B was thin, indicating lingering investor caution.",
+      "zhT": "恒指技術走勢分析",
+      "enT": "HSI Technical Trend Analysis",
+      "zhA": "恒生指數收報24,685點，上漲0.72%，市場廣度良好，上升71家下跌22家。指數在期權牆區間內運行，短期技術面偏多。",
+      "enA": "HSI closed at 24,685.56, up 0.72%, with positive breadth of 71 up vs 22 down. The index is trading within the options wall range, suggesting a technically bullish short-term outlook.",
       "tags": {
         "zh": [
-          "趨勢",
-          "技術面",
-          "狹幅整理"
+          "技術分析",
+          "市場趨勢"
         ],
         "en": [
-          "Trend",
-          "Technicals",
-          "Range-bound"
+          "Technical",
+          "Trend"
         ]
       },
-      "sent": "neutral",
+      "sent": "bull",
       "date": "2026-09-28",
       "model": "inclusionai/ling-3.0-flash-fin:free",
       "conf": 77,
       "read": 5
     },
     {
-      "zhT": "北水連續13日淨流入，資金面持續支撐",
-      "enT": "Southbound Streak Continues, Flows Supportive",
-      "zhA": "南向資金淨流入HK$29億，連續13日買入，累計規模可觀。持續的北水流入為港股提供穩定買盤支撐，是當前市場最積極的資金面信號。",
-      "enA": "Southbound net inflows reached HK$2.9B, marking a 13-day consecutive buying streak. The sustained mainland inflows provide steady demand support for HK equities, the most positive capital-flow signal currently.",
+      "zhT": "南向資金持續流入",
+      "enT": "Sustained Southbound Capital Inflows",
+      "zhA": "北水淨流入HK$2.9B，已連續13個交易日流入，顯示內地資金對港股信心持續。資金面支撐有利於市場穩定。",
+      "enA": "Southbound net inflow reached HK$2.9B, marking a 13-day consecutive streak, indicating sustained mainland investor confidence in HK stocks. This capital support benefits market stability.",
       "tags": {
         "zh": [
-          "北水",
           "資金流向",
-          "連續流入"
+          "南向資金"
         ],
         "en": [
-          "Southbound",
-          "Flows",
-          "Streak"
+          "Capital Flow",
+          "Southbound"
         ]
       },
       "sent": "bull",
@@ -66,23 +62,21 @@
       "read": 4
     },
     {
-      "zhT": "期權牆寬幅擴散，風險對沖需求顯著",
-      "enT": "Wide Options Wall Signals Elevated Hedging Demand",
-      "zhA": "Put 18,300與Call 28,000之間跨度逾萬點，反映市場對上下行風險均保持警惕。指數距Put牆相對較近，下行保護需求仍存，估值面臨不確定性。",
-      "enA": "The Put 18,300 and Call 28,000 strikes span over 10,000 points, reflecting market vigilance toward both upside and downside risks. With the index closer to the put wall, downside protection demand persists and valuation faces uncertainty.",
+      "zhT": "期權牆與隱含波動區間",
+      "enT": "Options Wall and Implied Volatility Range",
+      "zhA": "期權牆顯示Put 18,300與Call 28,000，隱含波動區間寬廣。恒指在區間內運行，估值中性偏穩，下行風險相對可控。",
+      "enA": "The options wall shows Put 18,300 and Call 28,000, indicating a wide implied volatility range. HSI trading within this range suggests neutral-to-stable valuation with contained downside risk.",
       "tags": {
         "zh": [
           "期權",
-          "估值",
-          "風險對沖"
+          "估值"
         ],
         "en": [
           "Options",
-          "Valuation",
-          "Hedging"
+          "Valuation"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-09-28",
       "model": "inclusionai/ling-3.0-flash-fin:free",
       "conf": 71,
