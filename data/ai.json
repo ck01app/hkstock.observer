@@ -1,37 +1,39 @@
 {
-  "score": 35,
+  "score": 45,
   "lines": {
     "zh": [
-      "恒指收報24,485.79點，跌0.64%，全日表現偏軟，市場氣氛轉弱。",
-      "市場廣度偏淡：上升34家、下跌61家、平盤0家，下跌股份佔比高。",
-      "大市成交額HK$590億，資金參與度審慎，未見明顯承接動能。",
-      "北水淨流出HK$6.5B，南向資金撤離壓力明顯，對大市構成壓力。",
-      "期權行使價牆：Put 18,300、Call 28,000，區間參考。",
-      "下跌家數多於上升，短線風險偏好降溫，宜留意波動增加，控制倉位。"
+      "恒生指數收報24,518.18點，全日下跌0.50%，短線走勢偏弱。",
+      "市場廣度明顯偏淡，上升37家、下跌56家，跌多升少，反映沽壓較大。",
+      "大市成交額僅HK$834億，交投淡靜，上升動能不足，宜留意資金流向。",
+      "北水淨流出HK$6.5B，南向資金轉為淨沽出，短期添壓，市場情緒審慎。",
+      "期權行使價牆：Put 18,300、Call 28,000，兩端均遠離現價。",
+      "風險偏好受壓，短線需關注北水流向及成交變化，審慎為上，不宜忽視下行風險。"
     ],
     "en": [
-      "HSI closed at 24,485.79, down 0.64%, with a soft tone prevailing.",
-      "Breadth was negative: 34 advancers, 61 decliners, 0 unchanged, with decliners dominating.",
-      "Turnover was HK$59.0B, with cautious participation and no clear buying momentum.",
-      "Southbound net outflow was HK$6.5B, a clear exit by southbound funds weighing on the market.",
-      "Options walls: Put at 18,300 and Call at 28,000, suggesting a reference range.",
-      "Decliners outnumbered advancers, cooling short-term risk appetite; watch for rising volatility and manage positions."
+      "HSI closed at 24,518.18, down 0.50%, with a weak intraday tone.",
+      "Market breadth clearly negative: 37 advancers vs 56 decliners, selling pressure evident.",
+      "Turnover was only HK$83.5B, thin trading with insufficient upward momentum.",
+      "Southbound net outflow reached HK$6.5B, turning into net selling and adding short-term pressure.",
+      "Options walls: Put at 18,300 and Call at 28,000, both far from spot.",
+      "Risk appetite under pressure; watch southbound flows and turnover, stay cautious on downside risks."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指收跌0.64% 技術面轉弱",
-      "enT": "HSI Down 0.64%, Technical Tone Weakens",
-      "zhA": "恒指收報24,485.79點，跌0.64%，全日表現偏軟。市場廣度顯示上升34家、下跌61家，下跌股份主導，短線技術面偏淡。大市成交額HK$590億，動能未見明顯改善。",
-      "enA": "The HSI closed at 24,485.79, down 0.64%, with a soft session. Breadth showed 34 advancers versus 61 decliners, pointing to a weak short-term technical picture. Turnover was HK$59.0B, with no clear improvement in momentum.",
+      "zhT": "恒指偏軟，技術走勢轉弱",
+      "enT": "HSI Softens, Technical Tone Weakens",
+      "zhA": "恒指收報24,518.18，跌0.50%，全日走勢偏軟。市場廣度顯示下跌股份達56家，遠多於上升37家，技術面動能轉弱。成交額僅HK$834億，反映入市意欲不足，短線或維持反覆偏淡格局。",
+      "enA": "The HSI closed at 24,518.18, down 0.50%, with a soft intraday bias. Market breadth showed 56 decliners versus 37 advancers, pointing to weakening technical momentum. Turnover was only HK$83.5B, suggesting limited buying interest, so the near term may stay choppy and biased lower.",
       "tags": {
         "zh": [
-          "技術面",
+          "恒指",
+          "技術走勢",
           "市場廣度"
         ],
         "en": [
+          "HSI",
           "Technicals",
-          "Breadth"
+          "Market Breadth"
         ]
       },
       "sent": "caut",
@@ -41,38 +43,42 @@
       "read": 4
     },
     {
-      "zhT": "北水淨流出65億 南向資金撤離",
-      "enT": "Southbound Net Outflow HK$6.5B, Funds Exit",
-      "zhA": "北水今日淨流出HK$6.5B，反映南向資金撤離壓力明顯。在成交額僅HK$590億的背景下，流出規模相對顯著，對大市構成壓力。資金流向偏淡，短線需關注後續是否持續。",
-      "enA": "Southbound net outflow reached HK$6.5B today, indicating clear exit pressure from southbound funds. Against a turnover of HK$59.0B, the outflow is relatively significant and weighs on the market. The flow bias is negative; watch whether this persists.",
+      "zhT": "北水淨流出，南向資金轉弱",
+      "enT": "Southbound Turns to Net Outflow",
+      "zhA": "北水今日淨流出HK$6.5B，南向資金轉為淨沽出。大市成交額僅HK$834億，在缺乏資金流入下，流動性支撐減弱。短期或繼續拖累市場情緒，宜關注後續資金流向。",
+      "enA": "Southbound flows recorded a net outflow of HK$6.5B today, turning into net selling. With total turnover at only HK$83.5B, liquidity support weakens without capital inflows. This may continue to weigh on sentiment in the near term; watch for follow-through flows.",
       "tags": {
         "zh": [
           "北水",
+          "南向資金",
           "資金流向"
         ],
         "en": [
           "Southbound",
-          "Capital Flows"
+          "Capital Flows",
+          "Liquidity"
         ]
       },
-      "sent": "bear",
+      "sent": "caut",
       "date": "2026-09-29",
       "model": "deepseek-flash",
       "conf": 65,
       "read": 3
     },
     {
-      "zhT": "期權行使價牆 區間參考18,300至28,000",
-      "enT": "Options Walls Frame Range at 18,300–28,000",
-      "zhA": "期權行使價牆顯示下方Put在18,300、上方Call在28,000，意味市場預期短期區間大致在此範圍。今日並無提供估值指標，難以判斷估值高低。在缺乏估值數據下，期權區間可作為短線風險參考。",
-      "enA": "Options walls show a Put at 18,300 and a Call at 28,000, implying the market expects a short-term range roughly within these levels. No valuation metrics were provided today, so valuation levels cannot be assessed. In the absence of valuation data, the options range serves as a short-term risk reference.",
+      "zhT": "期權行使價牆遠離現價，估值數據待補充",
+      "enT": "Options Walls Distant from Spot; Valuation Data Awaited",
+      "zhA": "期權行使價牆顯示 Put 18,300、Call 28,000，兩端均遠離恒指現價24,518.18。這反映短期對沖或投機倉位在這些水平有限。今日數據未提供估值指標，宜留意後續盈利及估值更新。",
+      "enA": "The options walls are at Put 18,300 and Call 28,000, both significantly away from the HSI spot of 24,518.18. This suggests limited near-term hedging or speculative positioning at these strikes. No valuation metrics were provided in today's data, so investors may look to upcoming earnings or valuation updates for direction.",
       "tags": {
         "zh": [
           "期權",
+          "行使價牆",
           "估值"
         ],
         "en": [
           "Options",
+          "Strike Walls",
           "Valuation"
         ]
       },
