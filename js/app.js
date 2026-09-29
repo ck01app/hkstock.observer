@@ -1133,7 +1133,7 @@ function initAds() {
  });
  });
 }
-addEventListener('load', function () { initAds(); });
+//addEventListener('load', function () { initAds(); });
 
 /* ---------- init ---------- */
 function init() {
