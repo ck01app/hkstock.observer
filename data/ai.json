@@ -1,57 +1,57 @@
 {
-  "score": 45,
+  "score": 55,
   "lines": {
     "zh": [
-      "恒生指數收報24,470.99，單日跌幅0.21%，盤面整體表現偏軟。",
-      "市場廣度明顯受壓，上升40家、下跌54家，僅1家平盤，跌多升少。",
-      "大市成交額錄HK$581億，整體資金入市意願仍未見明顯增強。",
-      "今日北水淨流出HK$6.5B，整體南向資金短線取態仍偏向審慎。",
-      "期權行使價牆位於Put 18,300與Call 28,000，現價與兩端距離仍遠。",
-      "在跌多升少格局下，整體短線風險偏好仍受壓，市場靜候資金回流。"
+      "恒生指數收報24,531.54點，升跌+0.03%，走勢幾乎持平。",
+      "市場廣度偏暖：上升54家、下跌37家、平盤4家，整體升多跌少。",
+      "大市成交額HK$81.9B，整體交投未見明顯放大，資金取態審慎。",
+      "北水淨流出HK$6.5B，南向資金呈淨沽出，對大市流動性構成壓力。",
+      "期權行使價牆顯示：Put 18,300、Call 28,000。",
+      "現價24,531.54位處兩大期權牆之間，上下均有緩衝空間。"
     ],
     "en": [
-      "HSI closed at 24,470.99, down 0.21% on the day, with an overall soft tone.",
-      "Market breadth was clearly pressured: 40 advancers, 54 decliners, and 1 flat.",
-      "Turnover was HK$58.1B, with overall market participation still not showing clear strengthening.",
-      "Today's southbound net outflow was HK$6.5B, keeping the short-term flow stance cautious.",
-      "Options walls sit at Put 18,300 and Call 28,000, both still far from the spot level.",
-      "With decliners outnumbering advancers, short-term risk appetite remains pressured as the market awaits fund inflows."
+      "HSI closed at 24,531.54, change +0.03%, nearly unchanged.",
+      "Breadth tilted positive: 54 advancers, 37 decliners, 4 flat.",
+      "Turnover was HK$81.9B, with no clear pickup in trading activity.",
+      "Southbound net outflow was HK$6.5B, showing net selling by southbound funds.",
+      "Options walls show a Put at 18,300 and a Call at 28,000.",
+      "At 24,531.54, the index sits between the two options walls, with buffer room on both sides."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指微跌，技術面廣度偏弱",
-      "enT": "HSI Edges Lower, Technical Breadth Weak",
-      "zhA": "恒指收報24,470.99，單日下跌0.21%，技術面動能有限。上升40家、下跌54家、平盤1家，跌多升少反映內部廣度偏弱。成交額HK$581億，未見明顯放量支持。",
-      "enA": "The HSI closed at 24,470.99, down 0.21% on the day, with limited technical momentum. Breadth was negative, with 40 advancers, 54 decliners, and 1 flat. Turnover was HK$58.1B, showing no clear volume support.",
+      "zhT": "恒指近乎持平，市場廣度偏暖",
+      "enT": "HSI Flat, Breadth Tilts Positive",
+      "zhA": "恒生指數收報24,531.54，升跌+0.03%，走勢幾乎持平。市場廣度顯示上升54家、下跌37家、平盤4家，升多跌少。成交額HK$81.9B，未見明顯放大。",
+      "enA": "The HSI closed at 24,531.54, up 0.03%, nearly unchanged. Breadth showed 54 advancers, 37 decliners and 4 flat, tilting positive. Turnover was HK$81.9B, not showing a clear pickup.",
       "tags": {
         "zh": [
           "恒指",
-          "技術面",
-          "市場廣度"
+          "市場廣度",
+          "技術走勢"
         ],
         "en": [
           "HSI",
-          "Technicals",
-          "Breadth"
+          "Breadth",
+          "Technicals"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-09-30",
       "model": "deepseek-flash",
       "conf": 73,
       "read": 3
     },
     {
-      "zhT": "北水淨流出，南向資金取態審慎",
-      "enT": "Southbound Outflow, Cautious Flow Stance",
-      "zhA": "北水今日淨流出HK$6.5B，南向資金短線取態偏審慎。大市成交額HK$581億，在跌多升少格局下，資金未見明顯承接。",
-      "enA": "Southbound flows recorded a net outflow of HK$6.5B today, indicating a cautious short-term stance. With turnover at HK$58.1B and negative breadth, clear fund support was not evident.",
+      "zhT": "北水淨流出，南向資金沽壓",
+      "enT": "Southbound Net Outflow, Selling Pressure",
+      "zhA": "北水今日淨流出HK$6.5B，南向資金呈淨沽出。大市成交額HK$81.9B，在淨流出下流動性或受壓。需留意後續資金流向是否持續。",
+      "enA": "Southbound net outflow was HK$6.5B today, indicating net selling by southbound funds. With turnover at HK$81.9B, liquidity could face pressure amid the outflow. Watch whether the flow trend persists.",
       "tags": {
         "zh": [
           "北水",
-          "資金流",
-          "南向"
+          "南向資金",
+          "流動性"
         ],
         "en": [
           "Southbound",
@@ -59,27 +59,27 @@
           "Liquidity"
         ]
       },
-      "sent": "bear",
+      "sent": "caut",
       "date": "2026-09-30",
       "model": "deepseek-flash",
       "conf": 66,
       "read": 5
     },
     {
-      "zhT": "期權行使價牆兩端遠，區間待突破",
-      "enT": "Options Walls Sit Far from Spot, Range Awaits Break",
-      "zhA": "期權行使價牆顯示Put集中18,300、Call集中28,000，與現價24,470.99距離仍遠。短線指數處於兩端之間，未見近價行使價牆帶來明顯牽引。",
-      "enA": "Options walls are at Put 18,300 and Call 28,000, both far from the spot level of 24,470.99. The index is trading between these two walls, with no near-spot options wall providing a clear pull.",
+      "zhT": "期權牆區間：Put 18,300 / Call 28,000",
+      "enT": "Options Walls: Put 18,300 / Call 28,000",
+      "zhA": "期權行使價牆顯示下方Put在18,300、上方Call在28,000。恒指現價24,531.54位處兩牆之間，上下均有緩衝空間。此區間可視為短期市場定價的參考範圍。",
+      "enA": "Options open interest walls show a Put at 18,300 and a Call at 28,000. The HSI at 24,531.54 sits between these walls, with buffer room on both sides. This range may serve as a reference for near-term pricing.",
       "tags": {
         "zh": [
           "期權",
           "行使價牆",
-          "估值"
+          "價格區間"
         ],
         "en": [
           "Options",
           "Strike Walls",
-          "Valuation"
+          "Price Range"
         ]
       },
       "sent": "neutral",
