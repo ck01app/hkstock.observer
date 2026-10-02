@@ -1,92 +1,92 @@
 {
-  "score": 55,
+  "score": 15,
   "lines": {
     "zh": [
-      "恒指收報24,613.27，升0.37%，大市延續溫和上行。",
-      "市場廣度偏強，62家上升、31家下跌、2家平盤，但未見全面普漲。",
-      "北水淨流入HK$6.9B，連續1日，資金面偏暖，惟持續性待觀察。",
-      "大市成交額HK$187.2B，交投活躍度可作後市確認，需留意量能變化。",
-      "期權行使價牆顯示上方阻力26,000、下方支持24,000。",
-      "風險層面，指數升幅溫和且成交未算極高，短線或維持區間震盪，宜控制槓桿。"
+      "恒指收報 24,099.73，單日跌 2.09%，失守 24,100 關口。",
+      "市場廣度：上升 2 家、平盤 15 家、下跌 78 家，跌勢全面。",
+      "大市成交額錄 HK$54B；北水淨流入 HK$6.9B，連續 1 日。",
+      "北水淨流入 HK$6.9B 與大市下跌背馳，資金面暫見承接。",
+      "期權行使價牆：Put 24,000、Call 26,000，指數貼近下方 Put 牆。",
+      "風險角度：下跌家數佔壓倒多數，24,000 Put 牆成短線關鍵。"
     ],
     "en": [
-      "HSI closed at 24,613.27, up 0.37%, extending a mild upward move.",
-      "Breadth was positive with 62 advancers, 31 decliners and 2 flat, though gains were not broad-based.",
-      "Southbound net inflow was HK$6.9B for a one-day streak, a mildly supportive flow signal, though sustainability is untested.",
-      "Market turnover was HK$187.2B; activity can serve as a confirmation signal for the next move, with volume changes worth watching.",
-      "The options wall places resistance at 26,000 and support at 24,000.",
-      "On risk, the index gained modestly and turnover was not extremely high; near-term range-bound trading may persist, so leverage should be managed."
+      "HSI closed at 24,099.73, down 2.09% on the day, slipping below 24,100.",
+      "Breadth: 2 up, 15 flat, 78 down, showing broad-based selling.",
+      "Turnover was HK$54B; southbound net inflow was HK$6.9B for a 1-day streak.",
+      "Southbound inflow ran against the market decline, offering some near-term support.",
+      "Options wall: Put at 24,000 / Call at 26,000, with the index near the lower Put wall.",
+      "Risk view: decliners dominated, making the 24,000 Put wall a short-term key level."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指溫和上行，市場廣度偏強",
-      "enT": "HSI Edges Higher; Breadth Positive",
-      "zhA": "恒指收報24,613.27，升0.37%，延續溫和上行。市場廣度為62升、2平、31跌，買盤佔優但未見全面普漲。短線走勢偏穩，惟缺乏移動平均線等數據確認趨勢強度。",
-      "enA": "The HSI closed at 24,613.27, up 0.37%, extending a mild upward move. Breadth was positive at 62 advancers, 2 flat and 31 decliners, though gains were not broad-based. The near-term trend looks stable, but moving-average or trend-strength data are not provided for confirmation.",
+      "zhT": "恒指技術面轉弱，24,000 Put 牆受關注",
+      "enT": "HSI Technicals Weaken; 24,000 Put Wall in Focus",
+      "zhA": "恒指收報 24,099.73，單日跌 2.09%，並以 2 升 15 平 78 跌的廣度收市，技術面明顯受壓。指數收在 24,000 Put 牆上方不遠，短線能否守穩該水平將主導走勢。",
+      "enA": "The HSI closed at 24,099.73, down 2.09%, with breadth at 2 up / 15 flat / 78 down, pointing to clear technical pressure. The index ended just above the 24,000 Put wall, making that level key for near-term direction.",
       "tags": {
         "zh": [
           "恒指",
-          "技術走勢",
+          "技術面",
           "市場廣度"
         ],
         "en": [
           "HSI",
-          "technicals",
-          "breadth"
+          "Technicals",
+          "Breadth"
         ]
       },
-      "sent": "neutral",
-      "date": "2026-10-01",
+      "sent": "bear",
+      "date": "2026-10-02",
       "model": "deepseek-flash",
-      "conf": 68,
+      "conf": 80,
       "read": 5
     },
     {
-      "zhT": "北水淨流入6.9B，連續1日",
-      "enT": "Southbound Inflow HK$6.9B, One-Day Streak",
-      "zhA": "南向資金淨流入HK$6.9B，連續1日，對港股流動性構成溫和支撐。惟僅一日流入，持續性仍需觀察。若後續維持淨流入，有助鞏固大市底部。",
-      "enA": "Southbound net inflow was HK$6.9B for a one-day streak, offering mild support to Hong Kong market liquidity. With only one day of inflow, sustainability remains to be seen. If inflows continue, they could help firm the market's base.",
+      "zhT": "北水淨流入 HK$6.9B，連續 1 日承接",
+      "enT": "Southbound Net Inflow HK$6.9B, 1-Day Streak",
+      "zhA": "儘管恒指下跌 2.09%，北水仍錄得 HK$6.9B 淨流入，連續 1 日。大市成交額為 HK$54B，資金面在跌市中提供一定承接，但持續性仍待觀察。",
+      "enA": "Despite the HSI falling 2.09%, southbound flows recorded HK$6.9B net inflow, a 1-day streak. With turnover at HK$54B, the flow picture offered some support in a down market, though sustainability remains to be seen.",
       "tags": {
         "zh": [
           "北水",
           "資金流向",
-          "流動性"
+          "成交額"
         ],
         "en": [
-          "southbound",
-          "capital flows",
-          "liquidity"
+          "Southbound",
+          "Capital Flows",
+          "Turnover"
         ]
       },
-      "sent": "bull",
-      "date": "2026-10-01",
+      "sent": "neutral",
+      "date": "2026-10-02",
       "model": "deepseek-flash",
-      "conf": 71,
+      "conf": 77,
       "read": 3
     },
     {
-      "zhT": "期權牆界定24,000至26,000區間",
-      "enT": "Options Walls Define 24,000–26,000 Range",
-      "zhA": "期權行使價牆顯示Put集中於24,000、Call集中於26,000，意味下方支持與上方阻力。現貨24,613.27處於區間偏下位置。估值層面未提供具體數據，短線以區間策略看待。",
-      "enA": "The options wall shows puts clustered at 24,000 and calls at 26,000, implying support below and resistance above. Spot at 24,613.27 sits in the lower part of that range. No specific valuation data were provided, so a range strategy is appropriate near term.",
+      "zhT": "期權牆呈 Put 24,000 / Call 26,000，估值數據暫缺",
+      "enT": "Options Walls at Put 24,000 / Call 26,000; Valuation Data Absent",
+      "zhA": "期權行使價牆顯示 Put 在 24,000、Call 在 26,000，恒指收於 24,099.73，貼近下方 Put 牆。今日數據未提供市盈率等估值指標，短線只能以點位與期權牆衡量風險回報。",
+      "enA": "The options walls stand at Put 24,000 and Call 26,000, with the HSI closing at 24,099.73 near the lower Put wall. No valuation metrics such as P/E were provided today, so near-term risk-reward can only be gauged via index levels and options walls.",
       "tags": {
         "zh": [
           "期權",
           "行使價牆",
-          "區間"
+          "估值"
         ],
         "en": [
-          "options",
-          "strike wall",
-          "range"
+          "Options",
+          "Strike Walls",
+          "Valuation"
         ]
       },
-      "sent": "neutral",
-      "date": "2026-10-01",
+      "sent": "caut",
+      "date": "2026-10-02",
       "model": "deepseek-flash",
-      "conf": 75,
-      "read": 3
+      "conf": 76,
+      "read": 6
     }
   ]
 }
