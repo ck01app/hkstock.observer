@@ -74,7 +74,31 @@ zh:{
 's6.kick':'心法秘籍','s6.title':'揸沽十三式','s6.sub':'中長線投資真經:四大心法、十三招式,中英對照,銘記於心。',
 'm.disc.p1':'本網站所有內容(包括但不限於圖表、因子評分、AI 生成摘要及市場數據)僅供參考及教育用途,並不構成任何投資建議、要約、招攬、推薦或認購任何證券的邀請。',
 'm.disc.p2':'投資涉及風險。證券及衍生工具的價格可升可跌,投資者可能損失全部本金。過往表現並非未來表現的指標。本網站數據於收市後更新,並非即時報價,可能存在延遲、錯誤或遺漏。',
-'m.disc.p3':'閣下在作出任何投資決定前,應細閱有關產品的銷售文件,並按本身的投資目標、財務狀況及風險承受能力,徵詢獨立專業意見。本網站及其營運者概不就因使用或依賴本網站內容而直接或間接引致的任何損失或損害承擔責任。'
+'m.disc.p3':'閣下在作出任何投資決定前,應細閱有關產品的銷售文件,並按本身的投資目標、財務狀況及風險承受能力,徵詢獨立專業意見。本網站及其營運者概不就因使用或依賴本網站內容而直接或間接引致的任何損失或損害承擔責任。',
+'nav.prediction': '預測陰陽',
+'nav.prediction.cap': 'HSI Futures Prediction',
+'pred.kick': 'AI 預測',
+'pred.title': '恒指期貨每日陰陽預測',
+'pred.sub': '基於歷史數據、期權牆信息與量價特徵的機器學習模型，綜合全天三個時間點加權預測當日恒指收市陰陽燭，並嚴格追蹤歷史勝率。',
+'pred.latest': '最新預測 (加權綜合)',
+'pred.winrate': '歷史勝率追蹤',
+'pred.hist': '近期預測記錄',
+'pred.date': '日期',
+'pred.pred': '模型預測',
+'pred.actual': '實際收市',
+'pred.result': '結果',
+'pred.prob': '置信度',
+'pred.correct': '✅ 正確', 
+'pred.incorrect': '❌ 錯誤', 
+'pred.neutral': '震盪', 
+'pred.confLabel': '置信度: ',
+'pred.bull': '陽',
+'pred.bear': '陰',
+'pred.wr7d': '近 7 日',
+'pred.wr30d': '近 30 日',
+'pred.wrAll': '累計',
+'pred.confPrefix': '置信度',
+'pred.method': '方法：于開市前預計當天 16:30 收市價減 09:15 開市價的正負號，正值為陽（看漲），負值為陰（看跌）。',
 },
 en:{
 'skip':'Skip to content','brand.tag':'Hong Kong Equities Research','common.afterhours':'Updated on','common.asOf':'Data as of',
@@ -131,7 +155,32 @@ en:{
 'err.fallback':'Could not load data/market.json — showing built-in demo data','err.fatal':'Script error',
 'm.disc.p1':'All content on this website (including but not limited to charts, factor scores, AI-generated summaries and market data) is for reference and educational purposes only and does not constitute investment advice, an offer, solicitation, recommendation or invitation to subscribe for any securities.',
 'm.disc.p2':'Investment involves risks. Prices of securities and derivatives may go up or down and investors may lose your entire capital. Past performance is not indicative of future results. Data on this site is refreshed after market close, is not live quotes, and may contain delays, errors or omissions.',
-'m.disc.p3':'Before making any investment decision, read the relevant offering documents and seek independent professional advice suited to your objectives, financial situation and risk tolerance. The website and its operators accept no liability for any direct or indirect loss arising from use of, or reliance on, this content.'
+'m.disc.p3':'Before making any investment decision, read the relevant offering documents and seek independent professional advice suited to your objectives, financial situation and risk tolerance. The website and its operators accept no liability for any direct or indirect loss arising from use of, or reliance on, this content.',
+'nav.prediction': 'Daily Candle Prediction',
+'nav.prediction.cap': 'HSI Futures Prediction',
+'pred.kick': 'AI Prediction',
+'pred.title': 'Daily HSI Futures Candle Prediction',
+'pred.sub': 'A machine learning model based on historical data, option walls and price-volume features. It uses a weighted average of three intraday time points to predict the daily HSI closing candle (Yang/Yin) and strictly tracks historical win rates.',
+'pred.latest': 'Latest Prediction (Weighted)',
+'pred.winrate': 'Historical Win Rate',
+'pred.hist': 'Recent Prediction History',
+'pred.date': 'Date',
+'pred.pred': 'Model Prediction',
+'pred.actual': 'Actual Close',
+'pred.result': 'Result',
+'pred.prob': 'Confidence',
+'pred.correct': '✅ Correct', 
+'pred.incorrect': '❌ Incorrect', 
+'pred.neutral': ' Neutral', 
+'pred.confLabel': 'Confidence: ',
+// INSERT after 'pred.confLabel': 'Confidence: ' in the en dictionary:
+'pred.bull': 'Bullish',
+'pred.bear': 'Bearish',
+'pred.wr7d': 'Last 7 Days',
+'pred.wr30d': 'Last 30 Days',
+'pred.wrAll': 'All Time',
+'pred.confPrefix': 'Confidence',
+'pred.method': 'Method: Predict the sign of 16:30 closing price minus the 09:15 opening price before market start. A positive value indicates a Bullish candle; a negative value indicates a Bearish candle.',
 }
 };
 
@@ -225,6 +274,9 @@ function applyI18n() {
     document.title = L() === 'zh' ? 'hkstock.observer — 港股數據研究站' : 'hkstock.observer — HK Equities Research';
     $$('[data-i18n]').forEach(function (el) { el.textContent = t(el.dataset.i18n); });
     $('#langBtn').textContent = L() === 'zh' ? 'EN' : '中文';
+    if (state.tab === 'prediction' && PRED_DATA) {
+        renderPredictions(PRED_DATA);
+    }
 }
 
 /* ---------- reveal + count-up ---------- */
@@ -254,7 +306,7 @@ function animateTab(id) {
     if (id === 'data') requestAnimationFrame(animateMdBars);
 }
 /* ---------- tabs ---------- */
-var TABS = ['overview', 'factors', 'ai', 'data', 'quotes', 'dugu'];
+var TABS = ['overview', 'factors', 'ai', 'data', 'prediction', 'quotes', 'dugu'];
 function setTab(id, push) {
     if (TABS.indexOf(id) < 0) id = 'overview';
     state.tab = id;
@@ -387,67 +439,115 @@ function applyI18nBadge() {
     }
 }
 
-/* Point 10: options strike wall (rev5: inline styles = cascade-proof) */
+/* Point 10: options strike wall (rev8: tighter walls, deeper card padding to prevent M2 label overflow) */
 function renderOptions() {
-  var card = $('#optCard'); if (!card) return;
-  var o = DATA.options;
-  if (!o) { card.style.display = 'none'; return; }
-  card.style.display = '';
-  card.style.height = 'auto'; card.style.overflow = 'visible';
+var card = $('#optCard'); if (!card) return;
+var o = DATA.options;
+if (!o) { card.style.display = 'none'; return; }
+card.style.display = '';
+card.style.height = 'auto'; card.style.overflow = 'visible';
+var h = DATA.hsi;
+var months = [t('s1.opts.m0'), t('s1.opts.m1'), t('s1.opts.m2')];
 
-  var h = DATA.hsi;
-  var months = [t('s1.opts.m0'), t('s1.opts.m1'), t('s1.opts.m2')];
+/* symmetric scale → HSI line at exactly 50% */
+var dev = 0, i;
+for (i = 0; i < 3; i++) {
+    var keys = ['a', 'b'];
+    for (var k = 0; k < 2; k++) {
+        var suffix = keys[k];
+        if (o['call_strike_' + i + suffix] != null) dev = Math.max(dev, Math.abs(o['call_strike_' + i + suffix] - h.px));
+        if (o['put_strike_' + i + suffix] != null)  dev = Math.max(dev, Math.abs(o['put_strike_' + i + suffix] - h.px));
+    }
+}
+dev = (dev || 500) * 1.15;
+var minS = h.px - dev, range = dev * 2;
+function pos(v)  { return (v - minS) / range * 100; }
+function lpos(v) { return Math.max(16, Math.min(84, pos(v))); }
+function arrow(v){ return v > 0 ? '↑' : (v < 0 ? '↓' : '—'); }
 
-  /* symmetric scale → HSI line at exactly 50% */
-  var dev = 0, i;
-  for (i = 0; i < 3; i++) {
-    if (o['call_strike_' + i] != null) dev = Math.max(dev, Math.abs(o['call_strike_' + i] - h.px));
-    if (o['put_strike_' + i] != null)  dev = Math.max(dev, Math.abs(o['put_strike_' + i] - h.px));
-  }
-  dev = (dev || 500) * 1.15;
-  var minS = h.px - dev, range = dev * 2;
-  function pos(v)  { return (v - minS) / range * 100; }
-  function lpos(v) { return Math.max(16, Math.min(84, pos(v))); }
-  function arrow(v){ return v > 0 ? '↑' : (v < 0 ? '↓' : '—'); }
+var MONO = 'font-family:IBM Plex Mono,ui-monospace,monospace;font-size:10.5px;font-weight:600;letter-spacing:-.2px;color:var(--ink)';
+var GRAD = 'linear-gradient(90deg,' +
+'color-mix(in srgb, var(--down) 16%, transparent) 0%,' +
+'color-mix(in srgb, var(--down) 55%, transparent) 50%,' +
+'color-mix(in srgb, var(--up) 55%, transparent) 50%,' +
+'color-mix(in srgb, var(--up) 14%, transparent) 100%)';
 
-  var MONO = 'font-family:IBM Plex Mono,ui-monospace,monospace;font-size:10.5px;font-weight:600;letter-spacing:-.2px;color:var(--ink)';
-  var WALL = 'position:absolute;top:-3px;bottom:-3px;width:3px;margin-left:-1.5px;border-radius:2px;background:var(--ink);opacity:.85';
-  var GRAD = 'linear-gradient(90deg,' +
-    'color-mix(in srgb, var(--down) 16%, transparent) 0%,' +
-    'color-mix(in srgb, var(--down) 55%, transparent) 50%,' +
-    'color-mix(in srgb, var(--up) 55%, transparent) 50%,' +
-    'color-mix(in srgb, var(--up) 14%, transparent) 100%)';
+var rows = $('#optRows');
+// FIX 1: Increased bottom padding to 42px so M2's second-row labels don't overflow the card
+rows.style.cssText = 'position:relative;display:flex;flex-direction:column;gap:52px;padding:26px 0 42px;height:auto;overflow:visible';
 
-  var rows = $('#optRows');
-  rows.style.cssText = 'position:relative;display:flex;flex-direction:column;gap:44px;padding:26px 0 4px;height:auto;overflow:visible';
+var html = '<div style="position:absolute;top:22px;bottom:6px;left:50%;width:0;border-left:2px dashed var(--accent);z-index:2;pointer-events:none">' +
+'<span style="position:absolute;top:-20px;left:0;transform:translateX(-50%);white-space:nowrap;color:var(--accent);font-weight:700;font-size:11.5px">HSI ' + fmt(h.px, 0) + '</span></div>';
 
-  var html = '<div style="position:absolute;top:22px;bottom:6px;left:50%;width:0;border-left:2px dashed var(--accent);z-index:2;pointer-events:none">' +
-    '<span style="position:absolute;top:-20px;left:0;transform:translateX(-50%);white-space:nowrap;color:var(--accent);font-weight:700;font-size:11.5px">HSI ' + fmt(h.px, 0) + '</span></div>';
-
-  for (i = 0; i < 3; i++) {
-    var cs = o['call_strike_' + i], ps = o['put_strike_' + i];
-    var cOi = o['call_oi_chg_' + i], pOi = o['put_oi_chg_' + i];
-
+for (i = 0; i < 3; i++) {
     html += '<div style="position:relative;height:auto;overflow:visible">';
     html += '<div style="position:static;margin:0 0 8px;font-size:12px;color:var(--muted);letter-spacing:.4px">' + months[i] + '</div>';
     html += '<div style="position:relative;height:16px;border-radius:9px;background:' + GRAD + '">';
-
-    if (ps != null) {
-      html += '<span style="' + WALL + ';left:' + pos(ps).toFixed(2) + '%"></span>';
-      html += '<span style="position:absolute;top:calc(100% + 6px);left:' + lpos(ps).toFixed(2) + '%;transform:translateX(calc(-100% - 5px));white-space:nowrap;' + MONO + '">' +
-        Math.round(ps) + ' <i style="font-style:normal;font-weight:500;color:var(--muted)">' + arrow(pOi) + Math.abs(pOi || 0) + '</i></span>';
+    
+    // 1. Collect all walls for this month
+    var walls = [];
+    var csA = o['call_strike_' + i + 'a'], csB = o['call_strike_' + i + 'b'];
+    var psA = o['put_strike_' + i + 'a'], psB = o['put_strike_' + i + 'b'];
+    var cOiA = o['call_oi_chg_' + i + 'a'], cOiB = o['call_oi_chg_' + i + 'b'];
+    var pOiA = o['put_oi_chg_' + i + 'a'], pOiB = o['put_oi_chg_' + i + 'b'];
+    
+    if (csA != null) walls.push({type:'call', strike:csA, oi:cOiA, id:'A'});
+    if (csB != null) walls.push({type:'call', strike:csB, oi:cOiB, id:'B'});
+    if (psA != null) walls.push({type:'put', strike:psA, oi:pOiA, id:'A'});
+    if (psB != null) walls.push({type:'put', strike:psB, oi:pOiB, id:'B'});
+    
+    // Sort by strike price to ensure logical left-to-right rendering
+    walls.sort(function(x, y) { return x.strike - y.strike; });
+    
+    // 2. Render each wall with staggered vertical labels
+    for (var w = 0; w < walls.length; w++) {
+        var wall = walls[w];
+        var isA = wall.id === 'A';
+        var isCall = wall.type === 'call';
+        var p = pos(wall.strike);
+        var lp = lpos(wall.strike);
+        
+        // FIX 2 & 3: Reduced wall thickness (A: 2px, B: 1px) and vertical overlap (top/bottom: -1px)
+        var wallColor = isA ? 'var(--ink)' : 'var(--muted)';
+        var wallWidth = isA ? '2px' : '1px'; 
+        var wallOpacity = isA ? 0.85 : 0.5;
+        var wallStyle = 'position:absolute;top:-1px;bottom:-1px;width:' + wallWidth + ';margin-left:-' + (isA ? '1px' : '0.5px') + ';border-radius:1px;background:' + wallColor + ';opacity:' + wallOpacity + ';left:' + p.toFixed(2) + '%';
+        
+        // LABEL STAGGERING: A wall sits tightly below the bar, B wall drops to a second row
+        var labelTop = isA ? 'calc(100% + 4px)' : 'calc(100% + 22px)';
+        var labelStyle = 'position:absolute;top:' + labelTop + ';white-space:nowrap;' + MONO + ';left:' + lp.toFixed(2) + '%;';
+        
+        var arrowStr = arrow(wall.oi);
+        var oiStr = Math.abs(wall.oi || 0);
+        var idStr = isA ? '' : ' <i style="font-size:9px;color:var(--gold);font-weight:800">B</i>'; // Golden 'B' badge
+        
+        // Default label direction: Call -> Right, Put -> Left
+        if (isCall) {
+            labelStyle += 'transform:translateX(5px);';
+        } else {
+            labelStyle += 'transform:translateX(calc(-100% - 5px));';
+        }
+        
+        // Anti-overlap logic: If this wall is horizontally too close to the previous one (<1.5%), flip its label direction
+        if (w > 0) {
+            var prev = walls[w-1];
+            if (Math.abs(prev.strike - wall.strike) / wall.strike < 0.015) {
+                if (isCall) {
+                    labelStyle = labelStyle.replace('translateX(5px)', 'translateX(calc(-100% - 5px))');
+                } else {
+                    labelStyle = labelStyle.replace('translateX(calc(-100% - 5px))', 'translateX(5px)');
+                }
+            }
+        }
+        
+        html += '<span style="' + wallStyle + '"></span>';
+        html += '<span style="' + labelStyle + '">' + Math.round(wall.strike) + idStr + ' <i style="font-style:normal;font-weight:500;color:var(--muted)">' + arrowStr + oiStr + '</i></span>';
     }
-    if (cs != null) {
-      html += '<span style="' + WALL + ';left:' + pos(cs).toFixed(2) + '%"></span>';
-      html += '<span style="position:absolute;top:calc(100% + 6px);left:' + lpos(cs).toFixed(2) + '%;transform:translateX(5px);white-space:nowrap;' + MONO + '">' +
-        Math.round(cs) + ' <i style="font-style:normal;font-weight:500;color:var(--muted)">' + arrow(cOi) + Math.abs(cOi || 0) + '</i></span>';
-    }
-
+    
     html += '</div></div>';
-  }
-  rows.innerHTML = html;
 }
-
+rows.innerHTML = html;
+}
 /* ---------- canvas chart (Point 6, 8: candlestick + futures line + turnover histogram, daily only) ---------- */
 var cvs = $('#chartCv'), ctx = cvs ? cvs.getContext('2d') : null, wrapEl = $('#chartWrap'), tip = $('#chartTip');
 var chart = { range: '1Y', data: [], ohlc: [], futData: [], labels: [], dates: [], vols: [], prev: 25521.37 };
@@ -871,6 +971,166 @@ function animateMdBars() {
     });
 }
 
+var PRED_DATA = null; // Cache for language switching
+
+function loadPredictions() {
+    if (PRED_DATA) {
+        renderPredictions(PRED_DATA);
+        return;
+    }
+    fetch('data/predictions.json')
+    .then(function(res) {
+        if (!res.ok) throw new Error('Prediction data not found');
+        return res.json();
+    })
+    .then(function(data) {
+        PRED_DATA = data;
+        renderPredictions(data);
+    })
+    .catch(function(e) {
+        console.warn('Prediction load failed:', e);
+    });
+}
+
+function renderPredictions(data) {
+    // 1. Render Latest Prediction (Bilingual)
+    var dirEl = document.getElementById('predLatestDir');
+    if (dirEl) {
+        var dir = data.latest.direction; // 1 or -1
+        var label = dir === 1 ? t('pred.bull') : (dir === -1 ? t('pred.bear') : t('pred.neutral'));
+        dirEl.textContent = label;
+        dirEl.className = dir === 1 ? 'up' : (dir === -1 ? 'down' : '');
+    }
+    var dateEl = document.getElementById('predLatestDate');
+    if (dateEl) dateEl.textContent = data.latest.date;
+    var probEl = document.getElementById('predLatestProb');
+    if (probEl) {
+        var probPct = (data.latest.prob * 100).toFixed(1);
+        probEl.textContent = t('pred.confLabel') + probPct + '%';
+    }
+
+    // 2. Draw Win Rate Chart
+    drawWinRateChart(data.win_rates);
+
+    // 3. Render History Table (Bilingual)
+    var tbody = document.getElementById('predHistBody');
+    if (tbody) {
+        var html = '';
+        for (var i = 0; i < data.history.length; i++) {
+            var row = data.history[i];
+            var isCorrect = row.is_correct === 1;
+            
+            // Map backend zh/en to direction integer
+            var predDir = (row.pred_zh === '陽' || row.pred_en === 'Bullish') ? 1 : ((row.pred_zh === '陰' || row.pred_en === 'Bearish') ? -1 : 0);
+            var actualDir = (row.actual_zh === '陽' || row.actual_en === 'Bullish') ? 1 : ((row.actual_zh === '陰' || row.actual_en === 'Bearish') ? -1 : 0);
+            
+            var predLabel = predDir === 1 ? t('pred.bull') : (predDir === -1 ? t('pred.bear') : t('pred.neutral'));
+            var actualLabel = actualDir === 1 ? t('pred.bull') : (actualDir === -1 ? t('pred.bear') : t('pred.neutral'));
+            
+            var predClass = predDir === 1 ? 'up' : (predDir === -1 ? 'down' : '');
+            var actualClass = actualDir === 1 ? 'up' : (actualDir === -1 ? 'down' : '');
+            
+            var resultIcon = isCorrect ? '<span style="color:var(--up)">✅ ' + t('pred.correct') + '</span>' : 
+                             (predDir === 0 ? '<span style="color:var(--muted)">⚪ ' + t('pred.neutral') + '</span>' : '<span style="color:var(--down)">❌ ' + t('pred.incorrect') + '</span>');
+            
+            html += '<tr>' +
+                '<td style="text-align:left;font-family:var(--mono)">' + row.date + '</td>' +
+                '<td class="' + predClass + '" style="font-weight:700">' + predLabel + '</td>' +
+                '<td class="' + actualClass + '" style="font-weight:700">' + actualLabel + '</td>' +
+                '<td>' + resultIcon + '</td>' +
+                '<td style="font-family:var(--mono)">' + (row.prob * 100).toFixed(1) + '%</td>' +
+            '</tr>';
+        }
+        tbody.innerHTML = html;
+    }
+}
+
+function drawWinRateChart(winRates) {
+    var canvas = document.getElementById('wrChart');
+    if (!canvas) return;
+    var ctx = canvas.getContext('2d');
+    var dpr = window.devicePixelRatio || 1;
+    var rect = canvas.getBoundingClientRect();
+    canvas.width = rect.width * dpr;
+    canvas.height = rect.height * dpr;
+    ctx.scale(dpr, dpr);
+    
+    var w = rect.width, h = rect.height;
+    ctx.clearRect(0, 0, w, h);
+    
+    var labels = [t('pred.wr7d'), t('pred.wr30d'), t('pred.wrAll')];
+    var values = [
+        (winRates['7d'] || 0) * 100,
+        (winRates['30d'] || 0) * 100,
+        (winRates['all'] || 0) * 100
+    ];
+    
+    var padding = { top: 24, bottom: 36, left: 40, right: 16 };
+    var chartW = w - padding.left - padding.right;
+    var chartH = h - padding.top - padding.bottom;
+    
+    // Y-axis grid and labels
+    ctx.font = '11px IBM Plex Mono, monospace';
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'middle';
+    ctx.fillStyle = css('--muted');
+    ctx.strokeStyle = css('--line');
+    ctx.lineWidth = 1;
+    
+    for (var i = 0; i <= 4; i++) {
+        var val = i * 25;
+        var y = padding.top + chartH - (val / 100) * chartH;
+        ctx.fillText(val + '%', padding.left - 8, y);
+        ctx.beginPath();
+        ctx.setLineDash([3, 3]);
+        ctx.moveTo(padding.left, y);
+        ctx.lineTo(w - padding.right, y);
+        ctx.stroke();
+        ctx.setLineDash([]);
+    }
+    
+    // Draw Bars
+    var barCount = values.length;
+    var gap = chartW / (barCount + 1);
+    var barWidth = Math.min(gap * 0.6, 60); // Cap width on large screens
+    
+    var colors = [css('--gold'), css('--accent'), css('--up')]; // 7d, 30d, All
+    
+    ctx.textAlign = 'center';
+    
+    for (var j = 0; j < barCount; j++) {
+        var x = padding.left + gap * (j + 1) - barWidth / 2;
+        var barH = Math.max(2, (values[j] / 100) * chartH);
+        var yBar = padding.top + chartH - barH;
+        
+        // Bar with rounded top corners
+        ctx.fillStyle = colors[j];
+        ctx.globalAlpha = 0.85;
+        var r = 4;
+        ctx.beginPath();
+        ctx.moveTo(x, yBar + r);
+        ctx.arcTo(x, yBar, x + r, yBar, r);
+        ctx.arcTo(x + barWidth, yBar, x + barWidth, yBar + r, r);
+        ctx.lineTo(x + barWidth, padding.top + chartH);
+        ctx.lineTo(x, padding.top + chartH);
+        ctx.closePath();
+        ctx.fill();
+        ctx.globalAlpha = 1;
+        
+        // Value on top
+        ctx.fillStyle = css('--ink');
+        ctx.font = 'bold 13px IBM Plex Mono, monospace';
+        ctx.textBaseline = 'bottom';
+        ctx.fillText(values[j].toFixed(0) + '%', x + barWidth / 2, yBar - 4);
+        
+        // X-axis label
+        ctx.fillStyle = css('--muted');
+        ctx.font = '12px Noto Sans HK, sans-serif';
+        ctx.textBaseline = 'top';
+        ctx.fillText(labels[j], x + barWidth / 2, padding.top + chartH + 10);
+    }
+}
+
 /* ---------- quotes ---------- */
 var QUOTES = [
 { zh:'人棄我取,人取我予。', en:'Buy what others discard; sell what others chase.', zs:'司馬遷・《史記・貨殖列傳》', es:'Sima Qian · Records of the Grand Historian',
@@ -1039,6 +1299,41 @@ function renderAll() {
 /* ---------- events ---------- */
 function bindEvents() {
     $$('.tab').forEach(function (b) { b.onclick = function () { setTab(b.dataset.tab); }; });
+    /* ---------- desktop drag-to-scroll for tabs ---------- */
+    var tabsEl = document.querySelector('.tabs');
+    if (tabsEl) {
+        var isDown = false, startX, scrollLeft, hasMoved = false;
+        tabsEl.addEventListener('mousedown', function(e) {
+            isDown = true;
+            hasMoved = false;
+            startX = e.pageX - tabsEl.offsetLeft;
+            scrollLeft = tabsEl.scrollLeft;
+            tabsEl.style.cursor = 'grabbing';
+        });
+        tabsEl.addEventListener('mousemove', function(e) {
+            if (!isDown) return;
+            e.preventDefault();
+            var x = e.pageX - tabsEl.offsetLeft;
+            var walk = (x - startX) * 1.5; // 1.5x scroll speed multiplier
+            if (Math.abs(walk) > 5) hasMoved = true; // 5px threshold to distinguish click vs drag
+            tabsEl.scrollLeft = scrollLeft - walk;
+        });
+        tabsEl.addEventListener('mouseup', function() {
+            isDown = false;
+            tabsEl.style.cursor = 'grab';
+            // If user was dragging, suppress the resulting 'click' event so it doesn't accidentally switch tabs
+            if (hasMoved) {
+                tabsEl.addEventListener('click', function stopClick(ev) {
+                    ev.stopPropagation();
+                    tabsEl.removeEventListener('click', stopClick, true);
+                }, true);
+            }
+        });
+        tabsEl.addEventListener('mouseleave', function() {
+            isDown = false;
+            tabsEl.style.cursor = 'grab';
+        });
+    }
     addEventListener('hashchange', function () { setTab(location.hash.slice(1), false); });
     document.addEventListener('click', function (e) {
         var g = e.target.closest('[data-goto]');
@@ -1144,6 +1439,7 @@ function init() {
         chart.prev = DATA.hsi.prev;
         genSeries(); fitCanvas();
         renderAll();
+        loadPredictions(); // Load prediction tab data
         setTab(location.hash.slice(1) || 'overview', false);
     });
     loadCounter();

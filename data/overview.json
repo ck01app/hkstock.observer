@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-10-07T21:23:01+08:00",
+  "asOf": "2026-10-07T22:27:11+08:00",
   "ticker": [
     {
       "code": "HSI",
@@ -50,18 +50,18 @@
       "code": "USDCNH",
       "zh": "美元兌離岸人民幣",
       "en": "USD/CNH",
-      "px": 6.7067,
+      "px": 6.7056,
       "prev": 6.7,
-      "chg": 0.1,
+      "chg": 0.08,
       "d": 3
     },
     {
       "code": "USDJPY",
       "zh": "美元兌日圓",
       "en": "USD/JPY",
-      "px": 158.328,
+      "px": 158.193,
       "prev": 157.558,
-      "chg": 0.49,
+      "chg": 0.4,
       "d": 2
     },
     {
@@ -195,14 +195,14 @@
     "down": 28
   },
   "hsi_fut": {
-    "px": 23974.0,
-    "chg": -0.59,
+    "px": 23932.0,
+    "chg": -0.76,
     "prev": 24116.0,
     "open": 24109.0,
     "high": 24109.0,
-    "low": 23937.0,
+    "low": 23899.0,
     "vol": 0.0,
-    "turnover": 117022939.0,
+    "turnover": 183285917.0,
     "up": 0,
     "flat": 0,
     "down": 0
@@ -8316,21 +8316,33 @@
     ]
   },
   "options": {
-    "call_strike_0": 26000.0,
-    "put_strike_0": 22000.0,
-    "call_oi_chg_0": 282.0,
-    "put_oi_chg_0": 76.0,
-    "pcr_oi_ratio_0": 1.1674780905814037,
-    "call_strike_1": 27000.0,
-    "put_strike_1": 17000.0,
-    "call_oi_chg_1": 27.0,
-    "put_oi_chg_1": 0.0,
-    "pcr_oi_ratio_1": 1.2324539541253012,
-    "call_strike_2": 27000.0,
-    "put_strike_2": 20000.0,
-    "call_oi_chg_2": -12.0,
-    "put_oi_chg_2": 19.0,
-    "pcr_oi_ratio_2": 1.13248927554138,
-    "date_key": "2026-10-02"
+    "call_strike_0a": 26000.0,
+    "call_strike_0b": 24400.0,
+    "put_strike_0a": 23800.0,
+    "put_strike_0b": 22000.0,
+    "call_oi_chg_0a": -3.0,
+    "call_oi_chg_0b": -30.0,
+    "put_oi_chg_0a": 139.0,
+    "put_oi_chg_0b": 5.0,
+    "pcr_oi_ratio_0": 1.2890442880427007,
+    "call_strike_1a": 27000.0,
+    "call_strike_1b": 25400.0,
+    "put_strike_1a": 17000.0,
+    "put_strike_1b": 25400.0,
+    "call_oi_chg_1a": 14.0,
+    "call_oi_chg_1b": 7.0,
+    "put_oi_chg_1a": 6.0,
+    "put_oi_chg_1b": 2.0,
+    "pcr_oi_ratio_1": 1.192686354447524,
+    "call_strike_2a": 29000.0,
+    "call_strike_2b": 27000.0,
+    "put_strike_2a": 20000.0,
+    "put_strike_2b": 17000.0,
+    "call_oi_chg_2a": 0.0,
+    "call_oi_chg_2b": 0.0,
+    "put_oi_chg_2a": 10.0,
+    "put_oi_chg_2b": 0.0,
+    "pcr_oi_ratio_2": 1.1195421200085391,
+    "date_key": "2026-10-06"
   }
 }
