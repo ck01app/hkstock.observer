@@ -90,6 +90,7 @@ zh:{
 'pred.prob': '置信度',
 'pred.correct': '✅ 正確', 
 'pred.incorrect': '❌ 錯誤', 
+'pred.notCounted': '不計入',
 'pred.neutral': '震盪', 
 'pred.confLabel': '置信度: ',
 'pred.bull': '陽',
@@ -172,6 +173,7 @@ en:{
 'pred.prob': 'Confidence',
 'pred.correct': '✅ Correct', 
 'pred.incorrect': '❌ Incorrect', 
+'pred.notCounted': 'Not Counted',
 'pred.neutral': ' Neutral', 
 'pred.confLabel': 'Confidence: ',
 // INSERT after 'pred.confLabel': 'Confidence: ' in the en dictionary:
@@ -999,22 +1001,16 @@ function loadPredictions() {
     })
     .catch(function(e) {
         console.warn('[predictions] load failed:', e);
-        // Don't call showFatal — prediction tab is optional
     });
 }
 
 function renderPredictions(data) {
     try {
-        // 1. Latest prediction — handle both old (direction_zh) and new (direction int) schema
         var latest = data.latest || {};
         var dirEl = document.getElementById('predLatestDir');
         if (dirEl) {
-            var dir = latest.direction; // 1, -1, or null
-            var label;
-            if (dir === 1) label = L() === 'zh' ? '陽' : 'Bullish';
-            else if (dir === -1) label = L() === 'zh' ? '陰' : 'Bearish';
-            else if (dir === 0) label = L() === 'zh' ? '震盪' : 'Neutral';
-            else label = '—'; // fallback
+            var dir = latest.direction;
+            var label = dir === 1 ? t('pred.bull') : (dir === -1 ? t('pred.bear') : (t('pred.neutral') || '—'));
             dirEl.textContent = label;
             dirEl.className = dir === 1 ? 'up' : (dir === -1 ? 'down' : '');
         }
@@ -1022,44 +1018,43 @@ function renderPredictions(data) {
         if (dateEl) dateEl.textContent = latest.date || '—';
         var probEl = document.getElementById('predLatestProb');
         if (probEl && latest.prob != null) {
-            probEl.textContent = (L() === 'zh' ? '置信度: ' : 'Confidence: ') + (latest.prob * 100).toFixed(1) + '%';
+            probEl.textContent = t('pred.confLabel') + (latest.prob * 100).toFixed(1) + '%';
         }
-
-        // 2. Win rates
-        var wr = data.win_rates || {};
-        var wr7d = document.getElementById('wr7d');   if (wr7d)   wr7d.textContent   = ((wr['7d']   || 0) * 100).toFixed(0) + '%';
-        var wr30d = document.getElementById('wr30d'); if (wr30d) wr30d.textContent = ((wr['30d'] || 0) * 100).toFixed(0) + '%';
-        var wrAll = document.getElementById('wrAll'); if (wrAll) wrAll.textContent = ((wr['all']   || 0) * 100).toFixed(0) + '%';
-
-        // 3. History table — defensive against missing actuals
+        
+        drawWinRateChart(data.win_rates || {});
+        
         var tbody = document.getElementById('predHistBody');
         if (tbody && Array.isArray(data.history)) {
             var html = '';
             for (var i = 0; i < data.history.length; i++) {
                 var row = data.history[i];
                 if (!row) continue;
-                
                 var predDir = row.direction;
                 var actualDir = row.actual_direction;
                 var hasActual = actualDir != null && row.actual_zh != null && row.actual_zh !== '';
                 
-                var predLabel = predDir === 1 ? (L()==='zh'?'陽':'Bullish') : (predDir === -1 ? (L()==='zh'?'陰':'Bearish') : (L()==='zh'?'震盪':'Neutral'));
+                var predLabel = predDir === 1 ? t('pred.bull') : (predDir === -1 ? t('pred.bear') : (t('pred.neutral') || '—'));
                 var predClass = predDir === 1 ? 'up' : (predDir === -1 ? 'down' : '');
                 
                 var actualLabel, actualClass, resultHtml;
                 if (!hasActual) {
-                    actualLabel = L() === 'zh' ? '待驗證' : 'Pending';
+                    actualLabel = '⏳ ' + t('pred.pending');
                     actualClass = '';
-                    resultHtml = '<span style="color:var(--muted)">⏳ ' + (L()==='zh'?'待驗證':'Pending') + '</span>';
+                    resultHtml = '<span style="color:var(--muted)">⏳ ' + t('pred.pending') + '</span>';
+                } else if (predDir === 0) {
+                    actualLabel = actualDir === 1 ? t('pred.bull') : t('pred.bear');
+                    actualClass = actualDir === 1 ? 'up' : 'down';
+                    resultHtml = '<span style="color:var(--muted)">⚪ ' + t('pred.notCounted') + '</span>';
                 } else {
-                    actualLabel = actualDir === 1 ? (L()==='zh'?'陽':'Bullish') : (L()==='zh'?'陰':'Bearish');
+                    actualLabel = actualDir === 1 ? t('pred.bull') : t('pred.bear');
                     actualClass = actualDir === 1 ? 'up' : 'down';
                     var isCorrect = row.is_correct === 1;
-                    resultHtml = isCorrect 
-                        ? '<span style="color:var(--up)">✅ ' + (L()==='zh'?'正確':'Correct') + '</span>'
-                        : '<span style="color:var(--down)">❌ ' + (L()==='zh'?'錯誤':'Incorrect') + '</span>';
+                    if (isCorrect) {
+                        resultHtml = '<span><span style="color:var(--up)">✅</span> <span style="color:var(--ink)">' + t('pred.correct') + '</span></span>';
+                    } else {
+                        resultHtml = '<span><span style="color:var(--down)">❌</span> <span style="color:var(--ink)">' + t('pred.incorrect') + '</span></span>';
+                    }
                 }
-                
                 html += '<tr>' +
                     '<td style="text-align:left;font-family:var(--mono)">' + (row.date || '') + '</td>' +
                     '<td class="' + predClass + '" style="font-weight:700">' + predLabel + '</td>' +
@@ -1081,32 +1076,27 @@ function drawWinRateChart(winRates) {
     var ctx = canvas.getContext('2d');
     var dpr = window.devicePixelRatio || 1;
     var rect = canvas.getBoundingClientRect();
+    if (rect.width === 0 || rect.height === 0) return;
     canvas.width = rect.width * dpr;
     canvas.height = rect.height * dpr;
     ctx.scale(dpr, dpr);
-    
     var w = rect.width, h = rect.height;
     ctx.clearRect(0, 0, w, h);
-    
-    var labels = [t('pred.wr7d'), t('pred.wr30d'), t('pred.wrAll')];
+    var labels = [t('pred.wr7d') || '7d', t('pred.wr30d') || '30d', t('pred.wrAll') || 'All'];
     var values = [
         (winRates['7d'] || 0) * 100,
         (winRates['30d'] || 0) * 100,
         (winRates['all'] || 0) * 100
     ];
-    
     var padding = { top: 24, bottom: 36, left: 40, right: 16 };
     var chartW = w - padding.left - padding.right;
     var chartH = h - padding.top - padding.bottom;
-    
-    // Y-axis grid and labels
     ctx.font = '11px IBM Plex Mono, monospace';
     ctx.textAlign = 'right';
     ctx.textBaseline = 'middle';
     ctx.fillStyle = css('--muted');
     ctx.strokeStyle = css('--line');
     ctx.lineWidth = 1;
-    
     for (var i = 0; i <= 4; i++) {
         var val = i * 25;
         var y = padding.top + chartH - (val / 100) * chartH;
@@ -1118,22 +1108,15 @@ function drawWinRateChart(winRates) {
         ctx.stroke();
         ctx.setLineDash([]);
     }
-    
-    // Draw Bars
     var barCount = values.length;
     var gap = chartW / (barCount + 1);
-    var barWidth = Math.min(gap * 0.6, 60); // Cap width on large screens
-    
-    var colors = [css('--gold'), css('--accent'), css('--up')]; // 7d, 30d, All
-    
+    var barWidth = Math.min(gap * 0.6, 60);
+    var colors = [css('--gold'), css('--accent'), css('--up')];
     ctx.textAlign = 'center';
-    
     for (var j = 0; j < barCount; j++) {
         var x = padding.left + gap * (j + 1) - barWidth / 2;
         var barH = Math.max(2, (values[j] / 100) * chartH);
         var yBar = padding.top + chartH - barH;
-        
-        // Bar with rounded top corners
         ctx.fillStyle = colors[j];
         ctx.globalAlpha = 0.85;
         var r = 4;
@@ -1146,14 +1129,10 @@ function drawWinRateChart(winRates) {
         ctx.closePath();
         ctx.fill();
         ctx.globalAlpha = 1;
-        
-        // Value on top
         ctx.fillStyle = css('--ink');
         ctx.font = 'bold 13px IBM Plex Mono, monospace';
         ctx.textBaseline = 'bottom';
         ctx.fillText(values[j].toFixed(0) + '%', x + barWidth / 2, yBar - 4);
-        
-        // X-axis label
         ctx.fillStyle = css('--muted');
         ctx.font = '12px Noto Sans HK, sans-serif';
         ctx.textBaseline = 'top';
