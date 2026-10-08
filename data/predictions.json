@@ -1,17 +1,24 @@
 {
   "latest": {
-    "date": "2026-10-07",
-    "direction": -1,
-    "direction_zh": "陰",
-    "direction_en": "Yin (Down)",
-    "prob": 0.6512
+    "date": "2026-10-08",
+    "direction": 1,
+    "direction_zh": "陽",
+    "direction_en": "Yang (Up)",
+    "prob": 0.5749
   },
   "win_rates": {
-    "7d": 0.86,
+    "7d": 0.71,
     "30d": 0.77,
     "all": 0.56
   },
   "history": [
+    {
+      "date": "2026-10-08",
+      "pred_zh": "陽",
+      "actual_zh": "陰",
+      "is_correct": 0,
+      "prob": 0.5749
+    },
     {
       "date": "2026-10-07",
       "pred_zh": "陰",
@@ -109,13 +116,6 @@
       "actual_zh": "陰",
       "is_correct": 1,
       "prob": 0.5228
-    },
-    {
-      "date": "2026-09-16",
-      "pred_zh": "陰",
-      "actual_zh": "陽",
-      "is_correct": 0,
-      "prob": 0.678
     }
   ]
 }
