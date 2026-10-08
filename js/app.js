@@ -98,6 +98,7 @@ zh:{
 'pred.wr30d': '近 30 日',
 'pred.wrAll': '累計',
 'pred.confPrefix': '置信度',
+'pred.pending': '待驗證',
 'pred.method': '方法：于開市前預計當天 16:30 收市價減 09:15 開市價的正負號，正值為陽（看漲），負值為陰（看跌）。',
 },
 en:{
@@ -180,6 +181,7 @@ en:{
 'pred.wr30d': 'Last 30 Days',
 'pred.wrAll': 'All Time',
 'pred.confPrefix': 'Confidence',
+'pred.pending': 'Pending',
 'pred.method': 'Method: Predict the sign of 16:30 closing price minus the 09:15 opening price before market start. A positive value indicates a Bullish candle; a negative value indicates a Bearish candle.',
 }
 };
@@ -319,6 +321,16 @@ function setTab(id, push) {
     if (id === 'overview') requestAnimationFrame(function () { fitCanvas(); animateChart(); });
     if (id === 'ai') requestAnimationFrame(function () { animateGauge(); animateConf(); });
     if (id === 'data') requestAnimationFrame(animateMdBars);
+    if (id === 'prediction') {
+        // Delay slightly to ensure panel is visible and canvas has dimensions
+        setTimeout(function() {
+            if (typeof PRED_DATA !== 'undefined' && PRED_DATA) {
+                renderPredictions(PRED_DATA);
+            } else {
+                loadPredictions();
+            }
+        }, 100);
+    }
     window.scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' });
 }
 
@@ -971,77 +983,95 @@ function animateMdBars() {
     });
 }
 
-var PRED_DATA = null; // Cache for language switching
+var PRED_DATA = null;
 
 function loadPredictions() {
-    if (PRED_DATA) {
-        renderPredictions(PRED_DATA);
-        return;
-    }
-    fetch('data/predictions.json')
+    if (PRED_DATA) { renderPredictions(PRED_DATA); return; }
+    fetch('data/predictions.json', { cache: 'no-cache' })
     .then(function(res) {
-        if (!res.ok) throw new Error('Prediction data not found');
+        if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();
     })
     .then(function(data) {
+        if (!data || !data.latest) throw new Error('Invalid prediction data');
         PRED_DATA = data;
         renderPredictions(data);
     })
     .catch(function(e) {
-        console.warn('Prediction load failed:', e);
+        console.warn('[predictions] load failed:', e);
+        // Don't call showFatal — prediction tab is optional
     });
 }
 
 function renderPredictions(data) {
-    // 1. Render Latest Prediction (Bilingual)
-    var dirEl = document.getElementById('predLatestDir');
-    if (dirEl) {
-        var dir = data.latest.direction; // 1 or -1
-        var label = dir === 1 ? t('pred.bull') : (dir === -1 ? t('pred.bear') : t('pred.neutral'));
-        dirEl.textContent = label;
-        dirEl.className = dir === 1 ? 'up' : (dir === -1 ? 'down' : '');
-    }
-    var dateEl = document.getElementById('predLatestDate');
-    if (dateEl) dateEl.textContent = data.latest.date;
-    var probEl = document.getElementById('predLatestProb');
-    if (probEl) {
-        var probPct = (data.latest.prob * 100).toFixed(1);
-        probEl.textContent = t('pred.confLabel') + probPct + '%';
-    }
-
-    // 2. Draw Win Rate Chart
-    drawWinRateChart(data.win_rates);
-
-    // 3. Render History Table (Bilingual)
-    var tbody = document.getElementById('predHistBody');
-    if (tbody) {
-        var html = '';
-        for (var i = 0; i < data.history.length; i++) {
-            var row = data.history[i];
-            var isCorrect = row.is_correct === 1;
-            
-            // Map backend zh/en to direction integer
-            var predDir = (row.pred_zh === '陽' || row.pred_en === 'Bullish') ? 1 : ((row.pred_zh === '陰' || row.pred_en === 'Bearish') ? -1 : 0);
-            var actualDir = (row.actual_zh === '陽' || row.actual_en === 'Bullish') ? 1 : ((row.actual_zh === '陰' || row.actual_en === 'Bearish') ? -1 : 0);
-            
-            var predLabel = predDir === 1 ? t('pred.bull') : (predDir === -1 ? t('pred.bear') : t('pred.neutral'));
-            var actualLabel = actualDir === 1 ? t('pred.bull') : (actualDir === -1 ? t('pred.bear') : t('pred.neutral'));
-            
-            var predClass = predDir === 1 ? 'up' : (predDir === -1 ? 'down' : '');
-            var actualClass = actualDir === 1 ? 'up' : (actualDir === -1 ? 'down' : '');
-            
-            var resultIcon = isCorrect ? '<span style="color:var(--up)">✅ ' + t('pred.correct') + '</span>' : 
-                             (predDir === 0 ? '<span style="color:var(--muted)">⚪ ' + t('pred.neutral') + '</span>' : '<span style="color:var(--down)">❌ ' + t('pred.incorrect') + '</span>');
-            
-            html += '<tr>' +
-                '<td style="text-align:left;font-family:var(--mono)">' + row.date + '</td>' +
-                '<td class="' + predClass + '" style="font-weight:700">' + predLabel + '</td>' +
-                '<td class="' + actualClass + '" style="font-weight:700">' + actualLabel + '</td>' +
-                '<td>' + resultIcon + '</td>' +
-                '<td style="font-family:var(--mono)">' + (row.prob * 100).toFixed(1) + '%</td>' +
-            '</tr>';
+    try {
+        // 1. Latest prediction — handle both old (direction_zh) and new (direction int) schema
+        var latest = data.latest || {};
+        var dirEl = document.getElementById('predLatestDir');
+        if (dirEl) {
+            var dir = latest.direction; // 1, -1, or null
+            var label;
+            if (dir === 1) label = L() === 'zh' ? '陽' : 'Bullish';
+            else if (dir === -1) label = L() === 'zh' ? '陰' : 'Bearish';
+            else if (dir === 0) label = L() === 'zh' ? '震盪' : 'Neutral';
+            else label = '—'; // fallback
+            dirEl.textContent = label;
+            dirEl.className = dir === 1 ? 'up' : (dir === -1 ? 'down' : '');
         }
-        tbody.innerHTML = html;
+        var dateEl = document.getElementById('predLatestDate');
+        if (dateEl) dateEl.textContent = latest.date || '—';
+        var probEl = document.getElementById('predLatestProb');
+        if (probEl && latest.prob != null) {
+            probEl.textContent = (L() === 'zh' ? '置信度: ' : 'Confidence: ') + (latest.prob * 100).toFixed(1) + '%';
+        }
+
+        // 2. Win rates
+        var wr = data.win_rates || {};
+        var wr7d = document.getElementById('wr7d');   if (wr7d)   wr7d.textContent   = ((wr['7d']   || 0) * 100).toFixed(0) + '%';
+        var wr30d = document.getElementById('wr30d'); if (wr30d) wr30d.textContent = ((wr['30d'] || 0) * 100).toFixed(0) + '%';
+        var wrAll = document.getElementById('wrAll'); if (wrAll) wrAll.textContent = ((wr['all']   || 0) * 100).toFixed(0) + '%';
+
+        // 3. History table — defensive against missing actuals
+        var tbody = document.getElementById('predHistBody');
+        if (tbody && Array.isArray(data.history)) {
+            var html = '';
+            for (var i = 0; i < data.history.length; i++) {
+                var row = data.history[i];
+                if (!row) continue;
+                
+                var predDir = row.direction;
+                var actualDir = row.actual_direction;
+                var hasActual = actualDir != null && row.actual_zh != null && row.actual_zh !== '';
+                
+                var predLabel = predDir === 1 ? (L()==='zh'?'陽':'Bullish') : (predDir === -1 ? (L()==='zh'?'陰':'Bearish') : (L()==='zh'?'震盪':'Neutral'));
+                var predClass = predDir === 1 ? 'up' : (predDir === -1 ? 'down' : '');
+                
+                var actualLabel, actualClass, resultHtml;
+                if (!hasActual) {
+                    actualLabel = L() === 'zh' ? '待驗證' : 'Pending';
+                    actualClass = '';
+                    resultHtml = '<span style="color:var(--muted)">⏳ ' + (L()==='zh'?'待驗證':'Pending') + '</span>';
+                } else {
+                    actualLabel = actualDir === 1 ? (L()==='zh'?'陽':'Bullish') : (L()==='zh'?'陰':'Bearish');
+                    actualClass = actualDir === 1 ? 'up' : 'down';
+                    var isCorrect = row.is_correct === 1;
+                    resultHtml = isCorrect 
+                        ? '<span style="color:var(--up)">✅ ' + (L()==='zh'?'正確':'Correct') + '</span>'
+                        : '<span style="color:var(--down)">❌ ' + (L()==='zh'?'錯誤':'Incorrect') + '</span>';
+                }
+                
+                html += '<tr>' +
+                    '<td style="text-align:left;font-family:var(--mono)">' + (row.date || '') + '</td>' +
+                    '<td class="' + predClass + '" style="font-weight:700">' + predLabel + '</td>' +
+                    '<td class="' + actualClass + '" style="font-weight:700">' + actualLabel + '</td>' +
+                    '<td>' + resultHtml + '</td>' +
+                    '<td style="font-family:var(--mono)">' + (row.prob != null ? (row.prob * 100).toFixed(1) + '%' : '—') + '</td>' +
+                '</tr>';
+            }
+            tbody.innerHTML = html;
+        }
+    } catch (err) {
+        console.warn('[predictions] render error:', err);
     }
 }
 
@@ -1288,9 +1318,17 @@ function toast(msg) {
 }
 function showFatal(msg) {
     var b = $('#errBanner');
-    if (b) { b.hidden = false; b.textContent = '⚠ ' + t('err.fatal') + ': ' + msg + ' (F12 → Console)'; }
+    if (b) {
+        var isMobile = window.innerWidth <= 720;
+        var hint = isMobile ? '' : ' (F12 → Console)';
+        b.hidden = false;
+        b.textContent = '⚠ ' + (t('err.fatal') || 'Script error') + ': ' + (msg || 'unknown') + hint;
+        // Auto-hide after 8s on mobile so it doesn't block the UI
+        if (isMobile) {
+            setTimeout(function() { b.hidden = true; }, 8000);
+        }
+    }
 }
-
 /* ---------- render all ---------- */
 function renderAll() {
     renderTicker(); renderOverview(); renderFactors(); renderAI(); renderMarket(); renderQuotes(); renderDugu(); renderFooterLinks();
@@ -1341,8 +1379,14 @@ function bindEvents() {
     });
     $('#themeBtn').onclick = function () { setTheme(isDark() ? 'light' : 'dark'); };
     $('#langBtn').onclick = function () {
-    state.lang = L() === 'zh' ? 'en' : 'zh';
-    applyI18n(); renderAll(); animateTab(state.tab);
+        state.lang = L() === 'zh' ? 'en' : 'zh';
+        applyI18n(); 
+        renderAll();  
+        animateTab(state.tab);
+        // Re-render predictions with new language if data is cached
+        if (PRED_DATA && state.tab === 'prediction') {
+            renderPredictions(PRED_DATA);
+        }
     };
     var rb = $('#reloadBtn');
     if (rb) rb.onclick = function () {
