@@ -1,62 +1,62 @@
 {
-  "score": 45,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒生指數收報24,255.91，升0.18%，指數微升但上升動力有限，短線仍受制於市場廣度。",
-      "市場廣度偏弱，上升36家、平盤2家、下跌57家，下跌家數明顯多於上升家數。",
-      "大市成交額HK$814億，資金參與度未見明顯放大，突破動能仍需成交配合。",
-      "北水淨流入HK$0.3B，連續3日淨流入，但金額溫和，未足以大幅改善市場風險偏好。",
-      "指數升幅與下跌家數背馳，反映內部表現分歧，短線風險偏好未全面改善。",
-      "在成交未配合下，恒指短線或維持區間震盪，後市需留意北水持續性與廣度修復。"
+      "恒指收報24,253.70，升0.17%，指數微升但市場廣度轉弱。",
+      "市場廣度顯示上升41家、平盤3家、下跌51家，跌多升少。",
+      "大市成交額HK$862億，交投未見明顯放大。",
+      "北水淨流入HK$0.3B，連續3日淨流入但金額有限。",
+      "指數微升但下跌家數佔多，升勢集中於少數權重股，內部結構偏弱。",
+      "資金面審慎，短線方向未明，留意波動風險。"
     ],
     "en": [
-      "HSI closed at 24,255.91, up 0.18%, a modest gain with limited upside momentum and breadth constraints.",
-      "Market breadth was weak: 36 advancers, 2 flat, 57 decliners, with decliners clearly outnumbering advancers.",
-      "Turnover was HK$81.4B, showing no clear surge in participation; breakout momentum still needs volume confirmation.",
-      "Southbound net inflow was HK$0.3B, a third straight day of inflows, but the size was modest and insufficient to sharply improve risk appetite.",
-      "The index gain diverged from the number of decliners, highlighting mixed internals and incomplete risk appetite recovery.",
-      "Without turnover confirmation, the HSI may stay range-bound; watch southbound continuity and breadth repair."
+      "HSI closed at 24,253.70, up 0.17%, a modest gain with weak breadth.",
+      "Breadth showed 41 advancers, 3 unchanged and 51 decliners, losers outnumbering gainers.",
+      "Turnover reached HK$86.2B, with no clear pick-up in activity.",
+      "Southbound net inflow was HK$0.3B, a third straight day of inflow but a small amount.",
+      "The index edged up while decliners dominated, suggesting gains were concentrated in a few heavyweights.",
+      "Flows stay cautious; near-term direction is unclear and volatility risk remains."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指微升但廣度轉弱，技術面動能受限",
-      "enT": "HSI Edges Up but Breadth Weakens, Limiting Technical Momentum",
-      "zhA": "恒指收報24,255.91，升0.18%，但上升36家、下跌57家，指數與廣度背馳。成交僅HK$814億，未見放量突破訊號，短線技術動能偏弱。若廣度未改善，指數或維持區間震盪。",
-      "enA": "The HSI closed at 24,255.91, up 0.18%, yet breadth was weak with 36 advancers and 57 decliners. Turnover was only HK$81.4B, offering no volume-backed breakout signal. If breadth does not improve, the index may remain range-bound.",
+      "zhT": "恒指微升0.17% 廣度與指數背馳",
+      "enT": "HSI Edges Up 0.17% as Breadth Diverges",
+      "zhA": "恒指收報24,253.70，升0.17%，但市場廣度偏弱，下跌51家多於上升41家。指數靠少數權重股支撐，短線技術面缺乏全面轉強訊號。成交額HK$862億，未見明顯放大。",
+      "enA": "The HSI closed at 24,253.70, up 0.17%, yet breadth stayed weak with 51 decliners against 41 advancers. Gains appear concentrated in a few heavyweights, leaving the near-term technical picture without a broad breakout signal. Turnover of HK$86.2B showed no marked expansion.",
       "tags": {
         "zh": [
           "恒指",
-          "技術面",
-          "市場廣度"
+          "市場廣度",
+          "技術面"
         ],
         "en": [
           "HSI",
-          "Technicals",
-          "Breadth"
+          "Breadth",
+          "Technicals"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-10-12",
       "model": "deepseek-flash",
       "conf": 68,
       "read": 3
     },
     {
-      "zhT": "北水連續三日淨流入，規模溫和",
-      "enT": "Southbound Inflow Extends to Three Days, but Size Is Modest",
-      "zhA": "北水淨流入HK$0.3B，連續3日淨流入，顯示南下資金持續但未見強勁。大市成交HK$814億，資金參與度一般。需觀察淨流入能否擴大並帶動廣度改善。",
-      "enA": "Southbound net inflow was HK$0.3B, extending the streak to three days, but the amount remained modest. Market turnover was HK$81.4B, indicating ordinary participation. Watch whether inflows can expand and help breadth improve.",
+      "zhT": "北水連續3日淨流入 惟金額僅HK$0.3B",
+      "enT": "Southbound Inflow Extends to 3 Days, but Only HK$0.3B",
+      "zhA": "北水今日淨流入HK$0.3B，連續3日錄得淨流入，方向偏正面。惟相對HK$862億大市成交，流入規模有限，對指數推動作用不大。資金面暫未見大規模部署。",
+      "enA": "Southbound flows recorded a net inflow of HK$0.3B, marking a third consecutive day of positive flow. Relative to HK$86.2B turnover, however, the amount is small and offers limited support to the index. No large-scale positioning is evident yet.",
       "tags": {
         "zh": [
           "北水",
           "資金流",
-          "港股"
+          "南向通"
         ],
         "en": [
           "Southbound",
-          "Capital Flows",
-          "HK Stocks"
+          "Fund Flows",
+          "Stock Connect"
         ]
       },
       "sent": "neutral",
@@ -66,23 +66,23 @@
       "read": 3
     },
     {
-      "zhT": "期權與估值數據未提供，僅能以價格與成交評估",
-      "enT": "No Options or Valuation Data Provided; Assess via Price and Turnover",
-      "zhA": "今日未提供期權及估值指標，無法量化波動率或估值水平。恒指微升0.18%且成交HK$814億，短線定價動能有限。在缺乏相關數據下，宜以市場廣度及北水持續性作為風險參考。",
-      "enA": "No options or valuation indicators were provided today, so volatility and valuation levels cannot be quantified. The HSI rose 0.18% on HK$81.4B turnover, suggesting limited near-term pricing momentum. Given the data gaps, use breadth and southbound continuity as risk references.",
+      "zhT": "缺乏估值與期權數據 交投平淡難判方向",
+      "enT": "No Valuation or Options Data; Thin Turnover Leaves Direction Unclear",
+      "zhA": "今日數據未涵蓋估值或期權指標，難以評估風險溢價與引伸波幅水平。可觀察的是成交額HK$862億未見放大，配合41升51跌的廣度，市場取態偏向審慎。短線宜留意廣度能否改善。",
+      "enA": "Today's dataset contains no valuation or options metrics, so risk premium and implied volatility levels cannot be assessed. What is observable is HK$86.2B turnover without expansion, alongside breadth of 41 gainers versus 51 decliners, pointing to a cautious stance. Watch whether breadth improves near term.",
       "tags": {
         "zh": [
-          "期權",
           "估值",
+          "期權",
           "風險"
         ],
         "en": [
-          "Options",
           "Valuation",
+          "Options",
           "Risk"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-10-12",
       "model": "deepseek-flash",
       "conf": 75,
