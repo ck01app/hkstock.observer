@@ -1,48 +1,50 @@
 {
-  "score": 45,
+  "score": 25,
   "lines": {
     "zh": [
-      "恒生指數收報 24,172.09，全日下跌 0.41%，走勢偏軟。",
-      "市場廣度偏淡：上升 23 家、平盤 31 家、下跌 41 家。",
-      "大市成交額錄 HK$25 億，交投規模明顯偏薄。",
-      "北水淨流入 HK$2.6B，連續 4 日維持淨買入。",
-      "跌多於升兼成交薄，短線波動風險仍需留意。"
+      "恒生指數收報 23,990.47 點，單日下跌 1.16%，弱勢明顯。",
+      "市場廣度全面偏淡，上升 21 家、平盤 3 家、下跌 71 家。",
+      "大市成交額僅 HK$685 億，資金入市意願審慎。",
+      "北水淨流入 HK$2.6B，連續 4 日錄得淨買入。",
+      "下跌股份佔比逾七成，短線技術壓力未除。",
+      "價格回落但北水持續流入，資金與走勢呈背馳。"
     ],
     "en": [
-      "HSI closed at 24,172.09, down 0.41% on the day.",
-      "Breadth skewed negative: 23 up, 31 flat, 41 down.",
-      "Market turnover came in at just HK$25B.",
-      "Southbound net inflow was HK$2.6B, a fourth straight session of buying.",
-      "With more decliners than advancers and thin turnover, near-term volatility risk persists."
+      "HSI closed at 23,990.47, down 1.16% on the day, clearly weak.",
+      "Market breadth broadly negative: 21 advancers, 3 flat, 71 decliners.",
+      "Turnover was only HK$68.5B, showing cautious market participation.",
+      "Southbound net inflow reached HK$2.6B, a 4-day buying streak.",
+      "Decliners account for over 70%, near-term technical pressure persists.",
+      "Price fell while southbound flows kept rising, a divergence between funds and trend."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指24,172點整固，廣度轉弱",
-      "enT": "HSI Consolidates at 24,172 as Breadth Weakens",
-      "zhA": "恒指收報 24,172.09，全日跌 0.41%，於 24,000 點上方維持整固格局。市場廣度偏淡，上升 23 家對下跌 41 家，反映指數內部動能不足。",
-      "enA": "The HSI closed at 24,172.09, down 0.41%, holding above the 24,000 mark. Breadth skewed negative with 23 advancers against 41 decliners, pointing to weak internal momentum.",
+      "zhT": "恒指技術走勢轉弱，廣度全面受壓",
+      "enT": "HSI Technicals Weaken, Breadth Under Pressure",
+      "zhA": "恒指收報 23,990.47，下跌 1.16%。上升 21 家、下跌 71 家，市場廣度明顯偏淡，短線技術面壓力增加。",
+      "enA": "HSI closed at 23,990.47, down 1.16%. With 21 advancers and 71 decliners, market breadth is clearly weak, adding near-term technical pressure.",
       "tags": {
         "zh": [
-          "恒指",
-          "技術走勢"
+          "技術面",
+          "市場廣度"
         ],
         "en": [
-          "HSI",
-          "Technicals"
+          "Technicals",
+          "Breadth"
         ]
       },
-      "sent": "neutral",
+      "sent": "bear",
       "date": "2026-10-13",
       "model": "deepseek-flash",
       "conf": 76,
       "read": 3
     },
     {
-      "zhT": "北水連續4日淨流入，支撐力度待觀察",
-      "enT": "Southbound Inflows Extend to a Fourth Day",
-      "zhA": "北水今日淨流入 HK$2.6B，為連續第 4 日錄得淨買入。在大市成交偏薄之下，南向資金成為短線主要承接力。",
-      "enA": "Southbound net inflow reached HK$2.6B today, marking a fourth consecutive session of net buying. With overall turnover thin, southbound flows are the main source of near-term support.",
+      "zhT": "北水連續四日淨流入，資金流向與大市背馳",
+      "enT": "Southbound Inflow Streak Extends to Four Days, Diverging from Market",
+      "zhA": "北水今日淨流入 HK$2.6B，連續 4 日錄得淨買入。雖然恒指下跌 1.16%，但南向資金持續流入，顯示部分資金趁低吸納。",
+      "enA": "Southbound net inflow reached HK$2.6B today, marking a 4-day streak. Despite the HSI falling 1.16%, persistent southbound buying suggests some funds are bargain hunting.",
       "tags": {
         "zh": [
           "北水",
@@ -50,7 +52,7 @@
         ],
         "en": [
           "Southbound",
-          "Fund flows"
+          "Fund Flows"
         ]
       },
       "sent": "bull",
@@ -60,10 +62,10 @@
       "read": 6
     },
     {
-      "zhT": "期權與估值數據欠奉，成交偏薄待觀察",
-      "enT": "Thin Turnover, No Options or Valuation Data Provided",
-      "zhA": "今日未提供期權及估值相關數據，難以評估引申波幅與估值水平。僅以 HK$25 億成交額觀察，市場參與度偏低。",
-      "enA": "No options or valuation metrics were provided today, so implied volatility and valuation levels cannot be assessed. Judging by the HK$25B turnover, market participation appears limited.",
+      "zhT": "成交偏淡，期權及估值訊號未明",
+      "enT": "Turnover Light, Options and Valuation Signals Unclear",
+      "zhA": "今日並無提供期權及估值具體數據。大市成交額 HK$685 億，反映市場參與度偏低，暫難據此判斷估值水平。",
+      "enA": "No specific options or valuation data was provided today. Market turnover was HK$68.5B, reflecting low participation; valuation levels cannot be assessed from this alone.",
       "tags": {
         "zh": [
           "成交",
