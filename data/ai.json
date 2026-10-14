@@ -1,62 +1,62 @@
 {
-  "score": 50,
+  "score": 35,
   "lines": {
     "zh": [
-      "恒生指數收報24,345.22點，全日變動0.00%，走勢完全持平。",
-      "整體市場廣度顯示95隻股份平盤，0隻上升0隻下跌，方向全無。",
-      "整體大市成交額僅HK$4億，流動性極度薄弱，投資者參與度低。",
-      "今日北水淨流出HK$0.5B，南向資金溫和撤離，未見積極流入。",
-      "整體明顯缺乏估值與期權數據，無法判斷風險偏好，市場觀望氣氛濃。",
-      "整體指數零變動、成交低迷，短線風險在於流動性不足與方向缺失。"
+      "恒生指數收報24,282.25點，單日下跌0.26%，整體走勢略為偏軟。",
+      "市場廣度顯示跌多升少：上升21家、平盤26家、下跌48家。",
+      "大市成交額錄得HK$17億，整體資金參與度未見明顯放大。",
+      "南向資金今日淨流出HK$0.5B，北水支持力度有所減弱。",
+      "在跌多升少格局下，短線市場情緒傾向審慎觀望。",
+      "今日數據未涵蓋期權及估值指標，相關分析暫缺基礎。"
     ],
     "en": [
-      "HSI closed at 24,345.22, flat at 0.00% with no movement.",
-      "Breadth shows 95 stocks unchanged, zero up or down, no direction.",
-      "Turnover at HK$4B is extremely thin, reflecting low investor participation.",
-      "Southbound net outflow HK$0.5B signals mild capital exit, no active inflow.",
-      "No valuation or options data; risk appetite unclear, market in wait-and-see mode.",
-      "Zero index change and low turnover pose illiquidity and direction risks."
+      "HSI closed at 24,282.25, down 0.26%, with a softer overall tone.",
+      "Breadth skewed negative: 21 up, 26 flat, 48 down.",
+      "Turnover reached HK$17B, suggesting muted trading participation.",
+      "Southbound saw a net outflow of HK$0.5B, weakening northbound support.",
+      "With more decliners than advancers, short-term sentiment stays cautious.",
+      "Options and valuation metrics were not provided today, limiting related analysis."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指橫行無方向，技術走勢待變",
-      "enT": "HSI Flat with No Direction, Technicals Await Breakout",
-      "zhA": "恒生指數收報24,345.22點，全日變動0.00%，完全持平。市場廣度為0升95平0跌，顯示股份普遍缺乏方向。技術指標未提供，短線走勢呈橫行整固。",
-      "enA": "The HSI closed at 24,345.22, unchanged at 0.00% for the day. Breadth showed 0 advancers, 95 unchanged, and 0 decliners, indicating a lack of direction. With no technical indicators provided, the short-term trend is range-bound consolidation.",
+      "zhT": "恒指偏軟，市場廣度轉弱",
+      "enT": "HSI Softens as Breadth Weakens",
+      "zhA": "恒指收報24,282.25點，下跌0.26%，全日走勢偏軟。市場廣度為21升、26平、48跌，下跌家數明顯較多，短線技術面動能受壓。成交額僅HK$17億，未見資金積極承接。",
+      "enA": "The HSI closed at 24,282.25, down 0.26%, with a softer tone. Breadth was negative at 21 up, 26 flat, and 48 down, pointing to weak short-term momentum. Turnover was only HK$17B, showing limited active support.",
       "tags": {
         "zh": [
           "恒指",
-          "技術走勢",
-          "橫行"
+          "市場廣度",
+          "技術面"
         ],
         "en": [
           "HSI",
-          "Technicals",
-          "Range-bound"
+          "Breadth",
+          "Technicals"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-10-14",
       "model": "deepseek-flash",
       "conf": 73,
       "read": 5
     },
     {
-      "zhT": "北水淨流出，成交低迷流動性弱",
-      "enT": "Southbound Outflow, Thin Turnover Weakens Liquidity",
-      "zhA": "北水淨流出HK$0.5B，南向資金溫和撤離。大市成交額僅HK$4億，流動性極度薄弱，反映投資者參與度低。資金流向未見明顯趨勢，需觀察後續變化。",
-      "enA": "Southbound net outflow reached HK$0.5B, indicating a mild capital exit. Turnover was only HK$4B, extremely thin, reflecting low investor participation. No clear trend in fund flows; further observation is needed.",
+      "zhT": "北水淨流出，資金動能放緩",
+      "enT": "Southbound Outflow, Capital Momentum Eases",
+      "zhA": "南向資金今日淨流出HK$0.5B，與大市成交HK$17億同樣顯示資金參與度不高。北水支持力度減弱，短線流動性動能偏弱。",
+      "enA": "Southbound flows recorded a net outflow of HK$0.5B today, while turnover of HK$17B also points to modest participation. With northbound support weakening, short-term liquidity momentum appears soft.",
       "tags": {
         "zh": [
           "北水",
-          "資金流向",
-          "成交額"
+          "南向資金",
+          "流動性"
         ],
         "en": [
           "Southbound",
-          "Fund Flows",
-          "Turnover"
+          "Flows",
+          "Liquidity"
         ]
       },
       "sent": "caut",
@@ -66,20 +66,20 @@
       "read": 5
     },
     {
-      "zhT": "期權估值數據缺失，市場觀望濃",
-      "enT": "Options and Valuation Data Missing, Market in Wait-and-See Mode",
-      "zhA": "今日數據未提供期權或估值指標，無法評估市場風險偏好與定價水平。在缺乏相關數據下，僅能從指數持平推斷市場觀望氣氛濃厚。建議投資者關注後續數據公布。",
-      "enA": "No options or valuation metrics were provided today, making it difficult to assess risk appetite and pricing levels. In the absence of such data, the flat index suggests a wait-and-see sentiment. Investors should watch for upcoming data releases.",
+      "zhT": "期權與估值數據未提供",
+      "enT": "Options and Valuation Data Not Provided",
+      "zhA": "今日市場數據未涵蓋期權及估值指標，無法就引伸波幅、風險溢價或估值水平作出判斷。僅從恒指0.26%跌幅及跌多升少格局看，短線風險偏好偏審慎。",
+      "enA": "Today's market data does not include options or valuation metrics, so implied volatility, risk premium, or valuation levels cannot be assessed. Based only on the HSI's 0.26% decline and negative breadth, short-term risk appetite looks cautious.",
       "tags": {
         "zh": [
           "期權",
           "估值",
-          "數據不足"
+          "風險偏好"
         ],
         "en": [
           "Options",
           "Valuation",
-          "Data Gap"
+          "Risk Appetite"
         ]
       },
       "sent": "neutral",
