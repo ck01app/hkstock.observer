@@ -1,39 +1,39 @@
 {
-  "score": 50,
+  "score": 45,
   "lines": {
     "zh": [
-      "恒指收報24,396.06，升0.21%，惟升跌家數呈42升52跌，指數與市場廣度明顯背馳。",
-      "大市成交僅HK$814億，交投偏淡，指數微升未見廣泛成交配合。",
-      "北水今日淨流出HK$0.5B，南向資金輕微撤出，規模相對溫和。",
-      "上升42家、下跌52家，下跌股份多於上升，市場內部動力偏弱。",
-      "平盤僅1家，反映個股表現分化，指數靠少數權重股支撐。",
-      "恒指微升0.21%但廣度轉弱，短線風險在於升勢能否擴散。"
+      "恒生指數收報24,384.95，升0.16%，指數於區間內微幅上行。",
+      "市場廣度偏弱，上升38家、平盤2家、下跌55家，升勢未見全面。",
+      "大市成交額錄HK$867億，資金參與度未見明顯放大，觀望氣氛仍存。",
+      "北水淨流出HK$0.5B，南向資金略為減持，對大市支持有限。",
+      "指數微升但下跌股份較多，短線風險偏好受壓，投資者追高宜審慎。",
+      "今日未提供期權及估值數據，暫未能評估引伸波幅與整體估值水平。"
     ],
     "en": [
-      "HSI closed at 24,396.06, up 0.21%, but breadth showed 42 advancers vs 52 decliners, a clear index-breadth divergence.",
-      "Turnover was only HK$81.4B, thin trading, the mild index gain lacked broad volume support.",
-      "Southbound net outflow was HK$0.5B today, a mild withdrawal of southbound capital, relatively modest in scale.",
-      "42 up, 52 down; decliners outnumbered advancers, internal market momentum was weak.",
-      "Only 1 flat, stock performance was divergent, with the index supported by a few heavyweights.",
-      "HSI edged up 0.21% but breadth weakened; near-term risk is whether the advance can broaden."
+      "HSI closed at 24,384.95, up 0.16%, edging higher within a range.",
+      "Breadth was weak: 38 advancers, 2 flat, 55 decliners, so the index gain was not broad-based.",
+      "Turnover was HK$86.7B, with no clear pickup in participation and a wait-and-see tone.",
+      "Southbound net outflow was HK$0.5B, a mild reduction in southbound holdings and limited support for the market.",
+      "The index rose slightly but decliners outnumbered advancers, pressuring short-term risk appetite; chasing highs warrants caution.",
+      "No options or valuation data were provided today, so implied volatility and overall valuation levels cannot be assessed."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指微升但廣度背馳 技術面現警號",
-      "enT": "HSI Edges Up but Breadth Diverges, Technical Warning",
-      "zhA": "恒指收報24,396.06，升0.21%，但上升42家、下跌52家，下跌股份多於上升，指數與市場廣度背馳。成交僅HK$814億，升勢缺乏廣泛成交配合，短線技術面偏弱，需留意升勢能否擴散。",
-      "enA": "HSI closed at 24,396.06, up 0.21%, but breadth showed 42 advancers versus 52 decliners, a divergence from the index. Turnover was only HK$81.4B, so the gain lacked broad volume support; near-term technicals look weak and the key question is whether the advance can broaden.",
+      "zhT": "恒指微升但市場廣度偏弱，技術面呈分化",
+      "enT": "HSI Edges Up but Breadth Weak, Technical Picture Mixed",
+      "zhA": "恒生指數收報24,384.95，升0.16%，指數層面輕微向好。惟市場廣度顯示上升38家、下跌55家，下跌股份較多，技術走勢未見全面轉強。大市成交額HK$867億，未見明顯放大，短線方向待確認。",
+      "enA": "The Hang Seng Index closed at 24,384.95, up 0.16%, a mild gain at the index level. However, breadth showed 38 advancers versus 55 decliners, so the technical picture is not broadly stronger. Turnover was HK$86.7B with no clear expansion, leaving near-term direction unconfirmed.",
       "tags": {
         "zh": [
-          "恒指",
+          "技術面",
           "市場廣度",
-          "技術面"
+          "恒指"
         ],
         "en": [
-          "HSI",
-          "market breadth",
-          "technicals"
+          "Technicals",
+          "Breadth",
+          "HSI"
         ]
       },
       "sent": "caut",
@@ -43,43 +43,43 @@
       "read": 5
     },
     {
-      "zhT": "北水淨流出0.5B 南向資金輕微撤出",
-      "enT": "Southbound Net Outflow HK$0.5B, Mild Withdrawal",
-      "zhA": "北水今日淨流出HK$0.5B，規模相對溫和。大市成交HK$814億，南向資金未見明顯支撐，資金面中性偏弱。",
-      "enA": "Southbound net outflow was HK$0.5B today, a relatively modest scale. With turnover at HK$81.4B, southbound flows provided no clear support, leaving the capital flow backdrop neutral to slightly weak.",
+      "zhT": "北水淨流出HK$0.5B，南向資金支持有限",
+      "enT": "Southbound Net Outflow of HK$0.5B, Limited Support",
+      "zhA": "北水今日淨流出HK$0.5B，南向資金略為減持。在成交額HK$867億的背景下，南向資金未見積極流入，對大市支持有限。資金流向與市場廣度偏弱一致，短線流動性支撐不足。",
+      "enA": "Southbound flows recorded a net outflow of HK$0.5B today, a mild reduction in southbound holdings. With turnover at HK$86.7B, southbound funds did not show aggressive buying and offered limited support to the market. The flow trend is consistent with weak breadth, suggesting insufficient near-term liquidity support.",
       "tags": {
         "zh": [
           "北水",
-          "南向資金",
-          "資金流"
+          "資金流向",
+          "南向資金"
         ],
         "en": [
-          "southbound",
-          "capital flows",
-          "net outflow"
+          "Southbound",
+          "Capital Flows",
+          "Liquidity"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-10-14",
       "model": "deepseek-flash",
       "conf": 80,
       "read": 5
     },
     {
-      "zhT": "期權與估值數據未提供 僅能以廣度與成交評估",
-      "enT": "No Options or Valuation Data; Assess via Breadth and Turnover",
-      "zhA": "今日數據未包含期權隱含波動率或估值指標，無法直接評估估值水平。以現有數據看，恒指微升但廣度偏弱、成交偏低，估值面缺乏催化。",
-      "enA": "Today's data does not include options implied volatility or valuation metrics, so valuation levels cannot be directly assessed. Based on available data, HSI edged up but breadth was weak and turnover low, leaving the valuation backdrop without a catalyst.",
+      "zhT": "期權及估值數據缺席，難評估引伸波幅與估值",
+      "enT": "Options and Valuation Data Absent, Implied Volatility and Valuation Hard to Gauge",
+      "zhA": "今日未提供期權及估值相關數據，無法評估引伸波幅、期權倉位或估值水平。僅從指數層面看，恒指收報24,384.95，升0.16%，但缺乏估值錨定，難判斷現水平是否合理。在數據不足下，對期權與估值取向維持中性。",
+      "enA": "No options or valuation data were provided today, so implied volatility, options positioning, and valuation levels cannot be assessed. At the index level, the HSI closed at 24,384.95, up 0.16%, but without a valuation anchor it is difficult to judge whether the current level is reasonable. Given insufficient data, we maintain a neutral stance on options and valuation.",
       "tags": {
         "zh": [
-          "估值",
           "期權",
+          "估值",
           "數據不足"
         ],
         "en": [
-          "valuation",
-          "options",
-          "data gap"
+          "Options",
+          "Valuation",
+          "Data Gap"
         ]
       },
       "sent": "neutral",
