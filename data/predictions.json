@@ -1,20 +1,20 @@
 {
-  "asOf": "2026-10-15T09:43:25.950698",
+  "asOf": "2026-10-15T16:33:17.313863",
   "latest": {
     "date": "2026-10-15",
     "direction": 0,
     "prob": 0.5,
     "pred_zh": "震盪",
     "pred_en": "Neutral",
-    "actual_zh": null,
-    "actual_en": null,
-    "actual_direction": null,
+    "actual_zh": "陽",
+    "actual_en": "Bullish",
+    "actual_direction": 1,
     "is_correct": null
   },
   "win_rates": {
     "7d": 0.7142857142857143,
     "30d": 0.5666666666666667,
-    "all": 0.5914634146341463
+    "all": 0.5868263473053892
   },
   "history": [
     {
@@ -23,9 +23,9 @@
       "prob": 0.5,
       "pred_zh": "震盪",
       "pred_en": "Neutral",
-      "actual_zh": null,
-      "actual_en": null,
-      "actual_direction": null,
+      "actual_zh": "陽",
+      "actual_en": "Bullish",
+      "actual_direction": 1,
       "is_correct": null
     },
     {
@@ -100,9 +100,9 @@
       "prob": 0.5,
       "pred_zh": "震盪",
       "pred_en": "Neutral",
-      "actual_zh": null,
-      "actual_en": null,
-      "actual_direction": null,
+      "actual_zh": "陰",
+      "actual_en": "Bearish",
+      "actual_direction": -1,
       "is_correct": null
     },
     {
@@ -276,10 +276,10 @@
       "prob": 0.8520189386331775,
       "pred_zh": "陰",
       "pred_en": "Bearish",
-      "actual_zh": null,
-      "actual_en": null,
-      "actual_direction": null,
-      "is_correct": null
+      "actual_zh": "陽",
+      "actual_en": "Bullish",
+      "actual_direction": 1,
+      "is_correct": 0
     },
     {
       "date": "2026-09-10",
@@ -452,9 +452,9 @@
       "prob": 0.5,
       "pred_zh": "震盪",
       "pred_en": "Neutral",
-      "actual_zh": null,
-      "actual_en": null,
-      "actual_direction": null,
+      "actual_zh": "陰",
+      "actual_en": "Bearish",
+      "actual_direction": -1,
       "is_correct": null
     },
     {
@@ -628,9 +628,9 @@
       "prob": 0.5,
       "pred_zh": "震盪",
       "pred_en": "Neutral",
-      "actual_zh": null,
-      "actual_en": null,
-      "actual_direction": null,
+      "actual_zh": "陽",
+      "actual_en": "Bullish",
+      "actual_direction": 1,
       "is_correct": null
     },
     {
@@ -1684,10 +1684,10 @@
       "prob": 0.6024487110417337,
       "pred_zh": "陰",
       "pred_en": "Bearish",
-      "actual_zh": null,
-      "actual_en": null,
-      "actual_direction": null,
-      "is_correct": null
+      "actual_zh": "陽",
+      "actual_en": "Bullish",
+      "actual_direction": 1,
+      "is_correct": 0
     },
     {
       "date": "2026-03-05",
@@ -2036,10 +2036,10 @@
       "prob": 0.7097811803065044,
       "pred_zh": "陰",
       "pred_en": "Bearish",
-      "actual_zh": null,
-      "actual_en": null,
-      "actual_direction": null,
-      "is_correct": null
+      "actual_zh": "陰",
+      "actual_en": "Bearish",
+      "actual_direction": -1,
+      "is_correct": 1
     },
     {
       "date": "2026-01-14",
