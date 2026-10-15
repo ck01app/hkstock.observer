@@ -1,26 +1,28 @@
 {
-  "score": 50,
+  "score": 25,
   "lines": {
     "zh": [
-      "AI 綜合情緒中性（50/100）：恒指收報 24,314.17，升 0.00%。",
-      "大市成交 6 億港元，氣氛觀望，資金入市意欲一般。",
+      "AI 綜合情緒偏淡（25/100）：恒指收報 24,119.14，跌 0.80%。",
+      "市場廣度：上升 19 家、下跌 57 家，拋壓仍待消化。",
+      "大市成交 36 億港元，氣氛觀望，資金入市意欲一般。",
       "北水淨流出 HK$0.1B，南向資金態度觀望。",
       "估值仍處十年中位數附近，結構性機會優於指數機會，留意量價配合。"
     ],
     "en": [
-      "AI sentiment Neutral (50/100): HSI closed at 24,314.17, up 0.00%.",
-      "Turnover HK$0.6B — cautious tone, modest participation.",
+      "AI sentiment Bearish (25/100): HSI closed at 24,119.14, down 0.80%.",
+      "Breadth: 19 advancers vs 57 decliners — selling pressure still to digest.",
+      "Turnover HK$3.6B — cautious tone, modest participation.",
       "Southbound net outflow of HK$0.1B — cautious flows.",
       "Valuation sits near its 10-year median; structural opportunities outweigh index-level ones — watch volume confirmation."
     ]
   },
   "reports": [
     {
-      "sent": "neutral",
-      "zhT": "恒指區間震盪：等待方向選擇",
-      "enT": "HSI range-bound: awaiting directional cue",
-      "zhA": "指數於支撐與阻力之間徘徊，板塊輪動偏快。突破需見成交與資金共振；未突破前以區間思路操作，聚焦基本面穩健的龍頭。",
-      "enA": "The index oscillates between support and resistance with fast sector rotation. A breakout needs volume and flow confirmation; until then trade the range and focus on fundamentally solid leaders.",
+      "sent": "bear",
+      "zhT": "恒指承壓：先守支撐，再談反彈",
+      "enT": "HSI under pressure: defend support before talking rebound",
+      "zhA": "指數受制於中期均線，短線動能偏弱。若失守近日低點，或下探較深支撐；反彈需見成交配合與廣度修復，宜先以防守配置為主。",
+      "enA": "The index is capped by mid-term averages with weak short-term momentum. A break of the recent low opens deeper support; a rebound needs volume and breadth repair — stay defensive first.",
       "tags": {
         "zh": [
           "大市趨勢",
@@ -33,7 +35,7 @@
       },
       "date": "2026-10-15",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 87,
+      "conf": 74,
       "read": 6
     },
     {
@@ -54,7 +56,7 @@
       },
       "date": "2026-10-15",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 86,
+      "conf": 73,
       "read": 3
     },
     {
@@ -75,7 +77,7 @@
       },
       "date": "2026-10-15",
       "model": "HK-Observer-v2 (rule-based)",
-      "conf": 79,
+      "conf": 66,
       "read": 5
     }
   ]
