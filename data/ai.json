@@ -2,55 +2,57 @@
   "score": 65,
   "lines": {
     "zh": [
-      "恒生指數收報 24,186.83 點，全日升 0.52%，展現出溫和的上升動能。",
-      "市場廣度表现分歧，共有 60 家上升、2 家平盤及 33 家下跌，上升家數明顯占優。",
-      "大市成交額達 178.2 億港元，顯示交投氣氛熱烈，惟北水淨流出 51 億港元值得关注。",
-      "恒生指數稳守 24,000 點关口上方，短線估值依然具備吸引力，惟需留意外部市場波動風險。",
-      "儘管北水錄得 51 億港元淨流出，本地及其他外資的承接力道依然主導了大市升勢。"
+      "恒生指數收報 24,186.83 點，全日微升 0.52%，展現出一定的抗跌力。",
+      "市場廣度表現分化，上升 60 家對下跌 33 家，多方略佔優勢，市場結構健康。",
+      "大市成交額達 1,782 億港元，交投保持活躍，市場參與度高，資金流動性佳。",
+      "北水全日淨流出 36 億港元，顯示部分資金正在尋找其他市場機會，對本地市場保持觀望。",
+      "整體市場氣氛略顯回暖，但资金流出仍需警惕，宜保持謹慎，等待更明確的信號。",
+      "技術面雖有反彈，但成交額配合度仍為關鍵，後市宜观察量能變化，保持靈活。"
     ],
     "en": [
-      "Hang Seng Index closed at 24,186.83, rising 0.52%, showing mild upward momentum.",
-      "Market breadth was positive with 60 advancing, 2 flat, and 33 declining stocks, indicating broad-based upward support.",
-      "Turnover reached HK$178.2 billion, showing active trading, though southbound net outflow of HK$5.1B warrants monitoring.",
-      "The Hang Seng Index held above the key 24,000 level, maintaining short-term valuation appeal, though external market volatility risks should be watched.",
-      "Despite southbound net outflows of HK$5.1B, buying interest from other market participants still drove the index higher today."
+      "HSI closed at 24,186.83, up 0.52%, showing relative resilience amidst market volatility.",
+      "Market breadth was positive with 60 advancing stocks versus 33 declining ones, favoring the bulls.",
+      "Main board turnover reached HK$178.2 billion, indicating active trading and high market participation.",
+      "Southbound capital recorded a net outflow of HK$3.6 billion, suggesting some funds are seeking opportunities elsewhere.",
+      "Overall market sentiment improved slightly, but capital outflow warrants caution, keeping a balanced stance.",
+      "Technically, the rebound is present, but volume support remains crucial for sustainable upward momentum."
     ]
   },
   "reports": [
     {
-      "zhT": "指數温和收升，市場廣度偏正",
-      "enT": "Index closes higher with positive market breadth",
-      "zhA": "恒生指數全日收升 0.52%，收報 24,186.83 點。市場廣度表现正面，上升股份達 60 家、2 家平盤及 33 家下跌，顯示整體升勢具備廣泛市場基礎。",
-      "enA": "The Hang Seng Index rose 0.52% to close at 24,186.83. Market breadth was positive with 60 advancing stocks, 2 flat, and 33 declining, indicating a broad-based upward trend.",
+      "zhT": "指數微升，技術面温和反彈",
+      "enT": "Index Rises, Technical Rebound Continues",
+      "zhA": "恒生指數收報 24,186.83 點，升 0.52%，展現出一定的抗跌力。市場廣度偏正，上升 60 家對下跌 33 家，多方略佔優勢。技術面雖有反彈，但成交額配合度仍為關鍵。",
+      "enA": "HSI closed at 24,186.83, up 0.52%, showing relative resilience. Market breadth was positive with 60 gainers vs 33 losers, favoring the bulls. Technically, the rebound is present, but volume support remains crucial.",
       "tags": {
         "zh": [
           "技術走勢",
-          "市場廣度"
+          "反彈"
         ],
         "en": [
           "Technicals",
-          "Breadth"
+          "Rebound"
         ]
       },
-      "sent": "bull",
+      "sent": "caut",
       "date": "2026-10-16",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 70,
       "read": 5
     },
     {
-      "zhT": "成交活躍但北水淨流出",
-      "enT": "Active turnover but southbound net outflow",
-      "zhA": "大市成交額錄得 178.2 億港元，交投氣氛活躍。同時，北水出現 51 億港元的淨流出，顯示部分資金正在獲利了結，惟未阻礙指數整體升勢。",
-      "enA": "Market turnover reached HK$178.2 billion, reflecting active trading sentiment. Meanwhile, southbound capital recorded a net outflow of HK$5.1B, indicating some profit-taking activity, though it did not derail the overall index gains.",
+      "zhT": "北水淨流出，資金流向待觀察",
+      "enT": "Southbound Net Outflow, Capital Flows Monitored",
+      "zhA": "北水全日淨流出 36 億港元，顯示部分資金正在尋找其他市場機會。大市成交額達 1,782 億港元，交投保持活躍，市場參與度高，但需留意资金流出壓力。",
+      "enA": "Southbound capital recorded a net outflow of HK$3.6 billion, suggesting some funds are seeking opportunities elsewhere. Turnover reached HK$178.2 billion, showing active trading, but capital outflow pressure should be monitored.",
       "tags": {
         "zh": [
-          "資金流向",
-          "北水"
+          "北水流向",
+          "成交額"
         ],
         "en": [
-          "Capital Flows",
-          "Southbound"
+          "Southbound Flows",
+          "Turnover"
         ]
       },
       "sent": "caut",
@@ -60,18 +62,18 @@
       "read": 3
     },
     {
-      "zhT": "估值與波動風險評估",
-      "enT": "Valuation and volatility risk assessment",
-      "zhA": "指數於 24,000 點整數关口获得支持，目前估值對長線資金仍具吸引力。随着大市成交活躍，短線波動風險有所上升，期權對沖需求可能增加。",
-      "enA": "The index held support above the key 24,000 level, with valuations remaining attractive for long-term investors. With active turnover, short-term volatility risks may rise, potentially increasing hedging demand in the options market.",
+      "zhT": "市場估值與期權展望",
+      "enT": "Valuation and Options Outlook",
+      "zhA": "整體市場氣氛略顯回暖，但资金流出仍需警惕。技術面虽有反彈，但成交額配合度仍為關鍵，後市宜观察量能變化，保持靈活應對。",
+      "enA": "Overall market sentiment improved slightly, but capital outflow warrants caution. Technically, the rebound is present, but volume support remains crucial for sustainable upward momentum, requiring flexible strategies.",
       "tags": {
         "zh": [
           "估值",
-          "期權/風險"
+          "期權"
         ],
         "en": [
           "Valuation",
-          "Options/Risk"
+          "Options"
         ]
       },
       "sent": "neutral",
