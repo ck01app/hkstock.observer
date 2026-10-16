@@ -1,90 +1,86 @@
 {
-  "score": 35,
+  "score": 75,
   "lines": {
     "zh": [
-      "恒生指數今日收報24,062.72，單日跌幅1.03%，大市表現偏弱，投資者情緒審慎，短線波動風險升溫。",
-      "市場廣度顯示33家上升、1家平盤、61家下跌，下跌家數明顯佔優，反映沽壓廣泛。",
-      "大市成交額HK$224.2B，交投保持活躍，但在跌市中未能形成有效支持，資金取態偏防守。",
-      "北水今日淨流出HK$5.1B，南向資金撤離，與恒指下跌方向一致，短線流動性添壓。",
-      "指數回落配合市場廣度轉差，風險偏好降溫，後市需留意北水流向及成交變化。"
+      "恒生指數收報 24,321.45 點，單日升 1.08%，表現強勢。",
+      "市場廣度表現理想，上升股份達 78 家，平盤 11 家，下跌股份僅 6 家。",
+      "大市成交額達 HK$32 億，反映市場交投極為活跃，資金积极参与大市。",
+      "北水今日淨流出 HK$5.1 億，顯示部分內地資金正在高位获利回吐。",
+      "指數目前已升至高位，需關注後續成交量能否持续温和放大以支撑升勢。",
+      "整體市場情绪偏樂觀，但短期技術指標已顯示超買，需警惕技術性回調的風險。"
     ],
     "en": [
-      "HSI closed at 24,062.72, down 1.03% on the day, with market sentiment cautious and short-term volatility risk rising.",
-      "Breadth showed 33 advancers, 1 flat and 61 decliners, with selling pressure clearly broad.",
-      "Turnover was HK$224.2B; activity stayed active but failed to provide effective support in a down market, with funds defensive.",
-      "Southbound net outflow reached HK$5.1B, aligning with the HSI decline and adding short-term liquidity pressure.",
-      "The index pullback plus deteriorating breadth cooled risk appetite; watch southbound flows and turnover changes."
+      "The Hang Seng Index closed at 24,321.45, rising 1.08% and showing strong momentum.",
+      "Market breadth was broad-based with 78 advancing stocks, 11 flat, and only 6 declining.",
+      "Main board turnover reached HK$32 billion, indicating active trading and solid capital participation.",
+      "Southbound net outflow was HK$5.1 billion, suggesting some profit-taking by mainland investors.",
+      "The index is trading at elevated levels, and sustained volume is needed to support the uptrend.",
+      "Overall market sentiment is optimistic, but short-term technical pullback risks should be monitored."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指技術走勢轉弱，市場廣度全面受壓",
-      "enT": "HSI Technicals Weaken as Market Breadth Comes Under Pressure",
-      "zhA": "恒指收報24,062.72，單日下跌1.03%。上升33家、下跌61家，反映技術面廣泛受壓。成交額HK$224.2B，跌市中交投保持活躍。",
-      "enA": "The HSI closed at 24,062.72, down 1.03% on the day. With 33 advancers and 61 decliners, technical breadth was broadly pressured. Turnover was HK$224.2B, showing active trading despite the decline.",
+      "zhT": "恒指創近期高位，技術形態偏強",
+      "enT": "HSI Hits Recent High, Technicals Remain Strong",
+      "zhA": "恒生指數收報 24,321.45 點，單日升 1.08%，創近期高位。市場廣度極為健康，上升股份達 78 家，下跌僅 6 家。短期技術指標顯示多頭動能仍存，但需留意高位震盪。",
+      "enA": "The Hang Seng Index closed at 24,321.45, rising 1.08% to hit a recent high. Market breadth was highly healthy with 78 advancing and only 6 declining stocks. Short-term technical indicators suggest remaining bullish momentum, though consolidation near highs cannot be ruled out.",
       "tags": {
         "zh": [
-          "恒指",
-          "技術走勢",
-          "市場廣度"
+          "技術面",
+          "恒生指數"
         ],
         "en": [
-          "HSI",
-          "technicals",
-          "breadth"
+          "Technicals",
+          "HSI"
         ]
       },
-      "sent": "bear",
-      "date": "2026-10-15",
-      "model": "deepseek-flash",
-      "conf": 79,
-      "read": 6
+      "sent": "bull",
+      "date": "2026-10-16",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 70,
+      "read": 5
     },
     {
-      "zhT": "北水淨流出5.1B，南向資金撤離添壓",
-      "enT": "Southbound Net Outflow of HK$5.1B Adds Pressure",
-      "zhA": "北水今日淨流出HK$5.1B，南向資金呈現撤離。在恒指下跌1.03%之際，資金流向與大市弱勢一致。短線流動性偏緊，需觀察流出是否持續。",
-      "enA": "Southbound flows recorded a net outflow of HK$5.1B today, indicating capital withdrawal. This aligns with the HSI's 1.03% decline. Short-term liquidity is tighter; watch whether outflows persist.",
+      "zhT": "北水淨流出 51 億，高位获利回吐",
+      "enT": "Southbound Net Outflow of HK$5.1B, Profit-Taking Observed",
+      "zhA": "南向資金今日淨流出 HK$5.1 億，顯示內地投資者在高位部分获利了結。與此同時，大市成交額達 HK$32 億，顯示市場交投活躍，整體資金面仍具支撐。",
+      "enA": "Southbound capital recorded a net outflow of HK$5.1 billion today, indicating some profit-taking by mainland investors at elevated levels. Meanwhile, market turnover reached HK$32 billion, showing active trading and overall supportive capital flow.",
       "tags": {
         "zh": [
-          "北水",
-          "南向資金",
-          "資金流向"
+          "资金流向",
+          "北水"
         ],
         "en": [
-          "southbound",
-          "capital flows",
-          "liquidity"
+          "Capital Flows",
+          "Southbound"
         ]
       },
-      "sent": "bear",
-      "date": "2026-10-15",
-      "model": "deepseek-flash",
-      "conf": 66,
+      "sent": "neutral",
+      "date": "2026-10-16",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 71,
       "read": 3
     },
     {
-      "zhT": "期權與估值數據未提供，以成交及廣度衡量風險",
-      "enT": "Options and Valuation Data Not Provided; Use Turnover and Breadth as Risk Gauge",
-      "zhA": "今日未提供期權或估值相關指標，無法直接判斷隱含波動率或估值水平。可觀察的替代訊號為成交額HK$224.2B及市場廣度33升61跌，顯示避險情緒升溫。投資者宜等待更多數據再作估值判斷。",
-      "enA": "No options or valuation metrics were provided today, so implied volatility and valuation levels cannot be directly assessed. As alternative signals, turnover of HK$224.2B and breadth of 33 advancers versus 61 decliners suggest rising risk aversion. Investors may wait for more data before making valuation judgments.",
+      "zhT": "估值高位震盪，期權對沖風險升温",
+      "enT": "Valuation Consolidates at Highs, Options Hedging Risks Rise",
+      "zhA": "指數已升至 24,300 點以上的相對高位，估值優勢有所收窄。随著成交量放大至 HK$32 億，期權市場的對沖活動可能增加，建議投資者保持谨慎，关注防守型板块。",
+      "enA": "The index has risen above 24,300, a relatively high valuation level where the margin of safety has narrowed. With turnover at HK$32 billion, hedging activities in the options market may increase, suggesting investors remain cautious and look at defensive sectors.",
       "tags": {
         "zh": [
-          "期權",
           "估值",
-          "風險"
+          "期權"
         ],
         "en": [
-          "options",
-          "valuation",
-          "risk"
+          "Valuation",
+          "Options"
         ]
       },
       "sent": "caut",
-      "date": "2026-10-15",
-      "model": "deepseek-flash",
-      "conf": 76,
-      "read": 4
+      "date": "2026-10-16",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 74,
+      "read": 3
     }
   ]
 }
