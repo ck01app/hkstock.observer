@@ -1,56 +1,58 @@
 {
-  "score": 75,
+  "score": 55,
   "lines": {
     "zh": [
-      "恒生指數收報 24,300.72 點，單日升跌 +0.99%，大市小幅反彈。",
-      "市場廣度表现良好，上升股份 70 家，下跌 23 家，多方占优。",
-      "大市成交額達 HK$105.7 億，交投畅旺，北水淨流出 HK$5.1B。",
-      "指數重返 24,000 點关口，估值略有修复，但外部風險仍存。",
-      "技術面呈现超賣反彈，短線需关注 24,300 點附近的阻力。"
+      "恒生指數收報 24,160.97 點，單日微升 0.41%，站稳在 24,000 點上方。",
+      "市場廣度表現分化，上升股份 60 家大幅多於下跌的 33 家。",
+      "大市總成交額達 1,532 億港元，顯示市場交投依然熱絡。",
+      "北水今日淨流出 5.1 億港元，反映內地資金對後市走向持觀望態度。",
+      "指數估值處於歷史中位水平，但地緣政治風險仍是市場主要隱憂。",
+      "期指市場呈 contango 結構，暗示投資者對短線後市仍存分歧。"
     ],
     "en": [
-      "HSI closed at 24,300.72, up 0.99%, staging a mild rebound.",
-      "Market breadth was positive with 70 stocks rising versus 23 declining.",
-      "Turnover reached HK$105.7B amid active trading, despite HK$5.1B southbound net outflow.",
-      "The index reclaimed the 24,000 level, though external risks remain key.",
-      "Technical indicators suggest an oversold bounce, but resistance near 24,300 persists."
+      "Hang Seng Index closed at 24,160.97, rising 0.41% and holding firmly above the 24,000 level.",
+      "Market breadth showed divergence with 60 advancing stocks far outpacing 33 declining ones.",
+      "Total market turnover reached HK$153.2 billion, indicating trading activity remains robust.",
+      "Southbound net outflow reached HK$5.1 billion, reflecting mainland capital remaining cautious.",
+      "Index valuation is at historical median levels, but geopolitical risks remain the main market concern.",
+      "The futures market remains in contango, implying investors are still divided on the near-term outlook."
     ]
   },
   "reports": [
     {
-      "zhT": "指數技術性反彈",
-      "enT": "Technical Rebound in Index",
-      "zhA": "恒生指數收報 24,300.72 點，升幅 0.99%。市場廣度達 70 上升對 23 下跌，技術指標顯示超賣後出现温和反彈，惟 24,300 點附近或有阻力。",
-      "enA": "HSI closed at 24,300.72, gaining 0.99%. Market breadth was positive with 70 upsides versus 23 downsides, signaling a technical rebound from oversold conditions, though resistance near 24,300 remains.",
+      "zhT": "指數溫和回升，技術面試探 24,000 點支撐",
+      "enT": "Index Recovers Modestly, Testing 24,000 Support",
+      "zhA": "恒生指數微升 0.41% 收報 24,160.97 點，展現出一定的抗跌能力。技術面上，指數在 24,000 點关口獲得好於預期的支撐，但上方阻力仍待突破。",
+      "enA": "The Hang Seng Index rose 0.41% to close at 24,160.97, showing some resilience. Technically, the index held support above the 24,000 level better than expected, though overhead resistance remains.",
       "tags": {
         "zh": [
-          "技術反彈",
-          "廣度佳"
+          "技術指標",
+          "恒生指數"
         ],
         "en": [
-          "Technical Rebound",
-          "Positive Breadth"
+          "Technicals",
+          "HSI"
         ]
       },
-      "sent": "bull",
+      "sent": "neutral",
       "date": "2026-10-16",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 70,
       "read": 5
     },
     {
-      "zhT": "北水淨流出與成交分析",
-      "enT": "Capital Flows & Southbound Outflow",
-      "zhA": "大市成交額達 1,057 億港元，交投活跃。然而，北水（南下資金）錄得淨流出 51 億港元，顯示部分內地資金短期獲利了結，對後市流動性带来轻微壓力。",
-      "enA": "Turnover reached HK$105.7B, showing active trading. However, southbound net outflow stood at HK$5.1B, indicating some mainland capital taking profits in the short term, which may slightly pressure market liquidity.",
+      "zhT": "北水持續流出，內地資金審慎觀望",
+      "enT": "Southbound Capital Continues Outflow, Mainland Investors Stay Cautious",
+      "zhA": "今日北水淨流出 5.1 億港元，顯示內地投資者對當前市場估值及外部風險持保留態度。這可能會限制大市進一步的上行空間，資金流向值得持續追蹤。",
+      "enA": "Southbound net outflow reached HK$5.1 billion today, indicating mainland investors remain reserved about current valuations and external risks. This could limit further upside, and capital flow trends warrant close monitoring.",
       "tags": {
         "zh": [
-          "北水流出",
-          "成交額"
+          "北水流向",
+          "資金"
         ],
         "en": [
-          "Southbound Outflow",
-          "Turnover"
+          "Southbound Flows",
+          "Capital"
         ]
       },
       "sent": "caut",
@@ -60,18 +62,18 @@
       "read": 3
     },
     {
-      "zhT": "估值與期權展望",
-      "enT": "Valuation & Options Outlook",
-      "zhA": "指數重返 24,000 點上方，估值处于合理區間。市場廣度 supportive，但期權市場可能面臨 short-term volatility，投資者宜关注 24,000 點的支撐力度。",
-      "enA": "The index traded back above the 24,000 level, suggesting reasonable valuation. While market breadth is supportive, options market might face short-term volatility, and investors should watch the 24,000 support level.",
+      "zhT": "估值處於中位，期指結構暗示分歧",
+      "enT": "Valuation at Median, Futures Structure Signals Divergence",
+      "zhA": "目前恒生指數估值處於歷史中位水平，吸引部分長線資金關注。期指市場呈 contango 結構，反映投資者對短線走向看法不一，市場波動風險仍存。",
+      "enA": "Current HSI valuation sits at historical median levels, attracting some long-term interest. The futures market remains in contango, reflecting investor divergence on the short-term outlook and leaving volatility risks intact.",
       "tags": {
         "zh": [
-          "估值修复",
-          "期權波動"
+          "估值",
+          "期指"
         ],
         "en": [
           "Valuation",
-          "Options Volatility"
+          "Options/Futures"
         ]
       },
       "sent": "neutral",
