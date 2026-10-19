@@ -2,34 +2,36 @@
   "score": 65,
   "lines": {
     "zh": [
-      "恒生指數收報 24,186.83 點，單日上升 0.52%，顯示大市溫和向好。",
-      "市場廣度偏正面，上升股份達 60 家，平盤 2 家，下跌股份則有 33 家。",
-      "大市成交額達 178.2 億港元，惟北水淨流出 3.6 億港元，反映資金外流。",
-      "指數溫和上揚配合成交放量，短期估值獲得支撐，但需警惕外部市場波動風險。",
-      "總結全天走勢，升跌家數比顯示買盤佔優，市場情緒偏向謹慎樂觀。"
+      "恒生指數收報24,186.83，升0.52%，創近期新高，市場信心增強。",
+      "市場廣度60家上升、2家平盤、33家下跌，顯示多頭略佔優勢。",
+      "北水淨流出3.6億港元，資金面略顯保守，投資者需關注後續走向。",
+      "大市成交額178.2億港元，顯示市場流動性充足，交易活躍，市場信心良好。",
+      "期權市場未見異常波動，但需警惕外部風險因素，投資者宜保持謹慎。",
+      "指數收報24,186.83，市場聚焦估值合理性，等待更多數據。"
     ],
     "en": [
-      "HSI closed at 24,186.83, up 0.52%, indicating a mildly positive session.",
-      "Market breadth was positive with 60 advancing stocks, 2 flat, and 33 declining.",
-      "Turnover reached HK$178.2B, though southbound net outflow was HK$3.6B, reflecting capital exit.",
-      "Mild index gain with active turnover supports short-term valuation, but external market risks remain.",
-      "Overall, the advancing-to-declining ratio shows buyer dominance, with sentiment leaning cautiously optimistic."
+      "HSI closed at 24,186.83, up 0.52%, hitting a recent high, boosting market confidence.",
+      "Market breadth showed 60 advancers, 2 unchanged, 33 decliners, indicating mild bullish bias.",
+      "Southbound net outflow of HK$3.6B suggests cautious capital, investors should watch subsequent moves.",
+      "Turnover of HK$178.2B indicates ample liquidity, active trading, and healthy market sentiment.",
+      "Options market remained calm, but external risks warrant caution, investors should stay prudent.",
+      "Index at 24,186.83, market focuses on valuation rationale, awaiting more data."
     ]
   },
   "reports": [
     {
-      "zhT": "指數溫和上揚，技術形態偏正面",
-      "enT": "Mild index gain, positive technical posture",
-      "zhA": "恒生指數收報 24,186.83 點，單日上升 0.52%。市場廣度偏正面，上升股份達 60 家，下跌股份則有 33 家，顯示買盤略有增加，短期技術支撐有效。",
-      "enA": "HSI closed at 24,186.83, up 0.52%. Market breadth was positive with 60 advancing stocks and 33 declining, showing slightly increased buying interest and effective short-term technical support.",
+      "zhT": "恒指微升 成交温和",
+      "enT": "HSI Edges Up on Moderate Turnover",
+      "zhA": "恒生指數收報24,186.83，升0.52%，創近期新高。市場廣度60家上升、33家下跌，多頭略佔優勢。成交額178.2億港元，顯示流動性充足。",
+      "enA": "HSI closed at 24,186.83, up 0.52%, reaching a recent high. Market breadth showed 60 advancers vs 33 decliners, indicating mild bullish bias. Turnover of HK$178.2B suggests ample liquidity.",
       "tags": {
         "zh": [
-          "技術走勢",
-          "大市表現"
+          "技術分析",
+          "恒生指數"
         ],
         "en": [
-          "Technicals",
-          "Market Trend"
+          "Technical",
+          "HSI"
         ]
       },
       "sent": "bull",
@@ -39,10 +41,10 @@
       "read": 5
     },
     {
-      "zhT": "北水淨流出，成交額達 178.2 億港元",
-      "enT": "Southbound net outflow, turnover hits HK$178.2B",
-      "zhA": "大市成交額達 178.2 億港元，惟北水淨流出 3.6 億港元。這顯示雖然本地市場交投活躍，但部分資金正在離場，短期需觀察資金流向的持續性。",
-      "enA": "Turnover reached HK$178.2B, but southbound net outflow was HK$3.6B. This indicates that while local market trading is active, some capital is exiting, and the persistence of capital outflows needs monitoring in the short term.",
+      "zhT": "北水淨流出 資金面保守",
+      "enT": "Southbound Net Outflow, Cautious Capital",
+      "zhA": "北水淨流出3.6億港元，顯示資金面略顯保守。大市成交額178.2億港元，交易仍活躍。投資者需關注後續資金流向。",
+      "enA": "Southbound net outflow of HK$3.6B indicates cautious capital flows. Turnover remained robust at HK$178.2B, showing active trading. Investors should monitor subsequent capital movements.",
       "tags": {
         "zh": [
           "資金流向",
@@ -60,18 +62,18 @@
       "read": 4
     },
     {
-      "zhT": "估值支撐與市場情緒偏向謹慎樂觀",
-      "enT": "Valuation support and cautiously optimistic sentiment",
-      "zhA": "總結全天走勢，升跌家數比顯示買盤佔優，市場情緒偏向謹慎樂觀。指數溫和上揚配合成交放量，短期估值獲得支撐，但需警惕外部市場波動風險。",
-      "enA": "Overall, the advancing-to-declining ratio shows buyer dominance, with sentiment leaning cautiously optimistic. Mild index gains alongside active turnover support short-term valuations, though external market volatility risks remain.",
+      "zhT": "期權平靜 估值待考",
+      "enT": "Options Calm, Valuation in Focus",
+      "zhA": "期權市場未見異常波動，隱含波動率平穩。指數於24,186.83水平，估值面臨市場考驗。需等待更多數據以判斷方向。",
+      "enA": "Options market showed no abnormal volatility, with implied volatility steady. At 24,186.83, the index faces valuation scrutiny. More data is needed to determine direction.",
       "tags": {
         "zh": [
-          "估值",
-          "市場情緒"
+          "期權",
+          "估值"
         ],
         "en": [
-          "Valuation",
-          "Sentiment"
+          "Options",
+          "Valuation"
         ]
       },
       "sent": "neutral",
