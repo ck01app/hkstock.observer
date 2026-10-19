@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-10-16T21:22:58+08:00",
+  "asOf": "2026-10-19T09:02:33+08:00",
   "hsi_score": 0.04,
   "decision": "neutral",
   "decision_emoji": "🟡",
   "decision_label": "中性",
   "decision_label_en": "Neutral",
   "today_dir": "neutral",
-  "overall": "50 成分股加權 HSI Score +0.04; 近3日: -0.01, +0.01, +0.04",
+  "overall": "50 成分股加權 HSI Score +0.04; 近3日: +0.01, +0.04, +0.04",
   "factors": {
     "cf": [
       "資金流向",
