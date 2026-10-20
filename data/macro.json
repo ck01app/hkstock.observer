@@ -5,34 +5,34 @@
     "m3": 3.71
   },
   "us10": {
-    "v": 5.1,
-    "c": -1.7
+    "v": 5.09,
+    "c": -0.2
   },
-  "usdhkd": 7.8482,
-  "usdcnh": 6.6862,
+  "usdhkd": 7.8483,
+  "usdcnh": 6.6807,
   "gold": {
-    "v": 4184.7,
-    "c": 0.1
+    "v": 4152.0,
+    "c": -0.7
   },
   "brent": {
-    "v": 107.95,
-    "c": -1.7
+    "v": 109.54,
+    "c": -0.3
   },
   "vix": {
     "v": 18.44,
     "c": -7.8
   },
   "dxy": {
-    "v": 101.83,
-    "c": -0.0
+    "v": 101.93,
+    "c": 0.1
   },
   "short": 18.0,
   "sbT": -35.7,
   "sbY": 568.8,
   "perf": {
     "HSI": {
-      "m1": -1.9,
-      "m3": -2.0,
+      "m1": -2.1,
+      "m3": -3.3,
       "ytd": -8.2
     },
     "HSTECH": {
@@ -48,181 +48,37 @@
   },
   "sectors": [
     {
-      "zh": "港交所第二上市",
-      "en": "HKEX Secondary Listings",
-      "c": 2.17,
-      "tv": 12810777975.0,
-      "leader": {
-        "c": "09991",
-        "zh": "寶尊電商－Ｗ",
-        "en": "BAOZUN-W",
-        "tv": 284553.0
-      }
+      "zh": "資訊科技",
+      "en": "Info Tech",
+      "w": 25,
+      "c": 1.8
     },
     {
-      "zh": "有色金屬",
-      "en": "Nonferrous Metals",
-      "c": 2.04,
-      "tv": 7922262248.0,
-      "leader": {
-        "c": "03330",
-        "zh": "靈寶黃金",
-        "en": "LINGBAO GOLD",
-        "tv": 362474461.0
-      }
+      "zh": "金融業",
+      "en": "Financials",
+      "w": 28,
+      "c": -0.4
     },
     {
-      "zh": "AI相關新股",
-      "en": "AI-related newly listed stocks",
-      "c": 1.99,
-      "tv": 7024813911.0,
-      "leader": {
-        "c": "01956",
-        "zh": "中科聞歌",
-        "en": "WENGE AI-50",
-        "tv": 4210230.0
-      }
+      "zh": "能源",
+      "en": "Energy",
+      "w": 6,
+      "c": 0.6
     },
     {
-      "zh": "光學通訊",
-      "en": "Optical Communications",
-      "c": 1.66,
-      "tv": 6602446173.0,
-      "leader": {
-        "c": "00699",
-        "zh": "均勝電子",
-        "en": "JOYSON ELEC",
-        "tv": 105404267.0
-      }
-    },
-    {
-      "zh": "液冷",
-      "en": "Liquid cooling",
-      "c": 2.39,
-      "tv": 6325737785.0,
-      "leader": {
-        "c": "00992",
-        "zh": "聯想集團",
-        "en": "LENOVO GROUP",
-        "tv": 5032484904.0
-      }
-    },
-    {
-      "zh": "數據儲存概念",
-      "en": "Data storage concept",
-      "c": 2.31,
-      "tv": 5678626688.0,
-      "leader": {
-        "c": "07747",
-        "zh": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
-        "en": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
-        "tv": 612892268.0
-      }
-    },
-    {
-      "zh": "近期IPO",
-      "en": "Recent IPOs",
-      "c": 2.05,
-      "tv": 4517174518.0,
-      "leader": {
-        "c": "02335",
-        "zh": "麥科醫藥－Ｂ",
-        "en": "MICOT PHARMA-B",
-        "tv": 421198374.0
-      }
-    },
-    {
-      "zh": "黃金",
-      "en": "Gold",
-      "c": 2.94,
-      "tv": 3999867963.0,
-      "leader": {
-        "c": "03330",
-        "zh": "靈寶黃金",
-        "en": "LINGBAO GOLD",
-        "tv": 362474461.0
-      }
-    },
-    {
-      "zh": "銅礦概念股",
-      "en": "Copper mining stocks",
-      "c": 2.08,
-      "tv": 3511639487.0,
-      "leader": {
-        "c": "03939",
-        "zh": "萬國黃金集團",
-        "en": "WANGUO GOLD GP",
-        "tv": 332447810.0
-      }
-    },
-    {
-      "zh": "短片",
-      "en": "Short Videos",
-      "c": 2.05,
-      "tv": 2039844588.0,
-      "leader": {
-        "c": "01024",
-        "zh": "快手－Ｗ",
-        "en": "KUAISHOU-W",
-        "tv": 1657107202.0
-      }
-    },
-    {
-      "zh": "中國大陸房地產",
-      "en": "China Mainland Real Estate",
-      "c": 2.52,
-      "tv": 1981272964.0,
-      "leader": {
-        "c": "02772",
-        "zh": "中梁控股",
-        "en": "ZHONGLIANG HLDG",
-        "tv": 52595.0
-      }
-    },
-    {
-      "zh": "體育用品",
-      "en": "Sporting Goods",
-      "c": 3.11,
-      "tv": 1653419640.0,
-      "leader": {
-        "c": "01361",
-        "zh": "３６１度",
-        "en": "361 DEGREES",
-        "tv": 24851040.0
-      }
-    },
-    {
-      "zh": "製藥公司",
-      "en": "Pharmaceutical Companies",
-      "c": 2.45,
-      "tv": 1615044762.0,
-      "leader": {
-        "c": "02487",
-        "zh": "科笛－Ｂ",
-        "en": "CUTIA-B",
-        "tv": 1386247.0
-      }
-    },
-    {
-      "zh": "電機設備",
-      "en": "Electrical Equipment",
-      "c": 2.67,
-      "tv": 1276098701.0,
-      "leader": {
-        "c": "00968",
-        "zh": "信義光能",
-        "en": "XINYI SOLAR",
-        "tv": 59905271.0
-      }
+      "zh": "地產建築",
+      "en": "Properties",
+      "w": 8,
+      "c": -0.8
     }
   ],
   "us3": {
-    "v": 4.28,
-    "c": 0.0
+    "v": 4.26,
+    "c": -0.5
   },
   "us2": {
-    "v": 4.77,
-    "c": -1.0
+    "v": 4.74,
+    "c": -0.6
   },
   "sbDays": 0
 }

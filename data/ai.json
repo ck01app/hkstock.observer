@@ -1,86 +1,86 @@
 {
-  "score": 65,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒生指數收報 24,186.83 點，微升 0.52%，大市小幅收高。",
-      "市場廣度表現良好，上升 60 家對下跌 33 家，個股上落比約為二比一。",
-      "大市成交額達 1,782 億港元，市場流動性充足，交投保持活躍。",
-      "北水淨流出 36 億港元，顯示內地資金短期對港股持謹慎態度。",
-      "指數在 24,000 點关口附近震盪，投資者需關注高位阻力與外部宏觀風險。",
-      "期權與期指市場波動率偏低，暗示投資者預期短期大市將呈區間震盪格局。"
+      "恒生指數收報 24,186.83 點，微升 0.00%，基本持平。",
+      "市場廣度顯示 0 上升、95 平盤、0 下跌，反映個股几乎無波動。",
+      "大市成交額僅 4 億港元，流動性極低，市場交投清淡。",
+      "北水淨流出 3.6 億港元，顯示內地資金正在撤出港股市場。",
+      "在低成交與平靜波動下，市場估值缺乏方向，等待外部催化。",
+      "整體風險偏好降溫，投資者需留意流動性枯竭带来的波動風險。"
     ],
     "en": [
-      "HSI closed at 24,186.83, up 0.52%, showing a mild positive sentiment.",
-      "Market breadth was positive with 60 gainers versus 33 losers, indicating broad-based support.",
-      "Turnover reached HK$178.2 billion, reflecting adequate liquidity and steady trading activity.",
-      "Southbound net outflow stood at HK$3.6 billion, suggesting short-term caution from mainland investors.",
-      "The index oscillated near the 24,000 level, requiring vigilance on resistance and macro risks.",
-      "Low volatility in futures and options suggests investors expect a range-bound market in the near term."
+      "Hang S Index closed at 24,186.83, registering a flat +0.00% change.",
+      "Market breadth recorded 0 up, 95 flat, and 0 down, showing no stock-level movement.",
+      "Turnover remained extremely low at HK$4 billion, indicating quiet trading activity.",
+      "Southbound net outflow stood at HK$3.6 billion, reflecting capital exiting Hong Kong.",
+      "Valuation outlook remains muted as lack of volume fails to provide directional momentum.",
+      "Investors should monitor liquidity risks as low turnover could amplify market volatility."
     ]
   },
   "reports": [
     {
-      "zhT": "指數温和回升，技術面觀察",
-      "enT": "Index Rebounds Mildly, Technical Outlook Cautious",
-      "zhA": "恒生指數收報 24,186.83 點，升 0.52%，顯示大市在 24,000 點关口獲得支撐。市場廣度偏好，上升個股數量明顯多於下跌個股。短期技術走勢偏穩，但上方阻力仍需消化。",
-      "enA": "The Hang Seng Index closed at 24,186.83, up 0.52%, showing the market found support near the 24,000 level. Market breadth was positive, with significantly more advancing stocks than declining ones. The short-term technical outlook is stable, but overhead resistance still needs to be absorbed.",
+      "zhT": "恆指持平 波動收斂",
+      "enT": "Hang S Index Flat, Volatility Constrained",
+      "zhA": "恆生指數收報 24,186.83 點，全日升跌為 0.00%，波動極低。市場廣度顯示 0 上升、95 平盤、0 下跌，個股几乎没有波動，技術面進入窄幅盤整。",
+      "enA": "The Hang S Index closed flat at 24,186.83, showing negligible intraday volatility. Market breadth of 0 up, 95 flat, and 0 down indicates absolute stillness in individual stocks, pointing to technical consolidation.",
       "tags": {
         "zh": [
-          "技術走勢",
-          "恒生指數"
+          "技術面",
+          "盤整"
         ],
         "en": [
           "Technicals",
-          "HSI"
-        ]
-      },
-      "sent": "caut",
-      "date": "2026-10-19",
-      "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 67,
-      "read": 5
-    },
-    {
-      "zhT": "北水小幅淨流出，資金流向觀察",
-      "enT": "Mild Southbound Outflow, Capital Flow Dynamics",
-      "zhA": "北水淨流出 36 億港元，顯示內地資金對港股短線操作偏向謹慎。大市成交額達 1,782 億港元，反映市場整體流動性依然充足。資金流向個股分化，部分藍筹股仍獲增持。",
-      "enA": "Southbound net outflow was HK$3.6 billion, showing mainland capital is cautious about short-term Hong Kong stock plays. Market turnover reached HK$178.2 billion, reflecting ample overall market liquidity. Capital flows showed stock-specific divergence, with some blue chips still accumulating.",
-      "tags": {
-        "zh": [
-          "北水流向",
-          "成交額"
-        ],
-        "en": [
-          "Southbound Flows",
-          "Turnover"
+          "Consolidation"
         ]
       },
       "sent": "neutral",
-      "date": "2026-10-19",
+      "date": "2026-10-20",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 68,
-      "read": 4
+      "conf": 69,
+      "read": 3
     },
     {
-      "zhT": "期權波動偏低，估值與預期分析",
-      "enT": "Low Option Volatility, Valuation and Expectations",
-      "zhA": "目前期權與期指市場的 implied volatility 偏低，反映投資者預期大市短期將呈區間震盪。恒生指數估值處於合理區間，吸引部分長線資金布局。投資者可利用期權策略對沖風險，等待突破信號。",
-      "enA": "Current implied volatility in the options and futures markets is low, reflecting investor expectations of a range-bound market in the near term. The Hang Seng Index valuation remains in a reasonable range, attracting some long-term capital. Investors can use options strategies to hedge risks while waiting for a breakout signal.",
+      "zhT": "北水淨流出 資金轉向保守",
+      "enT": "Southbound Net Outflow, Capital Turns Conservative",
+      "zhA": "南向交易淨流出達 3.6 億港元，顯示內地資金對港股後市持謹慎態度。在大市成交額僅 4 億港元的低流動性背景下，資金撤退进一步削弱了市場上行动力。",
+      "enA": "Southbound net outflow reached HK$3.6 billion, showing mainland capital turning cautious on Hong Kong stocks. With market turnover thin at HK$4 billion, this capital exit further reduces upward momentum and liquidity support.",
       "tags": {
         "zh": [
-          "期權",
-          "估值"
+          "資金流向",
+          "北水"
         ],
         "en": [
-          "Options",
-          "Valuation"
+          "Capital Flows",
+          "Southbound"
         ]
       },
       "sent": "caut",
-      "date": "2026-10-19",
+      "date": "2026-10-20",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 69,
-      "read": 4
+      "conf": 67,
+      "read": 6
+    },
+    {
+      "zhT": "估值凍結 缺乏催化因子",
+      "enT": "Valuation Frozen, Lacking Catalysts",
+      "zhA": "低成交額反映市場估值暂時失去方向，多空双方均持觀望态度。在缺乏宏觀催化與期權引導的情況下，指數短期內恐難有突破，估值將維持窄幅震盪。",
+      "enA": "Low turnover suggests market valuation is temporarily frozen as bulls and bears stay on the sidelines. Without macro catalysts or options guidance, a major index breakout is unlikely, keeping valuations rangebound.",
+      "tags": {
+        "zh": [
+          "估值",
+          "期權"
+        ],
+        "en": [
+          "Valuation",
+          "Options"
+        ]
+      },
+      "sent": "neutral",
+      "date": "2026-10-20",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 78,
+      "read": 3
     }
   ]
 }

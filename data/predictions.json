@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-10-19T09:03:44.485075",
+  "asOf": "2026-10-20T09:03:02.489933",
   "latest": {
-    "date": "2026-10-19",
+    "date": "2026-10-20",
     "direction": 0,
     "prob": 0.5,
     "pred_zh": "震盪",
@@ -17,6 +17,17 @@
     "all": 0.5892857142857143
   },
   "history": [
+    {
+      "date": "2026-10-20",
+      "direction": 0,
+      "prob": 0.5,
+      "pred_zh": "震盪",
+      "pred_en": "Neutral",
+      "actual_zh": null,
+      "actual_en": null,
+      "actual_direction": null,
+      "is_correct": null
+    },
     {
       "date": "2026-10-19",
       "direction": 0,
