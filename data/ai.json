@@ -2,34 +2,38 @@
   "score": 25,
   "lines": {
     "zh": [
-      "恒生指數收報 23,909.58 點，單日下跌 1.15%，顯示大市技術性調整壓力正在加大。",
-      "市場廣度偏淡，上升 28 家對比下跌 62 家，反映多方動能不足，上攻乏力。",
-      "北水淨流出 HK$3.6 億，資金離場迹象明顯，或對後市流動性及信心构成壓力。",
-      "大市成交額達 HK$143.6 億，成交活躍但指數下滑，估值面臨小幅修正。",
-      "技術面臨 24,000 點重要阻力，短線需留意市場波動風險上升，宜保持審慎。"
+      "恒生指數收報 23,905.70 點，全日下跌 1.16%，市場避險情緒有所升溫。",
+      "市場廣度偏淡，上升 29 家、平盤 3 家、下跌 63 家，個股普遍面臨調整壓力。",
+      "北水全日淨流出 3.6 億港元，顯示內地資金在近期市況中選擇離場觀望。",
+      "大市成交額達 1,672 億港元，配合指數下跌，反映市場交投活躍但偏向高位派發。",
+      "技術指數顯示下行趨勢延續，短線支撐面臨考驗，投資者應保持適度倉位規避風險。",
+      "期權市場波動率可能上升，投資者可利用對沖工具管理組合風險，密切關注外圍動態。"
     ],
     "en": [
-      "HSI closed at 23,909.58, down 1.15%, showing increasing technical correction pressure in the market.",
-      "Market breadth was weak with 28 gainers versus 62 losers, reflecting lack of buying momentum and upward strength.",
-      "Southbound net outflow reached HK$3.6B, showing clear capital departure, which may pressure liquidity and sentiment.",
-      "Turnover reached HK$143.6B with active trading, though the index fell, indicating a minor valuation adjustment.",
-      "The index faces key technical resistance at 24,000, so short-term volatility risks are rising, warranting caution."
+      "The Hang Seng Index closed at 23,905.70, down 1.16%, as risk-off sentiment dominated the market.",
+      "Market breadth was negative with 29 advancing, 3 flat, and 63 declining, showing broad-based stock adjustment.",
+      "Southbound net outflow stood at HK$3.6 billion, showing mainland capital choosing to exit and wait on the sidelines.",
+      "Turnover reached HK$167.2 billion, and alongside the index drop, it reflected active trading leaning towards distribution.",
+      "Technical indicators suggest the downward trend may continue, with short-term support under test; maintaining moderate positions is advised.",
+      "Options market volatility may rise, and investors can use hedging tools to manage portfolio risks while monitoring external factors."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指技術性回調，24,000點遇阻",
-      "enT": "HSI Technical Correction, 24,000 Resistance",
-      "zhA": "恒生指數下跌 1.15% 至 23,909.58 點，技術面臨 24,000 點重要阻力。市場廣度偏弱，上升 28 家對下跌 62 家，短線或需消化獲利盤，走势偏保守。",
-      "enA": "The Hang Seng Index fell 1.15% to 23,909.58, facing key technical resistance at 24,000. Market breadth was weak with 28 up and 62 down, suggesting short-term profit-taking and a conservative bias.",
+      "zhT": "恒指技術面臨下行壓力，短線支撐有待測試",
+      "enT": "HSI faces technical downside pressure, short-term support under test",
+      "zhA": "恒生指數全日下跌 1.16%，收報 23,905.70 點，技術面走勢偏弱。市場廣度偏淡，上升 29 家對下跌 63 家，反映賣壓分佈廣泛。短線技術支撐面臨考驗，投資者應保持適度倉位以規避波動風險。",
+      "enA": "The Hang Seng Index fell 1.16% to close at 23,905.70, exhibiting a weak technical trend. Market breadth was negative with 29 advancing stocks against 63 declining, reflecting broad-based selling pressure. Short-term technical support levels are under test, and investors should maintain moderate positions to manage volatility risk.",
       "tags": {
         "zh": [
           "技術走勢",
-          "回調風險"
+          "恒生指數",
+          "市場廣度"
         ],
         "en": [
           "Technicals",
-          "Correction"
+          "HSI",
+          "Market Breadth"
         ]
       },
       "sent": "caut",
@@ -39,18 +43,20 @@
       "read": 3
     },
     {
-      "zhT": "北水淨流出，資金離場觀望",
-      "enT": "Southbound Capital Outflow, Investor Caution",
-      "zhA": "南向资金淨流出 HK$3.6 億，顯示內地資金對後市持審慎態度。大市成交額 HK$143.6 億，配合指數下跌，反映市場避險情绪正在升溫。",
-      "enA": "Southbound net outflow reached HK$3.6B, indicating mainland investors are turning cautious about the outlook. Combined with the index decline and HK$143.6B turnover, risk-off sentiment is rising.",
+      "zhT": "北水淨流出 3.6 億港元，資金離場觀望氣氛濃厚",
+      "enT": "Southbound net outflow of HK$3.6B, capital remains on the sidelines",
+      "zhA": "北向資金全日淨流出 3.6 億港元，顯示內地投資者對當前市況持謹慎觀望態度。這筆資金流出在大市成交額達 1,672 億港元的背景下，進一步加劇了指數的下行壓力。後續北水的流向將是評估市場情緒的關鍵指標。",
+      "enA": "Southbound capital recorded a net outflow of HK$3.6 billion, indicating mainland investors remain cautious and观望 on the sidelines. Against a background of HK$167.2 billion in turnover, this capital outflow added further downside pressure to the index. Monitoring subsequent southbound flow will be key to assessing market sentiment going forward.",
       "tags": {
         "zh": [
-          "北水流出",
-          "資金流向"
+          "北水流向",
+          "資金流",
+          "南下資金"
         ],
         "en": [
-          "Southbound",
-          "Capital Flows"
+          "Southbound Flows",
+          "Capital Flow",
+          "Mainland Capital"
         ]
       },
       "sent": "bear",
@@ -60,21 +66,23 @@
       "read": 6
     },
     {
-      "zhT": "估值修正與期權布局",
-      "enT": "Valuation Adjustment and Options Positioning",
-      "zhA": "指數在 23,900 點附近震盪，估值面臨重新調整。市場成交活躍但下跌家數多，期權市場或反映短線波動率上升，投資者宜关注支撐位。",
-      "enA": "The index oscillates near 23,900, triggering valuation adjustments. High turnover alongside broad weakness suggests rising option-implied volatility, and investors should watch key support levels.",
+      "zhT": "期權對沖需求增加，估值面臨短線修正壓力",
+      "enT": "Option hedging demand rises, valuation faces short-term correction pressure",
+      "zhA": "隨着指數下跌及市場廣度偏淡，期權市場的避險與對沖需求預期將有所上升。大市交投活躍但偏向高位派發，顯示估值面臨短線修正壓力。投資者可考慮靈活利用期權等對沖工具，以管理組合在高波動環境下的風險。",
+      "enA": "With the index falling and market breadth weak, option hedging and risk-aversion demand is expected to rise. Active turnover leaning towards distribution suggests valuations are facing short-term correction pressure. Investors may consider using options and other hedging tools flexibly to manage portfolio risks in a highly volatile environment.",
       "tags": {
         "zh": [
+          "期權",
           "估值",
-          "期權波動"
+          "對沖"
         ],
         "en": [
+          "Options",
           "Valuation",
-          "Options"
+          "Hedging"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-10-20",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 78,
