@@ -1,92 +1,92 @@
 {
-  "score": 25,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒生指數收報 23,867.74 點，單日下跌 1.32%，顯示大市面臨調整壓力。",
-      "市場廣度偏淡，上升 31 家對下跌 63 家，反映跌多升少的格局。",
-      "大市成交額達 1,904 億港元，成交量配合指數下跌，顯示出貨迹象。",
-      "北水淨流出 17 億港元，外資與本地資金同步撤離，不利後市走勢。",
-      "在大市成交放量下跌背景下，市場估值面臨進一步压低風險，短線需警惕下行威脅。",
-      "期指與現貨同步走弱，市場對後市悲觀情绪持续升温，避險情绪主導大市。"
+      "恒生指數收報 23,867.74 點，升跌 +0.00%，大市走勢極度平靜。",
+      "市場廣度顯示上升 0 家、平盤 95 家、下跌 0 家，大市無明显升跌動力與方向。",
+      "大市成交額缩至 HK$8 億，北水淨流出 HK$1.7 億，資金呈流出状态。",
+      "成交低迷配合指數平收，反映市場觀望氣氛濃厚，估值暂無突破方向。",
+      "恒指微升 0.00% 且波動有限，期指市場亦預示短線多空力量均衡。",
+      "在低成交與平收格局下，市場整體流動性偏緊，短線需警惕大幅震盪風險。"
     ],
     "en": [
-      "Hang Seng Index closed at 23,867.74, down 1.32%, indicating market adjustment pressure.",
-      "Market breadth was negative with 31 advancing stocks versus 63 declining ones.",
-      "Turnover reached HK$190.4 billion, showing active selling alongside the index drop.",
-      "Southbound capital recorded a net outflow of HK$1.7 billion, signaling capital withdrawal.",
-      "In the context of high-volume decline, valuations face further downward pressure, warning of risks.",
-      "Index futures and spot prices fell in tandem, reflecting rising pessimism and risk-off sentiment."
+      "HSI closed at 23,867.74, up +0.00%, with the market trend extremely quiet.",
+      "Market breadth showed 0 up, 95 flat, and 0 down, indicating no clear upward or downward momentum for the big market.",
+      "Market turnover shrank to HK$8B, with a net southbound outflow of HK$1.7B, showing capital outflow status.",
+      "Weak turnover paired with a flat index close reflects heavy market caution, with valuations temporarily lacking a breakout direction.",
+      "HSI rose 0.00% with limited volatility, and the futures market also suggests a short-term balance of bull and bear forces.",
+      "Under the low turnover and flat close pattern, market overall liquidity is tight, and short-term large volatility risks should be watched."
     ]
   },
   "reports": [
     {
-      "zhT": "指數技術性回調",
-      "enT": "Technical Correction in Hang Seng Index",
-      "zhA": "恒生指數周二下跌 1.32%，收報 23,867.74 點。市場廣度顯示下跌股份達 63 家，遠超上升的 31 家。技術面呈现放量下跌態勢，短線支撐位面临考驗。",
-      "enA": "The Hang Seng Index fell 1.32% on Tuesday to close at 23,867.74. Market breadth showed 63 declining stocks versus 31 advancing ones. Technically, the index dropped on high volume, testing short-term support levels.",
+      "zhT": "恒指平收觀望，成交低迷",
+      "enT": "HSI closes flat amid low turnover",
+      "zhA": "恒生指數收報 23,867.74 點，升跌 +0.00%，大市走勢極度平靜。市場廣度顯示上升 0 家、平盤 95 家、下跌 0 家，無明显升跌動力。成交額缩至 HK$8 億，反映市場交投清淡，技術面呈窄幅橫行格局。",
+      "enA": "The Hang Seng Index closed at 23,867.74, up +0.00%, with extremely quiet market trends. Market breadth showed 0 up, 95 flat, and 0 down, indicating no clear momentum. Turnover shrank to HK$8B, reflecting light trading and a technical narrow range pattern.",
       "tags": {
         "zh": [
+          "恆指",
           "技術走勢",
-          "恒生指數",
-          "下跌"
+          "成交額"
         ],
         "en": [
+          "HSI",
           "Technicals",
-          "Hang Seng Index",
-          "Decline"
+          "Turnover"
         ]
       },
-      "sent": "bear",
-      "date": "2026-10-20",
+      "sent": "neutral",
+      "date": "2026-10-21",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 69,
-      "read": 3
-    },
-    {
-      "zhT": "北水淨流出 加劇资金撤離",
-      "enT": "Southbound Net Outflow Signals Capital Withdrawal",
-      "zhA": "今日北水淨流出金額達 17 億港元，顯示內地資金對港股後市持悲觀態度。結合大市成交額放大至 1,904 億港元，资金流出趨勢值得警惕。",
-      "enA": "Southbound net outflow reached HK$1.7 billion today, indicating mainland investors' caution toward Hong Kong stocks. Combined with turnover of HK$190.4 billion, the capital withdrawal trend warrants close monitoring.",
-      "tags": {
-        "zh": [
-          "北水流向",
-          "資金流",
-          "港股"
-        ],
-        "en": [
-          "Southbound Flows",
-          "Capital Flow",
-          "HK Market"
-        ]
-      },
-      "sent": "bear",
-      "date": "2026-10-20",
-      "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 67,
+      "conf": 71,
       "read": 6
     },
     {
-      "zhT": "估值受壓與期指避險情绪",
-      "enT": "Valuation Pressure and Futures Risk-Off",
-      "zhA": "在大市放量下跌背景下，港股估值面臨進一步压低風險。期指與現貨同步走弱，暗示市場對後市悲觀情绪升溫，衍生品市場或加大對冲操作。",
-      "enA": "Amid the market's high-volume decline, Hang Seng valuations face further downward pressure. Index futures fell in tandem with spot prices, suggesting rising pessimism and potential hedging activity in the derivatives market.",
+      "zhT": "北水淨流出，資金面偏淡",
+      "enT": "Southbound net outflow signals cautious sentiment",
+      "zhA": "大市成交額缩至 HK$8 億的同時，北水淨流出達 HK$1.7 億。在低成交與平收格局下，市場流動性偏緊，外資與內地資金均呈觀望，短線需警惕資金流出對市場的衝擊。",
+      "enA": "While market turnover shrank to HK$8B, southbound net outflow reached HK$1.7B. Under the low turnover and flat close pattern, market liquidity is tight, and both foreign and mainland capital are cautious. Short-term impacts of capital outflows on the market should be watched.",
       "tags": {
         "zh": [
-          "估值",
-          "期指",
-          "風險"
+          "北水流出",
+          "資金流向",
+          "流動性"
         ],
         "en": [
-          "Valuation",
-          "Index Futures",
-          "Risk"
+          "Southbound Flow",
+          "Capital Flows",
+          "Liquidity"
         ]
       },
       "sent": "caut",
-      "date": "2026-10-20",
+      "date": "2026-10-21",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 78,
+      "conf": 73,
       "read": 3
+    },
+    {
+      "zhT": "波動率低企，估值缺乏方向",
+      "enT": "Low volatility leaves valuations directionless",
+      "zhA": "恒指微升 0.00% 且波動有限，期指市場亦預示短線多空力量均衡。市場廣度全平的同時，估值暂無突破方向，反映投資者對後市信心不足。在缺乏上升與下跌動力的背景下，市場呈無方向的窄幅格局。",
+      "enA": "HSI rose 0.00% with limited volatility, and the futures market also suggests a short-term balance of bull and bear forces. With market breadth entirely flat, valuations temporarily lack a breakout direction, reflecting weak investor confidence. The market remains in a directionless, narrow range pattern lacking momentum.",
+      "tags": {
+        "zh": [
+          "期指",
+          "估值",
+          "波動率"
+        ],
+        "en": [
+          "Options",
+          "Valuation",
+          "Volatility"
+        ]
+      },
+      "sent": "neutral",
+      "date": "2026-10-21",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 68,
+      "read": 6
     }
   ]
 }
