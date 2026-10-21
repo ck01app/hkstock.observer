@@ -1,88 +1,86 @@
 {
-  "score": 50,
+  "score": 75,
   "lines": {
     "zh": [
-      "恒生指數收報 23,867.74 點，升跌 +0.00%，大市走勢極度平靜。",
-      "市場廣度顯示上升 0 家、平盤 95 家、下跌 0 家，大市無明显升跌動力與方向。",
-      "大市成交額缩至 HK$8 億，北水淨流出 HK$1.7 億，資金呈流出状态。",
-      "成交低迷配合指數平收，反映市場觀望氣氛濃厚，估值暂無突破方向。",
-      "恒指微升 0.00% 且波動有限，期指市場亦預示短線多空力量均衡。",
-      "在低成交與平收格局下，市場整體流動性偏緊，短線需警惕大幅震盪風險。"
+      "恒生指數收報 24,139.11 點，全日升 1.14%，顯示大市延續反彈走勢。",
+      "市場廣度佳，共有 78 隻股份上升，10 隻平盤，僅 7 隻下跌，買盤集中。",
+      "大市成交額達 310 億港元，交投活躍，市場流動性充足。",
+      "南向資金今日淨流出 17 億港元，反映部分资金逢高減持或避險。",
+      "整體技術指標顯示大市短期仍有支撐，但需留意成交量配合及外圍風險。"
     ],
     "en": [
-      "HSI closed at 23,867.74, up +0.00%, with the market trend extremely quiet.",
-      "Market breadth showed 0 up, 95 flat, and 0 down, indicating no clear upward or downward momentum for the big market.",
-      "Market turnover shrank to HK$8B, with a net southbound outflow of HK$1.7B, showing capital outflow status.",
-      "Weak turnover paired with a flat index close reflects heavy market caution, with valuations temporarily lacking a breakout direction.",
-      "HSI rose 0.00% with limited volatility, and the futures market also suggests a short-term balance of bull and bear forces.",
-      "Under the low turnover and flat close pattern, market overall liquidity is tight, and short-term large volatility risks should be watched."
+      "HSI closed at 24,139.11, up 1.14%, continuing its rebound momentum today.",
+      "Market breadth was strong with 78 gainers, 10 flat, and only 7 decliners, showing broad-based buying interest.",
+      "Total market turnover reached HK$31 billion, indicating active trading and sufficient liquidity.",
+      "Southbound net outflow stood at HK$1.7 billion, reflecting some profit-taking or risk hedging by mainland investors.",
+      "Overall technical indicators suggest near-term support remains intact, but investors should watch for volume confirmation and external risks."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指平收觀望，成交低迷",
-      "enT": "HSI closes flat amid low turnover",
-      "zhA": "恒生指數收報 23,867.74 點，升跌 +0.00%，大市走勢極度平靜。市場廣度顯示上升 0 家、平盤 95 家、下跌 0 家，無明显升跌動力。成交額缩至 HK$8 億，反映市場交投清淡，技術面呈窄幅橫行格局。",
-      "enA": "The Hang Seng Index closed at 23,867.74, up +0.00%, with extremely quiet market trends. Market breadth showed 0 up, 95 flat, and 0 down, indicating no clear momentum. Turnover shrank to HK$8B, reflecting light trading and a technical narrow range pattern.",
+      "zhT": "恒指技術性反彈，市場廣度配合",
+      "enT": "HSI Technical Rebound with Strong Breadth",
+      "zhA": "恒生指數收報 24,139.11 點，全日升 1.14%，技術面出現改善。市場廣度表现理想，78 隻股份上升與僅 7 隻下跌的比例，顯示反彈獲廣泛股份支持，短期趨勢向好。",
+      "enA": "The Hang Seng Index closed at 24,139.11, rising 1.14% as technical indicators improved. Market breadth was highly positive with 78 gainers against only 7 decliners, indicating that the rebound is well-supported across broader equities, pointing to a positive short-term trend.",
       "tags": {
         "zh": [
-          "恆指",
           "技術走勢",
-          "成交額"
+          "市場廣度",
+          "恒指"
         ],
         "en": [
-          "HSI",
           "Technicals",
-          "Turnover"
+          "Breadth",
+          "HSI"
         ]
       },
-      "sent": "neutral",
+      "sent": "bull",
       "date": "2026-10-21",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 71,
       "read": 6
     },
     {
-      "zhT": "北水淨流出，資金面偏淡",
-      "enT": "Southbound net outflow signals cautious sentiment",
-      "zhA": "大市成交額缩至 HK$8 億的同時，北水淨流出達 HK$1.7 億。在低成交與平收格局下，市場流動性偏緊，外資與內地資金均呈觀望，短線需警惕資金流出對市場的衝擊。",
-      "enA": "While market turnover shrank to HK$8B, southbound net outflow reached HK$1.7B. Under the low turnover and flat close pattern, market liquidity is tight, and both foreign and mainland capital are cautious. Short-term impacts of capital outflows on the market should be watched.",
+      "zhT": "北水淨流出 17 億，资金流向轉變",
+      "enT": "Southbound Net Outflow of HK$1.7 Billion",
+      "zhA": "南向資金今日錄得淨流出 17 億港元，配合大市 310 億的成交額。這可能反映內地投資者在指數上升後進行利潤兌現或倉位調整，短期资金流向的轉變值得密切留意。",
+      "enA": "Southbound capital recorded a net outflow of HK$1.7 billion today, alongside a total market turnover of HK$31 billion. This may indicate mainland investors taking profits or adjusting positions following the index rise, suggesting that the shift in capital flows warrants close monitoring.",
       "tags": {
         "zh": [
+          "南向資金",
           "北水流出",
-          "資金流向",
-          "流動性"
+          "成交額"
         ],
         "en": [
-          "Southbound Flow",
-          "Capital Flows",
-          "Liquidity"
+          "Southbound Flows",
+          "Capital Outflow",
+          "Turnover"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-10-21",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 73,
       "read": 3
     },
     {
-      "zhT": "波動率低企，估值缺乏方向",
-      "enT": "Low volatility leaves valuations directionless",
-      "zhA": "恒指微升 0.00% 且波動有限，期指市場亦預示短線多空力量均衡。市場廣度全平的同時，估值暂無突破方向，反映投資者對後市信心不足。在缺乏上升與下跌動力的背景下，市場呈無方向的窄幅格局。",
-      "enA": "HSI rose 0.00% with limited volatility, and the futures market also suggests a short-term balance of bull and bear forces. With market breadth entirely flat, valuations temporarily lack a breakout direction, reflecting weak investor confidence. The market remains in a directionless, narrow range pattern lacking momentum.",
+      "zhT": "估值修复與期權市場展望",
+      "enT": "Valuation Recovery and Options Outlook",
+      "zhA": "隨着大市成交活躍，估值面持續修复。若期權市場看升合約成交量温和增加且 implied volatility 保持稳定，後市仍有上行潜力，但同時需警惕外圍市場突發波動所带来的回調風險。",
+      "enA": "Valuation continues to recover as market turnover remains active. If call option volume increases moderately and implied volatility stays benign, further upside potential remains, though investors should remain alert to potential pullback risks from sudden external market volatility.",
       "tags": {
         "zh": [
-          "期指",
           "估值",
-          "波動率"
+          "期權部署",
+          "市場風險"
         ],
         "en": [
-          "Options",
           "Valuation",
-          "Volatility"
+          "Options",
+          "Market Risk"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-10-21",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 68,
