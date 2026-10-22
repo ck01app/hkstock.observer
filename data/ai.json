@@ -2,34 +2,34 @@
   "score": 15,
   "lines": {
     "zh": [
-      "恒生指數收報 22,971.93 點，單日下跌 2.87%，顯示大市承受顯著下行壓力。",
-      "今日市場廣度極度疲弱，僅有 1 家上升，而下跌股份高達 94 家。",
-      "大市成交額達 HK$127.5 億，反映市場交投活躍且拋售動能強劲。",
-      "今日北水淨流出 HK$4.4 億，顯示內地資金正在撤離香港股市。",
-      "由於大市大幅急跌，市場估值進一步下調，投資者需密切關注短期波動風險。"
+      "恒生指數收報 22,922.26，單日下跌 3.08%，市場氣氛極度恐慌。",
+      "市場廣度極度疲弱，僅 1 家上升、94 家下跌，几乎全軍覆沒。",
+      "大市成交額達 1,522 億港元，配合大跌顯示出貨跡象明顯。",
+      "北水淨流出 44 億港元，外資與本地資金同步撤離香港市場。",
+      "指數深度調整拉低估值，但技術面破位暗示下行風險仍大。"
     ],
     "en": [
-      "The Hang S Index closed at 22,971.93, down 2.87%.",
-      "Market breadth was extremely weak, with 1 stock up and 94 down.",
-      "Turnover was HK$127.5B, reflecting high liquidity and active trading.",
-      "Southbound net outflow was HK$4.4B, showing capital exiting local stocks.",
-      "The sharp sell-off has lowered valuations, raising short-term risk."
+      "HSI closed at 22,922.26, down 3.08%, reflecting severe market panic.",
+      "Market breadth was extremely poor with 94 decliners against just 1 advicer.",
+      "Turnover reached HK$152.2 billion, indicating heavy volume on the sharp drop.",
+      "Southbound net outflow hit HK$4.4B, showing continued capital flight.",
+      "While valuations have contracted, technical indicators suggest further downside risk."
     ]
   },
   "reports": [
     {
-      "zhT": "大市急跌，技術面顯示強烈下行趨勢",
-      "enT": "Sharp Market Drop, Technicals Show Strong Downward Trend",
-      "zhA": "恒生指數單日下跌 2.87%，收報 22,971.93 點。市場廣度極度疲弱，僅有 1 家上升股份，下跌股份高達 94 家，顯示拋售壓力廣泛蔓延。",
-      "enA": "The Hang S Index fell 2.87% to close at 22,971.93. Market breadth was extremely weak, with only 1 stock rising and 94 falling, indicating widespread selling pressure.",
+      "zhT": "指數破位下跌，技術面轉弱",
+      "enT": "Index Breakdown, Technicals Turn Weak",
+      "zhA": "恒生指數大跌 3.08% 收報 22,922.26。市場廣度僅 1 家上升對 94 家下跌，技術面顯示強烈下行趨勢，短線反彈空間有限。",
+      "enA": "The Hang Seng Index fell 3.08% to 22,922.26. Market breadth was extremely poor with 1 up versus 94 down, signaling strong technical downside momentum.",
       "tags": {
         "zh": [
           "技術面",
-          "大市走勢"
+          "恒生指數"
         ],
         "en": [
           "Technicals",
-          "Market Trend"
+          "HSI"
         ]
       },
       "sent": "bear",
@@ -39,18 +39,18 @@
       "read": 3
     },
     {
-      "zhT": "北水淨流出，資金撤離迹象明顯",
-      "enT": "Southbound Net Outflow, Capital Exiting Signs Clear",
-      "zhA": "北水淨流出達 HK$4.4 億，顯示內地資金正在撤離香港股市。配合高達 HK$127.5 億的成交額，反映市場面臨巨大的流動性拋售壓力。",
-      "enA": "Southbound net outflow reached HK$4.4B, showing mainland capital exiting the HK market. Combined with turnover of HK$127.5B, it reflects significant liquidity selling pressure in the market.",
+      "zhT": "北水與外資雙流出，資金面承壓",
+      "enT": "Dual Capital Outflows, Southbound Pressure",
+      "zhA": "大市成交額達 1,522 億港元之餘，北水亦淨流出 44 億港元。內外資產同步撤離，反映資金面對香港股市持悲觀態度。",
+      "enA": "Alongside HK$152.2 billion in turnover, southbound net outflow reached HK$4.4 billion. This dual capital retreat highlights ongoing investor pessimism toward Hong Kong equities.",
       "tags": {
         "zh": [
-          "資金流向",
-          "北水"
+          "北水",
+          "資金流向"
         ],
         "en": [
-          "Capital Flows",
-          "Southbound"
+          "Southbound",
+          "Capital Flows"
         ]
       },
       "sent": "bear",
@@ -60,18 +60,18 @@
       "read": 3
     },
     {
-      "zhT": "估值下調與波動風險上升",
-      "enT": "Valuations Lowered, Volatility Risks Rising",
-      "zhA": "隨著大市大幅急跌，市場估值進一步下調，可能吸引部分价值投資者。然而，在缺乏正面催化下，短期波動風險依然高企，投資者需保持謹慎。",
-      "enA": "The sharp sell-off has lowered market valuations, potentially attracting some value investors. However, without positive catalysts, short-term volatility risks remain high, requiring investor caution.",
+      "zhT": "估值回落但波動加劇，期權市場偏防守",
+      "enT": "Valuation Pullback, Options Point to Defense",
+      "zhA": "指數急挫拉低了整體估值，但大跌幅引發期權對沖需求增加。投資者宜采取防守性策略以應對波動。",
+      "enA": "The sharp drop has pulled down valuations, but the severe decline has increased hedging demand in the options market. Investors should adopt a defensive stance amidst rising volatility.",
       "tags": {
         "zh": [
           "估值",
-          "風險管理"
+          "期權"
         ],
         "en": [
           "Valuation",
-          "Risk Management"
+          "Options"
         ]
       },
       "sent": "caut",
