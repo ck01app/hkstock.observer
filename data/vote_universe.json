@@ -2,7 +2,7 @@
   "as_of": "2026-10-23",
   "week_start": "2026-10-19",
   "exclusion_days": 90,
-  "eligible_count": 2823,
+  "eligible_count": 2824,
   "total_count": 2826,
   "stocks": [
     {
@@ -5470,10 +5470,10 @@
       "symbol": "HK.00700",
       "zh": "騰訊控股",
       "en": "TENCENT",
-      "eligible": false,
-      "status": "recent_report",
-      "last_report_date": "2026-10-03",
-      "reopens_on": "2027-01-01"
+      "eligible": true,
+      "status": "eligible",
+      "last_report_date": null,
+      "reopens_on": null
     },
     {
       "code": "00701",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-10-23T15:24:52.280277+08:00",
+  "last_updated": "2026-10-23T16:26:41.071070+08:00",
   "reports": [
     {
       "ticker": "09988",
@@ -13,19 +13,6 @@
       "rating_zh": "適度買入／分注低吸",
       "rating_en": "Moderate Buy / Accumulate in tranches",
       "target_price_hkd": 190.51
-    },
-    {
-      "ticker": "00700",
-      "name_zh": "騰訊控股",
-      "name_en": "Tencent Holdings",
-      "report_date": "2026-10-03",
-      "filename_zh": "00700_20261003_1258_zh.html",
-      "filename_en": "00700_20261003_1258_en.html",
-      "summary_zh": "基本面創新高（毛利率56%、盈利+16%），估值歷史低位，研究機構5星公允價值782。惟AI敘事疑慮與大市弱勢壓制。",
-      "summary_en": "Record fundamentals (56% gross margin, +16% profit), historically low valuation, Research Institute 5-star fair value 782. AI narrative doubts and weak market cap the upside.",
-      "rating_zh": "買入／分注低吸",
-      "rating_en": "Buy / Accumulate in tranches",
-      "target_price_hkd": 782.0
     },
     {
       "ticker": "00788",
