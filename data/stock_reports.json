@@ -1,0 +1,44 @@
+{
+  "last_updated": "2026-10-23T06:16:20.558290Z",
+  "reports": [
+    {
+      "ticker": "09988",
+      "name_zh": "阿里巴巴-W",
+      "name_en": "Alibaba Group Holding",
+      "report_date": "2026-10-23",
+      "filename_zh": "09988_20261023_1152_zh.html",
+      "filename_en": "09988_20261023_1152_en.html",
+      "summary_zh": "電商龍頭加大AI雲投入，FY26盈利回落18%並完成800億港元配股，現價較公允價值折讓逾一倍。惟電商市佔三面受壓、經營現金流大降。",
+      "summary_en": "E-commerce leader pivoting hard into AI cloud; FY26 profit -18% with an HKD 80bn placement done; price trades >50% below fair value. Wallet share is squeezed on three fronts and operating cash flow slumped.",
+      "rating_zh": "適度買入／分注低吸",
+      "rating_en": "Moderate Buy / Accumulate in tranches",
+      "target_price_hkd": 190.51
+    },
+    {
+      "ticker": "00700",
+      "name_zh": "騰訊控股",
+      "name_en": "Tencent Holdings",
+      "report_date": "2026-10-03",
+      "filename_zh": "00700_20261003_1258_zh.html",
+      "filename_en": "00700_20261003_1258_en.html",
+      "summary_zh": "基本面創新高（毛利率56%、盈利+16%），估值歷史低位，研究機構5星公允價值782。惟AI敘事疑慮與大市弱勢壓制。",
+      "summary_en": "Record fundamentals (56% gross margin, +16% profit), historically low valuation, Research Institute 5-star fair value 782. AI narrative doubts and weak market cap the upside.",
+      "rating_zh": "買入／分注低吸",
+      "rating_en": "Buy / Accumulate in tranches",
+      "target_price_hkd": 782.0
+    },
+    {
+      "ticker": "00788",
+      "name_zh": "中國鐵塔",
+      "name_en": "China Tower",
+      "report_date": "2026-09-29",
+      "filename_zh": "00788_20260929_1046_zh.html",
+      "filename_en": "00788_20260929_1047_en.html",
+      "summary_zh": "低估值高股息防守股：PB 0.7、息率4.48%、派息連續5年增長、利潤率持續提升。惟收入增速放緩。",
+      "summary_en": "Cheap defensive income stock: P/B 0.7x, 4.48% yield, 5 straight years of DPS growth and margin expansion. Revenue growth is slowing though.",
+      "rating_zh": "適度買入／低吸",
+      "rating_en": "Moderate Buy / Accumulate",
+      "target_price_hkd": 11.92
+    }
+  ]
+}
