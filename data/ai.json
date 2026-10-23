@@ -1,37 +1,35 @@
 {
-  "score": 65,
+  "score": 55,
   "lines": {
     "zh": [
-      "恒生指數收報 23,027.98 點，升跌幅為 +0.41%，技術性反彈獲得支撐。",
-      "市場廣度好轉，共有 56 家股份上升、23 家下跌，平盤 16 家，買盤集中於權重股。",
-      "大市總成交額達 310 億港元，流動性保持充裕，但交投量未見大幅放寬。",
-      "北水今日淨流出 44 億港元，顯示內地資金對后市走向持謹慎態度。",
-      "指數上扬與北水流出形成背離，暗示本地與外資對估值分歧正在擴大。",
-      "期指市場或面臨波動性上升風險，投資者需關注短期支撐與阻力位的測試。"
+      "恒生指數微升0.19%收報22,977.19點，高位震盪格局未變。",
+      "市場廣度表现不俗，59家上升股份大幅領先34家下跌股份。",
+      "大市成交達886億港元，但北水淨流出44億，資金面略顯保守。",
+      "指數小幅上調配合温和成交，估值底部初步获支撐，短線波動仍存。",
+      "投資者需关注北水持續流出風險，以及低位承接力度和期權部署方向。"
     ],
     "en": [
-      "HSI closed at 23,027.98, up 0.41%, as technical rebound found support.",
-      "Market breadth improved with 56 stocks up, 23 down, and 16 flat, as buying concentrated in heavyweights.",
-      "Market turnover stood at HK$31 billion, reflecting stable liquidity and moderate participation.",
-      "Southbound capital recorded a net outflow of HK$4.4 billion, signaling caution from mainland investors.",
-      "The index rise diverged with southbound outflows, suggesting differing valuation views among market participants.",
-      "Futures market may face rising volatility risks, as investors watch key support and resistance levels."
+      "HSI closed up 0.19% at 22,977.19, with the high-level consolidation pattern remaining intact.",
+      "Market breadth was strong, with 59 advancing stocks significantly outperforming 34 decliners.",
+      "Turnover reached HK$88.6B, but southbound net outflow of HK$4.4B indicates cautious capital flow.",
+      "The mild index rise alongside moderate turnover suggests initial valuation support, though short-term volatility persists.",
+      "Investors should monitor risks from sustained southbound outflows, as well as buying support and options positioning."
     ]
   },
   "reports": [
     {
-      "zhT": "恇生指數技術性反彈，廣度配合佳",
-      "enT": "HSI Technical Rebound with Healthy Breadth",
-      "zhA": "恇生指數收報 23,027.98 點，升 0.41%，市場廣度好轉，上升 56 家對下跌 23 家。技術面顯示短線有支撐，但需成交量配合以確認反彈持續性。",
-      "enA": "HSI closed at 23,027.98, up 0.41%, with market breadth improving to 56 up versus 23 down. Technically, the index finds short-term support, but volume confirmation is needed to sustain the rebound.",
+      "zhT": "指數微升高位震盪",
+      "enT": "Index Mild Rise Amid Consolidation",
+      "zhA": "恒生指數收報22,977.19點，升幅0.19%，高位震盪格局未變。市場廣度偏好，上升股份遠多於下跌，短線技術面保持中性偏正面。",
+      "enA": "The Hang Seng Index closed at 22,977.19, up 0.19%, maintaining a high-level consolidation pattern. Market breadth was positive, with advancing stocks far outperforming decliners, keeping short-term technicals neutral to positive.",
       "tags": {
         "zh": [
-          "技術反彈",
-          "市場廣度"
+          "技術走勢",
+          "恒生指數"
         ],
         "en": [
-          "Technical Rebound",
-          "Market Breadth"
+          "Technicals",
+          "HSI"
         ]
       },
       "sent": "neutral",
@@ -41,18 +39,18 @@
       "read": 3
     },
     {
-      "zhT": "北水淨流出 44 億，資金分歧顯現",
-      "enT": "Southbound Net Outflow of HK$4.4B Signals Caution",
-      "zhA": "北水今日淨流出 44 億港元，與指數上扬形成背離。這顯示內地投資者對後市估值存有疑慮，短期资金流動性仍需密切追蹤。",
-      "enA": "Southbound capital recorded a net outflow of HK$4.4 billion, diverging from the index gains. This highlights valuation concerns from mainland investors, suggesting near-term liquidity flows warrant close monitoring.",
+      "zhT": "北水淨流出资金保守",
+      "enT": "Southbound Outflow Signals Caution",
+      "zhA": "大市成交額達886億港元，交投依然活躍。然而，北水淨流出44億港元，顯示內地資金對後市走向持保守態度，短線或增加市場下行壓力。",
+      "enA": "Turnover reached HK$88.6 billion, showing active trading. However, southbound net outflow of HK$4.4 billion indicates mainland investors remain cautious about the market outlook, which could add short-term downside pressure.",
       "tags": {
         "zh": [
-          "北水流出",
-          "資金背離"
+          "資金流向",
+          "北水"
         ],
         "en": [
-          "Southbound Flows",
-          "Capital Divergence"
+          "Capital Flows",
+          "Southbound"
         ]
       },
       "sent": "caut",
@@ -62,18 +60,18 @@
       "read": 4
     },
     {
-      "zhT": "估值分歧與期指波動風險分析",
-      "enT": "Valuation Divergence and Futures Volatility Risks",
-      "zhA": "在指數微升與北水流出的背景下，市場估值分歧正在擴大。期指與期权市場暗示短期波動性可能上升，投資者宜采取防禦性策略。",
-      "enA": "Against the backdrop of marginal index gains and southbound outflows, valuation divergence is widening. Futures and options markets suggest near-term volatility may rise, advocating a defensive investment stance.",
+      "zhT": "估值底部支撐與期權部署",
+      "enT": "Valuation Support and Options Positioning",
+      "zhA": "指數微升配合温和成交額，暗示估值底部初步獲市場支撐。惟面臨北水流出及期權结算，短線波動率可能上升，投資者宜靈活調整倉位。",
+      "enA": "The mild index rise alongside moderate turnover suggests initial valuation support. However, facing southbound outflows and options settlement, short-term volatility may rise, requiring flexible portfolio adjustments.",
       "tags": {
         "zh": [
-          "估值分歧",
-          "波動風險"
+          "估值",
+          "期權"
         ],
         "en": [
-          "Valuation Divergence",
-          "Volatility Risk"
+          "Valuation",
+          "Options"
         ]
       },
       "sent": "caut",
