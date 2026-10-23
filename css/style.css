@@ -549,7 +549,52 @@ footer{padding-top:20px;padding-bottom:20px}
     .ticker-track{gap:24px;padding:6px 0}
     .titem{font-size:11.5px;gap:7px}
 }
+/* ---------------- T2 · Table layout fixes (Factors & Prediction) ---------------- */
 
+/* 1. Factors table: stack price/change vertically, narrow col 2 */
+#panel-factors .tbl th:nth-child(2),
+#panel-factors .tbl td:nth-child(2) {
+    width: 90px !important;
+    min-width: 90px !important;
+}
+/* Force the price and change spans to stack vertically */
+#panel-factors .tbl td:nth-child(2) span {
+    display: block !important;
+    margin: 2px 0;
+}
+
+/* 2. Prediction table: narrow sticky date & prediction columns */
+#panel-prediction .tbl th:nth-child(1),
+#panel-prediction .tbl td:nth-child(1) {
+    width: 80px !important;
+    min-width: 80px !important;
+}
+#panel-prediction .tbl th:nth-child(2),
+#panel-prediction .tbl td:nth-child(2) {
+    left: 80px !important; /* Must exactly match col 1 width */
+    width: 70px !important;
+    min-width: 70px !important;
+}
+
+/* 3. Mobile overrides for the above fixes */
+@media (max-width: 720px) {
+    #panel-factors .tbl th:nth-child(2),
+    #panel-factors .tbl td:nth-child(2) {
+        width: 76px !important;
+        min-width: 76px !important;
+    }
+    #panel-prediction .tbl th:nth-child(1),
+    #panel-prediction .tbl td:nth-child(1) {
+        width: 72px !important;
+        min-width: 72px !important;
+    }
+    #panel-prediction .tbl th:nth-child(2),
+    #panel-prediction .tbl td:nth-child(2) {
+        left: 72px !important;
+        width: 60px !important;
+        min-width: 60px !important;
+    }
+}
 /* ---------------- sector leader sub-row ---------- */
 .crow-ldr{display:flex;gap:7px;align-items:baseline;font-size:10.5px;color:var(--muted);margin:-2px 0 10px}
 .crow-ldr b{color:var(--gold);font-weight:700;font-size:10px;letter-spacing:.4px;flex:none}
