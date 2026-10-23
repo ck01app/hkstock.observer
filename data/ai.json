@@ -1,92 +1,92 @@
 {
-  "score": 15,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒生指數收報 22,934.68 點，單日暴跌 3.03%，市場恐慌情绪蔓延。",
-      "市場廣度極度疲弱，僅 1 家上升，94 家下跌，拋售壓力無所不在。",
-      "大市成交額高達 2,561 億港元，巨量下跌伴隨流動性收緊。",
-      "北水淨流出 4.4 億港元，顯示內地資金對港股後市走向持保守態度。",
-      "技術面破位後大幅回吐，短期估值調整压力有所緩解，但反彈需量能。",
-      "风险偏好急降，投資者宜控制仓位，等待市场情绪稳定後再作部署。"
+      "恒生指數收報 22,934.68 點，升跌 +0.00%，市場表現平淡。",
+      "市場廣度為 0 上升、95 平盤、0 下跌，反映個股几乎無波動。",
+      "大市成交額缩至 6 億港元，低成交量限制了市場的流動性與活躍度。",
+      "北水淨流出達 4.4 億港元，連續撤資暗示對後市持保守態度。",
+      "交投低迷下估值缺乏支撐，指數平收暗示多空力量短期達成脆弱平衡。",
+      "缺乏明確方向指引，市場避險情绪有所升温，投资者宜保持高度谨慎。"
     ],
     "en": [
-      "HSI closed at 22,934.68, plunging 3.03% as market panic spread.",
-      "Market breadth was extremely weak, with only 1 stock rising and 94 falling.",
-      "Market turnover reached HK$256.1B, indicating massive selling pressure and tightening liquidity.",
-      "Southbound net outflow stood at HK$4.4B, showing mainland investors' caution on the HK market outlook.",
-      "The sharp pullback after the technical breakdown eases valuation pressure, but a rebound needs volume.",
-      "Risk appetite dropped sharply; investors should reduce exposure and wait for sentiment to stabilize."
+      "HSI closed at 22,934.68, up 0.00%, showing a flat and dull market performance.",
+      "Market breadth was 0 up, 95 flat, and 0 down, reflecting almost no stock movement.",
+      "Turnover shrank to HK$6 billion, limiting market liquidity and activity.",
+      "Southbound net outflow of HK$4.4B suggests a conservative stance and capital withdrawal.",
+      "Low trading leaves valuations unsupported, indicating a fragile balance.",
+      "Lack of direction is raising risk aversion, urging investors to stay highly cautious."
     ]
   },
   "reports": [
     {
-      "zhT": "技術面破位，大市大幅回吐",
-      "enT": "Technical Breakdown and Sharp Pullback",
-      "zhA": "恒生指數今日大幅下跌 3.03%，收報 22,934.68 點，技術面出現顯著破位。市場廣度極差，僅 1 家股份上升，94 家下跌，顯示拋售壓力全面蔓延。短期而言，指數面臨进一步下行風險，需等待企稳信號。",
-      "enA": "The Hang Seng Index fell sharply by 3.03% today, closing at 22,934.68, marking a significant technical breakdown. Market breadth was extremely poor, with only 1 stock rising and 94 falling, indicating broad-based selling pressure. In the short term, the index faces further downside risk and requires stabilization signals.",
+      "zhT": "指數平收，技術面缺乏方向",
+      "enT": "Flat Close, Technicals Lack Direction",
+      "zhA": "恒生指數收報 22,934.68 點，升跌為 0.00%，呈現無波動狀態。市場廣度顯示 0 上升、95 平盤、0 下跌，表明多空力量陷入僵局。在低成交量與平盤居多的背景下，技術指標缺乏明確指引，短期走勢或維持窄幅震盪。",
+      "enA": "HSI closed at 22,934.68, up 0.00%, showing no movement. Market breadth of 0 up, 95 flat, and 0 down indicates a stalemate between bulls and bears. With low turnover and mostly flat stocks, technical indicators lack clear guidance, suggesting narrow range trading in the short term.",
       "tags": {
         "zh": [
           "技術面",
-          "恒生指數",
-          "市場廣度"
+          "平收",
+          "震盪"
         ],
         "en": [
           "Technicals",
-          "HSI",
-          "Market Breadth"
+          "Flat Close",
+          "Consolidation"
         ]
       },
-      "sent": "bear",
-      "date": "2026-10-22",
+      "sent": "neutral",
+      "date": "2026-10-23",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 76,
+      "conf": 71,
       "read": 3
     },
     {
-      "zhT": "北水淨流出，資金面偏保守",
-      "enT": "Southbound Net Outflow and Capital Conservation",
-      "zhA": "北水今日淨流出 4.4 億港元，顯示內地資金對港股後市走向持謹慎態度。配合大市成交額達 2,561 億港元，市場交投活躍但偏向拋售。資金流向表明，短期市場情绪難以迅速扭轉。",
-      "enA": "Southbound capital recorded a net outflow of HK$4.4 billion today, showing that mainland investors remain cautious about the outlook for Hong Kong stocks. Combined with the market turnover of HK$256.1 billion, trading activity was high but skewed towards selling. This capital flow suggests that short-term market sentiment is unlikely to recover quickly.",
+      "zhT": "北水淨流出，資金撤退警示",
+      "enT": "Southbound Outflow, Capital Withdrawal Alert",
+      "zhA": "數據顯示北水淨流出達 4.4 億港元，連續資金撤離暗示投資者對後市信心不足。配合僅 6 億港元的低成交額，市場流動性進一步收緊。資金流向的疲態可能加劇市場估值的下行壓力，需密切關注後續資金走勢。",
+      "enA": "Data shows southbound net outflow reached HK$4.4 billion, with continuous capital withdrawal signaling weak investor confidence. Combined with low turnover of HK$6 billion, market liquidity is tightening further. This capital outflow trend could increase downward pressure on valuations, requiring close monitoring of future flows.",
       "tags": {
         "zh": [
-          "北水",
+          "北水流出",
           "資金流向",
-          "成交額"
+          "流動性"
         ],
         "en": [
           "Southbound Flows",
           "Capital Flow",
-          "Turnover"
+          "Liquidity"
         ]
       },
-      "sent": "caut",
-      "date": "2026-10-22",
+      "sent": "bear",
+      "date": "2026-10-23",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 72,
-      "read": 3
+      "conf": 71,
+      "read": 4
     },
     {
-      "zhT": "估值修正與衍生品風險",
-      "enT": "Valuation Correction and Derivatives Risk",
-      "zhA": "隨著指數大幅下跌，港股估值已獲得一定程度的修正，可能吸引部分長線資金布局。然而，市場廣度極差且技術面破位，衍生品市場可能面臨波動率上升的風險。投資者需平衡估值吸引力與短期情绪波動。",
-      "enA": "While the sharp decline has corrected HK valuations to some extent, potentially attracting long-term capital, the poor market breadth and technical breakdown suggest rising volatility risk in the derivatives market. Investors must balance valuation appeal with short-term sentiment volatility.",
+      "zhT": "估值與波動率雙低，避險升温",
+      "enT": "Low Valuation and Volatility, Risk Rising",
+      "zhA": "在指數平收且廣度極度平淡的背景下，市場估值缺乏成交量支撐，期权市場亦未給出明確方向信號。低波動率與低交投並存，暗示市場正等待外部催化劑。在缺乏利多因素下，投資者避險情绪升温，宜保持保守倉位。",
+      "enA": "With a flat close and extremely dull breadth, market valuations lack turnover support, and the options market provides no clear directional signals. Low volatility coexists with low trading, suggesting the market awaits external catalysts. Without positive catalysts, risk aversion is rising, and investors should maintain conservative positions.",
       "tags": {
         "zh": [
           "估值",
-          "衍生品",
-          "風險"
+          "期权",
+          "避險"
         ],
         "en": [
           "Valuation",
-          "Derivatives",
-          "Risk"
+          "Options",
+          "Risk Aversion"
         ]
       },
-      "sent": "neutral",
-      "date": "2026-10-22",
+      "sent": "caut",
+      "date": "2026-10-23",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 68,
-      "read": 4
+      "conf": 71,
+      "read": 6
     }
   ]
 }
