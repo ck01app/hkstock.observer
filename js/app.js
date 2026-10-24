@@ -1237,7 +1237,6 @@ var S7_SELECTED = null;
 var S7_FILTER = '';
 var PAST_WEEKS_DATA = null;
 
-/* Helper: Bilingual & Escape */
 function s7z(zh, en) { return L() === 'zh' ? zh : en; }
 function s7esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -1245,7 +1244,6 @@ function s7esc(s) {
     });
 }
 
-/* Monday 09:00 HKT Rollover Logic */
 function getHKTWeekId() {
     var now = new Date();
     var utc = now.getTime() + (now.getTimezoneOffset() * 60000);
@@ -1258,15 +1256,13 @@ function getHKTWeekId() {
     return monday.toISOString().split('T')[0];
 }
 
-/* Countdown to Monday 09:00 HKT */
 function s7Countdown() {
     var now = new Date();
     var nowHKT = new Date(now.getTime() + 8 * 3600 * 1000);
-    var dayOfWeek = nowHKT.getUTCDay(); 
+    var dayOfWeek = nowHKT.getUTCDay();
     var daysUntilMonday = (8 - dayOfWeek) % 7;
     var target = new Date(Date.UTC(nowHKT.getUTCFullYear(), nowHKT.getUTCMonth(), nowHKT.getUTCDate() + daysUntilMonday, 1, 0, 0, 0));
     if (target <= now) target.setDate(target.getDate() + 7);
-    
     var diff = target - now;
     if (diff < 0) diff = 0;
     var days = Math.floor(diff / (1000 * 60 * 60 * 24));
@@ -1279,7 +1275,6 @@ function s7Countdown() {
     return parts.join(' ');
 }
 
-/* Fix Issue 1: Dynamic Placeholders */
 function updatePlaceholders() {
     var searchInput = $('#s7Search');
     var voteInput = $('#s7VoteInput');
@@ -1287,17 +1282,20 @@ function updatePlaceholders() {
     if (voteInput) voteInput.placeholder = L() === 'zh' ? '輸入股票代碼或名稱...' : 'Enter ticker or name...';
 }
 
-/* Load Data (Reports, Universe, and Real Tallies) */
 function loadReports() {
     if (REPORTS_DATA) { renderReports(); renderVoteChart(); return; }
+    
     Promise.all([
         fetch('data/stock_reports.json', { cache: 'no-cache' }).then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; }),
         fetch('data/vote_universe.json', { cache: 'no-cache' }).then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; }),
-        fetch('data/current_votes.json', { cache: 'no-cache' }).then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; })
+        // ✅ 修改：从 API 实时获取当前周的票数统计
+        fetch('/api/votes?week_id=' + encodeURIComponent(getHKTWeekId()), { cache: 'no-store' })
+            .then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return { tallies: {} }; })
     ]).then(function(res) {
         REPORTS_DATA = res[0] || { reports: [] };
         VOTE_DATA = res[1] || { stocks: [] };
-        CURRENT_VOTES = res[2] || { tallies: {} }; // Load real tallies from D1 pipeline
+        CURRENT_VOTES = res[2] || { tallies: {} }; // 现在是来自 D1 的实时数据
+        
         renderReports();
         renderVoteChart();
         populateVoteDropdown();
@@ -1307,7 +1305,6 @@ function loadReports() {
     });
 }
 
-/* Render Reports Timeline */
 function renderReports() {
     var list = $('#s7TimelineList');
     if (!list) return;
@@ -1319,7 +1316,6 @@ function renderReports() {
                (r.name_zh || '').toLowerCase().indexOf(q) >= 0 ||
                (r.name_en || '').toLowerCase().indexOf(q) >= 0;
     });
-    
     if (filtered.length === 0) {
         list.innerHTML = '<div class="s7-empty">' + (L() === 'zh' ? '沒有符合條件的報告' : 'No matching reports') + '</div>';
         return;
@@ -1352,7 +1348,7 @@ function selectReport(ticker, date) {
     var title = $('#s7ViewerTitle');
     var printBtn = $('#s7PrintBtn');
     var filename = L() === 'zh' ? report.filename_zh : report.filename_en;
-    var name = L() === 'zh' ? report.name_zh : report.name_en; 
+    var name = L() === 'zh' ? report.name_zh : report.name_en;
     iframe.src = 'public/reports/' + filename;
     iframe.style.display = 'block';
     placeholder.style.display = 'none';
@@ -1363,16 +1359,13 @@ function selectReport(ticker, date) {
     renderReports();
 }
 
-/* Render Vote Chart (Using Real Data) */
 function renderVoteChart() {
     var chart = $('#s7VoteChart');
     if (!chart) return;
-    
     var universe = (VOTE_DATA && VOTE_DATA.stocks) || [];
     var tallies = (CURRENT_VOTES && CURRENT_VOTES.tallies) || {};
     var mine = MY_VOTED_TICKER;
     var wk = getHKTWeekId();
-    
     var rows = Object.keys(tallies)
         .filter(function (k) { return tallies[k] > 0; })
         .map(function (k) { return { ticker: k, count: Number(tallies[k]) || 0 }; })
@@ -1380,26 +1373,21 @@ function renderVoteChart() {
             if (b.count !== a.count) return b.count - a.count;
             return a.ticker < b.ticker ? -1 : (a.ticker > b.ticker ? 1 : 0);
         });
-        
     var countdownHtml = '<div class="s7-countdown" style="font-size:11px;color:var(--muted);margin-top:6px;font-family:var(--mono)">' +
         s7z('距截止', 'Closes in') + ' <b style="color:var(--gold)">' + s7Countdown() + '</b></div>';
-        
     var html = '<div class="s7-vote-meta" style="font-size:11px;color:var(--muted);margin-bottom:10px">' +
         s7z('本週起始', 'Week of') + ' <b class="num">' + wk + '</b> · ' +
         s7z('週一 09:00 HKT 截止', 'closes Monday 09:00 HKT') +
         countdownHtml + '</div>';
-        
     if (!rows.length) {
         chart.innerHTML = html + '<div class="s7-empty">' + s7z('本週尚未有提名。', 'No nominations this week yet.') + '</div>';
         return;
     }
-    
     var max = rows[0].count || 1;
     var top = rows.slice(0, 8);
     if (mine && !top.some(function (v) { return v.ticker === mine; })) {
         top.push({ ticker: mine, count: Number(tallies[mine]) || 0 });
     }
-    
     html += top.map(function (v) {
         var stock = universe.filter(function (s) { return s.code === v.ticker; })[0];
         var name = stock ? (L() === 'zh' ? stock.zh : stock.en) : v.ticker;
@@ -1411,11 +1399,9 @@ function renderVoteChart() {
             '<div class="s7-vote-count">' + t('s7.vote.count').replace('{0}', v.count) + '</div>' +
         '</div>';
     }).join('');
-    
     chart.innerHTML = html;
 }
 
-/* Check if user already voted this week (API) */
 function checkMyVoteStatus() {
     var weekId = getHKTWeekId();
     fetch('/api/vote_me?week_id=' + encodeURIComponent(weekId))
@@ -1434,24 +1420,20 @@ function checkMyVoteStatus() {
         .catch(function(err) { console.warn('checkMyVoteStatus error:', err); });
 }
 
-/* Cast Vote (Pure API, No Demo Fallback) */
 function castVote(ticker) {
     if (!/^\d{5}$/.test(String(ticker))) {
         toast(s7z('請輸入有效的5位股票代碼', 'Please enter a valid 5-digit ticker'));
         return;
     }
-    
     var universe = (VOTE_DATA && VOTE_DATA.stocks) || [];
     var stock = universe.filter(function (s) { return s.code === ticker; })[0];
     if (stock && stock.eligible === false) {
         toast(s7z('此股票 90 日內已有報告，暫不接受提名。', 'This stock was covered within 90 days.'));
         return;
     }
-    
     var weekId = getHKTWeekId();
     var buttons = document.querySelectorAll('#s7VoteChart .s7-vote-btn, #s7VoteBtn');
     for (var i = 0; i < buttons.length; i++) buttons[i].disabled = true;
-    
     fetch('/api/vote', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -1468,7 +1450,6 @@ function castVote(ticker) {
     .then(function (data) {
         if (data && data.success) {
             toast(s7z('投票已記錄。', 'Vote recorded.'));
-            // Update in-memory tally instantly
             if (!CURRENT_VOTES.tallies) CURRENT_VOTES.tallies = {};
             CURRENT_VOTES.tallies[ticker] = (CURRENT_VOTES.tallies[ticker] || 0) + 1;
             MY_VOTED_TICKER = ticker;
@@ -1486,7 +1467,6 @@ function castVote(ticker) {
     });
 }
 
-/* Populate Vote Dropdown */
 function populateVoteDropdown() {
     var datalist = $('#s7VoteList');
     if (!datalist) return;
@@ -1500,16 +1480,14 @@ function populateVoteDropdown() {
     }).join('');
 }
 
-/* ---------- Past Weeks History ---------- */
 function renderPastWeeks() {
     var container = $('#s7PastList');
     if (!container) return;
-    
     if (!PAST_WEEKS_DATA) {
         fetch('data/votes_history.json', { cache: 'no-cache' })
-            .then(function(r) { 
+            .then(function(r) {
                 if (!r.ok) throw new Error('HTTP ' + r.status);
-                return r.json(); 
+                return r.json();
             })
             .then(function(data) {
                 PAST_WEEKS_DATA = data || { weeks: [] };
@@ -1522,17 +1500,14 @@ function renderPastWeeks() {
             });
         return;
     }
-    
     var weeks = (PAST_WEEKS_DATA && PAST_WEEKS_DATA.weeks) || [];
     if (weeks.length === 0) {
         container.innerHTML = '<div class="s7-empty" style="padding:20px">' +
             (L() === 'zh' ? '暫無過往紀錄' : 'No past records yet') + '</div>';
         return;
     }
-    
     var reports = (REPORTS_DATA && REPORTS_DATA.reports) || [];
     var universe = (VOTE_DATA && VOTE_DATA.stocks) || [];
-    
     container.innerHTML = weeks.slice(0, 12).map(function(week) {
         var ticker = week.winner_ticker || '';
         var stock = universe.filter(function(s) { return s.code === ticker; })[0];
@@ -1540,11 +1515,9 @@ function renderPastWeeks() {
         var totalVotes = week.total_votes || 0;
         var winnerVotes = week.winner_votes || 0;
         var weekStart = week.week_start || '';
-        
         var report = reports.filter(function(r) {
             return r.ticker === ticker && r.report_date >= weekStart;
         })[0];
-        
         var statusHtml = '';
         if (report) {
             var filename = L() === 'zh' ? report.filename_zh : report.filename_en;
@@ -1556,11 +1529,9 @@ function renderPastWeeks() {
         } else {
             statusHtml = '<span class="s7-past-pending">—</span>';
         }
-        
         var votesLabel = t('s7.past.votes')
             .replace('{0}', winnerVotes)
             .replace('{1}', totalVotes);
-            
         return '<div class="s7-past-row">' +
             '<div class="s7-past-week">' +
                 '<div class="s7-past-date">' + weekStart + '</div>' +
@@ -1576,7 +1547,6 @@ function renderPastWeeks() {
     }).join('');
 }
 
-/* ---------- Handle Vote Submission ---------- */
 var s7VoteBtn = $('#s7VoteBtn');
 if (s7VoteBtn) {
     s7VoteBtn.addEventListener('click', function() {
