@@ -37,21 +37,8 @@ async function handleCounter(request, env) {
 
   return new Response(JSON.stringify({ total: total, today: day }), { headers: HEADERS });
 }
-// 將原本的 export default { fetch } 替換為 Pages Functions 專用的導出方式
-export async function onRequestGet(context) {
-  // context 包含了 request 和 env
-  const { request, env } = context;
-  
-  // Pages Functions 已經幫你處理好 /api/counter 的路由與 GET 方法過濾
-  return handleCounter(request, env);
-}
 
-// 如果前端有跨域預檢請求 (CORS OPTIONS)，可以加上這個：
-export async function onRequestOptions(context) {
-  return new Response(null, { status: 204, headers: HEADERS });
-}
-
-/*export default {
+export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
@@ -69,4 +56,4 @@ export async function onRequestOptions(context) {
     // All other paths: serve static assets
     return env.ASSETS.fetch(request);
   }
-};*/
+};
