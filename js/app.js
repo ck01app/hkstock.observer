@@ -1297,7 +1297,7 @@ function loadReports() {
     ]).then(function(res) {
         REPORTS_DATA = res[0] || { reports: [] };
         VOTE_DATA = res[1] || { stocks: [] };
-        CURRENT_VOTES = res[2] || { tallies: {} }; // Load real tallies
+        CURRENT_VOTES = res[2] || { tallies: {} }; // Load real tallies from D1 pipeline
         renderReports();
         renderVoteChart();
         populateVoteDropdown();
@@ -1468,11 +1468,9 @@ function castVote(ticker) {
     .then(function (data) {
         if (data && data.success) {
             toast(s7z('投票已記錄。', 'Vote recorded.'));
-            
             // Update in-memory tally instantly
             if (!CURRENT_VOTES.tallies) CURRENT_VOTES.tallies = {};
             CURRENT_VOTES.tallies[ticker] = (CURRENT_VOTES.tallies[ticker] || 0) + 1;
-            
             MY_VOTED_TICKER = ticker;
             renderVoteChart();
             checkMyVoteStatus();
@@ -1577,27 +1575,24 @@ function renderPastWeeks() {
         '</div>';
     }).join('');
 }
+
 /* ---------- Handle Vote Submission ---------- */
 var s7VoteBtn = $('#s7VoteBtn');
 if (s7VoteBtn) {
     s7VoteBtn.addEventListener('click', function() {
         var input = $('#s7VoteInput');
         if (!input) return;
-        
         var val = input.value.trim();
-        // Extract any 5-digit code more robustly
         var match = val.match(/(\d{5})/);
         if (!match) {
             toast(t('s7.vote.invalid'));
             return;
         }
-        
         var ticker = match[1];
         castVote(ticker);
         input.value = '';
     });
 }
-
 /* ---------- quotes ---------- */
 var QUOTES = [
 { zh:'人棄我取,人取我予。', en:'Buy what others discard; sell what others chase.', zs:'司馬遷・《史記・貨殖列傳》', es:'Sima Qian · Records of the Grand Historian',
