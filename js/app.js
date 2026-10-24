@@ -1229,15 +1229,60 @@ function drawWinRateChart(winRates) {
 }
 
 /* ---------- Tab 7: Individual Stock Reports (尋龍點金：個股深探) ---------- */
-var REPORTS_DATA = null;
-var VOTE_DATA = null;
-var S7_SELECTED = null;
-var S7_FILTER = '';
-
-// REPLACE loadReports(), renderVoteChart(), and renderReports() with:
-
 var CURRENT_VOTES = { tallies: {} };
+var MY_VOTED_TICKER = '';
 
+/* Helper: Bilingual & Escape */
+function s7z(zh, en) { return L() === 'zh' ? zh : en; }
+function s7esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+}
+
+/* Monday 09:00 HKT Rollover Logic */
+function getHKTWeekId() {
+    var now = new Date();
+    var utc = now.getTime() + (now.getTimezoneOffset() * 60000);
+    var hkt = new Date(utc + (8 * 3600000));
+    if (hkt.getDay() === 1 && hkt.getHours() < 9) hkt.setDate(hkt.getDate() - 7);
+    var day = hkt.getDay();
+    var diff = (day === 0) ? -6 : 1 - day;
+    var monday = new Date(hkt);
+    monday.setDate(hkt.getDate() + diff);
+    return monday.toISOString().split('T')[0];
+}
+
+/* Countdown to Monday 09:00 HKT */
+function s7Countdown() {
+    var now = new Date();
+    var nowHKT = new Date(now.getTime() + 8 * 3600 * 1000);
+    var dayOfWeek = nowHKT.getUTCDay(); 
+    var daysUntilMonday = (8 - dayOfWeek) % 7;
+    var target = new Date(Date.UTC(nowHKT.getUTCFullYear(), nowHKT.getUTCMonth(), nowHKT.getUTCDate() + daysUntilMonday, 1, 0, 0, 0));
+    if (target <= now) target.setDate(target.getDate() + 7);
+    
+    var diff = target - now;
+    if (diff < 0) diff = 0;
+    var days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    var hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+    var parts = [];
+    if (days > 0) parts.push(days + (L() === 'zh' ? '日' : 'd'));
+    if (hours > 0 || days > 0) parts.push(hours + (L() === 'zh' ? '時' : 'h'));
+    parts.push(mins + (L() === 'zh' ? '分' : 'm'));
+    return parts.join(' ');
+}
+
+/* Fix Issue 1: Dynamic Placeholders */
+function updatePlaceholders() {
+    var searchInput = $('#s7Search');
+    var voteInput = $('#s7VoteInput');
+    if (searchInput) searchInput.placeholder = L() === 'zh' ? '搜尋股票代碼或名稱...' : 'Search ticker or name...';
+    if (voteInput) voteInput.placeholder = L() === 'zh' ? '輸入股票代碼或名稱...' : 'Enter ticker or name...';
+}
+
+/* Load Data (Reports, Universe, and Real Tallies) */
 function loadReports() {
     if (REPORTS_DATA) { renderReports(); renderVoteChart(); return; }
     Promise.all([
@@ -1247,60 +1292,24 @@ function loadReports() {
     ]).then(function(res) {
         REPORTS_DATA = res[0] || { reports: [] };
         VOTE_DATA = res[1] || { stocks: [] };
-        CURRENT_VOTES = res[2] || { tallies: {} }; // Fix Issue 6: Load real tallies
+        CURRENT_VOTES = res[2] || { tallies: {} }; // Load real tallies
         renderReports();
         renderVoteChart();
         populateVoteDropdown();
         renderPastWeeks();
-        updatePlaceholders(); // Fix Issue 1
-        checkMyVoteStatus();  // Check if user already voted
+        updatePlaceholders();
+        checkMyVoteStatus();
     });
 }
 
-function renderReports() {
-    var list = $('#s7TimelineList');
-    if (!list) return;
-    var reports = (REPORTS_DATA && REPORTS_DATA.reports) || [];
-    var filtered = reports.filter(function(r) {
-        if (!S7_FILTER) return true;
-        var q = S7_FILTER.toLowerCase();
-        // Fix Issue 2 & 3: Robust case-insensitive search
-        return (r.ticker || '').toLowerCase().indexOf(q) >= 0 ||
-               (r.name_zh || '').toLowerCase().indexOf(q) >= 0 ||
-               (r.name_en || '').toLowerCase().indexOf(q) >= 0;
-    });
-    
-    if (filtered.length === 0) {
-        list.innerHTML = '<div class="s7-empty">' + (L() === 'zh' ? '沒有符合條件的報告' : 'No matching reports') + '</div>';
-        return;
-    }
-    // ... (keep your existing HTML generation logic for filtered.map...)
-    // [Note: Keep your existing .map() logic here, just ensure it uses the filtered array]
-    list.innerHTML = filtered.map(function(r) {
-        var isActive = S7_SELECTED && S7_SELECTED.ticker === r.ticker && S7_SELECTED.date === r.report_date;
-        var name = L() === 'zh' ? r.name_zh : r.name_en;
-        var summary = L() === 'zh' ? r.summary_zh : r.summary_en;
-        var rating = L() === 'zh' ? r.rating_zh : r.rating_en;
-        var target = r.target_price_hkd != null ? fmt(r.target_price_hkd, 2) : '';
-        return '<div class="s7-timeline-card' + (isActive ? ' active' : '') + '" data-ticker="' + r.ticker + '" data-date="' + r.report_date + '">' +
-            '<div class="s7-card-date">' + r.report_date + '</div>' +
-            '<span class="s7-card-ticker">' + r.ticker + '</span>' +
-            '<span style="font-size:13px;font-weight:600">' + name + '</span>' +
-            '<div class="s7-card-summary">' + summary + '</div>' +
-            '<div class="s7-card-meta">' +
-            (rating ? '<span class="s7-card-rating">' + rating + '</span>' : '') +
-            (target ? '<span class="s7-card-target">' + t('s7.target') + ' HK$' + target + '</span>' : '') +
-            '</div></div>';
-    }).join('');
-}
-
+/* Render Vote Chart (Using Real Data) */
 function renderVoteChart() {
     var chart = $('#s7VoteChart');
     if (!chart) return;
     
     var universe = (VOTE_DATA && VOTE_DATA.stocks) || [];
     var tallies = (CURRENT_VOTES && CURRENT_VOTES.tallies) || {};
-    var mine = s7MyVote();
+    var mine = MY_VOTED_TICKER;
     var wk = getHKTWeekId();
     
     var rows = Object.keys(tallies)
@@ -1345,171 +1354,28 @@ function renderVoteChart() {
     chart.innerHTML = html;
 }
 
-function selectReport(ticker, date) {
-    var reports = (REPORTS_DATA && REPORTS_DATA.reports) || [];
-    var report = reports.find(function(r) { return r.ticker === ticker && r.report_date === date; });
-    if (!report) return;
-    S7_SELECTED = { ticker: ticker, date: date };
-    var iframe = $('#s7Iframe');
-    var placeholder = $('#s7Placeholder');
-    var title = $('#s7ViewerTitle');
-    var printBtn = $('#s7PrintBtn');
-    var filename = L() === 'zh' ? report.filename_zh : report.filename_en;
-    var name = L() === 'zh' ? report.name_zh : report.name_en;
-    iframe.src = 'public/reports/' + filename;
-    iframe.style.display = 'block';
-    placeholder.style.display = 'none';
-    if (printBtn) printBtn.style.display = '';
-    if (title) {
-        title.innerHTML = '<span class="s7-card-ticker">' + ticker + '</span> ' + name + ' <span style="color:var(--muted);font-size:12px">(' + date + ')</span>';
-    }
-    renderReports();
-}
-
-var S7_DEMO = true;
-var S7_VOTES_KEY = 'hkp-votes';
-var S7_MINE_KEY = 'hkp-vote-ticker';
-var S7_WEEK_KEY = 'hkp-vote-week';
-
-/* Demo-only bilingual helper; permanent strings stay in I18N. */
-function s7z(zh, en) { return L() === 'zh' ? zh : en; }
-
-function s7esc(s) {
-    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
-        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
-    });
-}
-
-function updatePlaceholders() {
-    var searchInput = $('#s7Search');
-    var voteInput = $('#s7VoteInput');
-    if (searchInput) searchInput.placeholder = L() === 'zh' ? '搜尋股票代碼或名稱...' : 'Search ticker or name...';
-    if (voteInput) voteInput.placeholder = L() === 'zh' ? '輸入股票代碼或名稱...' : 'Enter ticker or name...';
-}
-
-/* Monday 09:00 HKT Rollover Logic */
-function getHKTWeekId() {
-    var now = new Date();
-    var utc = now.getTime() + (now.getTimezoneOffset() * 60000);
-    var hkt = new Date(utc + (8 * 3600000));
-    
-    // If before Monday 09:00 HKT, it belongs to the previous week
-    if (hkt.getDay() === 1 && hkt.getHours() < 9) {
-        hkt.setDate(hkt.getDate() - 7);
-    }
-    
-    var day = hkt.getDay();
-    var diff = (day === 0) ? -6 : 1 - day;
-    var monday = new Date(hkt);
-    monday.setDate(hkt.getDate() + diff);
-    
-    return monday.toISOString().split('T')[0];
-}
-
-var CURRENT_VOTES = { tallies: {} };
-
-function checkMyVoteStatus() {
-    var weekId = getHKTWeekId();
-    
-    // Make ONE call to check all votes for this user this week
-    fetch('/api/vote_me?week_id=' + encodeURIComponent(weekId))
-        .then(function(r) { return r.ok ? r.json() : { voted: false, voted_for: [] }; })
-        .then(function(data) {
-            if (data.voted && data.voted_for && data.voted_for.length > 0) {
-                // User has voted — disable the vote button
-                var btn = document.getElementById('s7VoteBtn');
-                if (btn) {
-                    btn.disabled = true;
-                    btn.textContent = s7z('已投票', 'Voted');
-                }
-                
-                // Optionally highlight the voted stock in the chart
-                var votedTicker = data.voted_for[0];
-                var bars = document.querySelectorAll('#s7VoteChart .s7-vote-bar');
-                for (var i = 0; i < bars.length; i++) {
-                    if (bars[i].dataset.ticker === votedTicker) {
-                        bars[i].classList.add('mine');
-                    }
-                }
-            }
-        })
-        .catch(function(err) {
-            console.warn('checkMyVoteStatus error:', err);
-        });
-}
-
-function getLocalVotes() {
-    s7RollWeek();
-    try {
-        var raw = JSON.parse(store.get(S7_VOTES_KEY) || '{}');
-        return (raw && typeof raw === 'object' && !Array.isArray(raw)) ? raw : {};
-    } catch (e) { return {}; }
-}
-
-function s7MyVote() {
-    var votes = getLocalVotes();
-    var mine = store.get(S7_MINE_KEY) || '';
-    return (votes[mine] > 0) ? mine : '';
-}
-
-function s7SaveVotes(votes, ticker) {
-    store.set(S7_VOTES_KEY, JSON.stringify(votes));
-    store.set(S7_MINE_KEY, ticker || '');
-}
-
-/* Helper: countdown to Sunday 00:00 HKT */
-function s7Countdown() {
-    var now = new Date();
-    var nowHKT = new Date(now.getTime() + 8 * 3600 * 1000);
-    var dayOfWeek = nowHKT.getUTCDay(); // 0=Sun, 1=Mon, ..., 6=Sat
-    var daysUntilSunday = (7 - dayOfWeek) % 7;
-    if (daysUntilSunday === 0) daysUntilSunday = 7; // If it's Sunday, next Sunday
-    
-    var sunday = new Date(Date.UTC(
-        nowHKT.getUTCFullYear(),
-        nowHKT.getUTCMonth(),
-        nowHKT.getUTCDate() + daysUntilSunday,
-        0, 0, 0, 0
-    ));
-    
-    var diff = sunday - now;
-    if (diff < 0) diff = 0;
-    
-    var days = Math.floor(diff / (1000 * 60 * 60 * 24));
-    var hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-    var mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-    
-    var parts = [];
-    if (days > 0) parts.push(days + (L() === 'zh' ? '日' : 'd'));
-    if (hours > 0 || days > 0) parts.push(hours + (L() === 'zh' ? '時' : 'h'));
-    parts.push(mins + (L() === 'zh' ? '分' : 'm'));
-    
-    return parts.join(' ');
-}
-
+/* Check if user already voted this week (API) */
 function checkMyVoteStatus() {
     var weekId = getHKTWeekId();
     fetch('/api/vote_me?week_id=' + encodeURIComponent(weekId))
         .then(function(r) { return r.ok ? r.json() : { voted: false, voted_for: [] }; })
         .then(function(data) {
             if (data.voted && data.voted_for && data.voted_for.length > 0) {
+                MY_VOTED_TICKER = data.voted_for[0];
                 var btn = document.getElementById('s7VoteBtn');
                 if (btn) {
                     btn.disabled = true;
                     btn.textContent = s7z('已投票', 'Voted');
                 }
-                // Save locally for UI highlighting
-                s7SaveVotes({[data.voted_for[0]]: 1}, data.voted_for[0]);
                 renderVoteChart();
             }
         })
         .catch(function(err) { console.warn('checkMyVoteStatus error:', err); });
 }
 
+/* Cast Vote (Pure API, No Demo Fallback) */
 function castVote(ticker) {
     if (!/^\d{5}$/.test(String(ticker))) {
-        // Fix Issue 2: Allow searching by name in the input? 
-        // Currently it only accepts 5 digits. If you want name search, we need to map it first.
         toast(s7z('請輸入有效的5位股票代碼', 'Please enter a valid 5-digit ticker'));
         return;
     }
@@ -1542,12 +1408,11 @@ function castVote(ticker) {
         if (data && data.success) {
             toast(s7z('投票已記錄。', 'Vote recorded.'));
             
-            // Update in-memory tally instantly (Fix Issue 6)
-            if (!CURRENT_VOTES) CURRENT_VOTES = { tallies: {} };
+            // Update in-memory tally instantly
             if (!CURRENT_VOTES.tallies) CURRENT_VOTES.tallies = {};
             CURRENT_VOTES.tallies[ticker] = (CURRENT_VOTES.tallies[ticker] || 0) + 1;
             
-            s7SaveVotes({[ticker]: 1}, ticker);
+            MY_VOTED_TICKER = ticker;
             renderVoteChart();
             checkMyVoteStatus();
         }
@@ -1561,94 +1426,13 @@ function castVote(ticker) {
         for (var i = 0; i < buttons.length; i++) buttons[i].disabled = false;
     });
 }
-/* ---------- Past Weeks History ---------- */
-var PAST_WEEKS_DATA = null;
 
-function renderPastWeeks() {
-    var container = $('#s7PastList');
-    if (!container) return;
-
-    // Try to load from votes_history.json (Phase 2: synced from D1)
-    if (!PAST_WEEKS_DATA) {
-        fetch('data/votes_history.json', { cache: 'no-cache' })
-            .then(function(r) { 
-                if (!r.ok) throw new Error('HTTP ' + r.status);
-                return r.json(); 
-            })
-            .then(function(data) {
-                PAST_WEEKS_DATA = data || { weeks: [] };
-                renderPastWeeks();
-            })
-            .catch(function(err) {
-                console.warn('[reports] votes_history.json load failed:', err);
-                PAST_WEEKS_DATA = { weeks: [] };
-                renderPastWeeks();
-            });
-        return;
-    }
-
-    var weeks = (PAST_WEEKS_DATA && PAST_WEEKS_DATA.weeks) || [];
-    if (weeks.length === 0) {
-        container.innerHTML = '<div class="s7-empty" style="padding:20px">' +
-            (L() === 'zh' ? '暫無過往紀錄' : 'No past records yet') + '</div>';
-        return;
-    }
-
-    var reports = (REPORTS_DATA && REPORTS_DATA.reports) || [];
-    var universe = (VOTE_DATA && VOTE_DATA.stocks) || [];
-
-    container.innerHTML = weeks.slice(0, 12).map(function(week) {
-        var ticker = week.winner_ticker || '';
-        var stock = universe.filter(function(s) { return s.code === ticker; })[0];
-        var name = stock ? (L() === 'zh' ? stock.zh : stock.en) : ticker;
-        var totalVotes = week.total_votes || 0;
-        var winnerVotes = week.winner_votes || 0;
-        var weekStart = week.week_start || '';
-
-        // Find matching report
-        var report = reports.filter(function(r) {
-            return r.ticker === ticker && r.report_date >= weekStart;
-        })[0];
-
-        var statusHtml = '';
-        if (report) {
-            var filename = L() === 'zh' ? report.filename_zh : report.filename_en;
-            statusHtml = '<a class="s7-past-link" href="reports/' + filename + '" target="_blank">' +
-                (L() === 'zh' ? '閱讀報告 →' : 'Read report →') + '</a>';
-        } else if (week.status === 'in_progress') {
-            statusHtml = '<span class="s7-past-pending">' +
-                (L() === 'zh' ? '投票進行中...' : 'Voting in progress...') + '</span>';
-        } else {
-            statusHtml = '<span class="s7-past-pending">—</span>';
-        }
-
-        var votesLabel = t('s7.past.votes')
-            .replace('{0}', winnerVotes)
-            .replace('{1}', totalVotes);
-
-        return '<div class="s7-past-row">' +
-            '<div class="s7-past-week">' +
-                '<div class="s7-past-date">' + weekStart + '</div>' +
-                '<div class="s7-past-label">' + t('s7.past.winner') + '</div>' +
-            '</div>' +
-            '<div class="s7-past-stock">' +
-                '<span class="s7-card-ticker">' + ticker + '</span>' +
-                '<span style="font-weight:700">' + name + '</span>' +
-            '</div>' +
-            '<div class="s7-past-votes">' + votesLabel + '</div>' +
-            '<div class="s7-past-action">' + statusHtml + '</div>' +
-        '</div>';
-    }).join('');
-}
-
-/* ---------- Populate Vote Dropdown ---------- */
+/* Populate Vote Dropdown */
 function populateVoteDropdown() {
     var datalist = $('#s7VoteList');
     if (!datalist) return;
-    
     var universe = (VOTE_DATA && VOTE_DATA.stocks) || [];
     var isZh = L() === 'zh';
-    
     datalist.innerHTML = universe.map(function(s) {
         var name = isZh ? s.zh : s.en;
         var eligible = s.eligible !== false;
@@ -1656,7 +1440,6 @@ function populateVoteDropdown() {
         return '<option value="' + s.code + ' - ' + name + status + '" data-code="' + s.code + '"' + (!eligible ? ' disabled' : '') + '></option>';
     }).join('');
 }
-
 /* ---------- Handle Vote Submission ---------- */
 var s7VoteBtn = $('#s7VoteBtn');
 if (s7VoteBtn) {
