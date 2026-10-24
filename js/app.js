@@ -1275,6 +1275,49 @@ function s7Countdown() {
     return parts.join(' ');
 }
 
+/* Check if current time is within voting window: Mon 09:30 HKT to Sun 00:00 HKT */
+function isVotingOpen() {
+    var now = new Date();
+    var utc = now.getTime() + (now.getTimezoneOffset() * 60000);
+    var hkt = new Date(utc + (8 * 3600000));
+    var day = hkt.getUTCDay(); // 0=Sun, 1=Mon, ..., 6=Sat
+    var hours = hkt.getUTCHours();
+    var minutes = hkt.getUTCMinutes();
+    
+    // Sunday (0): Closed (voting ends at 00:00 Sunday)
+    if (day === 0) return false;
+    // Monday (1): Opens at 09:30
+    if (day === 1) {
+        if (hours < 9) return false;
+        if (hours === 9 && minutes < 30) return false;
+    }
+    // Tue (2) to Sat (6): Open
+    return true;
+}
+
+/* Update Vote Button Text and State based on time and user status */
+function updateVoteButtonState() {
+    var btn = document.getElementById('s7VoteBtn');
+    if (!btn) return;
+    
+    if (!isVotingOpen()) {
+        btn.disabled = true;
+        btn.textContent = s7z('投票已結束', 'Voting Closed');
+        btn.style.opacity = '0.5';
+        btn.style.cursor = 'not-allowed';
+    } else if (MY_VOTED_TICKER) {
+        btn.disabled = false;
+        btn.textContent = s7z('更改投票', 'Change Vote');
+        btn.style.opacity = '1';
+        btn.style.cursor = 'pointer';
+    } else {
+        btn.disabled = false;
+        btn.textContent = s7z('投票', 'Vote');
+        btn.style.opacity = '1';
+        btn.style.cursor = 'pointer';
+    }
+}
+
 function updatePlaceholders() {
     var searchInput = $('#s7Search');
     var voteInput = $('#s7VoteInput');
@@ -1402,6 +1445,7 @@ function renderVoteChart() {
     chart.innerHTML = html;
 }
 
+/* Check if user already voted this week (API) */
 function checkMyVoteStatus() {
     var weekId = getHKTWeekId();
     fetch('/api/vote_me?week_id=' + encodeURIComponent(weekId))
@@ -1409,18 +1453,20 @@ function checkMyVoteStatus() {
         .then(function(data) {
             if (data.voted && data.voted_for && data.voted_for.length > 0) {
                 MY_VOTED_TICKER = data.voted_for[0];
-                var btn = document.getElementById('s7VoteBtn');
-                if (btn) {
-                    btn.disabled = true;
-                    btn.textContent = s7z('已投票', 'Voted');
-                }
-                renderVoteChart();
+            } else {
+                MY_VOTED_TICKER = '';
             }
+            updateVoteButtonState(); // <-- Update button text/state
+            renderVoteChart();
         })
         .catch(function(err) { console.warn('checkMyVoteStatus error:', err); });
 }
 
 function castVote(ticker) {
+    if (!isVotingOpen()) {
+        toast(s7z('投票已結束', 'Voting is closed.'));
+        return;
+    }
     if (!/^\d{5}$/.test(String(ticker))) {
         toast(s7z('請輸入有效的5位股票代碼', 'Please enter a valid 5-digit ticker'));
         return;
@@ -1796,7 +1842,8 @@ function bindEvents() {
             populateVoteDropdown();
             renderVoteChart();
             renderPastWeeks();
-            selectReport(S7_SELECTED.ticker, S7_SELECTED.date);
+            updateVoteButtonState(); // <-- Fixes button label reverting
+            if (S7_SELECTED) selectReport(S7_SELECTED.ticker, S7_SELECTED.date);
         }
     };
     var rb = $('#reloadBtn');
