@@ -1229,8 +1229,13 @@ function drawWinRateChart(winRates) {
 }
 
 /* ---------- Tab 7: Individual Stock Reports (尋龍點金：個股深探) ---------- */
+var REPORTS_DATA = null;
+var VOTE_DATA = null;
 var CURRENT_VOTES = { tallies: {} };
 var MY_VOTED_TICKER = '';
+var S7_SELECTED = null;
+var S7_FILTER = '';
+var PAST_WEEKS_DATA = null;
 
 /* Helper: Bilingual & Escape */
 function s7z(zh, en) { return L() === 'zh' ? zh : en; }
@@ -1300,6 +1305,62 @@ function loadReports() {
         updatePlaceholders();
         checkMyVoteStatus();
     });
+}
+
+/* Render Reports Timeline */
+function renderReports() {
+    var list = $('#s7TimelineList');
+    if (!list) return;
+    var reports = (REPORTS_DATA && REPORTS_DATA.reports) || [];
+    var filtered = reports.filter(function(r) {
+        if (!S7_FILTER) return true;
+        var q = S7_FILTER.toLowerCase();
+        return (r.ticker || '').toLowerCase().indexOf(q) >= 0 ||
+               (r.name_zh || '').toLowerCase().indexOf(q) >= 0 ||
+               (r.name_en || '').toLowerCase().indexOf(q) >= 0;
+    });
+    
+    if (filtered.length === 0) {
+        list.innerHTML = '<div class="s7-empty">' + (L() === 'zh' ? '沒有符合條件的報告' : 'No matching reports') + '</div>';
+        return;
+    }
+    list.innerHTML = filtered.map(function(r) {
+        var isActive = S7_SELECTED && S7_SELECTED.ticker === r.ticker && S7_SELECTED.date === r.report_date;
+        var name = L() === 'zh' ? r.name_zh : r.name_en;
+        var summary = L() === 'zh' ? r.summary_zh : r.summary_en;
+        var rating = L() === 'zh' ? r.rating_zh : r.rating_en;
+        var target = r.target_price_hkd != null ? fmt(r.target_price_hkd, 2) : '';
+        return '<div class="s7-timeline-card' + (isActive ? ' active' : '') + '" data-ticker="' + r.ticker + '" data-date="' + r.report_date + '">' +
+            '<div class="s7-card-date">' + r.report_date + '</div>' +
+            '<span class="s7-card-ticker">' + r.ticker + '</span>' +
+            '<span style="font-size:13px;font-weight:600">' + name + '</span>' +
+            '<div class="s7-card-summary">' + summary + '</div>' +
+            '<div class="s7-card-meta">' +
+            (rating ? '<span class="s7-card-rating">' + rating + '</span>' : '') +
+            (target ? '<span class="s7-card-target">' + t('s7.target') + ' HK$' + target + '</span>' : '') +
+            '</div></div>';
+    }).join('');
+}
+
+function selectReport(ticker, date) {
+    var reports = (REPORTS_DATA && REPORTS_DATA.reports) || [];
+    var report = reports.find(function(r) { return r.ticker === ticker && r.report_date === date; });
+    if (!report) return;
+    S7_SELECTED = { ticker: ticker, date: date };
+    var iframe = $('#s7Iframe');
+    var placeholder = $('#s7Placeholder');
+    var title = $('#s7ViewerTitle');
+    var printBtn = $('#s7PrintBtn');
+    var filename = L() === 'zh' ? report.filename_zh : report.filename_en;
+    var name = L() === 'zh' ? report.name_zh : report.name_en; 
+    iframe.src = 'public/reports/' + filename;
+    iframe.style.display = 'block';
+    placeholder.style.display = 'none';
+    if (printBtn) printBtn.style.display = '';
+    if (title) {
+        title.innerHTML = '<span class="s7-card-ticker">' + ticker + '</span> ' + name + '  <span style="color:var(--muted);font-size:12px">(' + date + ')</span>';
+    }
+    renderReports();
 }
 
 /* Render Vote Chart (Using Real Data) */
@@ -1438,6 +1499,82 @@ function populateVoteDropdown() {
         var eligible = s.eligible !== false;
         var status = !eligible ? ' (' + (isZh ? '已覆蓋' : 'Covered') + ')' : '';
         return '<option value="' + s.code + ' - ' + name + status + '" data-code="' + s.code + '"' + (!eligible ? ' disabled' : '') + '></option>';
+    }).join('');
+}
+
+/* ---------- Past Weeks History ---------- */
+function renderPastWeeks() {
+    var container = $('#s7PastList');
+    if (!container) return;
+    
+    if (!PAST_WEEKS_DATA) {
+        fetch('data/votes_history.json', { cache: 'no-cache' })
+            .then(function(r) { 
+                if (!r.ok) throw new Error('HTTP ' + r.status);
+                return r.json(); 
+            })
+            .then(function(data) {
+                PAST_WEEKS_DATA = data || { weeks: [] };
+                renderPastWeeks();
+            })
+            .catch(function(err) {
+                console.warn('[reports] votes_history.json load failed:', err);
+                PAST_WEEKS_DATA = { weeks: [] };
+                renderPastWeeks();
+            });
+        return;
+    }
+    
+    var weeks = (PAST_WEEKS_DATA && PAST_WEEKS_DATA.weeks) || [];
+    if (weeks.length === 0) {
+        container.innerHTML = '<div class="s7-empty" style="padding:20px">' +
+            (L() === 'zh' ? '暫無過往紀錄' : 'No past records yet') + '</div>';
+        return;
+    }
+    
+    var reports = (REPORTS_DATA && REPORTS_DATA.reports) || [];
+    var universe = (VOTE_DATA && VOTE_DATA.stocks) || [];
+    
+    container.innerHTML = weeks.slice(0, 12).map(function(week) {
+        var ticker = week.winner_ticker || '';
+        var stock = universe.filter(function(s) { return s.code === ticker; })[0];
+        var name = stock ? (L() === 'zh' ? stock.zh : stock.en) : ticker;
+        var totalVotes = week.total_votes || 0;
+        var winnerVotes = week.winner_votes || 0;
+        var weekStart = week.week_start || '';
+        
+        var report = reports.filter(function(r) {
+            return r.ticker === ticker && r.report_date >= weekStart;
+        })[0];
+        
+        var statusHtml = '';
+        if (report) {
+            var filename = L() === 'zh' ? report.filename_zh : report.filename_en;
+            statusHtml = '<a class="s7-past-link" href="public/reports/' + filename + '" target="_blank">' +
+                (L() === 'zh' ? '閱讀報告 →' : 'Read report →') + '</a>';
+        } else if (week.status === 'in_progress') {
+            statusHtml = '<span class="s7-past-pending">' +
+                (L() === 'zh' ? '投票進行中...' : 'Voting in progress...') + '</span>';
+        } else {
+            statusHtml = '<span class="s7-past-pending">—</span>';
+        }
+        
+        var votesLabel = t('s7.past.votes')
+            .replace('{0}', winnerVotes)
+            .replace('{1}', totalVotes);
+            
+        return '<div class="s7-past-row">' +
+            '<div class="s7-past-week">' +
+                '<div class="s7-past-date">' + weekStart + '</div>' +
+                '<div class="s7-past-label">' + t('s7.past.winner') + '</div>' +
+            '</div>' +
+            '<div class="s7-past-stock">' +
+                '<span class="s7-card-ticker">' + ticker + '</span>' +
+                '<span style="font-weight:700">' + name + '</span>' +
+            '</div>' +
+            '<div class="s7-past-votes">' + votesLabel + '</div>' +
+            '<div class="s7-past-action">' + statusHtml + '</div>' +
+        '</div>';
     }).join('');
 }
 /* ---------- Handle Vote Submission ---------- */
