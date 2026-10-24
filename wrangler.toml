@@ -2,7 +2,10 @@ name = "hkstock-observer"
 pages_build_output_dir = "."
 compatibility_date = "2026-10-24"
 
+[[kv_namespaces]]
+binding = "COUNTER"
+id = "0d345a585a6944ebab404ef8d7d1caa0"
+
 [[d1_databases]]
 binding = "DB"
-database_name = "hkstock-votes"
 database_id = "2e14d774-dfdb-4e36-ba7d-8f25472cfb07"
