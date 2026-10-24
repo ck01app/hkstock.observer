@@ -1346,25 +1346,32 @@ var CURRENT_VOTES = { tallies: {} };
 
 function checkMyVoteStatus() {
     var weekId = getHKTWeekId();
-    // Check all eligible stocks to see if the user has voted for any
-    var universe = (VOTE_DATA && VOTE_DATA.stocks) || [];
-    var promises = universe.filter(function(s) { return s.eligible !== false; }).map(function(s) {
-        return fetch('/api/vote_me?report_id=' + encodeURIComponent(s.code) + '&week_id=' + encodeURIComponent(weekId))
-            .then(function(r) { return r.ok ? r.json() : { voted: false }; })
-            .then(function(data) { return data.voted ? s.code : null; })
-            .catch(function() { return null; });
-    });
     
-    Promise.all(promises).then(function(results) {
-        var votedTicker = results.filter(function(v) { return v !== null; })[0];
-        if (votedTicker) {
-            var btn = document.getElementById('s7VoteBtn');
-            if (btn) {
-                btn.disabled = true;
-                btn.textContent = s7z('已投票', 'Voted');
+    // Make ONE call to check all votes for this user this week
+    fetch('/api/vote_me?week_id=' + encodeURIComponent(weekId))
+        .then(function(r) { return r.ok ? r.json() : { voted: false, voted_for: [] }; })
+        .then(function(data) {
+            if (data.voted && data.voted_for && data.voted_for.length > 0) {
+                // User has voted — disable the vote button
+                var btn = document.getElementById('s7VoteBtn');
+                if (btn) {
+                    btn.disabled = true;
+                    btn.textContent = s7z('已投票', 'Voted');
+                }
+                
+                // Optionally highlight the voted stock in the chart
+                var votedTicker = data.voted_for[0];
+                var bars = document.querySelectorAll('#s7VoteChart .s7-vote-bar');
+                for (var i = 0; i < bars.length; i++) {
+                    if (bars[i].dataset.ticker === votedTicker) {
+                        bars[i].classList.add('mine');
+                    }
+                }
             }
-        }
-    });
+        })
+        .catch(function(err) {
+            console.warn('checkMyVoteStatus error:', err);
+        });
 }
 
 function getLocalVotes() {
