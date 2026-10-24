@@ -1,0 +1,8 @@
+name = "hkstock-observer"
+pages_build_output_dir = "."
+compatibility_date = "2026-10-24"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hkstock-votes"
+database_id = "2e14d774-dfdb-4e36-ba7d-8f25472cfb07"

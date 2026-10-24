@@ -12,7 +12,9 @@ var store = {
     get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 };
-var state = { lang: ((navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en'), tab: 'overview' };
+var savedLang = store.get('hkp-lang');
+var defaultLang = ((navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en');
+var state = { lang: savedLang || defaultLang, tab: 'overview' };
 function L() { return state.lang; }
 function fmt(n, d) { if (d == null) d = 2; return Number(n).toLocaleString(L() === 'zh' ? 'zh-HK' : 'en-US', { minimumFractionDigits: d, maximumFractionDigits: d }); }
 function fmtB(n) { var s = n < 0 ? '-' : '', a = Math.abs(n); return L() === 'zh' ? s + fmt(a, 1) + ' 億' : s + 'HK$' + fmt(a / 10, 1) + 'B'; }
@@ -101,6 +103,39 @@ zh:{
 'pred.confPrefix': '置信度',
 'pred.pending': '待驗證',
 'pred.method': '方法：于開市前預計當天 16:30 收市價減 09:15 開市價的正負號，正值為陽（看漲），負值為陰（看跌）。',
+'nav.reports': '尋龍點金：個股深探',
+'nav.reports.cap': 'Stock Deep-Dive',
+'s7.kick': 'AI 深度研究',
+'s7.title': '個股深度分析報告',
+'s7.sub': '由 AI 生成的詳細個股分析報告，涵蓋基本面、技術面、估值與操作建議。',
+'s7.timeline': '報告時間線',
+'s7.noReport': '請從時間線選擇報告',
+'s7.search': '搜尋股票代碼或名稱...',
+'s7.all': '全部',
+'s7.rating': '評級',
+'s7.target': '目標價',
+'s7.readFull': '閱讀完整報告',
+'s7.vote.kick': '社區投票',
+'s7.vote.title': '提名下週深度分析股票',
+'s7.vote.sub': '每週精選一隻股票進行深度分析，由社區投票決定。',
+'s7.vote.btn': '投票',
+'s7.vote.voted': '已投票',
+'s7.vote.count': '{0} 票',
+'s7.vote.label': '提名股票 / Nominate a stock:',
+'s7.vote.hint': '每票一票，可更改提名。投票僅代表研究興趣，不構成投資建議。',
+'s7.vote.placeholder': '輸入股票代碼或名稱...',
+'s7.vote.success': '投票成功！',
+'s7.vote.changed': '提名已更改！',
+'s7.vote.eligible': '此股票 90 日內已有報告，暫不接受提名。',
+'s7.vote.invalid': '請選擇有效的股票。',
+'s7.disc': '⚠️ 免責聲明：本報告由 AI 自動生成，僅供參考及教育用途，不構成任何投資建議。股市有風險，投資需謹慎。',
+'s7.past.kick': '過往紀錄',
+'s7.past.title': '過往每週精選',
+'s7.past.winner': '本週精選',
+'s7.past.votes': '{0} 票 / {1} 總票',
+'s7.past.read': '閱讀報告 →',
+'s7.past.pending': '投票進行中...',
+'s7.past.empty': '暫無過往紀錄',
 },
 en:{
 'skip':'Skip to content','brand.tag':'Hong Kong Equities Research','common.afterhours':'Updated on','common.asOf':'Data as of',
@@ -185,6 +220,39 @@ en:{
 'pred.confPrefix': 'Confidence',
 'pred.pending': 'Pending',
 'pred.method': 'Method: Predict the sign of 16:30 closing price minus the 09:15 opening price before market start. A positive value indicates a Bullish candle; a negative value indicates a Bearish candle.',
+'nav.reports': 'Stock Deep-Dive',
+'nav.reports.cap': '尋龍點金：個股深探',
+'s7.kick': 'AI DEEP-DIVE',
+'s7.title': 'Individual Stock Deep-Dive Reports',
+'s7.sub': 'Detailed AI-generated stock analysis reports covering fundamentals, technicals, valuation and action plans.',
+'s7.timeline': 'Report Timeline',
+'s7.noReport': 'Select a report from the timeline',
+'s7.search': 'Search ticker or name...',
+'s7.all': 'All',
+'s7.rating': 'Rating',
+'s7.target': 'Target',
+'s7.readFull': 'Read Full Report',
+'s7.vote.kick': 'COMMUNITY VOTE',
+'s7.vote.title': 'Vote for Next Week Deep-Dive',
+'s7.vote.sub': 'Each week we deep-dive one stock, chosen by community vote.',
+'s7.vote.btn': 'Vote',
+'s7.vote.voted': 'Voted',
+'s7.vote.count': '{0} votes',
+'s7.vote.label': 'Nominate a stock:',
+'s7.vote.hint': 'One vote per week, changeable. Voting signals research interest only, not investment advice.',
+'s7.vote.placeholder': 'Search ticker or name...',
+'s7.vote.success': 'Vote recorded!',
+'s7.vote.changed': 'Nomination changed!',
+'s7.vote.eligible': 'This stock was covered within 90 days and is not eligible yet.',
+'s7.vote.invalid': 'Please select a valid stock.',
+'s7.disc': '⚠️ DISCLAIMER: This report is AI-generated for reference and educational purposes only. It does not constitute investment advice. Investment involves risks.',
+'s7.past.kick': 'PAST RECORDS',
+'s7.past.title': 'Previous Weekly Picks',
+'s7.past.winner': 'Weekly Pick',
+'s7.past.votes': '{0} / {1} votes',
+'s7.past.read': 'Read report →',
+'s7.past.pending': 'Voting in progress...',
+'s7.past.empty': 'No past records yet',
 }
 };
 
@@ -281,7 +349,25 @@ function applyI18n() {
     if (state.tab === 'prediction' && PRED_DATA) {
         renderPredictions(PRED_DATA);
     }
+    if (state.tab === 'reports' && REPORTS_DATA) {
+        renderReports();
+        renderVoteChart();
+        /* Swap iframe src if a report is selected */
+        if (S7_SELECTED) {
+            var reports = (REPORTS_DATA && REPORTS_DATA.reports) || [];
+            var report = reports.find(function(r) {
+                return r.ticker === S7_SELECTED.ticker && r.report_date === S7_SELECTED.date;
+            });
+            if (report) {
+                var iframe = $('#s7Iframe');
+                var filename = L() === 'zh' ? report.filename_zh : report.filename_en;
+                if (iframe) iframe.src = 'public/reports/' + filename;
+            }
+        }
+    }
 }
+
+
 
 /* ---------- reveal + count-up ---------- */
 var io = new IntersectionObserver(function (es) {
@@ -310,7 +396,7 @@ function animateTab(id) {
     if (id === 'data') requestAnimationFrame(animateMdBars);
 }
 /* ---------- tabs ---------- */
-var TABS = ['overview', 'factors', 'ai', 'data', 'prediction', 'quotes', 'dugu'];
+var TABS = ['overview', 'factors', 'ai', 'data', 'prediction', 'reports', 'quotes', 'dugu'];
 function setTab(id, push) {
     if (TABS.indexOf(id) < 0) id = 'overview';
     state.tab = id;
@@ -333,6 +419,7 @@ function setTab(id, push) {
             }
         }, 100);
     }
+    if (id === 'reports') {loadReports();}
     window.scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' });
 }
 
@@ -1140,6 +1227,407 @@ function drawWinRateChart(winRates) {
     }
 }
 
+/* ---------- Tab 7: Individual Stock Reports (尋龍點金：個股深探) ---------- */
+var REPORTS_DATA = null;
+var VOTE_DATA = null;
+var S7_SELECTED = null;
+var S7_FILTER = '';
+
+function loadReports() {
+    if (REPORTS_DATA) { renderReports(); renderVoteChart(); return; }
+    Promise.all([
+        fetch('data/stock_reports.json', { cache: 'no-cache' }).then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; }),
+        fetch('data/vote_universe.json', { cache: 'no-cache' }).then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; }),
+        fetch('data/current_votes.json', { cache: 'no-cache' }).then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; })
+    ]).then(function(res) {
+        REPORTS_DATA = res[0] || { reports: [] };
+        VOTE_DATA = res[1] || { stocks: [] };
+        CURRENT_VOTES = res[2] || { tallies: {} };
+        renderReports();
+        renderVoteChart();
+        populateVoteDropdown();
+        renderPastWeeks();
+        checkMyVoteStatus(); // Check if user already voted this week
+    });
+}
+
+function renderReports() {
+    var list = $('#s7TimelineList');
+    if (!list) return;
+    var reports = (REPORTS_DATA && REPORTS_DATA.reports) || [];
+    var filtered = reports.filter(function(r) {
+        if (!S7_FILTER) return true;
+        var q = S7_FILTER.toLowerCase();
+        return (r.ticker || '').toLowerCase().indexOf(q) >= 0 ||
+               (r.name_zh || '').toLowerCase().indexOf(q) >= 0 ||
+               (r.name_en || '').toLowerCase().indexOf(q) >= 0;
+    });
+    if (filtered.length === 0) {
+        list.innerHTML = '<div class="s7-empty">' + (L() === 'zh' ? '沒有符合條件的報告' : 'No matching reports') + '</div>';
+        return;
+    }
+    list.innerHTML = filtered.map(function(r) {
+        var isActive = S7_SELECTED && S7_SELECTED.ticker === r.ticker && S7_SELECTED.date === r.report_date;
+        var name = L() === 'zh' ? r.name_zh : r.name_en;
+        var summary = L() === 'zh' ? r.summary_zh : r.summary_en;
+        var rating = L() === 'zh' ? r.rating_zh : r.rating_en;
+        var target = r.target_price_hkd != null ? fmt(r.target_price_hkd, 2) : '';
+        return '<div class="s7-timeline-card' + (isActive ? ' active' : '') + '" data-ticker="' + r.ticker + '" data-date="' + r.report_date + '">' +
+            '<div class="s7-card-date">' + r.report_date + '</div>' +
+            '<span class="s7-card-ticker">' + r.ticker + '</span>' +
+            '<span style="font-size:13px;font-weight:600">' + name + '</span>' +
+            '<div class="s7-card-summary">' + summary + '</div>' +
+            '<div class="s7-card-meta">' +
+                (rating ? '<span class="s7-card-rating">' + rating + '</span>' : '') +
+                (target ? '<span class="s7-card-target">' + t('s7.target') + ' HK$' + target + '</span>' : '') +
+            '</div>' +
+        '</div>';
+    }).join('');
+}
+
+function selectReport(ticker, date) {
+    var reports = (REPORTS_DATA && REPORTS_DATA.reports) || [];
+    var report = reports.find(function(r) { return r.ticker === ticker && r.report_date === date; });
+    if (!report) return;
+    S7_SELECTED = { ticker: ticker, date: date };
+    var iframe = $('#s7Iframe');
+    var placeholder = $('#s7Placeholder');
+    var title = $('#s7ViewerTitle');
+    var printBtn = $('#s7PrintBtn');
+    var filename = L() === 'zh' ? report.filename_zh : report.filename_en;
+    var name = L() === 'zh' ? report.name_zh : report.name_en;
+    iframe.src = 'public/reports/' + filename;
+    iframe.style.display = 'block';
+    placeholder.style.display = 'none';
+    if (printBtn) printBtn.style.display = '';
+    if (title) {
+        title.innerHTML = '<span class="s7-card-ticker">' + ticker + '</span> ' + name + ' <span style="color:var(--muted);font-size:12px">(' + date + ')</span>';
+    }
+    renderReports();
+}
+
+var S7_DEMO = true;
+var S7_VOTES_KEY = 'hkp-votes';
+var S7_MINE_KEY = 'hkp-vote-ticker';
+var S7_WEEK_KEY = 'hkp-vote-week';
+
+/* Demo-only bilingual helper; permanent strings stay in I18N. */
+function s7z(zh, en) { return L() === 'zh' ? zh : en; }
+
+function s7esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+}
+
+/* Monday 09:00 HKT Rollover Logic */
+function getHKTWeekId() {
+    var now = new Date();
+    // Shift to HKT (UTC+8)
+    var utc = now.getTime() + (now.getTimezoneOffset() * 60000);
+    var hkt = new Date(utc + (8 * 3600000));
+    
+    // If before Monday 09:00 HKT, it belongs to the previous week
+    if (hkt.getDay() === 1 && hkt.getHours() < 9) {
+        hkt.setDate(hkt.getDate() - 7);
+    }
+    
+    // Find the Monday of this active week
+    var day = hkt.getDay();
+    var diff = (day === 0) ? -6 : 1 - day;
+    var monday = new Date(hkt);
+    monday.setDate(hkt.getDate() + diff);
+    
+    return monday.toISOString().split('T')[0]; // Returns YYYY-MM-DD
+}
+
+var CURRENT_VOTES = { tallies: {} };
+
+function checkMyVoteStatus() {
+    var weekId = getHKTWeekId();
+    // Check all eligible stocks to see if the user has voted for any
+    var universe = (VOTE_DATA && VOTE_DATA.stocks) || [];
+    var promises = universe.filter(function(s) { return s.eligible !== false; }).map(function(s) {
+        return fetch('/api/vote_me?report_id=' + encodeURIComponent(s.code) + '&week_id=' + encodeURIComponent(weekId))
+            .then(function(r) { return r.ok ? r.json() : { voted: false }; })
+            .then(function(data) { return data.voted ? s.code : null; })
+            .catch(function() { return null; });
+    });
+    
+    Promise.all(promises).then(function(results) {
+        var votedTicker = results.filter(function(v) { return v !== null; })[0];
+        if (votedTicker) {
+            var btn = document.getElementById('s7VoteBtn');
+            if (btn) {
+                btn.disabled = true;
+                btn.textContent = s7z('已投票', 'Voted');
+            }
+        }
+    });
+}
+
+function getLocalVotes() {
+    s7RollWeek();
+    try {
+        var raw = JSON.parse(store.get(S7_VOTES_KEY) || '{}');
+        return (raw && typeof raw === 'object' && !Array.isArray(raw)) ? raw : {};
+    } catch (e) { return {}; }
+}
+
+function s7MyVote() {
+    var votes = getLocalVotes();
+    var mine = store.get(S7_MINE_KEY) || '';
+    return (votes[mine] > 0) ? mine : '';
+}
+
+function s7SaveVotes(votes, ticker) {
+    store.set(S7_VOTES_KEY, JSON.stringify(votes));
+    store.set(S7_MINE_KEY, ticker || '');
+}
+
+/* Helper: countdown to Sunday 00:00 HKT */
+function s7Countdown() {
+    var now = new Date();
+    var nowHKT = new Date(now.getTime() + 8 * 3600 * 1000);
+    var dayOfWeek = nowHKT.getUTCDay(); // 0=Sun, 1=Mon, ..., 6=Sat
+    var daysUntilSunday = (7 - dayOfWeek) % 7;
+    if (daysUntilSunday === 0) daysUntilSunday = 7; // If it's Sunday, next Sunday
+    
+    var sunday = new Date(Date.UTC(
+        nowHKT.getUTCFullYear(),
+        nowHKT.getUTCMonth(),
+        nowHKT.getUTCDate() + daysUntilSunday,
+        0, 0, 0, 0
+    ));
+    
+    var diff = sunday - now;
+    if (diff < 0) diff = 0;
+    
+    var days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    var hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+    
+    var parts = [];
+    if (days > 0) parts.push(days + (L() === 'zh' ? '日' : 'd'));
+    if (hours > 0 || days > 0) parts.push(hours + (L() === 'zh' ? '時' : 'h'));
+    parts.push(mins + (L() === 'zh' ? '分' : 'm'));
+    
+    return parts.join(' ');
+}
+
+function renderVoteChart() {
+    var chart = $('#s7VoteChart');
+    if (!chart) return;
+    
+    var universe = (VOTE_DATA && VOTE_DATA.stocks) || [];
+    var tallies = CURRENT_VOTES.tallies || {};
+    var wk = getHKTWeekId();
+    
+    var rows = Object.keys(tallies)
+        .filter(function (k) { return tallies[k] > 0; })
+        .map(function (k) { return { ticker: k, count: Number(tallies[k]) || 0 }; })
+        .sort(function (a, b) {
+            if (b.count !== a.count) return b.count - a.count;
+            return a.ticker < b.ticker ? -1 : (a.ticker > b.ticker ? 1 : 0);
+        });
+        
+    var countdownHtml = '<div class="s7-countdown" style="font-size:11px;color:var(--muted);margin-top:6px;font-family:var(--mono)">' +
+        s7z('距截止', 'Closes in') + ' <b style="color:var(--gold)">' + s7Countdown() + '</b></div>';
+        
+    var html = '<div class="s7-vote-meta" style="font-size:11px;color:var(--muted);margin-bottom:10px">' +
+        s7z('本週起始', 'Week of') + ' <b class="num">' + wk + '</b> · ' +
+        s7z('週一 09:00 HKT 截止', 'closes Monday 09:00 HKT') +
+        countdownHtml + '</div>';
+        
+    if (!rows.length) {
+        chart.innerHTML = html + '<div class="s7-empty">' +
+            s7z('本週尚未有提名。', 'No nominations this week yet.') + '</div>';
+        return;
+    }
+    
+    var max = rows[0].count || 1;
+    var top = rows.slice(0, 8);
+    
+    html += top.map(function (v) {
+        var stock = universe.filter(function (s) { return s.code === v.ticker; })[0];
+        var name = stock ? (L() === 'zh' ? stock.zh : stock.en) : v.ticker;
+        var pct = Math.max(2, v.count / max * 100).toFixed(1);
+        return '<div class="s7-vote-bar" data-ticker="' + s7esc(v.ticker) + '">' +
+            '<div class="s7-vote-ticker" title="' + s7esc(name) + '">' + s7esc(v.ticker) + '</div>' +
+            '<div class="s7-vote-track"><div class="s7-vote-fill" style="width:' + pct + '%">' + v.count + '</div></div>' +
+            '<div class="s7-vote-count">' + t('s7.vote.count').replace('{0}', v.count) + '</div>' +
+        '</div>';
+    }).join('');
+    
+    chart.innerHTML = html;
+}
+
+function castVote(ticker) {
+    if (!/^\d{5}$/.test(String(ticker))) return;
+    var universe = (VOTE_DATA && VOTE_DATA.stocks) || [];
+    var stock = universe.filter(function (s) { return s.code === ticker; })[0];
+    if (stock && stock.eligible === false) {
+        toast(s7z('此股票 90 日內已有報告，暫不接受提名。', 'This stock was covered within 90 days and is not eligible yet.'));
+        return;
+    }
+    
+    var weekId = getHKTWeekId();
+    var buttons = document.querySelectorAll('#s7VoteChart .s7-vote-btn, #s7VoteBtn');
+    for (var i = 0; i < buttons.length; i++) buttons[i].disabled = true;
+    
+    fetch('/api/vote', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ report_id: ticker, week_id: weekId })
+    })
+    .then(function (r) {
+        if (r.status === 409) {
+            toast(s7z('本週已投票，無法重複提名。', 'Already voted this week.'));
+            checkMyVoteStatus();
+            return null;
+        }
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+    })
+    .then(function (data) {
+        if (data && data.success) {
+            toast(s7z('投票已記錄。', 'Vote recorded.'));
+            
+            // ✅ CORRECTION: Update in-memory tally instantly instead of fetching static JSON
+            if (!CURRENT_VOTES.tallies) CURRENT_VOTES.tallies = {};
+            CURRENT_VOTES.tallies[ticker] = (CURRENT_VOTES.tallies[ticker] || 0) + 1;
+            
+            // Re-render the chart with the new in-memory data
+            renderVoteChart();
+            checkMyVoteStatus(); // Disables the vote button
+        }
+    })
+    .catch(function (err) {
+        console.error("Vote API Error:", err);
+        toast(s7z('投票失敗，請稍後再試。', 'Voting failed, please try again later.'));
+    })
+    .then(function () {
+        var buttons = document.querySelectorAll('#s7VoteChart .s7-vote-btn, #s7VoteBtn');
+        for (var i = 0; i < buttons.length; i++) buttons[i].disabled = false;
+    });
+}
+/* ---------- Past Weeks History ---------- */
+var PAST_WEEKS_DATA = null;
+
+function renderPastWeeks() {
+    var container = $('#s7PastList');
+    if (!container) return;
+
+    // Try to load from votes_history.json (Phase 2: synced from D1)
+    if (!PAST_WEEKS_DATA) {
+        fetch('data/votes_history.json', { cache: 'no-cache' })
+            .then(function(r) { 
+                if (!r.ok) throw new Error('HTTP ' + r.status);
+                return r.json(); 
+            })
+            .then(function(data) {
+                PAST_WEEKS_DATA = data || { weeks: [] };
+                renderPastWeeks();
+            })
+            .catch(function(err) {
+                console.warn('[reports] votes_history.json load failed:', err);
+                PAST_WEEKS_DATA = { weeks: [] };
+                renderPastWeeks();
+            });
+        return;
+    }
+
+    var weeks = (PAST_WEEKS_DATA && PAST_WEEKS_DATA.weeks) || [];
+    if (weeks.length === 0) {
+        container.innerHTML = '<div class="s7-empty" style="padding:20px">' +
+            (L() === 'zh' ? '暫無過往紀錄' : 'No past records yet') + '</div>';
+        return;
+    }
+
+    var reports = (REPORTS_DATA && REPORTS_DATA.reports) || [];
+    var universe = (VOTE_DATA && VOTE_DATA.stocks) || [];
+
+    container.innerHTML = weeks.slice(0, 12).map(function(week) {
+        var ticker = week.winner_ticker || '';
+        var stock = universe.filter(function(s) { return s.code === ticker; })[0];
+        var name = stock ? (L() === 'zh' ? stock.zh : stock.en) : ticker;
+        var totalVotes = week.total_votes || 0;
+        var winnerVotes = week.winner_votes || 0;
+        var weekStart = week.week_start || '';
+
+        // Find matching report
+        var report = reports.filter(function(r) {
+            return r.ticker === ticker && r.report_date >= weekStart;
+        })[0];
+
+        var statusHtml = '';
+        if (report) {
+            var filename = L() === 'zh' ? report.filename_zh : report.filename_en;
+            statusHtml = '<a class="s7-past-link" href="reports/' + filename + '" target="_blank">' +
+                (L() === 'zh' ? '閱讀報告 →' : 'Read report →') + '</a>';
+        } else if (week.status === 'in_progress') {
+            statusHtml = '<span class="s7-past-pending">' +
+                (L() === 'zh' ? '投票進行中...' : 'Voting in progress...') + '</span>';
+        } else {
+            statusHtml = '<span class="s7-past-pending">—</span>';
+        }
+
+        var votesLabel = t('s7.past.votes')
+            .replace('{0}', winnerVotes)
+            .replace('{1}', totalVotes);
+
+        return '<div class="s7-past-row">' +
+            '<div class="s7-past-week">' +
+                '<div class="s7-past-date">' + weekStart + '</div>' +
+                '<div class="s7-past-label">' + t('s7.past.winner') + '</div>' +
+            '</div>' +
+            '<div class="s7-past-stock">' +
+                '<span class="s7-card-ticker">' + ticker + '</span>' +
+                '<span style="font-weight:700">' + name + '</span>' +
+            '</div>' +
+            '<div class="s7-past-votes">' + votesLabel + '</div>' +
+            '<div class="s7-past-action">' + statusHtml + '</div>' +
+        '</div>';
+    }).join('');
+}
+
+/* ---------- Populate Vote Dropdown ---------- */
+function populateVoteDropdown() {
+    var datalist = $('#s7VoteList');
+    if (!datalist) return;
+    
+    var universe = (VOTE_DATA && VOTE_DATA.stocks) || [];
+    var isZh = L() === 'zh';
+    
+    datalist.innerHTML = universe.map(function(s) {
+        var name = isZh ? s.zh : s.en;
+        var eligible = s.eligible !== false;
+        var status = !eligible ? ' (' + (isZh ? '已覆蓋' : 'Covered') + ')' : '';
+        return '<option value="' + s.code + ' - ' + name + status + '" data-code="' + s.code + '"' + (!eligible ? ' disabled' : '') + '></option>';
+    }).join('');
+}
+
+/* ---------- Handle Vote Submission ---------- */
+var s7VoteBtn = $('#s7VoteBtn');
+if (s7VoteBtn) {
+    s7VoteBtn.addEventListener('click', function() {
+        var input = $('#s7VoteInput');
+        if (!input) return;
+        
+        var val = input.value.trim();
+        // Extract any 5-digit code more robustly
+        var match = val.match(/(\d{5})/);
+        if (!match) {
+            toast(t('s7.vote.invalid'));
+            return;
+        }
+        
+        var ticker = match[1];
+        castVote(ticker);
+        input.value = '';
+    });
+}
+
 /* ---------- quotes ---------- */
 var QUOTES = [
 { zh:'人棄我取,人取我予。', en:'Buy what others discard; sell what others chase.', zs:'司馬遷・《史記・貨殖列傳》', es:'Sima Qian · Records of the Grand Historian',
@@ -1359,12 +1847,20 @@ function bindEvents() {
     $('#themeBtn').onclick = function () { setTheme(isDark() ? 'light' : 'dark'); };
     $('#langBtn').onclick = function () {
         state.lang = L() === 'zh' ? 'en' : 'zh';
-        applyI18n(); 
-        renderAll();  
+        store.set('hkp-lang', state.lang);
+        applyI18n();
+        renderAll();
         animateTab(state.tab);
         // Re-render predictions with new language if data is cached
         if (PRED_DATA && state.tab === 'prediction') {
             renderPredictions(PRED_DATA);
+        }
+        // Fix Tab 7 language switch: reload iframe and re-render components
+        if (state.tab === 'reports' && S7_SELECTED) {
+            populateVoteDropdown();
+            renderVoteChart();
+            renderPastWeeks();
+            selectReport(S7_SELECTED.ticker, S7_SELECTED.date);
         }
     };
     var rb = $('#reloadBtn');
@@ -1413,6 +1909,48 @@ function bindEvents() {
     });
     /* AI */
     $('#regenBtn').onclick = function () { aiIdx++; typeLine(); };
+
+    /* Tab 7: Reports timeline click */
+    document.addEventListener('click', function (e) {
+        var card = e.target.closest('.s7-timeline-card');
+        if (card) {
+            var ticker = card.dataset.ticker;
+            var date = card.dataset.date;
+            if (ticker && date) selectReport(ticker, date);
+        }
+        var voteBtn = e.target.closest('.s7-vote-btn');
+        if (voteBtn && !voteBtn.disabled) {
+            var bar = voteBtn.closest('.s7-vote-bar');
+            if (bar) castVote(bar.dataset.ticker);
+        }
+    });
+
+    /* Tab 7: Search input */
+    var s7Search = $('#s7Search');
+    if (s7Search) {
+        s7Search.addEventListener('input', function (e) {
+            S7_FILTER = e.target.value.trim();
+            renderReports();
+        });
+    }
+
+    /* Tab 7: Print button */
+    var s7PrintBtn = $('#s7PrintBtn');
+    if (s7PrintBtn) {
+        s7PrintBtn.addEventListener('click', function () {
+            var iframe = $('#s7Iframe');
+            if (iframe && iframe.src) {
+                try {
+                    iframe.contentWindow.print();
+                } catch (err) {
+                    console.warn('[reports] print failed:', err);
+                    toast(L() === 'zh' ? '列印失敗，請稍後再試' : 'Print failed, please try again');
+                }
+            }
+        });
+    }
+    
+    
     /* quotes */
     $('#qPrev').onclick = function () { showQuote(qIdx - 1); };
     $('#qNext').onclick = function () { showQuote(qIdx + 1); };
