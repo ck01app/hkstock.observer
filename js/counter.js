@@ -1,18 +1,13 @@
-const HEADERS = {
-  'Content-Type': 'application/json; charset=utf-8',
-  'Access-Control-Allow-Origin': '*',
-  'Cache-Control': 'no-store'
-};
-
 function hash(str) {
   let h = 5381;
   for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) >>> 0;
   return h.toString(36);
 }
 
-async function handleCounter(request, env) {
+// 接收來自 main.js 傳入的 headers 參數
+export async function handleCounter(request, env, headers) {
   const kv = env.COUNTER;
-  if (!kv) return new Response(JSON.stringify({ error: 'COUNTER KV binding is not configured' }), { status: 500, headers: HEADERS });
+  if (!kv) return new Response(JSON.stringify({ error: 'COUNTER KV binding is not configured' }), { status: 500, headers });
 
   const today = new Date().toLocaleDateString('zh-HK', { timeZone: 'Asia/Hong_Kong', year: 'numeric', month: '2-digit', day: '2-digit' }).replace(/\//g, '-');
   const ip = request.headers.get('cf-connecting-ip') || 'unknown';
@@ -35,25 +30,5 @@ async function handleCounter(request, env) {
     await kv.put('day:' + today, String(day), { expirationTtl: 604800 });
   }
 
-  return new Response(JSON.stringify({ total: total, today: day }), { headers: HEADERS });
+  return new Response(JSON.stringify({ total: total, today: day }), { headers });
 }
-
-export default {
-  async fetch(request, env) {
-    const url = new URL(request.url);
-
-    if (request.method === 'OPTIONS') {
-      return new Response(null, { status: 204, headers: HEADERS });
-    }
-
-    if (url.pathname === '/api/counter') {
-      if (request.method === 'GET') {
-        return handleCounter(request, env);
-      }
-      return new Response(JSON.stringify({ error: 'Method not allowed' }), { status: 405, headers: HEADERS });
-    }
-
-    // All other paths: serve static assets
-    return env.ASSETS.fetch(request);
-  }
-};

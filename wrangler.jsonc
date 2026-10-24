@@ -1,8 +1,10 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "hkstock-observer",
-  "main": "js/counter.js",
-  "compatibility_date": "2026-08-07",
+  // 1. 【關鍵修改】將主入口指向全新的總管路由 js/main.js
+  "main": "js/main.js", 
+  // 2. 更新為你指定的最新相容性日期
+  "compatibility_date": "2026-10-24", 
   "observability": {
     "enabled": true
   },

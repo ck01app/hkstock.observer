@@ -10,21 +10,11 @@ function hash(str) {
   return h.toString(36);
 }
 
-// 獲取香港時間 (UTC+8) 的 YYYY-MM-DD 格式
-function getHKDate() {
-  const d = new Date(Date.now() + 8 * 60 * 60 * 1000);
-  return d.getUTCFullYear() + '-' + 
-         String(d.getUTCMonth() + 1).padStart(2, '0') + '-' + 
-         String(d.getUTCDate()).padStart(2, '0');
-}
-
 async function handleCounter(request, env) {
   const kv = env.COUNTER;
   if (!kv) return new Response(JSON.stringify({ error: 'COUNTER KV binding is not configured' }), { status: 500, headers: HEADERS });
 
-  // 改用純計算的香港日期，避免環境時區 API 卡死
-  const today = getHKDate(); 
-  
+  const today = new Date().toLocaleDateString('zh-HK', { timeZone: 'Asia/Hong_Kong', year: 'numeric', month: '2-digit', day: '2-digit' }).replace(/\//g, '-');
   const ip = request.headers.get('cf-connecting-ip') || 'unknown';
   const ua = (request.headers.get('user-agent') || '').slice(0, 60);
   const seenKey = 'seen:' + today + ':' + hash(ip + '|' + ua);
@@ -48,12 +38,22 @@ async function handleCounter(request, env) {
   return new Response(JSON.stringify({ total: total, today: day }), { headers: HEADERS });
 }
 
-// Pages Functions 標準導出
-export async function onRequestGet(context) {
-  const { request, env } = context;
-  return handleCounter(request, env);
-}
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
 
-export async function onRequestOptions() {
-  return new Response(null, { status: 204, headers: HEADERS });
-}
+    if (request.method === 'OPTIONS') {
+      return new Response(null, { status: 204, headers: HEADERS });
+    }
+
+    if (url.pathname === '/api/counter') {
+      if (request.method === 'GET') {
+        return handleCounter(request, env);
+      }
+      return new Response(JSON.stringify({ error: 'Method not allowed' }), { status: 405, headers: HEADERS });
+    }
+
+    // All other paths: serve static assets
+    return env.ASSETS.fetch(request);
+  }
+};

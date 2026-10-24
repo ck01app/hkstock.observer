@@ -1,12 +1,16 @@
-export async function onRequestGet(context) {
-  const { request, env } = context;
+async function hashString(str) {
+  const msgUint8 = new TextEncoder().encode(str);
+  const hashBuffer = await crypto.subtle.digest('SHA-256', msgUint8);
+  const hashArray = Array.from(new Uint8Array(hashBuffer));
+  return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+}
+
+export async function handleCheckVote(request, env, headers) {
   const url = new URL(request.url);
   const week_id = url.searchParams.get('week_id');
   
   if (!week_id) {
-    return new Response(JSON.stringify({ voted: false, voted_for: [] }), {
-      headers: { "Content-Type": "application/json" }
-    });
+    return new Response(JSON.stringify({ voted: false, voted_for: [] }), { headers });
   }
 
   const ip = request.headers.get('CF-Connecting-IP') || '0.0.0.0';
@@ -22,14 +26,5 @@ export async function onRequestGet(context) {
   return new Response(JSON.stringify({ 
     voted: voted_for.length > 0, 
     voted_for: voted_for 
-  }), {
-    headers: { "Content-Type": "application/json" }
-  });
-}
-
-async function hashString(str) {
-  const msgUint8 = new TextEncoder().encode(str);
-  const hashBuffer = await crypto.subtle.digest('SHA-256', msgUint8);
-  const hashArray = Array.from(new Uint8Array(hashBuffer));
-  return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+  }), { headers });
 }
