@@ -1,6 +1,7 @@
 'use strict';
 /* hkstock.observer — vanilla JS app
-Data flow: Docker job → data/*.json (committed to GitHub) → Cloudflare Pages rebuild.
+Data flow: Docker job → data/*
+ (committed to GitHub) → Cloudflare Pages rebuild.
 Counter:   /api/counter (functions/api/counter.js + KV binding COUNTER).            */
 (function () {
 
