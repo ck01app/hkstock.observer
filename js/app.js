@@ -123,7 +123,7 @@ zh:{
 's7.vote.voted': '已投票',
 's7.vote.count': '{0} 票',
 's7.vote.label': '提名股票 / Nominate a stock:',
-'s7.vote.hint': '每票一票，可更改提名。投票僅代表研究興趣，不構成投資建議。',
+'s7.vote.hint': '每週一票，可更改提名。投票僅代表研究興趣，不構成投資建議。',
 's7.vote.placeholder': '輸入股票代碼或名稱...',
 's7.vote.success': '投票成功！',
 's7.vote.changed': '提名已更改！',
@@ -405,7 +405,8 @@ function setTab(id, push) {
     $$('.panel').forEach(function (p) { p.classList.toggle('active', p.id === 'panel-' + id); });
     if (push !== false) { try { history.replaceState(null, '', '#' + id); } catch (e) {} }
     observe($('#panel-' + id));
-    animateTab(id); initAds();
+    animateTab(id); 
+    //initAds();
     window.scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' });
     if (id === 'overview') requestAnimationFrame(function () { fitCanvas(); animateChart(); });
     if (id === 'ai') requestAnimationFrame(function () { animateGauge(); animateConf(); });
@@ -1992,7 +1993,7 @@ function initAds() {
  if (el.dataset.pushed) return;
  if (el.offsetParent === null) return; /* hidden panel */
  if ((el.clientWidth || 0) === 0) return; /* not laid out yet */
- try { (window.adsbygoogle = window.adsbygoogle || []).push({}); el.dataset.pushed = '1'; } catch (e) {}
+ try { (window.adsbygoogle = window.adsbygoogle || []).push({}); el.dataset.pushed = '1'; } catch (e) {} 
  });
  });
 }
