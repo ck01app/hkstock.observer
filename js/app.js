@@ -1256,22 +1256,42 @@ function getHKTWeekId() {
     return monday.toISOString().split('T')[0];
 }
 
+/* Helper: countdown to Sunday 00:00 HKT. Returns null if voting is closed. */
 function s7Countdown() {
     var now = new Date();
     var nowHKT = new Date(now.getTime() + 8 * 3600 * 1000);
-    var dayOfWeek = nowHKT.getUTCDay();
-    var daysUntilMonday = (8 - dayOfWeek) % 7;
-    var target = new Date(Date.UTC(nowHKT.getUTCFullYear(), nowHKT.getUTCMonth(), nowHKT.getUTCDate() + daysUntilMonday, 1, 0, 0, 0));
-    if (target <= now) target.setDate(target.getDate() + 7);
-    var diff = target - now;
-    if (diff < 0) diff = 0;
+    var dayOfWeek = nowHKT.getUTCDay(); // 0=Sun, 1=Mon, ..., 6=Sat
+    var hours = nowHKT.getUTCHours();
+    var minutes = nowHKT.getUTCMinutes();
+    
+    // If it's Sunday (any time), voting is closed
+    if (dayOfWeek === 0) {
+        return null;
+    }
+    
+    // Calculate time until Sunday 00:00 HKT
+    var daysUntilSunday = (7 - dayOfWeek) % 7;
+    if (daysUntilSunday === 0) daysUntilSunday = 7;
+    
+    var sunday = new Date(Date.UTC(
+        nowHKT.getUTCFullYear(),
+        nowHKT.getUTCMonth(),
+        nowHKT.getUTCDate() + daysUntilSunday,
+        0, 0, 0, 0
+    ));
+    
+    var diff = sunday - now;
+    if (diff < 0) return null; // Already past Sunday 00:00
+    
     var days = Math.floor(diff / (1000 * 60 * 60 * 24));
-    var hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var hoursLeft = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
     var mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+    
     var parts = [];
     if (days > 0) parts.push(days + (L() === 'zh' ? '日' : 'd'));
-    if (hours > 0 || days > 0) parts.push(hours + (L() === 'zh' ? '時' : 'h'));
+    if (hoursLeft > 0 || days > 0) parts.push(hoursLeft + (L() === 'zh' ? '時' : 'h'));
     parts.push(mins + (L() === 'zh' ? '分' : 'm'));
+    
     return parts.join(' ');
 }
 
@@ -1416,8 +1436,12 @@ function renderVoteChart() {
             if (b.count !== a.count) return b.count - a.count;
             return a.ticker < b.ticker ? -1 : (a.ticker > b.ticker ? 1 : 0);
         });
+    var countdownVal = s7Countdown();
     var countdownHtml = '<div class="s7-countdown" style="font-size:11px;color:var(--muted);margin-top:6px;font-family:var(--mono)">' +
-        s7z('距截止', 'Closes in') + ' <b style="color:var(--gold)">' + s7Countdown() + '</b></div>';
+    (countdownVal 
+        ? s7z('距截止', 'Closes in') + ' <b style="color:var(--gold)">' + countdownVal + '</b>'
+        : s7z('<b style="color:var(--danger)">投票已結束</b>', '<b style="color:var(--danger)">Voting Closed</b>')
+    ) + '</div>';
     var html = '<div class="s7-vote-meta" style="font-size:11px;color:var(--muted);margin-bottom:10px">' +
         s7z('本週起始', 'Week of') + ' <b class="num">' + wk + '</b> · ' +
         s7z('投票時間由星期一09:30 開始到星期日00:00 結束', 'Voting time start from Mon 09:30 and end at Sun 00:00.') +
