@@ -1420,7 +1420,7 @@ function renderVoteChart() {
         s7z('距截止', 'Closes in') + ' <b style="color:var(--gold)">' + s7Countdown() + '</b></div>';
     var html = '<div class="s7-vote-meta" style="font-size:11px;color:var(--muted);margin-bottom:10px">' +
         s7z('本週起始', 'Week of') + ' <b class="num">' + wk + '</b> · ' +
-        s7z('週一 09:00 HKT 截止', 'closes Monday 09:00 HKT') +
+        s7z('投票時間由星期一09:30 開始到星期日00:00 結束', 'Voting time start from Mon 09:30 and end at Sun 00:00.') +
         countdownHtml + '</div>';
     if (!rows.length) {
         chart.innerHTML = html + '<div class="s7-empty">' + s7z('本週尚未有提名。', 'No nominations this week yet.') + '</div>';
