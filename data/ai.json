@@ -2,61 +2,57 @@
   "score": 65,
   "lines": {
     "zh": [
-      "恒生指數收報 23,222.13 點，全日上升 0.56%，展現出企稳迹象。",
-      "市場廣度表现理想，上升股份 60 家對下跌 33 家，買盤支撐具備廣泛性。",
-      "大市成交額達 1,548 億港元，顯示市場交投活躍，資金參與度高。",
-      "南向資金全日淨流出 17 億港元，北水套現力度溫和，未引發恐慌。",
-      "指數技術性反彈，短線需守住 23,200 點支持位以巩固升勢。",
-      "外圍市場波動仍存，投資者宜保持谨慎，关注後續經濟數據表現。"
+      "恒生指數收報 23,211.81 點，升幅 0.51%，展現出低位反彈的態勢。",
+      "市場廣度好轉，上升股份達 58 家，遠超下跌的 32 家，平盤 5 家。",
+      "大市成交額為 1,758 億港元，交投適度，反映市場仍有參與度。",
+      "北水今日淨流出 17 億港元，顯示部分資金正在逐步離場，值得關注。",
+      "恒生指數在 23,200 點關口附近窄幅波動，估值修復過程仍需更多時間。",
+      "整體市場氛圍偏於謹慎，后市走勢仍受外部宏觀風險因素的制約。"
     ],
     "en": [
-      "HSI closed at 23,222.13, rising 0.56% and showing signs of stabilization.",
-      "Market breadth was positive with 60 advancing stocks versus 33 declining, showing broad support.",
-      "Market turnover reached HK$154.8 billion, reflecting active trading and solid capital participation.",
-      "Southbound net outflow was HK$1.7 billion, indicating mild profit-taking and limited market panic.",
-      "The index staged a technical rebound, needing to hold the 23,200 level to consolidate gains.",
-      "External volatility remains a risk, advising a cautious stance ahead of upcoming economic data."
+      "HSI closed at 23,211.81, up 0.51%, showing a mild rebound from lower levels.",
+      "Market breadth turned positive with 58 advancing stocks, far exceeding the 32 declining ones and 5 flat.",
+      "Total turnover reached HK$175.8 billion, indicating moderate trading activity and decent market participation.",
+      "Southbound net outflow was HK$1.7 billion today, suggesting some capital is gradually exiting the market.",
+      "The index fluctuated narrowly around the 23,200 level, with valuation recovery still requiring more time.",
+      "The overall market sentiment leans cautious, as future trends remain constrained by external macro risk factors."
     ]
   },
   "reports": [
     {
-      "zhT": "指數技術性反彈，廣度配合佳",
-      "enT": "Technical Rebound with Healthy Breadth",
-      "zhA": "恒生指數收報 23,222.13 點，全日升 0.56%，短線呈现企稳反彈態勢。市場廣度理想，上升股份達 60 家對下跌 33 家，顯示買盤支撐具備廣泛性。技術上，指數需守住 23,200 點關口以巩固短線升勢。",
-      "enA": "The Hang S Index closed at 23,222.13, up 0.56%, showing a short-term stabilization and technical rebound. Market breadth was healthy with 60 advancing stocks against 33 declining, indicating broad-based buying support. Technically, the index needs to hold the 23,200 level to consolidate its short-term upward momentum.",
+      "zhT": "指數窄幅反彈，技術面臨阻力",
+      "enT": "Index Rebounds Narrowly, Facing Technical Resistance",
+      "zhA": "恒生指數收報 23,211.81 點，微升 0.51%，展現出低位反彈態勢。市場廣度好轉，上升股份達 58 家。短期而言，指數在 23,200 點關口附近將面臨技術性阻力，需觀察能否有效突破。",
+      "enA": "The Hang Seng Index closed at 23,211.81, up 0.51%, showing a mild rebound. Market breadth improved with 58 advancing stocks. In the short term, the index faces technical resistance around the 23,200 level, and we need to observe if it can break through effectively.",
       "tags": {
         "zh": [
-          "技術面",
-          "恒生指數",
-          "市場廣度"
+          "技術走勢",
+          "恆生指數"
         ],
         "en": [
           "Technicals",
-          "HSI",
-          "Breadth"
+          "HSI"
         ]
       },
-      "sent": "bull",
+      "sent": "caut",
       "date": "2026-10-26",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 79,
       "read": 6
     },
     {
-      "zhT": "北水小幅淨流出，大市交投仍活躍",
-      "enT": "Mild Southbound Outflow with Active Turnover",
-      "zhA": "南向資金全日淨流出 17 億港元，顯示部分資金進行小幅套現，但流出規模溫和。與此同時，大市成交額達 1,548 億港元，市場整體資金參與度依然高企，交投活躍。整體而言，北水拋壓可控，未對大市走勢構成實質阻礙。",
-      "enA": "Southbound net outflow stood at HK$1.7 billion for the day, indicating mild profit-taking by mainland investors but without aggressive selling pressure. Meanwhile, market turnover reached HK$154.8 billion, showing high capital participation and active trading overall. The outflow size is manageable and unlikely to structurally hinder the market's constructive trend.",
+      "zhT": "北水淨流出 17 億，資金流向待觀察",
+      "enT": "Southbound Net Outflow of HK$1.7B, Flow Trends to Watch",
+      "zhA": "北水今日淨流出 17 億港元，顯示部分資金正在逐步離場。大市成交額為 1,758 億港元，交投適度。資金流向的持續性將是決定後市走向的關鍵，需密切監控北水動向。",
+      "enA": "Southbound net outflow was HK$1.7 billion today, suggesting some capital is gradually exiting. Total turnover reached HK$175.8 billion. The persistence of capital flows will be key to determining the market's future direction, requiring close monitoring of Southbound trends.",
       "tags": {
         "zh": [
-          "北水資金",
-          "成交額",
-          "資金流向"
+          "北水流向",
+          "資金"
         ],
         "en": [
           "Southbound Flows",
-          "Turnover",
-          "Capital Flows"
+          "Capital"
         ]
       },
       "sent": "neutral",
@@ -66,20 +62,18 @@
       "read": 5
     },
     {
-      "zhT": "估值修复進行中，波動風險仍需关注",
-      "enT": "Valuation Rebound in Progress, Volatility Risks Ahead",
-      "zhA": "随着指數反彈，市場估值有所修复，短線投資情绪改善。然而，大市成交額雖活躍，但外圍市場的不確定性依然存在，可能引發期權對沖需求增加。投資者宜关注指數在 23,200 點附近的支撐力度，以及後續宏觀數據對估值的進一步引導。",
-      "enA": "With the index rebound, market valuations have seen some repair, improving short-term investor sentiment. However, despite active turnover, external market uncertainties remain, which could trigger increased hedging demand in the options market. Investors should monitor the support level near 23,200 and the upcoming macro data for further valuation guidance.",
+      "zhT": "市場估值修复中，波動風險仍存",
+      "enT": "Valuation Recovery Underway, Volatility Risks Persist",
+      "zhA": "指數在 23,200 點附近窄幅震盪，市場估值正处于修复阶段。整體氛圍偏於謹慎，后市走勢仍受外部宏觀風險因素制約。投資者需留意期權市場波動及潜在的技術回調風險。",
+      "enA": "The index oscillated narrowly around 23,200 as market valuation undergoes recovery. Overall sentiment remains cautious, constrained by external macro risk factors. Investors should watch for volatility in the options market and potential technical pullback risks.",
       "tags": {
         "zh": [
           "估值",
-          "期權",
-          "風險"
+          "期權"
         ],
         "en": [
           "Valuation",
-          "Options",
-          "Risk"
+          "Options"
         ]
       },
       "sent": "caut",
