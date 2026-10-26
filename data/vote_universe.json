@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-10-25",
-  "week_start": "2026-10-19",
+  "as_of": "2026-10-26",
+  "week_start": "2026-10-26",
   "exclusion_days": 90,
-  "eligible_count": 2800,
+  "eligible_count": 2799,
   "total_count": 2802,
   "stocks": [
     {
@@ -20960,10 +20960,10 @@
       "symbol": "HK.03690",
       "zh": "美團－Ｗ",
       "en": "MEITUAN-W",
-      "eligible": true,
-      "status": "eligible",
-      "last_report_date": null,
-      "reopens_on": null
+      "eligible": false,
+      "status": "recent_report",
+      "last_report_date": "2026-10-25",
+      "reopens_on": "2027-01-23"
     },
     {
       "code": "03692",

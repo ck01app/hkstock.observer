@@ -1,6 +1,19 @@
 {
-  "last_updated": "2026-10-23T16:26:41.071070+08:00",
+  "last_updated": "2026-10-26T09:02:54.245366+08:00",
   "reports": [
+    {
+      "ticker": "03690",
+      "name_zh": "美團-W",
+      "name_en": "Meituan",
+      "report_date": "2026-10-25",
+      "filename_zh": "03690_20261025_1216_zh.html",
+      "filename_en": "03690_20261025_1216_en.html",
+      "summary_zh": "外賣龍頭（市佔逾50%）2025年燒錢轉虧，2026年補貼戰趨冷、Q2已轉盈，盈利復甦拐點確認；現價較公允價值折讓逾5成。",
+      "summary_en": "China's delivery leader (>50% share) swung to a 2025 loss on the subsidy war; with competition cooling, Q2 2026 flipped to profit — recovery confirmed. Price trades ~50% below fair value.",
+      "rating_zh": "適度買入／分注低吸",
+      "rating_en": "Moderate Buy / Accumulate in tranches",
+      "target_price_hkd": 121.65
+    },
     {
       "ticker": "09988",
       "name_zh": "阿里巴巴-W",
