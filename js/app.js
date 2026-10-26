@@ -1260,28 +1260,41 @@ function getHKTWeekId() {
 /* Helper: countdown to Sunday 00:00 HKT. Returns null if voting is closed. */
 function s7Countdown() {
     var now = new Date();
-    var nowHKT = new Date(now.getTime() + 8 * 3600 * 1000);
-    var dayOfWeek = nowHKT.getUTCDay(); // 0=Sun, 1=Mon, ..., 6=Sat
-    var hours = nowHKT.getUTCHours();
-    var minutes = nowHKT.getUTCMinutes();
+    var nowUtc = now.getTime();
     
-    // If it's Sunday (any time), voting is closed
+    // Current time in HKT milliseconds (UTC + 8 hours)
+    var nowHktMs = nowUtc + (8 * 3600 * 1000);
+    var nowHkt = new Date(nowHktMs);
+    
+    var dayOfWeek = nowHkt.getUTCDay(); // 0=Sun, 1=Mon, ..., 6=Sat
+    var hours = nowHkt.getUTCHours();
+    var minutes = nowHkt.getUTCMinutes();
+    
+    // 1. If it's Sunday (any time), voting is closed
     if (dayOfWeek === 0) {
         return null;
+    }
+    
+    // 2. If it's Monday before 09:30 HKT, voting is closed
+    if (dayOfWeek === 1) {
+        if (hours < 9 || (hours === 9 && minutes < 30)) {
+            return null;
+        }
     }
     
     // Calculate time until Sunday 00:00 HKT
     var daysUntilSunday = (7 - dayOfWeek) % 7;
     if (daysUntilSunday === 0) daysUntilSunday = 7;
     
-    var sunday = new Date(Date.UTC(
-        nowHKT.getUTCFullYear(),
-        nowHKT.getUTCMonth(),
-        nowHKT.getUTCDate() + daysUntilSunday,
-        0, 0, 0, 0
-    ));
+    // Create target Sunday 00:00:00 in HKT representation
+    var targetHkt = new Date(nowHktMs);
+    targetHkt.setUTCDate(nowHkt.getUTCDate() + daysUntilSunday);
+    targetHkt.setUTCHours(0, 0, 0, 0);
     
-    var diff = sunday - now;
+    // Convert target HKT back to true UTC milliseconds
+    var targetUtcMs = targetHkt.getTime() - (8 * 3600 * 1000);
+    
+    var diff = targetUtcMs - nowUtc;
     if (diff < 0) return null; // Already past Sunday 00:00
     
     var days = Math.floor(diff / (1000 * 60 * 60 * 24));
@@ -1299,19 +1312,22 @@ function s7Countdown() {
 /* Check if current time is within voting window: Mon 09:30 HKT to Sun 00:00 HKT */
 function isVotingOpen() {
     var now = new Date();
-    var utc = now.getTime() + (now.getTimezoneOffset() * 60000);
-    var hkt = new Date(utc + (8 * 3600000));
-    var day = hkt.getUTCDay(); // 0=Sun, 1=Mon, ..., 6=Sat
-    var hours = hkt.getUTCHours();
-    var minutes = hkt.getUTCMinutes();
+    // Robustly get current time components in Hong Kong timezone
+    var hktDate = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Hong_Kong' }));
+    
+    var day = hktDate.getDay();    // 0=Sun, 1=Mon, ..., 6=Sat
+    var hours = hktDate.getHours();
+    var minutes = hktDate.getMinutes();
     
     // Sunday (0): Closed (voting ends at 00:00 Sunday)
     if (day === 0) return false;
+    
     // Monday (1): Opens at 09:30
     if (day === 1) {
         if (hours < 9) return false;
         if (hours === 9 && minutes < 30) return false;
     }
+    
     // Tue (2) to Sat (6): Open
     return true;
 }
