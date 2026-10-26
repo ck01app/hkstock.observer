@@ -2,83 +2,89 @@
   "score": 65,
   "lines": {
     "zh": [
-      "恒生指數收報 23,211.81 點，升幅 0.51%，展現出低位反彈的態勢。",
-      "市場廣度好轉，上升股份達 58 家，遠超下跌的 32 家，平盤 5 家。",
-      "大市成交額為 1,758 億港元，交投適度，反映市場仍有參與度。",
-      "北水今日淨流出 17 億港元，顯示部分資金正在逐步離場，值得關注。",
-      "恒生指數在 23,200 點關口附近窄幅波動，估值修復過程仍需更多時間。",
-      "整體市場氛圍偏於謹慎，后市走勢仍受外部宏觀風險因素的制約。"
+      "恒指收報23,211.81點，全日升0.51%，走勢大致平穩。",
+      "市場廣度58升5平32跌，上升家數明顯多於下跌。",
+      "大市成交1,758億元，交投處於中性水平。",
+      "北水淨流出17億元，南向資金取向轉趨審慎。",
+      "指數上升但北水錄得流出，短線資金出現分歧。",
+      "升勢未見成交明顯配合，突破仍需量能確認。"
     ],
     "en": [
-      "HSI closed at 23,211.81, up 0.51%, showing a mild rebound from lower levels.",
-      "Market breadth turned positive with 58 advancing stocks, far exceeding the 32 declining ones and 5 flat.",
-      "Total turnover reached HK$175.8 billion, indicating moderate trading activity and decent market participation.",
-      "Southbound net outflow was HK$1.7 billion today, suggesting some capital is gradually exiting the market.",
-      "The index fluctuated narrowly around the 23,200 level, with valuation recovery still requiring more time.",
-      "The overall market sentiment leans cautious, as future trends remain constrained by external macro risk factors."
+      "HSI closed at 23,211.81, up 0.51% on the day, with a broadly steady tone.",
+      "Breadth stood at 58 up, 5 flat, 32 down, with advancers clearly outnumbering decliners.",
+      "Market turnover was HK$175.8B, keeping activity at a neutral level.",
+      "Southbound flows saw a net outflow of HK$1.7B, signalling a more cautious stance.",
+      "The index rose while southbound money left, pointing to some short-term divergence.",
+      "The gain came without a clear pickup in turnover; a breakout still needs volume confirmation."
     ]
   },
   "reports": [
     {
-      "zhT": "指數窄幅反彈，技術面臨阻力",
-      "enT": "Index Rebounds Narrowly, Facing Technical Resistance",
-      "zhA": "恒生指數收報 23,211.81 點，微升 0.51%，展現出低位反彈態勢。市場廣度好轉，上升股份達 58 家。短期而言，指數在 23,200 點關口附近將面臨技術性阻力，需觀察能否有效突破。",
-      "enA": "The Hang Seng Index closed at 23,211.81, up 0.51%, showing a mild rebound. Market breadth improved with 58 advancing stocks. In the short term, the index faces technical resistance around the 23,200 level, and we need to observe if it can break through effectively.",
+      "zhT": "恒指溫和向上，廣度支持但量能未配合",
+      "enT": "HSI Edges Higher; Breadth Supports, Volume Lags",
+      "zhA": "恒指收報23,211.81點，升0.51%，全日走勢平穩。市場廣度58升5平32跌，上升家數佔優，反映板塊表現普遍靠穩。不過大市成交僅1,758億元，未見明顯放量，短線突破仍需量能配合。",
+      "enA": "The HSI closed at 23,211.81, up 0.51% in a steady session. Breadth at 58 up, 5 flat and 32 down showed advancers in the majority, pointing to broadly firm sector performance. Turnover of only HK$175.8B showed no clear expansion, so a near-term breakout still needs volume confirmation.",
       "tags": {
         "zh": [
-          "技術走勢",
-          "恆生指數"
+          "恒生指數",
+          "市場廣度",
+          "技術走勢"
         ],
         "en": [
-          "Technicals",
-          "HSI"
-        ]
-      },
-      "sent": "caut",
-      "date": "2026-10-26",
-      "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 79,
-      "read": 6
-    },
-    {
-      "zhT": "北水淨流出 17 億，資金流向待觀察",
-      "enT": "Southbound Net Outflow of HK$1.7B, Flow Trends to Watch",
-      "zhA": "北水今日淨流出 17 億港元，顯示部分資金正在逐步離場。大市成交額為 1,758 億港元，交投適度。資金流向的持續性將是決定後市走向的關鍵，需密切監控北水動向。",
-      "enA": "Southbound net outflow was HK$1.7 billion today, suggesting some capital is gradually exiting. Total turnover reached HK$175.8 billion. The persistence of capital flows will be key to determining the market's future direction, requiring close monitoring of Southbound trends.",
-      "tags": {
-        "zh": [
-          "北水流向",
-          "資金"
-        ],
-        "en": [
-          "Southbound Flows",
-          "Capital"
+          "HSI",
+          "Market Breadth",
+          "Technicals"
         ]
       },
       "sent": "neutral",
       "date": "2026-10-26",
-      "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 65,
-      "read": 5
+      "model": "deepseek-flash",
+      "conf": 79,
+      "read": 6
     },
     {
-      "zhT": "市場估值修复中，波動風險仍存",
-      "enT": "Valuation Recovery Underway, Volatility Risks Persist",
-      "zhA": "指數在 23,200 點附近窄幅震盪，市場估值正处于修复阶段。整體氛圍偏於謹慎，后市走勢仍受外部宏觀風險因素制約。投資者需留意期權市場波動及潜在的技術回調風險。",
-      "enA": "The index oscillated narrowly around 23,200 as market valuation undergoes recovery. Overall sentiment remains cautious, constrained by external macro risk factors. Investors should watch for volatility in the options market and potential technical pullback risks.",
+      "zhT": "北水淨流出17億，與指數升勢現分歧",
+      "enT": "Southbound Outflow of HK$1.7B Diverges from Index Gain",
+      "zhA": "北水今日錄得淨流出17億元，與恒指上升0.51%形成對比。南向資金取向轉趨審慎，短線資金面出現分歧。若流出持續，指數上行動能或受掣肘，宜留意後續資金流向變化。",
+      "enA": "Southbound flows recorded a net outflow of HK$1.7B today, contrasting with the HSI's 0.51% gain. The stance of mainland capital turned more cautious, creating short-term divergence in fund flows. Should outflows persist, upward momentum could be constrained, so follow-through flows bear watching.",
       "tags": {
         "zh": [
-          "估值",
-          "期權"
+          "北水",
+          "南向資金",
+          "資金流向"
         ],
         "en": [
-          "Valuation",
-          "Options"
+          "Southbound",
+          "Capital Flows",
+          "Liquidity"
         ]
       },
       "sent": "caut",
       "date": "2026-10-26",
-      "model": "dots-studio/dots-3-note-preview:free",
+      "model": "deepseek-flash",
+      "conf": 65,
+      "read": 5
+    },
+    {
+      "zhT": "成交中性下的估值與波動觀察",
+      "enT": "Valuation and Volatility Watch Under Neutral Turnover",
+      "zhA": "大市成交1,758億元，屬中性水平，未見資金大舉進出。廣度偏強配合指數微升，短線波動風險相對可控。惟缺乏成交量支撐，估值重估空間有限，宜以防守性配置為主。",
+      "enA": "Turnover of HK$175.8B sits at a neutral level, with no sign of large-scale inflows or outflows. Firm breadth alongside a modest index gain suggests near-term volatility risk is relatively contained. Without volume support, scope for re-rating is limited, favouring a defensive positioning.",
+      "tags": {
+        "zh": [
+          "估值",
+          "成交額",
+          "波動風險"
+        ],
+        "en": [
+          "Valuation",
+          "Turnover",
+          "Volatility"
+        ]
+      },
+      "sent": "neutral",
+      "date": "2026-10-26",
+      "model": "deepseek-flash",
       "conf": 67,
       "read": 6
     }
