@@ -1,0 +1,19 @@
+{
+  "last_updated": "2026-10-23T12:00:00+08:00",
+  "weeks": [
+    {
+      "week_start": "2026-10-12",
+      "winner_ticker": "09988",
+      "winner_votes": 10,
+      "total_votes": 21,
+      "status": "in_progress"
+    },
+    {
+      "week_start": "2026-09-28",
+      "winner_ticker": "00788",
+      "winner_votes": 9,
+      "total_votes": 15,
+      "status": "completed"
+    }
+  ]
+}

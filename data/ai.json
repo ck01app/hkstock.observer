@@ -1,57 +1,55 @@
 {
-  "score": 65,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒指收報23,211.81點，全日升0.51%，走勢大致平穩。",
-      "市場廣度58升5平32跌，上升家數明顯多於下跌。",
-      "大市成交1,758億元，交投處於中性水平。",
-      "北水淨流出17億元，南向資金取向轉趨審慎。",
-      "指數上升但北水錄得流出，短線資金出現分歧。",
-      "升勢未見成交明顯配合，突破仍需量能確認。"
+      "恒生指數收報 23,211.81 點，升跌持平，全日走勢極度平緩，缺乏方向。",
+      "市場廣度為 0 上升、95 平盤、0 下跌，反映個股幾乎沒有波動，交投停滯。",
+      "北水（南向資金）今日淨流出 1.7B 港元，顯示資金正在撤出港股市場。",
+      "大市成交額僅達 3 億港元，市場流動性極低，交投氣息十分清淡。",
+      "在低成交量與平緩廣度下，市場缺乏動能，短期預期維持中性至謹慎。"
     ],
     "en": [
-      "HSI closed at 23,211.81, up 0.51% on the day, with a broadly steady tone.",
-      "Breadth stood at 58 up, 5 flat, 32 down, with advancers clearly outnumbering decliners.",
-      "Market turnover was HK$175.8B, keeping activity at a neutral level.",
-      "Southbound flows saw a net outflow of HK$1.7B, signalling a more cautious stance.",
-      "The index rose while southbound money left, pointing to some short-term divergence.",
-      "The gain came without a clear pickup in turnover; a breakout still needs volume confirmation."
+      "The Hang Seng Index closed flat at 23,211.81, showing negligible movement and a lack of directional momentum.",
+      "Market breadth showed 0 up, 95 flat, and 0 down, reflecting virtually no stock movement and stagnant trading.",
+      "Southbound capital recorded a net outflow of HK$1.7B, indicating that funds are withdrawing from the Hong Kong market.",
+      "Market turnover was only HK$3 billion, indicating extremely low liquidity and very quiet trading activity.",
+      "With low volume and flat breadth, the market lacks momentum, suggesting a neutral to cautious short-term outlook."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指溫和向上，廣度支持但量能未配合",
-      "enT": "HSI Edges Higher; Breadth Supports, Volume Lags",
-      "zhA": "恒指收報23,211.81點，升0.51%，全日走勢平穩。市場廣度58升5平32跌，上升家數佔優，反映板塊表現普遍靠穩。不過大市成交僅1,758億元，未見明顯放量，短線突破仍需量能配合。",
-      "enA": "The HSI closed at 23,211.81, up 0.51% in a steady session. Breadth at 58 up, 5 flat and 32 down showed advancers in the majority, pointing to broadly firm sector performance. Turnover of only HK$175.8B showed no clear expansion, so a near-term breakout still needs volume confirmation.",
+      "zhT": "恒指平盤收市，技術面缺乏突破動能",
+      "enT": "Hang Seng Index Closes Flat, Technicals Lack Breakout Momentum",
+      "zhA": "恒生指數收報 23,211.81 點，升跌持平，全日走勢極度平緩。市場廣度為 0 上升、95 平盤、0 下跌，反映個股幾乎沒有波動。在低成交量與平緩廣度下，技術面缺乏突破動能，短期預期維持中性。",
+      "enA": "The Hang Seng Index closed flat at 23,211.81, showing negligible movement. Market breadth was extremely flat with 0 up, 95 flat, and 0 down, reflecting virtually no stock movement. With low volume and flat breadth, the technicals lack breakout momentum, suggesting a neutral short-term outlook.",
       "tags": {
         "zh": [
-          "恒生指數",
-          "市場廣度",
-          "技術走勢"
+          "恆指",
+          "技術走勢",
+          "平盤"
         ],
         "en": [
           "HSI",
-          "Market Breadth",
-          "Technicals"
+          "Technicals",
+          "Flat"
         ]
       },
       "sent": "neutral",
-      "date": "2026-10-26",
-      "model": "deepseek-flash",
-      "conf": 79,
-      "read": 6
+      "date": "2026-10-27",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 68,
+      "read": 5
     },
     {
-      "zhT": "北水淨流出17億，與指數升勢現分歧",
-      "enT": "Southbound Outflow of HK$1.7B Diverges from Index Gain",
-      "zhA": "北水今日錄得淨流出17億元，與恒指上升0.51%形成對比。南向資金取向轉趨審慎，短線資金面出現分歧。若流出持續，指數上行動能或受掣肘，宜留意後續資金流向變化。",
-      "enA": "Southbound flows recorded a net outflow of HK$1.7B today, contrasting with the HSI's 0.51% gain. The stance of mainland capital turned more cautious, creating short-term divergence in fund flows. Should outflows persist, upward momentum could be constrained, so follow-through flows bear watching.",
+      "zhT": "北水淨流出 1.7B，資金面臨流出壓力",
+      "enT": "Southbound Net Outflow of HK$1.7B, Capital Faces Outflow Pressure",
+      "zhA": "北水（南向資金）今日淨流出 1.7B 港元，顯示資金正在撤出港股市場。大市成交額僅達 3 億港元，市場流動性極低。資金的流出與低成交量疊加，對市場流動性构成壓力，需持續關注資金流向。",
+      "enA": "Southbound capital recorded a net outflow of HK$1.7B, indicating funds are withdrawing from the Hong Kong market. Market turnover was only HK$3 billion, showing extremely low liquidity. The combination of capital outflow and low volume puts pressure on market liquidity, warranting continued monitoring.",
       "tags": {
         "zh": [
           "北水",
-          "南向資金",
-          "資金流向"
+          "資金流向",
+          "流動性"
         ],
         "en": [
           "Southbound",
@@ -60,33 +58,33 @@
         ]
       },
       "sent": "caut",
-      "date": "2026-10-26",
-      "model": "deepseek-flash",
+      "date": "2026-10-27",
+      "model": "dots-studio/dots-3-note-preview:free",
       "conf": 65,
       "read": 5
     },
     {
-      "zhT": "成交中性下的估值與波動觀察",
-      "enT": "Valuation and Volatility Watch Under Neutral Turnover",
-      "zhA": "大市成交1,758億元，屬中性水平，未見資金大舉進出。廣度偏強配合指數微升，短線波動風險相對可控。惟缺乏成交量支撐，估值重估空間有限，宜以防守性配置為主。",
-      "enA": "Turnover of HK$175.8B sits at a neutral level, with no sign of large-scale inflows or outflows. Firm breadth alongside a modest index gain suggests near-term volatility risk is relatively contained. Without volume support, scope for re-rating is limited, favouring a defensive positioning.",
+      "zhT": "低波動率下，期權市場缺乏交易机会",
+      "enT": "Low Volatility Leaves Options Market Lacking Trading Opportunities",
+      "zhA": "指數平盤且波動有限，期權或衍生品市場可能缺乏交易机会，隐含波動率可能處於低位。在低成交量與平緩廣度下，市場估值缺乏新催化，投資者宜保持謹慎，等待突破信號。",
+      "enA": "With the index flat and volatility low, the options market may lack trading opportunities, with implied volatility likely at low levels. In a low-volume, flat-breadth environment, valuations lack new catalysts, and investors should remain cautious waiting for a breakout signal.",
       "tags": {
         "zh": [
-          "估值",
-          "成交額",
-          "波動風險"
+          "期權",
+          "波動率",
+          "估值"
         ],
         "en": [
-          "Valuation",
-          "Turnover",
-          "Volatility"
+          "Options",
+          "Volatility",
+          "Valuation"
         ]
       },
-      "sent": "neutral",
-      "date": "2026-10-26",
-      "model": "deepseek-flash",
-      "conf": 67,
-      "read": 6
+      "sent": "caut",
+      "date": "2026-10-27",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 70,
+      "read": 4
     }
   ]
 }
