@@ -2042,13 +2042,15 @@ addEventListener('error', function (e) {
     // 1. Ignore AdSense specific errors
     if (m.indexOf('adsbygoogle') >= 0 || f.indexOf('adsbygoogle') >= 0) return;
     
-    // 2. Ignore generic "Script error" without a filename 
-    // (This is the "Brave Shields / AdBlocker" signature)
-    if (m === 'Script error.' && !f) {
-        console.warn('[Ignored] Generic script error (likely AdBlocker or cross-origin):', e);
-        return;
-    }
+    // 2. Ignore A-Ads (Anonymous Ads) errors
+    if (m.indexOf('a-ads') >= 0 || f.indexOf('a-ads') >= 0 || m.indexOf('anonymousads') >= 0) return;
     
+    // 3. Ignore generic "Script error" without a filename (Brave Shields / AdBlocker signature)
+    if (m === 'Script error.' && !f) return;
+    
+    // 4. Ignore Web3 / Ethereum provider errors (Triggered by crypto ad scripts on Brave iOS)
+    if (m.indexOf('window.ethereum') >= 0 || m.indexOf('ethereum') >= 0 || m.indexOf('selectedAddress') >= 0) return;
+
     showFatal(m || 'unknown');
 });
  
