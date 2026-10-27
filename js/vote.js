@@ -10,8 +10,9 @@ export async function handleCastVote(request, env, headers) {
     const data = await request.json();
     const { report_id, week_id } = data;
     
-    if (!report_id || !week_id) {
-      return new Response(JSON.stringify({ success: false, error: "Missing parameters" }), { status: 400, headers });
+    // FIX: Strict validation to ensure report_id is exactly 5 digits
+    if (!report_id || !week_id || !/^\d{5}$/.test(String(report_id))) {
+      return new Response(JSON.stringify({ success: false, error: "Invalid parameters" }), { status: 400, headers });
     }
 
     const ip = request.headers.get('CF-Connecting-IP') || '0.0.0.0';

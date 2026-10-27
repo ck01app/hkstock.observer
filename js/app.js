@@ -1504,23 +1504,29 @@ function checkMyVoteStatus() {
 }
 
 function castVote(ticker) {
-    if (!isVotingOpen()) {
-        toast(s7z('投票已結束', 'Voting is closed.'));
-        return;
-    }
     if (!/^\d{5}$/.test(String(ticker))) {
         toast(s7z('請輸入有效的5位股票代碼', 'Please enter a valid 5-digit ticker'));
         return;
     }
+    
     var universe = (VOTE_DATA && VOTE_DATA.stocks) || [];
-    var stock = universe.filter(function (s) { return s.code === ticker; })[0];
-    if (stock && stock.eligible === false) {
+    var stock = universe.find(function (s) { return s.code === ticker; });
+    
+    // FIX: Explicitly reject stocks that are NOT in the universe
+    if (!stock) {
+        toast(s7z('找不到此股票，請從下拉選單選擇或輸入有效的股票代碼。', 'Stock not found in the eligible universe.'));
+        return;
+    }
+    
+    if (stock.eligible === false) {
         toast(s7z('此股票 90 日內已有報告，暫不接受提名。', 'This stock was covered within 90 days.'));
         return;
     }
+    
     var weekId = getHKTWeekId();
     var buttons = document.querySelectorAll('#s7VoteChart .s7-vote-btn, #s7VoteBtn');
     for (var i = 0; i < buttons.length; i++) buttons[i].disabled = true;
+    
     fetch('/api/vote', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -2032,9 +2038,20 @@ function init() {
 
 addEventListener('error', function (e) {
     var m = String(e.message || ''), f = String(e.filename || '');
+    
+    // 1. Ignore AdSense specific errors
     if (m.indexOf('adsbygoogle') >= 0 || f.indexOf('adsbygoogle') >= 0) return;
+    
+    // 2. Ignore generic "Script error" without a filename 
+    // (This is the "Brave Shields / AdBlocker" signature)
+    if (m === 'Script error.' && !f) {
+        console.warn('[Ignored] Generic script error (likely AdBlocker or cross-origin):', e);
+        return;
+    }
+    
     showFatal(m || 'unknown');
 });
+ 
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
 else init();
 
