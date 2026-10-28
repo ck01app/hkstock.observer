@@ -2,34 +2,34 @@
   "score": 45,
   "lines": {
     "zh": [
-      "恒生指數收報23,127.59點，升幅0.37%，大市在低位出現些許企稳迹象。",
-      "市場廣度偏弱，上升41家對下跌53家，顯示個股下跌動能仍大於上升。",
-      "北水淨流出17億港元，反映內地資金對港股後市表現持謹慎態度。",
-      "大市成交額為903億港元，交投量能偏低，市場觀望氣氛濃厚。",
-      "總結而言，指數升但廣度弱，加上资金流出，後市波動風險仍不可忽視。"
+      "恒生指數收報 23,140.64 點，升跌 +0.43%，顯示大市略呈企稳迹象。",
+      "市場廣度偏弱，下跌 53 家多於上升 41 家，反映個股表現分化且下行壓力仍在。",
+      "北水淨流出 17 億港元，顯示資金流動性偏緊，市場謹慎情绪仍在升溫。",
+      "大市成交額達 980 億港元，交投活躍但審慎情绪升温，估值修复動能有限。",
+      "技術面臨關鍵阻力位，短线操作宜保持谨慎，密切留意期指結算及外圍市場波動。"
     ],
     "en": [
-      "HSI closed at 23,127.59, up 0.37%, showing mild stabilization.",
-      "Breadth was negative with 41 rising and 53 falling stocks.",
-      "Southbound net outflow was HK$1.7B, showing mainland caution.",
-      "Market turnover was HK$90.3B, showing low volume and caution.",
-      "The index rose but breadth was weak alongside outflows, posing risks."
+      "HSI closed at 23,140.64, up +0.43%, showing a mild stabilization.",
+      "Breadth was negative with 53 decliners vs 41 advancers.",
+      "Southbound net outflow reached HK$1.7B, tightening liquidity.",
+      "Turnover reached HK$98.0B, indicating active but cautious trading.",
+      "Technical resistance looms, warranting cautious positioning."
     ]
   },
   "reports": [
     {
-      "zhT": "指數微升但廣度偏弱",
-      "enT": "Index Rises but Breadth Remains Weak",
-      "zhA": "恒生指數收報23,127.59點，微升0.37%。雖然指數小幅收紅，但市場廣度不佳，下跌家數多於上升家數，顯示大市內在上升動力不足，技術面仍面臨壓力。",
-      "enA": "HSI closed at 23,127.59, up 0.37%. Although the index managed to close slightly higher, market breadth remained weak with more decliners than advancers, indicating insufficient upward momentum and technical pressure.",
+      "zhT": "指數微升但阻力仍在",
+      "enT": "Index Stabilizes But Resistance Remains",
+      "zhA": "恒生指數收報 23,140.64 點，升跌 +0.43%，大市成交額達 980 億港元。技術面上，指數面臨關鍵阻力位，短线走势仍需量能配合以突破盤整。",
+      "enA": "HSI closed at 23,140.64, up +0.43%, with turnover at HK$98.0B. Technically, the index faces key resistance, and a breakout will require sustained volume support.",
       "tags": {
         "zh": [
-          "技術面",
-          "大市走勢"
+          "技術走勢",
+          "恒生指數"
         ],
         "en": [
           "Technicals",
-          "Market Trend"
+          "HSI"
         ]
       },
       "sent": "caut",
@@ -39,18 +39,18 @@
       "read": 6
     },
     {
-      "zhT": "北水淨流出 資金觀望",
-      "enT": "Southbound Net Outflow Signals Caution",
-      "zhA": "北水今日淨流出17億港元，反映內地資金對當前點位持觀望或避險態度。在成交額偏低的背景下，資金流出可能限制大市短期反彈空間。",
-      "enA": "Southbound capital recorded a net outflow of HK$1.7B today, reflecting a cautious or risk-off stance from mainland investors. Against low turnover, this outflow may limit the index's short-term rebound potential.",
+      "zhT": "北水淨流出 資金面偏謹慎",
+      "enT": "Southbound Outflow Heightens Market Caution",
+      "zhA": "北水今日淨流出 17 億港元，顯示內地資金對後市走向持審慎態度。市場廣度偏弱，下跌家數多於上升家數，反映個股抛壓仍在，資金面流動性收緊。",
+      "enA": "Southbound net outflow stood at HK$1.7B, reflecting cautious sentiment from mainland investors. Combined with negative market breadth (53 downs vs 41 ups), the capital outflow suggests ongoing selling pressure and tighter liquidity.",
       "tags": {
         "zh": [
-          "北水",
-          "資金流向"
+          "資金流向",
+          "北水"
         ],
         "en": [
-          "Southbound",
-          "Capital Flows"
+          "Capital Flows",
+          "Southbound"
         ]
       },
       "sent": "caut",
@@ -60,18 +60,18 @@
       "read": 4
     },
     {
-      "zhT": "成交低迷 估值承壓",
-      "enT": "Low Turnover Weighs on Valuation",
-      "zhA": "大市成交額僅903億港元，交投清淡反映市場對後市方向尚存分歧。低成交配合偏弱的市場廣度，短期估值缺乏成交量配合，波動風險仍需警惕。",
-      "enA": "Market turnover stood at only HK$90.3B, reflecting cautious participation and lingering uncertainty. Low volume combined with weak breadth suggests valuations lack strong momentum support, warranting vigilance on volatility.",
+      "zhT": "估值修复進行中 短期波動风险仍存",
+      "enT": "Valuation Recovery Underway Amid Volatility Risk",
+      "zhA": "大市成交活躍但估值修复動能仍顯有限，市場面臨期指結算及外圍波動的潜在風險。短线操作宜控制倉位，等待更明確的信號再作布局。",
+      "enA": "While trading remains active, valuation recovery momentum is limited by potential volatility from option expiry and global markets. Investors should maintain flexible positions and wait for clearer signals before deploying fresh capital.",
       "tags": {
         "zh": [
           "估值",
-          "成交額"
+          "期權與風險"
         ],
         "en": [
           "Valuation",
-          "Turnover"
+          "Options & Risk"
         ]
       },
       "sent": "caut",
