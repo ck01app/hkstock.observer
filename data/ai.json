@@ -2,47 +2,47 @@
   "score": 45,
   "lines": {
     "zh": [
-      "恒生指數微升0.01%收報23,044.33點，全日波動有限，呈高位橫行格局。",
-      "市場廣度偏弱，下跌股份達62家，而上升股份僅32家，顯示個股表現分歧明顯。",
-      "北水全日淨流出17億港元，顯示內地資金對港股短線前景持審慎态度。",
-      "大市總成交額達635億港元，市場交投适中，但缺乏強烈的單向突破動能。",
-      "技術面上，指數於23,000點關口附近窄幅整固，短線面臨方向性突破選擇。"
+      "恒生指數收報23,127.59點，升幅0.37%，大市在低位出現些許企稳迹象。",
+      "市場廣度偏弱，上升41家對下跌53家，顯示個股下跌動能仍大於上升。",
+      "北水淨流出17億港元，反映內地資金對港股後市表現持謹慎態度。",
+      "大市成交額為903億港元，交投量能偏低，市場觀望氣氛濃厚。",
+      "總結而言，指數升但廣度弱，加上资金流出，後市波動風險仍不可忽視。"
     ],
     "en": [
-      "HSI closed flat, rising just 0.01% to 23,044.33 in a quiet session.",
-      "Negative breadth prevailed with 62 decliners outperforming 32 advancers.",
-      "Southbound capital saw a net outflow of HK$1.7 billion.",
-      "Market turnover was moderate at HK$63.5 billion.",
-      "Technically, HSI is consolidating near 23,000, awaiting a catalyst."
+      "HSI closed at 23,127.59, up 0.37%, showing mild stabilization.",
+      "Breadth was negative with 41 rising and 53 falling stocks.",
+      "Southbound net outflow was HK$1.7B, showing mainland caution.",
+      "Market turnover was HK$90.3B, showing low volume and caution.",
+      "The index rose but breadth was weak alongside outflows, posing risks."
     ]
   },
   "reports": [
     {
-      "zhT": "高位整固，等待方向突破",
-      "enT": "Consolidation phase, awaiting directional breakout",
-      "zhA": "恒生指數全日微升0.01%收報23,044.33點，高位整固格局明顯。技術面上，指數在23,000點關口附近窄幅波動，短線需等待催化因素以選擇突破方向。",
-      "enA": "The Hang Seng Index closed marginally higher by 0.01% at 23,044.33, showing a clear consolidation pattern. Technically, the index hovered narrowly around the key 23,000 level, awaiting catalysts for a breakout.",
+      "zhT": "指數微升但廣度偏弱",
+      "enT": "Index Rises but Breadth Remains Weak",
+      "zhA": "恒生指數收報23,127.59點，微升0.37%。雖然指數小幅收紅，但市場廣度不佳，下跌家數多於上升家數，顯示大市內在上升動力不足，技術面仍面臨壓力。",
+      "enA": "HSI closed at 23,127.59, up 0.37%. Although the index managed to close slightly higher, market breadth remained weak with more decliners than advancers, indicating insufficient upward momentum and technical pressure.",
       "tags": {
         "zh": [
           "技術面",
-          "整固"
+          "大市走勢"
         ],
         "en": [
           "Technicals",
-          "Consolidation"
+          "Market Trend"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-10-28",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 68,
       "read": 6
     },
     {
-      "zhT": "北水淨流出，短線逢高減持",
-      "enT": "Southbound net outflow signals short-term profit-taking",
-      "zhA": "北水全日淨流出17億港元，顯示內地資金對港股短線前景持審慎态度。考慮到市場廣度偏弱，下跌股份達62家，資金流出可能反映出部分投資者正在高位進行利潤兌現。",
-      "enA": "Southbound capital recorded a net outflow of HK$1.7 billion, showing caution among mainland investors. Given the negative market breadth with 62 decliners, the outflow suggests some profit-taking activity near the current levels.",
+      "zhT": "北水淨流出 資金觀望",
+      "enT": "Southbound Net Outflow Signals Caution",
+      "zhA": "北水今日淨流出17億港元，反映內地資金對當前點位持觀望或避險態度。在成交額偏低的背景下，資金流出可能限制大市短期反彈空間。",
+      "enA": "Southbound capital recorded a net outflow of HK$1.7B today, reflecting a cautious or risk-off stance from mainland investors. Against low turnover, this outflow may limit the index's short-term rebound potential.",
       "tags": {
         "zh": [
           "北水",
@@ -60,21 +60,21 @@
       "read": 4
     },
     {
-      "zhT": "市場估值承壓，波動率或維持低位",
-      "enT": "Valuation pressure remains, volatility likely to stay low",
-      "zhA": "大市成交額為635億港元，交投适中但未見明显方向性。在市場廣度偏弱及指數窄幅波動的背景下，港股估值吸引力仍受宏觀環境制約，期權市場暗示短線波動率可能維持在低位。",
-      "enA": "Market turnover stood at HK$63.5 billion, indicating moderate liquidity but lacking strong directional momentum. With negative breadth and narrow index range, valuation appeal remains constrained by macro factors, implying low implied volatility in the options market.",
+      "zhT": "成交低迷 估值承壓",
+      "enT": "Low Turnover Weighs on Valuation",
+      "zhA": "大市成交額僅903億港元，交投清淡反映市場對後市方向尚存分歧。低成交配合偏弱的市場廣度，短期估值缺乏成交量配合，波動風險仍需警惕。",
+      "enA": "Market turnover stood at only HK$90.3B, reflecting cautious participation and lingering uncertainty. Low volume combined with weak breadth suggests valuations lack strong momentum support, warranting vigilance on volatility.",
       "tags": {
         "zh": [
           "估值",
-          "期權"
+          "成交額"
         ],
         "en": [
           "Valuation",
-          "Options"
+          "Turnover"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-10-28",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 67,
