@@ -11,12 +11,12 @@
   "usdhkd": 7.8445,
   "usdcnh": 6.6675,
   "gold": {
-    "v": 4072.2,
-    "c": 0.8
+    "v": 4059.8,
+    "c": -0.4
   },
   "brent": {
-    "v": 110.7,
-    "c": -4.4
+    "v": 111.11,
+    "c": -2.4
   },
   "vix": {
     "v": 17.52,
@@ -24,52 +24,208 @@
   },
   "dxy": {
     "v": 102.4,
-    "c": 0.4
+    "c": 0.1
   },
   "short": 22.0,
   "sbT": -16.7,
   "sbY": 398.3,
   "perf": {
     "HSI": {
-      "m1": -6.8,
-      "m3": -7.5,
-      "ytd": -12.4
+      "m1": -7.0,
+      "m3": -7.7,
+      "ytd": -12.6
     },
     "HSTECH": {
       "m1": -12.2,
       "m3": -17.3,
-      "ytd": -33.2
+      "ytd": -33.3
     },
     "HSCEI": {
-      "m1": -5.8,
-      "m3": -5.8,
-      "ytd": -15.0
+      "m1": -6.0,
+      "m3": -6.0,
+      "ytd": -15.2
     }
   },
   "sectors": [
     {
-      "zh": "資訊科技",
-      "en": "Info Tech",
-      "w": 25,
-      "c": 1.8
+      "zh": "人工智能",
+      "en": "Artificial Intelligence",
+      "c": 0.9,
+      "tv": 14800371708.0,
+      "leader": {
+        "c": "06106",
+        "zh": "仙工智能",
+        "en": "SEER TECH",
+        "tv": 31448385.0
+      }
     },
     {
-      "zh": "金融業",
-      "en": "Financials",
-      "w": 28,
-      "c": -0.4
+      "zh": "AI相關新股",
+      "en": "AI-related newly listed stocks",
+      "c": 3.47,
+      "tv": 4701173951.0,
+      "leader": {
+        "c": "00800",
+        "zh": "文遠知行－Ｗ",
+        "en": "WERIDE-W",
+        "tv": 6652035.0
+      }
     },
     {
-      "zh": "能源",
-      "en": "Energy",
-      "w": 6,
-      "c": 0.6
+      "zh": "創新藥",
+      "en": "Innovative drug",
+      "c": 2.49,
+      "tv": 4173545602.0,
+      "leader": {
+        "c": "01276",
+        "zh": "恒瑞醫藥",
+        "en": "HENGRUI PHARMA",
+        "tv": 344300164.0
+      }
     },
     {
-      "zh": "地產建築",
-      "en": "Properties",
-      "w": 8,
-      "c": -0.8
+      "zh": "手機產業鏈",
+      "en": "Mobile phone industrial chain",
+      "c": 2.14,
+      "tv": 4149299244.0,
+      "leader": {
+        "c": "02018",
+        "zh": "瑞聲科技",
+        "en": "AAC TECH",
+        "tv": 109212475.0
+      }
+    },
+    {
+      "zh": "光學通訊",
+      "en": "Optical Communications",
+      "c": 3.67,
+      "tv": 3872682086.0,
+      "leader": {
+        "c": "09856",
+        "zh": "納真科技",
+        "en": "LIGENT",
+        "tv": 20543992.0
+      }
+    },
+    {
+      "zh": "半導體",
+      "en": "Semiconductors",
+      "c": 3.74,
+      "tv": 3268969822.0,
+      "leader": {
+        "c": "03223",
+        "zh": "君正股份",
+        "en": "INGENIC",
+        "tv": 94551680.0
+      }
+    },
+    {
+      "zh": "生物科技",
+      "en": "Biotechnology",
+      "c": 1.69,
+      "tv": 2952783595.0,
+      "leader": {
+        "c": "01548",
+        "zh": "金斯瑞生物科技",
+        "en": "GENSCRIPT B-1K",
+        "tv": 1144508197.0
+      }
+    },
+    {
+      "zh": "數據儲存概念",
+      "en": "Data storage concept",
+      "c": 6.26,
+      "tv": 2684100648.0,
+      "leader": {
+        "c": "07747",
+        "zh": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
+        "en": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
+        "tv": 269325189.0
+      }
+    },
+    {
+      "zh": "CRO",
+      "en": "CRO",
+      "c": 2.28,
+      "tv": 2176508436.0,
+      "leader": {
+        "c": "01548",
+        "zh": "金斯瑞生物科技",
+        "en": "GENSCRIPT B-1K",
+        "tv": 1144508197.0
+      }
+    },
+    {
+      "zh": "穩定幣概念股",
+      "en": "Stablecoin Stocks",
+      "c": 0.97,
+      "tv": 2071494004.0,
+      "leader": {
+        "c": "06682",
+        "zh": "範式智能",
+        "en": "PHANCY",
+        "tv": 24619586.0
+      }
+    },
+    {
+      "zh": "近期IPO",
+      "en": "Recent IPOs",
+      "c": 2.68,
+      "tv": 2056224415.0,
+      "leader": {
+        "c": "06675",
+        "zh": "SENASIC",
+        "en": "SENASIC",
+        "tv": 27281680.0
+      }
+    },
+    {
+      "zh": "昨日升幅榜",
+      "en": "Top Gainers Yesterday",
+      "c": 4.51,
+      "tv": 2026548963.0,
+      "leader": {
+        "c": "01751",
+        "zh": "智算能建",
+        "en": "AI ENERGY ENG",
+        "tv": 1736740.0
+      }
+    },
+    {
+      "zh": "碳中和",
+      "en": "Carbon Neutral",
+      "c": 0.71,
+      "tv": 1662507799.0,
+      "leader": {
+        "c": "01164",
+        "zh": "中廣核礦業",
+        "en": "CGN MINING",
+        "tv": 38548525.0
+      }
+    },
+    {
+      "zh": "PCB概念",
+      "en": "PCB concept",
+      "c": 3.61,
+      "tv": 1532332027.0,
+      "leader": {
+        "c": "00148",
+        "zh": "建滔集團",
+        "en": "KINGBOARD HLDG",
+        "tv": 230308767.0
+      }
+    },
+    {
+      "zh": "有色金屬",
+      "en": "Nonferrous Metals",
+      "c": 1.11,
+      "tv": 1522103544.0,
+      "leader": {
+        "c": "06680",
+        "zh": "金力永磁",
+        "en": "JLMAG",
+        "tv": 9130633.0
+      }
     }
   ],
   "us3": {
