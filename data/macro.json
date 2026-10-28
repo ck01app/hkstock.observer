@@ -6,33 +6,33 @@
   },
   "us10": {
     "v": 5.0,
-    "c": 0.8
+    "c": 0.0
   },
-  "usdhkd": 7.8448,
-  "usdcnh": 6.6681,
+  "usdhkd": 7.8445,
+  "usdcnh": 6.6675,
   "gold": {
-    "v": 4035.3,
-    "c": -0.1
+    "v": 4075.8,
+    "c": 0.9
   },
   "brent": {
-    "v": 109.96,
-    "c": -5.1
+    "v": 109.84,
+    "c": -5.2
   },
   "vix": {
-    "v": 17.8,
-    "c": -3.2
+    "v": 17.52,
+    "c": -4.7
   },
   "dxy": {
-    "v": 102.18,
-    "c": 0.2
+    "v": 102.36,
+    "c": 0.4
   },
   "short": 22.0,
   "sbT": -16.7,
   "sbY": 398.3,
   "perf": {
     "HSI": {
-      "m1": -7.2,
-      "m3": -8.6,
+      "m1": -6.9,
+      "m3": -7.7,
       "ytd": -12.5
     },
     "HSTECH": {
@@ -48,184 +48,28 @@
   },
   "sectors": [
     {
-      "zh": "中國國有企業",
-      "en": "Chinese SOEs",
-      "c": 0.59,
-      "tv": 30597682046.0,
-      "leader": {
-        "c": "03329",
-        "zh": "交銀國際",
-        "en": "BOCOM INTL",
-        "tv": 7100276.0
-      }
+      "zh": "資訊科技",
+      "en": "Info Tech",
+      "w": 25,
+      "c": 1.8
     },
     {
-      "zh": "高股息",
-      "en": "High Dividends",
-      "c": 0.83,
-      "tv": 17819935517.0,
-      "leader": {
-        "c": "01888",
-        "zh": "建滔積層板",
-        "en": "KB LAMINATES",
-        "tv": 1562289937.0
-      }
+      "zh": "金融業",
+      "en": "Financials",
+      "w": 28,
+      "c": -0.4
     },
     {
-      "zh": "AI相關新股",
-      "en": "AI-related newly listed stocks",
-      "c": 1.46,
-      "tv": 10983511555.0,
-      "leader": {
-        "c": "02513",
-        "zh": "智譜",
-        "en": "Z.AI",
-        "tv": 5107560979.0
-      }
+      "zh": "能源",
+      "en": "Energy",
+      "w": 6,
+      "c": 0.6
     },
     {
-      "zh": "中國大陸銀行",
-      "en": "China Mainland Banks",
-      "c": 1.01,
-      "tv": 8356367943.0,
-      "leader": {
-        "c": "01216",
-        "zh": "中原銀行",
-        "en": "ZYBANK",
-        "tv": 116425.0
-      }
-    },
-    {
-      "zh": "碳中和",
-      "en": "Carbon Neutral",
-      "c": 0.49,
-      "tv": 7286451691.0,
-      "leader": {
-        "c": "00189",
-        "zh": "東岳集團",
-        "en": "DONGYUE GROUP",
-        "tv": 131594204.0
-      }
-    },
-    {
-      "zh": "有色金屬",
-      "en": "Nonferrous Metals",
-      "c": 0.78,
-      "tv": 4979957719.0,
-      "leader": {
-        "c": "02245",
-        "zh": "力勤資源",
-        "en": "LYGEND RESOURCE",
-        "tv": 60816832.0
-      }
-    },
-    {
-      "zh": "數據儲存概念",
-      "en": "Data storage concept",
-      "c": 1.48,
-      "tv": 3912496261.0,
-      "leader": {
-        "c": "07709",
-        "zh": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "en": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "tv": 2704602991.0
-      }
-    },
-    {
-      "zh": "5G",
-      "en": "5G",
-      "c": 1.02,
-      "tv": 3766337657.0,
-      "leader": {
-        "c": "01300",
-        "zh": "俊知集團",
-        "en": "TRIGIANT",
-        "tv": 13601800.0
-      }
-    },
-    {
-      "zh": "世界盃概念股",
-      "en": "World Cup concept stocks",
-      "c": 0.44,
-      "tv": 3628080321.0,
-      "leader": {
-        "c": "00008",
-        "zh": "電訊盈科",
-        "en": "PCCW",
-        "tv": 35828900.0
-      }
-    },
-    {
-      "zh": "大灣區",
-      "en": "Greater Bay Area",
-      "c": 0.2,
-      "tv": 3051324788.0,
-      "leader": {
-        "c": "03883",
-        "zh": "中國奧園",
-        "en": "CHINA AOYUAN",
-        "tv": 51677.0
-      }
-    },
-    {
-      "zh": "銅礦概念股",
-      "en": "Copper mining stocks",
-      "c": 0.61,
-      "tv": 2451228404.0,
-      "leader": {
-        "c": "03993",
-        "zh": "洛陽鉬業",
-        "en": "CMOC",
-        "tv": 522197203.0
-      }
-    },
-    {
-      "zh": "黃金",
-      "en": "Gold",
-      "c": 0.2,
-      "tv": 2427911720.0,
-      "leader": {
-        "c": "02489",
-        "zh": "集海黃金",
-        "en": "PERSISTENCEGOLD",
-        "tv": 39475.0
-      }
-    },
-    {
-      "zh": "功率半導體",
-      "en": "Power semiconductor",
-      "c": 0.18,
-      "tv": 2030651757.0,
-      "leader": {
-        "c": "00522",
-        "zh": "ASMPT",
-        "en": "ASMPT",
-        "tv": 422895061.0
-      }
-    },
-    {
-      "zh": "阿里生態系統",
-      "en": "Alibaba Ecosystem",
-      "c": 0.2,
-      "tv": 1995976423.0,
-      "leader": {
-        "c": "08279",
-        "zh": "亞博科技控股",
-        "en": "AGTECH HOLDINGS",
-        "tv": 35587181.0
-      }
-    },
-    {
-      "zh": "電信",
-      "en": "Telecommunications",
-      "c": 0.81,
-      "tv": 1815921953.0,
-      "leader": {
-        "c": "00008",
-        "zh": "電訊盈科",
-        "en": "PCCW",
-        "tv": 35828900.0
-      }
+      "zh": "地產建築",
+      "en": "Properties",
+      "w": 8,
+      "c": -0.8
     }
   ],
   "us3": {
@@ -233,8 +77,8 @@
     "c": 0.0
   },
   "us2": {
-    "v": 4.69,
-    "c": 0.9
+    "v": 4.68,
+    "c": -0.2
   },
   "sbDays": 0
 }

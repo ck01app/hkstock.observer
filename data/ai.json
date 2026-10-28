@@ -1,29 +1,27 @@
 {
-  "score": 35,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒生指數收報 23,041.32 點，下跌 0.73%，顯示大市面臨調整壓力。",
-      "市場廣度偏弱，上升 33 家對下跌 61 家，反映下跌個股佔多數。",
-      "大市成交額達 178.3 億港元，配合指數下跌，顯示出貨迹象明顯。",
-      "北水淨流出 17 億港元，資金流向顯示市場避險情緒升溫，短期流動性收緊。",
-      "指數回調或令估值吸引力增加，但短期技術面偏弱，需留意支撐位。",
-      "期指與期權市場或波動加大，投資者可考慮對沖策略以管理下行風險。"
+      "恒生指數收報 23,041.32 點，微升 0.00%，市場交投平靜。",
+      "市場廣度顯示 0 家上升、95 家平盤、0 家下跌，整體走勢極為持平。",
+      "大市成交額僅為 5 億港元，反映市場交投淡靜，缺乏動力。",
+      "北水今日淨流出 17 億港元，顯示內地資金對後市持謹慎態度。",
+      "指數窄幅波動且無方向性，投資者宜留意外部風險與即將到來的政策動向。"
     ],
     "en": [
-      "Hang Seng Index closed at 23,041.32, down 0.73%, showing market adjustment pressure.",
-      "Market breadth was weak, with 33 gainers versus 61 decliners, reflecting broad-based decline.",
-      "Turnover reached HK$178.3B, accompanying the index drop, showing clear distribution signs.",
-      "Southbound net outflow was HK$1.7B, capital flows show rising risk aversion and tightening liquidity.",
-      "The pullback may improve valuation appeal, but short-term technicals remain weak, watch support.",
-      "Futures and options volatility may rise, investors could consider hedging to manage downside risk."
+      "HSI closed flat at 23,041.32, with zero directional momentum today.",
+      "Breadth showed 0 up, 95 flat, and 0 down, indicating market stagnation.",
+      "Turnover was thin at HK$5 billion, reflecting low investor appetite today.",
+      "Southbound capital saw a net outflow of HK$1.7 billion, signaling caution.",
+      "Flat index and light volume suggest caution, with investors watching risks."
     ]
   },
   "reports": [
     {
-      "zhT": "指數回調，技術面偏弱",
-      "enT": "Index Pullback, Weak Technicals",
-      "zhA": "恒生指數下跌 0.73% 至 23,041.32 點，市場廣度偏弱，上升 33 家對下跌 61 家。短期技術指標顯示大市面臨調整，投資者可留意支撐位。",
-      "enA": "Hang Seng Index fell 0.73% to 23,041.32, with weak market breadth of 33 gainers vs 61 decliners. Short-term technical indicators suggest market adjustment, investors should watch support levels.",
+      "zhT": "指數平盤，技術面呈中性",
+      "enT": "Index closes flat, technicals remain neutral",
+      "zhA": "恒生指數收報 23,041.32 點，微升 0.00%，呈平盤格局。市場廣度極為持平，0 家上升、95 家平盤、0 家下跌，顯示整體股份無明显方向。技術指標處於中性區間，短線或維持窄幅震盪。",
+      "enA": "The Hang S Index closed flat at 23,041.32, up 0.00%, showing a neutral stance. Market breadth was extremely flat with 0 up, 95 flat, and 0 down, indicating no clear direction. Technical indicators remain neutral, suggesting narrow range-bound trading in the near term.",
       "tags": {
         "zh": [
           "技術面",
@@ -34,17 +32,17 @@
           "HSI"
         ]
       },
-      "sent": "caut",
-      "date": "2026-10-27",
+      "sent": "neutral",
+      "date": "2026-10-28",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 68,
-      "read": 5
+      "read": 6
     },
     {
-      "zhT": "北水淨流出，避險情緒升溫",
-      "enT": "Southbound Net Outflow, Rising Risk Aversion",
-      "zhA": "北水淨流出 17 億港元，大市成交額達 178.3 億港元。資金流向顯示市場避險情緒升溫，短期流動性可能收緊，對大市構成壓力。",
-      "enA": "Southbound net outflow was HK$1.7B, with turnover at HK$178.3B. Capital flows show rising risk aversion, which may tighten short-term liquidity and pressure the market.",
+      "zhT": "北水淨流出，資金面偏謹慎",
+      "enT": "Southbound net outflow signals cautious sentiment",
+      "zhA": "北水今日淨流出 17 億港元，顯示內地資金對港股後市持謹慎態度。大市成交額僅為 5 億港元，反映市場交投淡靜，缺乏新增資金流入。資金流向偏淡，短線或繼續限制市場反彈空間。",
+      "enA": "Southbound capital recorded a net outflow of HK$1.7 billion today, showing caution among mainland investors. Market turnover was light at HK$5 billion, reflecting low investor participation and lack of fresh inflows. The capital flow trend remains cautious, which may limit upside potential in the short term.",
       "tags": {
         "zh": [
           "北水",
@@ -56,16 +54,16 @@
         ]
       },
       "sent": "caut",
-      "date": "2026-10-27",
+      "date": "2026-10-28",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 65,
-      "read": 5
+      "conf": 66,
+      "read": 4
     },
     {
-      "zhT": "期權波動加劇，估值吸引力增加",
-      "enT": "Options Volatility Rising, Valuation Attractiveness Improving",
-      "zhA": "指數回調或令估值吸引力增加，但期指與期權市場波動可能加大。投資者可考慮對沖策略以管理下行風險，同時关注超賣反彈機會。",
-      "enA": "The index pullback may improve valuation appeal, but futures and options volatility could rise. Investors might consider hedging to manage downside risk while looking for oversold rebound opportunities.",
+      "zhT": "波動偏低，估值與期權結構平穩",
+      "enT": "Low volatility, valuation and options structure stable",
+      "zhA": "指數窄幅波动且成交清淡，顯示市場預期趋于保守，期權市場波動率偏低。估值方面，恒生指數處於歷史均值附近，缺乏明显低估或高估信號。整體結構平穩，投資者宜等待突破性消息指引。",
+      "enA": "The index fluctuated narrowly with light turnover, showing conservative market expectations and low option volatility. Valuation-wise, the Hang S Index trades near its historical average, offering no clear cheap or expensive signals. The overall structure remains stable, with investors waiting for breakout catalysts.",
       "tags": {
         "zh": [
           "期權",
@@ -77,10 +75,10 @@
         ]
       },
       "sent": "neutral",
-      "date": "2026-10-27",
+      "date": "2026-10-28",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 70,
-      "read": 4
+      "conf": 67,
+      "read": 6
     }
   ]
 }
