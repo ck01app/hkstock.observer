@@ -2,47 +2,47 @@
   "score": 45,
   "lines": {
     "zh": [
-      "恒生指數微升0.06%收於23,055.45點，大市整體表現平淡。",
-      "市場廣度偏弱，上升個股32家，下跌個股60家，跌多於升。",
-      "北水今日淨流出17億港元，大市成交額為1148億港元。",
-      "指數微升但多數個股下跌，顯示市場面臨估值調整與避險風險。",
-      "期權市場缺乏指引，短线大市或維持震盪，需留意波動風險。"
+      "恆生指數收報23,095.49點，微升0.24%，表現疲弱。",
+      "市場廣度不佳，35家上漲對56家下跌，個股跌多漲少。",
+      "北水今日淨流出1.7億港元，資金離場跡象明顯，利淡後市。",
+      "大市成交額為136.9億港元，惟無明顯估值催化因子。",
+      "指數微升但結構不健康，短線或面臨震盪風險，宜保持警惕。"
     ],
     "en": [
-      "HSI closed 0.06% higher at 23,055.45, reflecting a flat overall market performance.",
-      "Market breadth was weak, with 32 advancing stocks versus 60 declining ones.",
-      "Southbound capital saw a net outflow of HK$1.7B, with market turnover at HK$114.8B.",
-      "The index rose slightly but most stocks fell, indicating valuation adjustments and rising risk-off pressure.",
-      "Options market lacks guidance, and the market may remain volatile in the short term."
+      "HSI closed at 23,095.49, a marginal gain of 0.24%, showing weak momentum.",
+      "Market breadth was negative with 35 stocks rising versus 56 declining, reflecting broad selling pressure.",
+      "Southbound investors netted out HK$1.7 billion, indicating capital repatriation and a cautious stance.",
+      "Turnover stood at HK$136.9 billion, suggesting moderate liquidity but lacking valuation drivers.",
+      "The index rose but market structure remains fragile, posing short-term correction risks for options traders."
     ]
   },
   "reports": [
     {
-      "zhT": "指數微升 市道平淡",
-      "enT": "Index Marginal Gain, Flat Market",
-      "zhA": "恒生指數收報23,055.45點，微升0.06%。市場廣度偏弱，上升32家對下跌60家，大市缺乏明顯上升動力，技術面觀望氣氛濃厚。",
-      "enA": "HSI closed at 23,055.45, up 0.06%. Market breadth was weak with 32 gainers against 60 losers, indicating a lack of upward momentum and a cautious technical stance.",
+      "zhT": "指數微升但結構偏弱",
+      "enT": "Index Rises but Structure Weak",
+      "zhA": "恆生指數收報23,095.49點，升幅0.24%。然而，市場廣度不佳，下跌個股多於上漲個股，顯示指數上揚缺乏個股層面的支撐，技術面偏弱。",
+      "enA": "The Hang Seng Index closed at 23,095.49, gaining 0.24%. However, market breadth was negative with more decliners than advancers, indicating the index rise lacks broad-based stock support, suggesting technical weakness.",
       "tags": {
         "zh": [
-          "指數",
-          "技術走勢"
+          "技術面",
+          "市場廣度"
         ],
         "en": [
-          "Index",
-          "Technicals"
+          "Technicals",
+          "Breadth"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-10-28",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 68,
       "read": 6
     },
     {
-      "zhT": "北水流出 成交轉淡",
-      "enT": "Southbound Outflow, Turnover Moderates",
-      "zhA": "北水今日淨流出1.7億港元，大市成交額為1148億港元。資金外流配合跌多於升的格局，反映市場資金面偏保守。",
-      "enA": "Southbound net outflow stood at HK$1.7 billion today, with market turnover at HK$114.8 billion. Capital outflow alongside a broad decline reflects a conservative stance on liquidity.",
+      "zhT": "北水淨流出 資金態度謹慎",
+      "enT": "Southbound Outflow Signals Caution",
+      "zhA": "北向資金今日淨流出1.7億港元，顯示內地投資者對港股短線走勢持觀望或避險態度。這可能限制指數進一步上行空間，需關注後續資金流向。",
+      "enA": "Southbound investors recorded a net outflow of HK$1.7 billion, reflecting a cautious or risk-off stance toward Hong Kong stocks. This capital withdrawal may cap further index upside and warrants monitoring of future flow trends.",
       "tags": {
         "zh": [
           "資金流向",
@@ -60,21 +60,21 @@
       "read": 4
     },
     {
-      "zhT": "期權乏向 估值受壓",
-      "enT": "Lack of Options Direction, Valuation Under Pressure",
-      "zhA": "在跌多於升的背景下，個股估值面臨調整壓力。期權市場未見明確方向，短線波動風險仍需警惕。",
-      "enA": "Against a backdrop of broad declines, individual stock valuations face adjustment pressure. The options market shows no clear direction, and short-term volatility risks remain.",
+      "zhT": "成交量能中性 估值缺乏催化",
+      "enT": "Moderate Turnover and Valuation Stagnation",
+      "zhA": "大市成交額為136.9億港元，交投活躍度中性。在缺乏重大估值催化因子下，指數短線或維持震盪，期權市場可能波動有限。",
+      "enA": "Market turnover was HK$136.9 billion, indicating moderate trading activity. Without strong valuation catalysts, the index is likely to remain range-bound in the near term, implying limited volatility for options.",
       "tags": {
         "zh": [
-          "期權",
-          "估值"
+          "估值",
+          "期權"
         ],
         "en": [
-          "Options",
-          "Valuation"
+          "Valuation",
+          "Options"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-10-28",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 67,
