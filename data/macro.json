@@ -11,8 +11,8 @@
   "usdhkd": 7.8445,
   "usdcnh": 6.6675,
   "gold": {
-    "v": 4056.4,
-    "c": -0.4
+    "v": 4049.7,
+    "c": -0.6
   },
   "brent": {
     "v": 110.89,
@@ -23,7 +23,7 @@
     "c": -4.7
   },
   "dxy": {
-    "v": 102.43,
+    "v": 102.42,
     "c": 0.1
   },
   "short": 17.0,
@@ -31,200 +31,200 @@
   "sbY": 398.3,
   "perf": {
     "HSI": {
-      "m1": -6.5,
-      "m3": -7.3,
-      "ytd": -12.1
+      "m1": -6.9,
+      "m3": -7.6,
+      "ytd": -12.5
     },
     "HSTECH": {
-      "m1": -11.3,
-      "m3": -16.4,
-      "ytd": -32.6
+      "m1": -11.8,
+      "m3": -16.9,
+      "ytd": -32.9
     },
     "HSCEI": {
-      "m1": -5.6,
-      "m3": -5.6,
-      "ytd": -14.9
+      "m1": -6.0,
+      "m3": -6.0,
+      "ytd": -15.2
     }
   },
   "sectors": [
     {
       "zh": "人工智能",
       "en": "Artificial Intelligence",
-      "c": 1.92,
-      "tv": 25294007908.0,
+      "c": 1.52,
+      "tv": 30201264651.0,
       "leader": {
-        "c": "06106",
-        "zh": "仙工智能",
-        "en": "SEER TECH",
-        "tv": 62188430.0
-      }
-    },
-    {
-      "zh": "AI應用概念股",
-      "en": "AI applications stocks",
-      "c": 1.37,
-      "tv": 15170692619.0,
-      "leader": {
-        "c": "06651",
-        "zh": "五一視界",
-        "en": "51WORLD",
-        "tv": 440132780.0
+        "c": "01304",
+        "zh": "FORTIOR",
+        "en": "FORTIOR",
+        "tv": 92823660.0
       }
     },
     {
       "zh": "AI相關新股",
       "en": "AI-related newly listed stocks",
-      "c": 5.38,
-      "tv": 7452038495.0,
+      "c": 5.64,
+      "tv": 8940080155.0,
       "leader": {
-        "c": "06651",
-        "zh": "五一視界",
-        "en": "51WORLD",
-        "tv": 440132780.0
+        "c": "00068",
+        "zh": "MANYCORE TECH",
+        "en": "MANYCORE TECH",
+        "tv": 477548558.0
       }
     },
     {
       "zh": "手機產業鏈",
       "en": "Mobile phone industrial chain",
-      "c": 3.36,
-      "tv": 7024944511.0,
+      "c": 3.19,
+      "tv": 8627113290.0,
       "leader": {
         "c": "02018",
         "zh": "瑞聲科技",
         "en": "AAC TECH",
-        "tv": 240801705.0
+        "tv": 272540405.0
       }
     },
     {
       "zh": "創新藥",
       "en": "Innovative drug",
-      "c": 3.51,
-      "tv": 6443501107.0,
+      "c": 3.58,
+      "tv": 7791168527.0,
       "leader": {
         "c": "01276",
         "zh": "恒瑞醫藥",
         "en": "HENGRUI PHARMA",
-        "tv": 505593247.0
+        "tv": 565318027.0
       }
     },
     {
       "zh": "光學通訊",
       "en": "Optical Communications",
-      "c": 7.03,
-      "tv": 5995709833.0,
+      "c": 7.46,
+      "tv": 7169220527.0,
       "leader": {
-        "c": "09856",
-        "zh": "納真科技",
-        "en": "LIGENT",
-        "tv": 27459141.0
+        "c": "01729",
+        "zh": "匯聚科技",
+        "en": "TIME INTERCON",
+        "tv": 189692256.0
       }
     },
     {
       "zh": "半導體",
       "en": "Semiconductors",
-      "c": 5.35,
-      "tv": 5397827018.0,
+      "c": 6.2,
+      "tv": 6851877475.0,
       "leader": {
         "c": "03223",
         "zh": "君正股份",
         "en": "INGENIC",
-        "tv": 121826780.0
+        "tv": 163795175.0
       }
     },
     {
       "zh": "生物科技",
       "en": "Biotechnology",
-      "c": 2.95,
-      "tv": 4379153442.0,
+      "c": 2.81,
+      "tv": 5345912863.0,
       "leader": {
         "c": "01548",
         "zh": "金斯瑞生物科技",
         "en": "GENSCRIPT B-1K",
-        "tv": 1450042907.0
+        "tv": 1804685271.0
       }
     },
     {
       "zh": "穩定幣概念股",
       "en": "Stablecoin Stocks",
-      "c": 2.03,
-      "tv": 4202944406.0,
+      "c": 2.05,
+      "tv": 4966744031.0,
       "leader": {
-        "c": "06682",
-        "zh": "範式智能",
-        "en": "PHANCY",
-        "tv": 49629654.0
+        "c": "02888",
+        "zh": "渣打集團",
+        "en": "STANCHART",
+        "tv": 360341562.0
       }
     },
     {
       "zh": "數據儲存概念",
       "en": "Data storage concept",
-      "c": 8.1,
-      "tv": 4190440546.0,
+      "c": 9.51,
+      "tv": 4913241200.0,
       "leader": {
         "c": "07709",
         "zh": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
         "en": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "tv": 2860729351.0
-      }
-    },
-    {
-      "zh": "昨日升幅榜",
-      "en": "Top Gainers Yesterday",
-      "c": 6.66,
-      "tv": 3218099792.0,
-      "leader": {
-        "c": "07709",
-        "zh": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "en": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "tv": 2860729351.0
-      }
-    },
-    {
-      "zh": "近期IPO",
-      "en": "Recent IPOs",
-      "c": 5.09,
-      "tv": 3158379995.0,
-      "leader": {
-        "c": "06675",
-        "zh": "SENASIC",
-        "en": "SENASIC",
-        "tv": 86821614.0
+        "tv": 3233162583.0
       }
     },
     {
       "zh": "CRO",
       "en": "CRO",
-      "c": 3.75,
-      "tv": 3050761301.0,
+      "c": 3.7,
+      "tv": 3842772782.0,
       "leader": {
         "c": "01548",
         "zh": "金斯瑞生物科技",
         "en": "GENSCRIPT B-1K",
-        "tv": 1450042907.0
+        "tv": 1804685271.0
+      }
+    },
+    {
+      "zh": "近期IPO",
+      "en": "Recent IPOs",
+      "c": 5.27,
+      "tv": 3735298947.0,
+      "leader": {
+        "c": "06675",
+        "zh": "SENASIC",
+        "en": "SENASIC",
+        "tv": 104485340.0
+      }
+    },
+    {
+      "zh": "昨日升幅榜",
+      "en": "Top Gainers Yesterday",
+      "c": 6.49,
+      "tv": 3616569288.0,
+      "leader": {
+        "c": "07709",
+        "zh": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
+        "en": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
+        "tv": 3233162583.0
       }
     },
     {
       "zh": "Physical AI",
       "en": "Physical AI",
-      "c": 6.29,
-      "tv": 2513214218.0,
+      "c": 5.46,
+      "tv": 3209149874.0,
       "leader": {
         "c": "06675",
         "zh": "SENASIC",
         "en": "SENASIC",
-        "tv": 86821614.0
+        "tv": 104485340.0
+      }
+    },
+    {
+      "zh": "液冷",
+      "en": "Liquid cooling",
+      "c": 2.57,
+      "tv": 2947053696.0,
+      "leader": {
+        "c": "02018",
+        "zh": "瑞聲科技",
+        "en": "AAC TECH",
+        "tv": 272540405.0
       }
     },
     {
       "zh": "PCB概念",
       "en": "PCB concept",
-      "c": 6.04,
-      "tv": 2420193750.0,
+      "c": 6.25,
+      "tv": 2898812468.0,
       "leader": {
         "c": "01377",
         "zh": "鼎泰高科",
         "en": "DTECH",
-        "tv": 20233490.0
+        "tv": 22626290.0
       }
     }
   ],

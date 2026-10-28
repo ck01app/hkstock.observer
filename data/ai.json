@@ -2,47 +2,47 @@
   "score": 45,
   "lines": {
     "zh": [
-      "恒生指數收報 23,140.64 點，升跌 +0.43%，顯示大市略呈企稳迹象。",
-      "市場廣度偏弱，下跌 53 家多於上升 41 家，反映個股表現分化且下行壓力仍在。",
-      "北水淨流出 17 億港元，顯示資金流動性偏緊，市場謹慎情绪仍在升溫。",
-      "大市成交額達 980 億港元，交投活躍但審慎情绪升温，估值修复動能有限。",
-      "技術面臨關鍵阻力位，短线操作宜保持谨慎，密切留意期指結算及外圍市場波動。"
+      "恒生指數微升0.06%收於23,055.45點，大市整體表現平淡。",
+      "市場廣度偏弱，上升個股32家，下跌個股60家，跌多於升。",
+      "北水今日淨流出17億港元，大市成交額為1148億港元。",
+      "指數微升但多數個股下跌，顯示市場面臨估值調整與避險風險。",
+      "期權市場缺乏指引，短线大市或維持震盪，需留意波動風險。"
     ],
     "en": [
-      "HSI closed at 23,140.64, up +0.43%, showing a mild stabilization.",
-      "Breadth was negative with 53 decliners vs 41 advancers.",
-      "Southbound net outflow reached HK$1.7B, tightening liquidity.",
-      "Turnover reached HK$98.0B, indicating active but cautious trading.",
-      "Technical resistance looms, warranting cautious positioning."
+      "HSI closed 0.06% higher at 23,055.45, reflecting a flat overall market performance.",
+      "Market breadth was weak, with 32 advancing stocks versus 60 declining ones.",
+      "Southbound capital saw a net outflow of HK$1.7B, with market turnover at HK$114.8B.",
+      "The index rose slightly but most stocks fell, indicating valuation adjustments and rising risk-off pressure.",
+      "Options market lacks guidance, and the market may remain volatile in the short term."
     ]
   },
   "reports": [
     {
-      "zhT": "指數微升但阻力仍在",
-      "enT": "Index Stabilizes But Resistance Remains",
-      "zhA": "恒生指數收報 23,140.64 點，升跌 +0.43%，大市成交額達 980 億港元。技術面上，指數面臨關鍵阻力位，短线走势仍需量能配合以突破盤整。",
-      "enA": "HSI closed at 23,140.64, up +0.43%, with turnover at HK$98.0B. Technically, the index faces key resistance, and a breakout will require sustained volume support.",
+      "zhT": "指數微升 市道平淡",
+      "enT": "Index Marginal Gain, Flat Market",
+      "zhA": "恒生指數收報23,055.45點，微升0.06%。市場廣度偏弱，上升32家對下跌60家，大市缺乏明顯上升動力，技術面觀望氣氛濃厚。",
+      "enA": "HSI closed at 23,055.45, up 0.06%. Market breadth was weak with 32 gainers against 60 losers, indicating a lack of upward momentum and a cautious technical stance.",
       "tags": {
         "zh": [
-          "技術走勢",
-          "恒生指數"
+          "指數",
+          "技術走勢"
         ],
         "en": [
-          "Technicals",
-          "HSI"
+          "Index",
+          "Technicals"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-10-28",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 68,
       "read": 6
     },
     {
-      "zhT": "北水淨流出 資金面偏謹慎",
-      "enT": "Southbound Outflow Heightens Market Caution",
-      "zhA": "北水今日淨流出 17 億港元，顯示內地資金對後市走向持審慎態度。市場廣度偏弱，下跌家數多於上升家數，反映個股抛壓仍在，資金面流動性收緊。",
-      "enA": "Southbound net outflow stood at HK$1.7B, reflecting cautious sentiment from mainland investors. Combined with negative market breadth (53 downs vs 41 ups), the capital outflow suggests ongoing selling pressure and tighter liquidity.",
+      "zhT": "北水流出 成交轉淡",
+      "enT": "Southbound Outflow, Turnover Moderates",
+      "zhA": "北水今日淨流出1.7億港元，大市成交額為1148億港元。資金外流配合跌多於升的格局，反映市場資金面偏保守。",
+      "enA": "Southbound net outflow stood at HK$1.7 billion today, with market turnover at HK$114.8 billion. Capital outflow alongside a broad decline reflects a conservative stance on liquidity.",
       "tags": {
         "zh": [
           "資金流向",
@@ -60,18 +60,18 @@
       "read": 4
     },
     {
-      "zhT": "估值修复進行中 短期波動风险仍存",
-      "enT": "Valuation Recovery Underway Amid Volatility Risk",
-      "zhA": "大市成交活躍但估值修复動能仍顯有限，市場面臨期指結算及外圍波動的潜在風險。短线操作宜控制倉位，等待更明確的信號再作布局。",
-      "enA": "While trading remains active, valuation recovery momentum is limited by potential volatility from option expiry and global markets. Investors should maintain flexible positions and wait for clearer signals before deploying fresh capital.",
+      "zhT": "期權乏向 估值受壓",
+      "enT": "Lack of Options Direction, Valuation Under Pressure",
+      "zhA": "在跌多於升的背景下，個股估值面臨調整壓力。期權市場未見明確方向，短線波動風險仍需警惕。",
+      "enA": "Against a backdrop of broad declines, individual stock valuations face adjustment pressure. The options market shows no clear direction, and short-term volatility risks remain.",
       "tags": {
         "zh": [
-          "估值",
-          "期權與風險"
+          "期權",
+          "估值"
         ],
         "en": [
-          "Valuation",
-          "Options & Risk"
+          "Options",
+          "Valuation"
         ]
       },
       "sent": "caut",
