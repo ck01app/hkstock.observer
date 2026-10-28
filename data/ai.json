@@ -2,29 +2,29 @@
   "score": 45,
   "lines": {
     "zh": [
-      "恆生指數收報23,095.49點，微升0.24%，表現疲弱。",
-      "市場廣度不佳，35家上漲對56家下跌，個股跌多漲少。",
-      "北水今日淨流出1.7億港元，資金離場跡象明顯，利淡後市。",
-      "大市成交額為136.9億港元，惟無明顯估值催化因子。",
-      "指數微升但結構不健康，短線或面臨震盪風險，宜保持警惕。"
+      "恒生指數小幅收高0.30%，報收於23,110.88點，震盪中略有企稳。",
+      "市場廣度表现不佳，上漲家數39家不及下跌的54家，分化明顯。",
+      "北向資金（北水）今日淨流出1.7億港元，顯示外圍或內地資金呈谨慎态度。",
+      "大市總成交額為1,588億港元，交投活躍但市場情绪略顯保守。",
+      "指數上扬但個股跌多涨少，需警惕大盤股拉指数带来的结构性虚假繁榮風險。"
     ],
     "en": [
-      "HSI closed at 23,095.49, a marginal gain of 0.24%, showing weak momentum.",
-      "Market breadth was negative with 35 stocks rising versus 56 declining, reflecting broad selling pressure.",
-      "Southbound investors netted out HK$1.7 billion, indicating capital repatriation and a cautious stance.",
-      "Turnover stood at HK$136.9 billion, suggesting moderate liquidity but lacking valuation drivers.",
-      "The index rose but market structure remains fragile, posing short-term correction risks for options traders."
+      "HSI closed 0.30% higher at 23,110.88, showing mild stabilization.",
+      "Market breadth was negative with 39 gainers vs 54 decliners.",
+      "Southbound net outflow stood at HK$1.7B, signaling cautious capital rotation.",
+      "Turnover reached HK$158.8B, showing active but selective liquidity.",
+      "Index rose while most stocks fell, highlighting structural divergence risks."
     ]
   },
   "reports": [
     {
-      "zhT": "指數微升但結構偏弱",
-      "enT": "Index Rises but Structure Weak",
-      "zhA": "恆生指數收報23,095.49點，升幅0.24%。然而，市場廣度不佳，下跌個股多於上漲個股，顯示指數上揚缺乏個股層面的支撐，技術面偏弱。",
-      "enA": "The Hang Seng Index closed at 23,095.49, gaining 0.24%. However, market breadth was negative with more decliners than advancers, indicating the index rise lacks broad-based stock support, suggesting technical weakness.",
+      "zhT": "指數温和收紅但廣度疲弱",
+      "enT": "Index Closes Higher but Breadth Remains Weak",
+      "zhA": "恒生指數微升0.30%收報23,110.88點。但市場下跌家數多於上升家數，顯示指數上漲動能主要集中在部分權重股。整體市道偏震盪，需警惕結構性風險。",
+      "enA": "The Hang Seng Index rose 0.30% to close at 23,110.88. However, market breadth was negative with more decliners than advancers, suggesting the index climb is driven by select heavyweights. Overall market tone remains cautious amid structural divergence.",
       "tags": {
         "zh": [
-          "技術面",
+          "技術走勢",
           "市場廣度"
         ],
         "en": [
@@ -39,10 +39,10 @@
       "read": 6
     },
     {
-      "zhT": "北水淨流出 資金態度謹慎",
-      "enT": "Southbound Outflow Signals Caution",
-      "zhA": "北向資金今日淨流出1.7億港元，顯示內地投資者對港股短線走勢持觀望或避險態度。這可能限制指數進一步上行空間，需關注後續資金流向。",
-      "enA": "Southbound investors recorded a net outflow of HK$1.7 billion, reflecting a cautious or risk-off stance toward Hong Kong stocks. This capital withdrawal may cap further index upside and warrants monitoring of future flow trends.",
+      "zhT": "北水淨流出1.7億港元",
+      "enT": "Southbound Net Outflow of HK$1.7 Billion",
+      "zhA": "南向交易今日錄得淨流出1.7億港元。這反映內地資金在指數高位時期态度趋於謹慎。市場可能在進行結構性調整或套現操作。",
+      "enA": "Southbound links recorded a net outflow of HK$1.7B today. This shows mainland investors turning cautious at current index levels. Capital may be rotating or taking profits in the near term.",
       "tags": {
         "zh": [
           "資金流向",
@@ -60,18 +60,18 @@
       "read": 4
     },
     {
-      "zhT": "成交量能中性 估值缺乏催化",
-      "enT": "Moderate Turnover and Valuation Stagnation",
-      "zhA": "大市成交額為136.9億港元，交投活躍度中性。在缺乏重大估值催化因子下，指數短線或維持震盪，期權市場可能波動有限。",
-      "enA": "Market turnover was HK$136.9 billion, indicating moderate trading activity. Without strong valuation catalysts, the index is likely to remain range-bound in the near term, implying limited volatility for options.",
+      "zhT": "成交活躍但估值分歧加大",
+      "enT": "Active Turnover but Valuation Divergence Persists",
+      "zhA": "大市成交達1,588億港元，顯示市場流動性仍有支撐。但跌多涨少的格局暗示後市估值分化將加劇。投資者需精選個股，警惕大盤股拉指数的虛假繁榮。",
+      "enA": "Market turnover reached HK$158.8B, indicating underlying liquidity support remains intact. However, the decline-heavy breadth suggests valuation divergence will widen further. Investors should focus on selective stock picking and watch for index inflation plays.",
       "tags": {
         "zh": [
           "估值",
-          "期權"
+          "成交量"
         ],
         "en": [
           "Valuation",
-          "Options"
+          "Turnover"
         ]
       },
       "sent": "neutral",
