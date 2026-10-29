@@ -5,34 +5,34 @@
     "m3": 3.71
   },
   "us10": {
-    "v": 5.0,
-    "c": 0.0
-  },
-  "usdhkd": 7.8445,
-  "usdcnh": 6.6675,
-  "gold": {
-    "v": 4067.4,
+    "v": 4.99,
     "c": -0.2
   },
+  "usdhkd": 7.8451,
+  "usdcnh": 6.6664,
+  "gold": {
+    "v": 4050.2,
+    "c": -0.6
+  },
   "brent": {
-    "v": 111.05,
-    "c": -2.5
+    "v": 110.77,
+    "c": -2.7
   },
   "vix": {
-    "v": 17.33,
-    "c": -1.1
+    "v": 16.91,
+    "c": -3.5
   },
   "dxy": {
-    "v": 102.35,
-    "c": 0.0
+    "v": 102.25,
+    "c": -0.1
   },
   "short": 18.0,
   "sbT": -16.7,
   "sbY": 398.3,
   "perf": {
     "HSI": {
-      "m1": -6.7,
-      "m3": -7.5,
+      "m1": -5.8,
+      "m3": -8.4,
       "ytd": -12.3
     },
     "HSTECH": {
@@ -48,184 +48,28 @@
   },
   "sectors": [
     {
-      "zh": "人工智能",
-      "en": "Artificial Intelligence",
-      "c": 1.76,
-      "tv": 49155298240.0,
-      "leader": {
-        "c": "00068",
-        "zh": "MANYCORE TECH",
-        "en": "MANYCORE TECH",
-        "tv": 775369133.0
-      }
+      "zh": "資訊科技",
+      "en": "Info Tech",
+      "w": 25,
+      "c": 1.8
     },
     {
-      "zh": "手機產業鏈",
-      "en": "Mobile phone industrial chain",
-      "c": 3.33,
-      "tv": 14261109654.0,
-      "leader": {
-        "c": "02018",
-        "zh": "瑞聲科技",
-        "en": "AAC TECH",
-        "tv": 407094716.0
-      }
+      "zh": "金融業",
+      "en": "Financials",
+      "w": 28,
+      "c": -0.4
     },
     {
-      "zh": "創新藥",
-      "en": "Innovative drug",
-      "c": 2.72,
-      "tv": 12554605368.0,
-      "leader": {
-        "c": "01548",
-        "zh": "金斯瑞生物科技",
-        "en": "GENSCRIPT B-1K",
-        "tv": 2283650443.0
-      }
+      "zh": "能源",
+      "en": "Energy",
+      "w": 6,
+      "c": 0.6
     },
     {
-      "zh": "AI相關新股",
-      "en": "AI-related newly listed stocks",
-      "c": 5.53,
-      "tv": 12444176149.0,
-      "leader": {
-        "c": "00068",
-        "zh": "MANYCORE TECH",
-        "en": "MANYCORE TECH",
-        "tv": 775369133.0
-      }
-    },
-    {
-      "zh": "光學通訊",
-      "en": "Optical Communications",
-      "c": 7.8,
-      "tv": 10929475953.0,
-      "leader": {
-        "c": "01729",
-        "zh": "匯聚科技",
-        "en": "TIME INTERCON",
-        "tv": 298435430.0
-      }
-    },
-    {
-      "zh": "半導體",
-      "en": "Semiconductors",
-      "c": 6.45,
-      "tv": 10898600307.0,
-      "leader": {
-        "c": "03223",
-        "zh": "君正股份",
-        "en": "INGENIC",
-        "tv": 203552630.0
-      }
-    },
-    {
-      "zh": "穩定幣概念股",
-      "en": "Stablecoin Stocks",
-      "c": 1.84,
-      "tv": 9475304086.0,
-      "leader": {
-        "c": "02888",
-        "zh": "渣打集團",
-        "en": "STANCHART",
-        "tv": 718439157.0
-      }
-    },
-    {
-      "zh": "生物科技",
-      "en": "Biotechnology",
-      "c": 2.26,
-      "tv": 8524422970.0,
-      "leader": {
-        "c": "01548",
-        "zh": "金斯瑞生物科技",
-        "en": "GENSCRIPT B-1K",
-        "tv": 2283650443.0
-      }
-    },
-    {
-      "zh": "數據儲存概念",
-      "en": "Data storage concept",
-      "c": 9.78,
-      "tv": 6683797873.0,
-      "leader": {
-        "c": "07709",
-        "zh": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "en": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "tv": 4249918449.0
-      }
-    },
-    {
-      "zh": "CRO",
-      "en": "CRO",
-      "c": 3.58,
-      "tv": 6111837937.0,
-      "leader": {
-        "c": "01548",
-        "zh": "金斯瑞生物科技",
-        "en": "GENSCRIPT B-1K",
-        "tv": 2283650443.0
-      }
-    },
-    {
-      "zh": "近期IPO",
-      "en": "Recent IPOs",
-      "c": 5.58,
-      "tv": 5553139636.0,
-      "leader": {
-        "c": "06675",
-        "zh": "SENASIC",
-        "en": "SENASIC",
-        "tv": 154726572.0
-      }
-    },
-    {
-      "zh": "昨日升幅榜",
-      "en": "Top Gainers Yesterday",
-      "c": 6.21,
-      "tv": 5403994767.0,
-      "leader": {
-        "c": "06681",
-        "zh": "腦動極光－Ｂ",
-        "en": "BRAINAURORA-B",
-        "tv": 1060263148.0
-      }
-    },
-    {
-      "zh": "有色金屬",
-      "en": "Nonferrous Metals",
-      "c": 1.97,
-      "tv": 5142841771.0,
-      "leader": {
-        "c": "06680",
-        "zh": "金力永磁",
-        "en": "JLMAG",
-        "tv": 30697218.0
-      }
-    },
-    {
-      "zh": "Physical AI",
-      "en": "Physical AI",
-      "c": 4.64,
-      "tv": 4883368177.0,
-      "leader": {
-        "c": "06675",
-        "zh": "SENASIC",
-        "en": "SENASIC",
-        "tv": 154726572.0
-      }
-    },
-    {
-      "zh": "液冷",
-      "en": "Liquid cooling",
-      "c": 2.94,
-      "tv": 4641857606.0,
-      "leader": {
-        "c": "02050",
-        "zh": "三花智控",
-        "en": "SANHUA",
-        "tv": 435662333.0
-      }
+      "zh": "地產建築",
+      "en": "Properties",
+      "w": 8,
+      "c": -0.8
     }
   ],
   "us3": {
@@ -233,8 +77,8 @@
     "c": 0.0
   },
   "us2": {
-    "v": 4.68,
-    "c": -0.2
+    "v": 4.7,
+    "c": 0.4
   },
   "sbDays": 0
 }
