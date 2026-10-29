@@ -1,80 +1,88 @@
 {
-  "score": 55,
+  "score": 45,
   "lines": {
     "zh": [
-      "恒生指數微跌0.03%收報23,088.14點，高位窄幅震盪，方向選擇临近。",
-      "市場廣度表现分化，上升41家、平盤23家、下跌31家，結構性行情主導大市。",
-      "北水淨流出達1.7B港元，反映資金對高位風險的規避，獲利了結情绪升温。",
-      "大市成交額為16B港元，交投清淡限制了估值修复，市場等待新的催化因素。",
-      "微跌背後期權對沖布局增加，短線波動風險不可忽視，宜保持防守。"
+      "恒生指數收報 23,040.39 點，微跌 0.24%，市場承受輕微下行壓力。",
+      "市場廣度偏淡，上升 33 家對比下跌 59 家，個股表現分歧明顯。",
+      "大市成交額達 HK$66.1B，顯示市場交投保持活躍。",
+      "北水淨流出 HK$1.7B，顯示內地資金對港股短線持保守態度。",
+      "技術面看，大市或在 23,000 點附近尋找支撐，需觀察後續量能變化。",
+      "衍生品市場面臨波動風險，投資者宜合理控制倉位以應對不確定性。"
     ],
     "en": [
-      "HSI closed down 0.03% at 23,088.14, showing narrow high-level consolidation as a directional choice looms.",
-      "Market breadth diverged with 41 up, 23 flat, and 31 down, as structural stock-picking dominated the market.",
-      "Southbound net outflow reached HK$1.7B, reflecting capital avoiding risks at current heights and rising profit-taking sentiment.",
-      "Market turnover stood at HK$16B, with light trading limiting valuation repair as the market waits for new catalysts.",
-      "The mild dip hides increased option hedging layouts, short-term volatility risk cannot be ignored, requiring a defensive stance."
+      "HSI closed at 23,040.39, down 0.24%, showing mild downward pressure on the market.",
+      "Market breadth was weak with 33 advancing stocks vs 59 declining, showing divergent stock performance.",
+      "Market turnover reached HK$66.1B, indicating active trading despite the index pullback.",
+      "Southbound net outflow stood at HK$1.7B, signaling short-term caution from mainland funds.",
+      "Technically, the index may seek support near 23,000, with volume trends key to watch.",
+      "Derivatives market faces volatility risks, advising investors to prudently manage positions."
     ]
   },
   "reports": [
     {
-      "zhT": "指數高位震盪，技術面觀望氣氛濃厚",
-      "enT": "Index consolidates at high levels, technical outlook shows strong caution",
-      "zhA": "恒生指數微跌0.03%收於23,088.14點，呈现高位窄幅震盪格局。雖然市場廣度略显分化（上升41家、平盤23家、下跌31家），但大市成交額缩至16B港元，顯示多空雙方均在觀望，技術面等待突破信號。",
-      "enA": "The Hang Seng Index closed down 0.03% at 23,088.14, showing a narrow consolidation pattern at high levels. Although market breadth diverged slightly (41 up, 23 flat, 31 down), turnover shrank to HK$16B, showing both sides are in a wait-and-see mode, with technicals waiting for breakout signals.",
+      "zhT": "技術走勢與市場廣度偏弱",
+      "enT": "Technical Trends and Weak Market Breadth",
+      "zhA": "恒生指數收報 23,040.39 點，下跌 0.24%。市場廣度偏弱，下跌個股達 59 家，遠多於上升的 33 家，顯示整體動能不足。短線技術支撐位需進一步考驗，投資者宜保持謹慎。",
+      "enA": "HSI closed at 23,040.39, down 0.24%. Market breadth was weak, with 59 declining stocks far outnumbering the 33 advancing ones, indicating insufficient overall momentum. Short-term technical support levels will face further testing, and investors should remain cautious.",
       "tags": {
         "zh": [
           "技術面",
-          "震盪"
+          "市場廣度",
+          "恒生指數"
         ],
         "en": [
           "Technicals",
-          "Consolidation"
+          "Breadth",
+          "HSI"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-10-29",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 71,
       "read": 6
     },
     {
-      "zhT": "北水淨流出1.7B，資金获利了結觀望",
-      "enT": "Southbound outflow of HK$1.7B signals profit-taking",
-      "zhA": "今日北水淨流出達1.7B港元，顯示內地資金南下布局的部分板塊正在進行獲利了結。在指數高位之際，資金流出加劇了市場的觀望心態，短期流動性面臨小幅壓力，需持續監控資金流向。",
-      "enA": "Southbound net outflow reached HK$1.7B today, indicating mainland capital is taking profits from sectors deployed via the Stock Connect. At current index heights, capital outflows intensify market caution, putting mild pressure on short-term local liquidity, and flow monitoring is warranted.",
+      "zhT": "資金流向與北水動態",
+      "enT": "Capital Flows and Southbound Dynamics",
+      "zhA": "南向資金今日淨流出 HK$1.7B，顯示內地投資者對港股短線前景持觀望态度。大市成交額仍有 HK$66.1B，表明市場流動性依然充足，但資金流出或限制後市升幅。",
+      "enA": "Southbound capital recorded a net outflow of HK$1.7B today, reflecting mainland investors' cautious short-term outlook on HK equities. Despite market turnover reaching HK$66.1B, indicating ample liquidity, the capital outflow may limit upward momentum in the near term.",
       "tags": {
         "zh": [
           "北水",
-          "資金流向"
+          "資金流向",
+          "成交額"
         ],
         "en": [
           "Southbound",
-          "Capital Flows"
+          "Flows",
+          "Turnover"
         ]
       },
-      "sent": "bear",
+      "sent": "caut",
       "date": "2026-10-29",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 79,
       "read": 3
     },
     {
-      "zhT": "低成交估值修复受阻，期權防守布局增加",
-      "enT": "Valuation repair stalls on low volume, option hedging rises",
-      "zhA": "大市成交額降至16B港元，低交投量限制了估值的修復空間，市場需要外部催化剂來重啟估值提升。與此同時，期權市場的對沖活動可能正在增加，以應對可能的短線波動，投資者宜保持防守姿態，控制倉位。",
-      "enA": "Market turnover fell to HK$16B, and low trading volume limits the room for valuation repair, requiring external catalysts to restart valuation uplift. Meanwhile, hedging activities in the options market are likely rising to cope with potential short-term volatility, suggesting investors maintain a defensive stance and control position sizes.",
+      "zhT": "估值定位與波動風險",
+      "enT": "Valuation Stance and Volatility Risks",
+      "zhA": "在成交活躍的背景下，港股估值面臨短期獲利回吐的調整壓力。市場廣度偏弱暗示衍生品對沖需求可能上升，投資者應关注期權波動率變化，合理配置資產組合以應對潜在風險。",
+      "enA": "Amid active trading, HK valuations face short-term profit-taking correction pressures. Weak market breadth suggests rising hedging demand in derivatives, and investors should monitor option volatility changes, prudently allocating portfolios to cope with potential risks.",
       "tags": {
         "zh": [
-          "期權",
-          "估值"
+          "估值",
+          "衍生品",
+          "風險"
         ],
         "en": [
+          "Valuation",
           "Options",
-          "Valuation"
+          "Risk"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-10-29",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 70,
