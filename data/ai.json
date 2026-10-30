@@ -2,35 +2,35 @@
   "score": 85,
   "lines": {
     "zh": [
-      "恒生指數收報 23,335.66，單日大升 1.64%，展現強劲的上攻動能。",
-      "市場廣度極為理想，81 隻股份上升、1 隻平盤及 13 隻下跌，顯示升勢具備廣泛支持。",
-      "大市成交額達 HK$107.1 億，反映出市場交投活躍，資金積極參與。",
-      "儘管北水淨流出 HK$1.7B，大盤整體強烈的多頭氣氛與升勢依然穩固。",
-      "強烈的上升廣度配合指數突破，短期技術性風險可控，但需留意外部波動。",
-      "指數創出近期新高，配合低波動稳步上升，暗示整體估值修復行情正逐步深化。"
+      "恒生指數收報 23,383.69 點，單日升幅達 1.85%，展現強劲上攻勢頭。",
+      "市場廣度理想，上升股份達 79 家，遠超下跌的 15 家，買盤廣泛。",
+      "大市成交額達 HK$126.4 億，交投活躍，顯示市場資金參與度高。",
+      "北水今日淨流出 HK$1.7B，可能反映部分資金在高位獲利了結。",
+      "綜合指數上漲與廣泛上升格局，短期市場情绪偏於樂觀。",
+      "儘管大盤上揚，北水流出仍提示投資者留意短期波動與回調風險。"
     ],
     "en": [
-      "Hang Seng Index closed at 23,335.66, rising 1.64% in a single session, demonstrating strong upward momentum.",
-      "Market breadth was highly positive with 81 advancing stocks, 1 flat, and 13 declining, showing broad-based support for the rally.",
-      "Market turnover reached HK$107.1 billion, reflecting active trading and robust capital participation.",
-      "Despite a net southbound outflow of HK$1.7 billion, the overall strong bullish sentiment and trend remain firmly intact.",
-      "Strong upward breadth combined with the index breakout suggests short-term technical risks are manageable, though external volatility should be monitored.",
-      "The index hitting recent highs alongside steady low-volatility gains suggests the overall valuation repair rally is gradually deepening."
+      "Hang Seng Index closed at 23,383.69, rising 1.85% to show strong upward momentum.",
+      "Market breadth was positive with 79 gaining stocks vastly outnumbering 15 decliners, indicating broad-based buying.",
+      "Turnover reached HK$126.4B, reflecting active trading and high market participation.",
+      "Southbound net outflow stood at HK$1.7B, hinting at some profit-taking activity among mainland investors.",
+      "The combination of index gains and wide market strength suggests a generally optimistic short-term sentiment.",
+      "Despite the rally, the southbound outflow warns investors to remain cautious of potential near-term pullback risks."
     ]
   },
   "reports": [
     {
-      "zhT": "技術强势突破，廣度配合佳",
-      "enT": "Technical Strong Breakout with Solid Breadth",
-      "zhA": "恒生指數收報 23,335.66 點，單日大升 1.64%。市場廣度表現極佳，81 隻股份上升、1 隻平盤及 13 隻下跌，顯示升勢獲廣泛市場支持，技術面強勢明顯。",
-      "enA": "The Hang Seng Index closed at 23,335.66, surging 1.64%. Market breadth was highly positive with 81 advancing stocks, 1 flat, and 13 declining, showing broad-based support for the strong technical breakout.",
+      "zhT": "指數強勢突破，廣度配合良好",
+      "enT": "Strong Index Rally Backed by Broad Market Breadth",
+      "zhA": "恒生指數收報 23,383.69 點，升幅達 1.85%，技術面展現強烈反彈勢頭。市場廣度方面，上升股份達 79 家，遠超下跌的 15 家，顯示升勢具有廣泛股份支持，而非單一權重股拉抬。高達 HK$126.4 億的成交額亦反映市場參與度高，有利於後市延續升勢。",
+      "enA": "The Hang Seng Index closed at 23,383.69, rising 1.85% and demonstrating strong technical rebound momentum. Market breadth was highly supportive, with 79 advancing stocks vastly outpacing 15 decliners, indicating a broad-based rally rather than a weight-driven move. The high turnover of HK$126.4B suggests strong market participation, which could sustain the upward momentum in the near term.",
       "tags": {
         "zh": [
-          "走勢",
-          "廣度"
+          "技術走勢",
+          "市場廣度"
         ],
         "en": [
-          "Trend",
+          "Technicals",
           "Breadth"
         ]
       },
@@ -41,39 +41,39 @@
       "read": 5
     },
     {
-      "zhT": "北水小幅流出，成交仍活躍",
-      "enT": "Minor Southbound Outflow with Active Turnover",
-      "zhA": "北水淨流出 HK$1.7B，顯示部分長線資金獲利調節。惟大市成交額達 HK$107.1 億，市場交投依然活躍，整體資金參與度仍高。",
-      "enA": "Southbound net outflow reached HK$1.7 billion, suggesting some long-term capital profit-taking. However, market turnover stood at HK$107.1 billion, indicating active trading and high overall capital engagement.",
+      "zhT": "北水淨流出，高位獲利迹象顯現",
+      "enT": "Southbound Outflow Signals Profit-Taking",
+      "zhA": "儘管大市大幅上扬，北向資金今日錄得淨流出 HK$1.7B。這可能反映內地投資者在指數反彈至高位後，選擇部分板塊進行獲利了結。流出規模並不算巨大，但提示了短期資金面臨一定的分流壓力，投資者需關注後續資金流向的持續性。",
+      "enA": "Despite the market's significant rally, southbound capital recorded a net outflow of HK$1.7B today. This suggests mainland investors may be taking profits in certain sectors following the index rebound. While the outflow scale is moderate, it highlights short-term capital diversion pressure, and investors should monitor the sustainability of subsequent flows.",
       "tags": {
         "zh": [
-          "北水",
-          "成交"
+          "資金流向",
+          "北水"
         ],
         "en": [
-          "Southbound",
-          "Turnover"
+          "Capital Flows",
+          "Southbound"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-10-30",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 65,
       "read": 3
     },
     {
-      "zhT": "估值修复深化，留意波動風險",
-      "enT": "Valuation Repair Deepens, Watch Volatility",
-      "zhA": "指數創近期新高且升勢廣泛，暗示估值修復行情正逐步深化。短期技術性風險可控，但強升後需留意外部市場波動及獲利壓回風險。",
-      "enA": "The index hit recent highs with broad-based gains, suggesting a deepening valuation repair rally. Short-term technical risks remain manageable, but volatility and pullback risks should be watched after the strong surge.",
+      "zhT": "估值修復進行中，波動风险需警惕",
+      "enT": "Valuation Recovery Underway, Volatility Risks Lurk",
+      "zhA": "隨著指數單日大幅上漲近 2% 且廣度良好，市場估值正处于修復階段，吸引低位買盤。然而，大市成交額放大之際北水却呈淨流出 HK$1.7B，這可能暗示部分機構對後市估值上行空間持保留態度。在期權市場未有明確方向前，大幅波動的風險依然存在，投資者宜保持彈性。",
+      "enA": "With the index surging nearly 2% on strong breadth, market valuations are undergoing repair, attracting bargain hunters. However, the southbound net outflow of HK$1.7B amid turnover of HK$126.4B suggests some institutional players remain reserved about further valuation upside. Before options markets show clear directional cues, the risk of significant volatility remains present, and investors should maintain flexibility.",
       "tags": {
         "zh": [
           "估值",
-          "風險"
+          "期權/波動"
         ],
         "en": [
           "Valuation",
-          "Risk"
+          "Volatility"
         ]
       },
       "sent": "caut",
