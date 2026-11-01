@@ -626,6 +626,7 @@ function renderOptions() {
             var wall = walls[w];
             var isA = wall.id === 'A';
             var p = pos(wall.strike);
+           // Wall lines exactly match the bar height (top:0, bottom:0)
             var wallColor = isA ? 'var(--ink)' : 'var(--muted)';
             var wallWidth = isA ? '2px' : '1px'; 
             var wallOpacity = isA ? 0.85 : 0.5;
