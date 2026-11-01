@@ -558,7 +558,7 @@ function applyI18nBadge() {
     }
 }
 
-/* Point 10: options strike wall (rev9: fixed legend layout to prevent overlaps) */
+/* Point 10: options strike wall (rev9: fixed legend layout and wall height) */
 function renderOptions() {
     var card = $('#optCard'); if (!card) return;
     var o = DATA.options;
@@ -605,9 +605,6 @@ function renderOptions() {
         html += '<div style="position:relative;height:auto;overflow:visible">';
         html += '<div style="position:static;margin:0 0 8px;font-size:12px;color:var(--muted);letter-spacing:.4px">' + months[i] + '</div>';
         
-        /* Bar background */
-        html += '<div style="position:relative;height:16px;border-radius:9px;background:' + GRAD + '"></div>';
-        
         /* 1. Collect and sort all walls for this month */
         var walls = [];
         var csA = o['call_strike_' + i + 'a'], csB = o['call_strike_' + i + 'b'];
@@ -621,18 +618,23 @@ function renderOptions() {
         if (psB != null) walls.push({type:'put', strike:psB, oi:pOiB, id:'B'});
         walls.sort(function(x, y) { return x.strike - y.strike; });
         
+        /* Bar background (Walls are now INSIDE this div) */
+        html += '<div style="position:relative;height:16px;border-radius:9px;background:' + GRAD + '">';
+        
         /* 2. Render walls as absolute vertical lines */
         for (var w = 0; w < walls.length; w++) {
             var wall = walls[w];
             var isA = wall.id === 'A';
             var p = pos(wall.strike);
-           // Wall lines exactly match the bar height (top:0, bottom:0)
             var wallColor = isA ? 'var(--ink)' : 'var(--muted)';
             var wallWidth = isA ? '2px' : '1px'; 
             var wallOpacity = isA ? 0.85 : 0.5;
-            var wallStyle = 'position:absolute;top:0;height:16px;width:' + wallWidth + ';margin-left:-' + (isA ? '1px' : '0.5px') + ';border-radius:1px;background:' + wallColor + ';opacity:' + wallOpacity + ';left:' + p.toFixed(2) + '%';
+            // top:0 and bottom:0 now correctly stretch to 16px because parent is 16px
+            var wallStyle = 'position:absolute;top:0;bottom:0;width:' + wallWidth + ';margin-left:-' + (isA ? '1px' : '0.5px') + ';border-radius:1px;background:' + wallColor + ';opacity:' + wallOpacity + ';left:' + p.toFixed(2) + '%';
             html += '<span style="' + wallStyle + '"></span>';
         }
+        
+        html += '</div>'; /* end bar */
         
         /* 3. Render Fixed Legend below the bar */
         var leftWalls = walls.slice(0, 2);
