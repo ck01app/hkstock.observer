@@ -630,7 +630,7 @@ function renderOptions() {
             var wallColor = isA ? 'var(--ink)' : 'var(--muted)';
             var wallWidth = isA ? '2px' : '1px'; 
             var wallOpacity = isA ? 0.85 : 0.5;
-            var wallStyle = 'position:absolute;top:0;bottom:0;width:' + wallWidth + ';margin-left:-' + (isA ? '1px' : '0.5px') + ';border-radius:1px;background:' + wallColor + ';opacity:' + wallOpacity + ';left:' + p.toFixed(2) + '%';
+            var wallStyle = 'position:absolute;top:0;height:16px;width:' + wallWidth + ';margin-left:-' + (isA ? '1px' : '0.5px') + ';border-radius:1px;background:' + wallColor + ';opacity:' + wallOpacity + ';left:' + p.toFixed(2) + '%';
             html += '<span style="' + wallStyle + '"></span>';
         }
         
