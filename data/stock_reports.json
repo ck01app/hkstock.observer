@@ -1,6 +1,19 @@
 {
-  "last_updated": "2026-10-26T09:02:54.245366+08:00",
+  "last_updated": "2026-11-01T16:18:14.466033+08:00",
   "reports": [
+    {
+      "ticker": "00017",
+      "name_zh": "新世界發展",
+      "name_en": "New World Development Co. Ltd.",
+      "report_date": "2026-11-01",
+      "filename_zh": "00017_20261101_1114_zh.html",
+      "filename_en": "00017_20261101_1114_en.html",
+      "summary_zh": "FY2026收入-28%、净亏损194亿（连续三年亏损），净负债率约68%为同业最高，现金低于短债，暂停派息；PB约0.085资产折让极深，仅具投机性深度价值意义。",
+      "summary_en": "FY2026 revenue -28% and a third straight annual loss (HKD 19.4bn) with ~68% net gearing, the highest among HK peers; cash below short-term debt and dividends suspended. The deep asset discount (P/B ~0.085) offers only speculative deep value.",
+      "rating_zh": "回避／谨慎观望",
+      "rating_en": "Avoid / Cautious Watch",
+      "target_price_hkd": 6.0
+    },
     {
       "ticker": "03690",
       "name_zh": "美團-W",

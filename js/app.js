@@ -122,7 +122,8 @@ zh:{
 's7.vote.btn': '投票',
 's7.vote.voted': '已投票',
 's7.vote.count': '{0} 票',
-'s7.vote.label': '提名股票 / Nominate a stock:',
+'s7.vote.label': '提名股票:',
+'s7.vote.criteria': '(港股上市 > 3年，市值 > 50億，日均成交額 > 1000萬)',
 's7.vote.hint': '每週一票，可更改提名。投票僅代表研究興趣，不構成投資建議。',
 's7.vote.placeholder': '輸入股票代碼或名稱...',
 's7.vote.success': '投票成功！',
@@ -240,6 +241,7 @@ en:{
 's7.vote.voted': 'Voted',
 's7.vote.count': '{0} votes',
 's7.vote.label': 'Nominate a stock:',
+'s7.vote.criteria': '(Listed in HK > 3 yrs, Market Cap > 5B, Avg Daily Turnover > 10M)',
 's7.vote.hint': 'One vote per week, changeable. Voting signals research interest only, not investment advice.',
 's7.vote.placeholder': 'Search ticker or name...',
 's7.vote.success': 'Vote recorded!',
@@ -346,7 +348,21 @@ function applyI18n() {
     document.documentElement.lang = L() === 'zh' ? 'zh-HK' : 'en';
     document.title = L() === 'zh' ? 'hkstock.observer — 港股數據研究站' : 'hkstock.observer — HK Equities Research';
     $$('[data-i18n]').forEach(function (el) { el.textContent = t(el.dataset.i18n); });
-    $('#langBtn').textContent = L() === 'zh' ? 'EN' : '中文';
+
+    // Append vote criteria text dynamically
+    var labelEl = $('[data-i18n="s7.vote.label"]');
+    if (labelEl) {
+        var next = labelEl.nextElementSibling;
+        if (!next || !next.classList.contains('s7-criteria-text')) {
+            var span = document.createElement('span');
+            span.className = 's7-criteria-text';
+            span.style.cssText = 'font-size:11px;color:var(--muted);margin-left:6px;font-weight:normal;';
+            labelEl.insertAdjacentElement('afterend', span);
+        }
+        labelEl.nextElementSibling.textContent = ' ' + t('s7.vote.criteria');
+    }
+
+$('#langBtn').textContent = L() === 'zh' ? 'EN' : '中文';
     if (state.tab === 'prediction' && PRED_DATA) {
         renderPredictions(PRED_DATA);
     }
@@ -1464,7 +1480,10 @@ function renderVoteChart() {
         s7z('投票時間由星期一09:30 開始到星期日00:00 結束', 'Voting time start from Mon 09:30 and end at Sun 00:00.') +
         countdownHtml + '</div>';
     if (!rows.length) {
-        chart.innerHTML = html + '<div class="s7-empty">' + s7z('本週尚未有提名。', 'No nominations this week yet.') + '</div>';
+        var emptyMsg = isVotingOpen() 
+            ? s7z('本週尚未有提名。', 'No nominations this week yet.')
+            : s7z('本週投票已結束。', 'Voting closed for this week.');
+        chart.innerHTML = html + '<div class="s7-empty">' + emptyMsg + '</div>';
         return;
     }
     var max = rows[0].count || 1;

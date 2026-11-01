@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-10-23T12:00:00+08:00",
+  "generated_at": 1793521095,
   "weeks": [
     {
-      "week_start": "2026-10-12",
-      "winner_ticker": "09988",
-      "winner_votes": 10,
-      "total_votes": 21,
-      "status": "in_progress"
+      "week_start": "2026-10-26",
+      "winner_ticker": "00017",
+      "winner_votes": 2,
+      "total_votes": 4,
+      "status": "completed"
     },
     {
-      "week_start": "2026-09-28",
-      "winner_ticker": "00788",
-      "winner_votes": 9,
-      "total_votes": 15,
+      "week_start": "2026-10-19",
+      "winner_ticker": "03690",
+      "winner_votes": 2,
+      "total_votes": 4,
       "status": "completed"
     }
   ]
