@@ -558,114 +558,112 @@ function applyI18nBadge() {
     }
 }
 
-/* Point 10: options strike wall (rev8: tighter walls, deeper card padding to prevent M2 label overflow) */
+/* Point 10: options strike wall (rev9: fixed legend layout to prevent overlaps) */
 function renderOptions() {
-var card = $('#optCard'); if (!card) return;
-var o = DATA.options;
-if (!o) { card.style.display = 'none'; return; }
-card.style.display = '';
-card.style.height = 'auto'; card.style.overflow = 'visible';
-var h = DATA.hsi;
-var months = [t('s1.opts.m0'), t('s1.opts.m1'), t('s1.opts.m2')];
-
-/* symmetric scale → HSI line at exactly 50% */
-var dev = 0, i;
-for (i = 0; i < 3; i++) {
-    var keys = ['a', 'b'];
-    for (var k = 0; k < 2; k++) {
-        var suffix = keys[k];
-        if (o['call_strike_' + i + suffix] != null) dev = Math.max(dev, Math.abs(o['call_strike_' + i + suffix] - h.px));
-        if (o['put_strike_' + i + suffix] != null)  dev = Math.max(dev, Math.abs(o['put_strike_' + i + suffix] - h.px));
+    var card = $('#optCard'); if (!card) return;
+    var o = DATA.options;
+    if (!o) { card.style.display = 'none'; return; }
+    card.style.display = '';
+    card.style.height = 'auto'; card.style.overflow = 'visible';
+    var h = DATA.hsi;
+    var months = [t('s1.opts.m0'), t('s1.opts.m1'), t('s1.opts.m2')];
+    
+    /* symmetric scale → HSI line at exactly 50% */
+    var dev = 0, i;
+    for (i = 0; i < 3; i++) {
+        var keys = ['a', 'b'];
+        for (var k = 0; k < 2; k++) {
+            var suffix = keys[k];
+            if (o['call_strike_' + i + suffix] != null) dev = Math.max(dev, Math.abs(o['call_strike_' + i + suffix] - h.px));
+            if (o['put_strike_' + i + suffix] != null)  dev = Math.max(dev, Math.abs(o['put_strike_' + i + suffix] - h.px));
+        }
     }
-}
-dev = (dev || 500) * 1.15;
-var minS = h.px - dev, range = dev * 2;
-function pos(v)  { return (v - minS) / range * 100; }
-function lpos(v) { return Math.max(16, Math.min(84, pos(v))); }
-function arrow(v){ return v > 0 ? '↑' : (v < 0 ? '↓' : '—'); }
-
-var MONO = 'font-family:IBM Plex Mono,ui-monospace,monospace;font-size:10.5px;font-weight:600;letter-spacing:-.2px;color:var(--ink)';
-var GRAD = 'linear-gradient(90deg,' +
-'color-mix(in srgb, var(--down) 16%, transparent) 0%,' +
-'color-mix(in srgb, var(--down) 55%, transparent) 50%,' +
-'color-mix(in srgb, var(--up) 55%, transparent) 50%,' +
-'color-mix(in srgb, var(--up) 14%, transparent) 100%)';
-
-var rows = $('#optRows');
-// FIX 1: Increased bottom padding to 42px so M2's second-row labels don't overflow the card
-rows.style.cssText = 'position:relative;display:flex;flex-direction:column;gap:52px;padding:26px 0 42px;height:auto;overflow:visible';
-
-var html = '<div style="position:absolute;top:22px;bottom:6px;left:50%;width:0;border-left:2px dashed var(--accent);z-index:2;pointer-events:none">' +
-'<span style="position:absolute;top:-20px;left:0;transform:translateX(-50%);white-space:nowrap;color:var(--accent);font-weight:700;font-size:11.5px">HSI ' + fmt(h.px, 0) + '</span></div>';
-
-for (i = 0; i < 3; i++) {
-    html += '<div style="position:relative;height:auto;overflow:visible">';
-    html += '<div style="position:static;margin:0 0 8px;font-size:12px;color:var(--muted);letter-spacing:.4px">' + months[i] + '</div>';
-    html += '<div style="position:relative;height:16px;border-radius:9px;background:' + GRAD + '">';
+    dev = (dev || 500) * 1.15;
+    var minS = h.px - dev, range = dev * 2;
+    function pos(v) { return (v - minS) / range * 100; }
     
-    // 1. Collect all walls for this month
-    var walls = [];
-    var csA = o['call_strike_' + i + 'a'], csB = o['call_strike_' + i + 'b'];
-    var psA = o['put_strike_' + i + 'a'], psB = o['put_strike_' + i + 'b'];
-    var cOiA = o['call_oi_chg_' + i + 'a'], cOiB = o['call_oi_chg_' + i + 'b'];
-    var pOiA = o['put_oi_chg_' + i + 'a'], pOiB = o['put_oi_chg_' + i + 'b'];
+    /* Emoji characters for legend */
+    var ICON_A = '▌'; // Thick bar for A wall
+    var ICON_B = '│'; // Thin bar for B wall
+    function getArrow(v) { return v > 0 ? '▲' : (v < 0 ? '▼' : '—'); }
     
-    if (csA != null) walls.push({type:'call', strike:csA, oi:cOiA, id:'A'});
-    if (csB != null) walls.push({type:'call', strike:csB, oi:cOiB, id:'B'});
-    if (psA != null) walls.push({type:'put', strike:psA, oi:pOiA, id:'A'});
-    if (psB != null) walls.push({type:'put', strike:psB, oi:pOiB, id:'B'});
+    var MONO = 'font-family:IBM Plex Mono,ui-monospace,monospace;font-size:10.5px;font-weight:600;letter-spacing:-.2px;color:var(--ink)';
+    var GRAD = 'linear-gradient(90deg,' +
+        'color-mix(in srgb, var(--down) 16%, transparent) 0%,' +
+        'color-mix(in srgb, var(--down) 55%, transparent) 50%,' +
+        'color-mix(in srgb, var(--up) 55%, transparent) 50%,' +
+        'color-mix(in srgb, var(--up) 14%, transparent) 100%)';
+        
+    var rows = $('#optRows');
+    rows.style.cssText = 'position:relative;display:flex;flex-direction:column;gap:24px;padding:20px 0;height:auto;overflow:visible';
     
-    // Sort by strike price to ensure logical left-to-right rendering
-    walls.sort(function(x, y) { return x.strike - y.strike; });
-    
-    // 2. Render each wall with staggered vertical labels
-    for (var w = 0; w < walls.length; w++) {
-        var wall = walls[w];
-        var isA = wall.id === 'A';
-        var isCall = wall.type === 'call';
-        var p = pos(wall.strike);
-        var lp = lpos(wall.strike);
+    /* HSI dashed line */
+    var html = '<div style="position:absolute;top:10px;bottom:0;left:50%;width:0;border-left:2px dashed var(--accent);z-index:2;pointer-events:none">' +
+        '<span style="position:absolute;top:-18px;left:0;transform:translateX(-50%);white-space:nowrap;color:var(--accent);font-weight:700;font-size:11px">HSI ' + fmt(h.px, 0) + '</span></div>';
         
-        // FIX 2 & 3: Reduced wall thickness (A: 2px, B: 1px) and vertical overlap (top/bottom: -1px)
-        var wallColor = isA ? 'var(--ink)' : 'var(--muted)';
-        var wallWidth = isA ? '2px' : '1px'; 
-        var wallOpacity = isA ? 0.85 : 0.5;
-        var wallStyle = 'position:absolute;top:-1px;bottom:-1px;width:' + wallWidth + ';margin-left:-' + (isA ? '1px' : '0.5px') + ';border-radius:1px;background:' + wallColor + ';opacity:' + wallOpacity + ';left:' + p.toFixed(2) + '%';
+    for (i = 0; i < 3; i++) {
+        html += '<div style="position:relative;height:auto;overflow:visible">';
+        html += '<div style="position:static;margin:0 0 8px;font-size:12px;color:var(--muted);letter-spacing:.4px">' + months[i] + '</div>';
         
-        // LABEL STAGGERING: A wall sits tightly below the bar, B wall drops to a second row
-        var labelTop = isA ? 'calc(100% + 4px)' : 'calc(100% + 22px)';
-        var labelStyle = 'position:absolute;top:' + labelTop + ';white-space:nowrap;' + MONO + ';left:' + lp.toFixed(2) + '%;';
+        /* Bar background */
+        html += '<div style="position:relative;height:16px;border-radius:9px;background:' + GRAD + '"></div>';
         
-        var arrowStr = arrow(wall.oi);
-        var oiStr = Math.abs(wall.oi || 0);
-        var idStr = isA ? '' : ' <i style="font-size:9px;color:var(--gold);font-weight:800">B</i>'; // Golden 'B' badge
+        /* 1. Collect and sort all walls for this month */
+        var walls = [];
+        var csA = o['call_strike_' + i + 'a'], csB = o['call_strike_' + i + 'b'];
+        var psA = o['put_strike_' + i + 'a'], psB = o['put_strike_' + i + 'b'];
+        var cOiA = o['call_oi_chg_' + i + 'a'], cOiB = o['call_oi_chg_' + i + 'b'];
+        var pOiA = o['put_oi_chg_' + i + 'a'], pOiB = o['put_oi_chg_' + i + 'b'];
         
-        // Default label direction: Call -> Right, Put -> Left
-        if (isCall) {
-            labelStyle += 'transform:translateX(5px);';
-        } else {
-            labelStyle += 'transform:translateX(calc(-100% - 5px));';
+        if (csA != null) walls.push({type:'call', strike:csA, oi:cOiA, id:'A'});
+        if (csB != null) walls.push({type:'call', strike:csB, oi:cOiB, id:'B'});
+        if (psA != null) walls.push({type:'put', strike:psA, oi:pOiA, id:'A'});
+        if (psB != null) walls.push({type:'put', strike:psB, oi:pOiB, id:'B'});
+        walls.sort(function(x, y) { return x.strike - y.strike; });
+        
+        /* 2. Render walls as absolute vertical lines */
+        for (var w = 0; w < walls.length; w++) {
+            var wall = walls[w];
+            var isA = wall.id === 'A';
+            var p = pos(wall.strike);
+            var wallColor = isA ? 'var(--ink)' : 'var(--muted)';
+            var wallWidth = isA ? '2px' : '1px'; 
+            var wallOpacity = isA ? 0.85 : 0.5;
+            var wallStyle = 'position:absolute;top:0;bottom:0;width:' + wallWidth + ';margin-left:-' + (isA ? '1px' : '0.5px') + ';border-radius:1px;background:' + wallColor + ';opacity:' + wallOpacity + ';left:' + p.toFixed(2) + '%';
+            html += '<span style="' + wallStyle + '"></span>';
         }
         
-        // Anti-overlap logic: If this wall is horizontally too close to the previous one (<1.5%), flip its label direction
-        if (w > 0) {
-            var prev = walls[w-1];
-            if (Math.abs(prev.strike - wall.strike) / wall.strike < 0.015) {
-                if (isCall) {
-                    labelStyle = labelStyle.replace('translateX(5px)', 'translateX(calc(-100% - 5px))');
-                } else {
-                    labelStyle = labelStyle.replace('translateX(calc(-100% - 5px))', 'translateX(5px)');
-                }
-            }
-        }
+        /* 3. Render Fixed Legend below the bar */
+        var leftWalls = walls.slice(0, 2);
+        var rightWalls = walls.slice(2, 4);
         
-        html += '<span style="' + wallStyle + '"></span>';
-        html += '<span style="' + labelStyle + '">' + Math.round(wall.strike) + idStr + ' <i style="font-style:normal;font-weight:500;color:var(--muted)">' + arrowStr + oiStr + '</i></span>';
+        html += '<div style="display:flex;justify-content:space-between;margin-top:6px;' + MONO + '">';
+        
+        /* Left side (first 2 strikes) */
+        html += '<div style="display:flex;gap:16px;">';
+        leftWalls.forEach(function(wall) {
+            var icon = wall.id === 'A' ? ICON_A : ICON_B;
+            var arrow = getArrow(wall.oi);
+            var oiStr = Math.abs(wall.oi || 0);
+            html += '<span style="white-space:nowrap">' + icon + ' ' + Math.round(wall.strike) + ' ' + arrow + oiStr + '</span>';
+        });
+        html += '</div>';
+        
+        /* Right side (last 2 strikes) */
+        html += '<div style="display:flex;gap:16px;">';
+        rightWalls.forEach(function(wall) {
+            var icon = wall.id === 'A' ? ICON_A : ICON_B;
+            var arrow = getArrow(wall.oi);
+            var oiStr = Math.abs(wall.oi || 0);
+            html += '<span style="white-space:nowrap">' + icon + ' ' + Math.round(wall.strike) + ' ' + arrow + oiStr + '</span>';
+        });
+        html += '</div>';
+        
+        html += '</div>'; /* end legend */
+        html += '</div>'; /* end month row */
     }
     
-    html += '</div></div>';
-}
-rows.innerHTML = html;
+    rows.innerHTML = html;
 }
 /* ---------- canvas chart (Point 6, 8: candlestick + futures line + turnover histogram, daily only) ---------- */
 var cvs = $('#chartCv'), ctx = cvs ? cvs.getContext('2d') : null, wrapEl = $('#chartWrap'), tip = $('#chartTip');
