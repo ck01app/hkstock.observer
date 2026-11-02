@@ -1,77 +1,85 @@
 {
-  "score": 50,
+  "score": 55,
   "lines": {
     "zh": [
-      "恒生指數收報 23,325.96 點，微升 0.14%，低位出現初步企稳迹象。",
-      "市場廣度偏弱，上升 44 家對下跌 51 家，反映個股分化情況持續。",
-      "大市成交額達 73.7B 港元，交投活躍度略為提升，但未見大規模增量資金。",
-      "北水淨流出 1.7B 港元，顯示內地資金短期對港股持謹慎態度。",
-      "指數估值雖處於歷史低位，但宏觀風險與利率環境仍是限制大市反彈高度的關鍵。"
+      "今日恒生指數收報23,378.75，升0.36%，市場表現平穩。",
+      "今日市場廣度54家上升，1家平盤，40家下跌，整體上升家數略多。",
+      "今日大市成交額達HK$103.0億，成交溫和，市場流動性適中。",
+      "今日北水淨流出HK$1.7B，顯示部分資金離場，但幅度可控，市場影響有限。",
+      "今日估值面無重大變動，整體市場預期大致平穩，缺乏明显催化因素。",
+      "今日市場上升家數多於下跌，但北水流出提示短線風險，需留意波動。"
     ],
     "en": [
-      "The Hang Seng Index closed at 23,325.96, up 0.14%, showing tentative stabilization at low levels.",
-      "Market breadth was weak with 44 gainers against 51 losers, indicating ongoing stock-specific divergence.",
-      "Turnover reached HK$73.7B, reflecting slightly improved trading activity without major fresh capital inflows.",
-      "Southbound net outflow stood at HK$1.7B, suggesting mainland capital remains cautious on HK stocks for now.",
-      "While index valuations are attractive, macro risks and interest rate environments still limit the market's upside potential."
+      "HSI closed at 23,378.75, up 0.36%, showing steady market performance.",
+      "Breadth: 54 up, 1 flat, 40 down, with more advancers than decliners.",
+      "Turnover reached HK$103.0B, indicating moderate market liquidity.",
+      "Southbound outflow HK$1.7B signals capital withdrawal, impact limited.",
+      "Valuation stable, no major changes, market expectations steady.",
+      "Advancers outnumber decliners, but southflow hints at short-term risk."
     ]
   },
   "reports": [
     {
-      "zhT": "大市低位企稳，技術性反彈待確認",
-      "enT": "Market Stabilizes at Low, Technical Rebound Pending Confirmation",
-      "zhA": "恒生指數微升 0.14% 收報 23,325.96 點，低位出現初步企稳迹象。然而，市場廣度偏弱（上升 44 家對下跌 51 家），顯示反彈基礎仍不夠廣泛。短線需留意 23,500 點附近的技術阻力。",
-      "enA": "The Hang Seng Index rose 0.14% to close at 23,325.96, showing tentative stabilization at low levels. However, market breadth remained weak (44 up vs 51 down), suggesting the rebound base is not yet broad. Technical resistance near 23,500 should be watched in the short term.",
+      "zhT": "趨勢與技術面",
+      "enT": "Trend & Technicals",
+      "zhA": "恒生指數收報23,378.75，升0.36%，市場廣度54家上升對40家下跌，顯示指數温和上行。但成交額HK$103.0億，交投適中，短線或缺乏突破動力。",
+      "enA": "HSI closed at 23,378.75, up 0.36%, with breadth 54 up vs 40 down, indicating mild upward momentum. Turnover at HK$103.0B suggests moderate activity, potentially limiting short-term breakout.",
       "tags": {
         "zh": [
-          "技術走勢",
-          "恒生指數"
+          "恒生指數",
+          "市場廣度",
+          "技術分析"
         ],
         "en": [
-          "Technicals",
-          "Hang Seng Index"
+          "HSI",
+          "Breadth",
+          "Technicals"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-11-02",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 68,
       "read": 6
     },
     {
-      "zhT": "北水淨流出，資金面臨短期流出壓力",
-      "enT": "Southbound Net Outflow, Capital Faces Short-term Outflow Pressure",
-      "zhA": "北水淨流出 1.7B 港元，顯示內地資金短期對港股持謹慎態度。大市成交額增至 73.7B 港元，交投活躍度略為提升，但未見明显增量资金大舉入場，資金面仍待改善。",
-      "enA": "Southbound net outflow reached HK$1.7B, showing mainland investors remain cautious on HK stocks. Although turnover rose to HK$73.7B, trading activity was just moderately active without major fresh capital inflows, suggesting capital conditions still need improvement.",
+      "zhT": "資金流向與北水",
+      "enT": "Capital Flows & Southbound",
+      "zhA": "北水淨流出HK$1.7B，顯示部分資金離場，但流出幅度相對可控。结合大市成交額，市場整體流動性仍充足。需關注後續資金流向變化。",
+      "enA": "Southbound net outflow of HK$1.7B indicates some capital withdrawal, but the magnitude is manageable. Combined with turnover, overall market liquidity remains adequate. Monitor subsequent flow changes.",
       "tags": {
         "zh": [
-          "北水流向",
-          "資金流"
+          "北水",
+          "資金流向",
+          "成交額"
         ],
         "en": [
-          "Southbound Flows",
-          "Capital Flows"
+          "Southbound",
+          "Capital Flows",
+          "Turnover"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-11-02",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 77,
       "read": 4
     },
     {
-      "zhT": "估值低位叠加宏觀風險，大市上行空間受限",
-      "enT": "Low Valuations Constrained by Macro Risks, Upside Limited",
-      "zhA": "恒生指數估值已處於歷史相對低位，對長線投資者仍具吸引力。但宏觀風險與利率環境仍是限制大市反彈高度的關鍵，市場或维持震盪格局。",
-      "enA": "The Hang Seng Index valuations are at relatively low historical levels, remaining attractive for long-term investors. However, macroeconomic risks and the interest rate environment continue to limit the market's rebound height, and a volatile rangebound pattern may persist.",
+      "zhT": "期權與估值",
+      "enT": "Options & Valuation",
+      "zhA": "目前估值面無重大變動，市場預期大致平穩。缺乏明显催化因素，期權市場或呈中性格局。短線波動有限。",
+      "enA": "Valuation remains stable with no major changes, market expectations steady. Lack of clear catalysts, options market likely neutral. Short-term volatility limited.",
       "tags": {
         "zh": [
           "估值",
-          "宏觀風險"
+          "期權",
+          "市場預期"
         ],
         "en": [
           "Valuation",
-          "Macro Risk"
+          "Options",
+          "Market Expectations"
         ]
       },
       "sent": "neutral",
