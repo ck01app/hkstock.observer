@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-11-01",
-  "week_start": "2026-10-26",
+  "as_of": "2026-11-02",
+  "week_start": "2026-11-02",
   "exclusion_days": 90,
-  "eligible_count": 405,
+  "eligible_count": 407,
   "total_count": 409,
   "stocks": [
     {
@@ -870,10 +870,10 @@
       "symbol": "HK.00788",
       "zh": "中國鐵塔",
       "en": "CHINA TOWER",
-      "eligible": false,
-      "status": "recent_report",
-      "last_report_date": "2026-09-29",
-      "reopens_on": "2026-12-28"
+      "eligible": true,
+      "status": "eligible",
+      "last_report_date": null,
+      "reopens_on": null
     },
     {
       "code": "00811",
@@ -4060,10 +4060,10 @@
       "symbol": "HK.09988",
       "zh": "阿里巴巴－Ｗ",
       "en": "BABA-W",
-      "eligible": false,
-      "status": "recent_report",
-      "last_report_date": "2026-10-23",
-      "reopens_on": "2027-01-21"
+      "eligible": true,
+      "status": "eligible",
+      "last_report_date": null,
+      "reopens_on": null
     },
     {
       "code": "09992",
