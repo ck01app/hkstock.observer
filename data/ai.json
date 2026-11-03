@@ -2,76 +2,84 @@
   "score": 65,
   "lines": {
     "zh": [
-      "恒生指數收報 23,482.17 點，升 0.38%，大市輕微向好。",
-      "市場廣度正面，上升股份 68 家，下跌 25 家，平盤 2 家。",
-      "大市成交額達 1,731 億港元，北水淨流出 17 億港元。",
-      "指數上揚配合廣度改善，短期市場風險偏好略有提升。",
-      "期權市場或等待更多數據，短期大市或呈區間震盪格局。"
+      "恒生指數收報 23,484.23 點，單日微升 0.39%，大市收陽。",
+      "市場廣度表现理想，上漲股份達 68 家，下跌 25 家，平盤 2 家。",
+      "大市總成交額達到了 2,066 億港元，反映市場交投依然十分活躍。",
+      "北水（南向資金）今日淨流出 17 億港元，顯示部分資金選擇獲利了結。",
+      "投資者需关注指数在 23,500 點附近的阻力位及潜在回調風險。",
+      "整体市况呈现温和反弹态势，板块轮动或將继续主导短期市场走势。"
     ],
     "en": [
-      "Hang S Index closed at 23,482.17, rising 0.38%, indicating mild market strength.",
-      "Market breadth was positive, with 68 advancers, 25 decliners, and 2 flat.",
-      "Turnover reached HK$173.1B, with southbound net outflow at HK$1.7B.",
-      "Index gains and positive breadth point to improved short-term risk appetite.",
-      "Options markets may remain range-bound while investors await economic data."
+      "The Hang Seng Index closed at 23,484.23, rising 0.39%, reflecting a positive daily close.",
+      "Market breadth was favorable with 68 advancing stocks, 25 declining, and 2 unchanged.",
+      "Total market turnover reached HK$206.6 billion, showing active trading volume.",
+      "Southbound capital recorded a net outflow of HK$1.7 billion, indicating some profit-taking activity.",
+      "Investors should watch the resistance near 23,500 and potential pullback risks.",
+      "The overall market showed a mild rebound, with sector rotation likely to dominate short-term trends."
     ]
   },
   "reports": [
     {
-      "zhT": "指數微升，廣度正面",
-      "enT": "Index Rises with Positive Breadth",
-      "zhA": "恒生指數收報 23,482.17 點，升 0.38%。市場廣度表現理想，上升股份達 68 家，遠多於下跌的 25 家。技術面顯示短期多頭勢頭略有延續，但需成交量配合以確認升勢。",
-      "enA": "Hang S Index closed at 23,482.17, rising 0.38%. Market breadth was positive, with 68 advancing stocks far outnumbering the 25 declining ones. Technically, the short-term bullish momentum continues slightly, but volume confirmation is needed to sustain the uptrend.",
+      "zhT": "大市温和反弹，技術面挑戰阻力",
+      "enT": "Mild rebound as index tests technical resistance",
+      "zhA": "恒生指數收報 23,484.23 點，升 0.39%，展現温和的上行動能。市場廣度佳，上漲家數遠超下跌家數，惟指数正面临 23,500 點的心理與技術阻力，短期走势需成交量配合。",
+      "enA": "The Hang Seng Index closed at 23,484.23, up 0.39%, showing mild upward momentum. Market breadth was positive as advancing shares far outnumbered declining ones. However, the index faces psychological and technical resistance near the 23,500 level, requiring volume support for a sustained breakout.",
       "tags": {
         "zh": [
           "技術走勢",
+          "恒生指數",
           "市場廣度"
         ],
         "en": [
           "Technicals",
-          "Breadth"
+          "HSI",
+          "Market Breadth"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-11-03",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 66,
       "read": 3
     },
     {
-      "zhT": "北水淨流出，成交活躍",
-      "enT": "Southbound Net Outflow, Active Turnover",
-      "zhA": "大市成交額達 1,731 億港元，交投活躍。然而，北水淨流出 17 億港元，顯示部分資金離場。資金流向顯示短期市場情緒略顯謹慎，需持續觀察資金流向。",
-      "enA": "Market turnover reached HK$173.1B, indicating active trading. However, southbound net outflow of HK$1.7B suggests some capital exiting the market. Capital flows indicate slightly cautious short-term sentiment, warranting continued observation.",
+      "zhT": "北水淨流出，資金获利了結",
+      "enT": "Southbound outflow signals profit-taking",
+      "zhA": "南向資金今日錄得 17 億港元淨流出，顯示部分投資者選擇在市場回升時獲利了結。儘管大市成交額達 2,066 億港元，交投活躍，但資金流向值得持續追蹤，以評估後市動能。",
+      "enA": "Southbound capital recorded a net outflow of HK$1.7 billion today, indicating some investors took profits during the market rebound. Although total turnover reached HK$206.6 billion, reflecting active trading, capital flow trends warrant close monitoring to assess future market momentum.",
       "tags": {
         "zh": [
-          "資金流向",
-          "北水"
+          "南向資金",
+          "北水",
+          "資金流向"
         ],
         "en": [
-          "Capital Flows",
-          "Southbound"
+          "Southbound Flows",
+          "Capital Flow",
+          "Profit-taking"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-11-03",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 72,
       "read": 6
     },
     {
-      "zhT": "期權市場觀望，估值待指引",
-      "enT": "Options Market Awaits Valuation Guidance",
-      "zhA": "期指及期權市場目前多處觀望狀態，等待更多經濟數據及企業盈利指引。估值方面，指數小幅上揚後，市場估值仍處於合理區間，短期波動可能收窄。",
-      "enA": "Futures and options markets remain largely in a wait-and-see mode, awaiting further economic data and corporate earnings guidance. Valuation-wise, after the minor index rise, market valuations remain reasonable, with short-term volatility likely to narrow.",
+      "zhT": "期權與估值觀察",
+      "enT": "Options and Valuation Watch",
+      "zhA": "在大市温和反彈的背景下，市場估值吸引力逐步顯現，惟短期期權部署可能偏向防守。投資者可关注低估值板塊的反彈机会，同時利用期權工具對沖潛在的波動風險。",
+      "enA": "Amidst the mild market rebound, valuation attractiveness is gradually emerging, though short-term options positioning may lean defensive. Investors can look for rebound opportunities in low-valuation sectors while using options tools to hedge potential volatility risks.",
       "tags": {
         "zh": [
+          "估值",
           "期權",
-          "估值"
+          "風險管理"
         ],
         "en": [
+          "Valuation",
           "Options",
-          "Valuation"
+          "Risk Management"
         ]
       },
       "sent": "neutral",
