@@ -1,35 +1,39 @@
 {
-  "score": 75,
+  "score": 65,
   "lines": {
     "zh": [
-      "恒生指數收報 23,715.87 點，升跌 +0.81%，顯示大盤今日表現強勢。",
-      "市場廣度表现正面，上升 64 家、平盤 1 家、下跌 30 家，買盤集中於主流股份。",
-      "大市成交額達 HK$111.8 億，交投旺盛，但北水淨流出 HK$1.7B，顯示部分資金外流。",
-      "指數在 23,700 點附近獲支撐，短線估值吸引力增加，但需留意全球市場波動風險。",
-      "期指與現貨跟隨力度良好，期權市場對後市波動率預期上升，投資者宜保持靈活。"
+      "恒生指數收報 23,797.33 點，單日上漲 1.15%，展現出強勢反彈的態勢。",
+      "市場廣度表现不俗，共有 62 家股份上升，僅 32 家下跌，上升家數遠超下跌家數。",
+      "大市總成交額達 162.3 億港元，配合指數上漲，顯示市場資金活躍度有所提升。",
+      "儘管北水出現 1.7 億港元的淨流出，但無阻大盤整體向好的基本面與技術面支撐。",
+      "指數在突破關鍵阻力後企稳，短期估值吸引力提升，但需留意外部市場波動的風險。",
+      "期指與現貨市場同步走高，衍生工具市場對後市展望偏樂觀，利於多頭走勢延續。"
     ],
     "en": [
-      "The Hang S Index closed at 23,715.87, change +0.81%, showing a strong performance today.",
-      "Market breadth was positive with 64 up, 1 flat, and 30 down, indicating broad-based buying interest.",
-      "Turnover reached HK$111.8B, showing active trading, though southbound net outflow was HK$1.7B, indicating some capital exit.",
-      "The index found support near 23,700, offering attractive short-term valuation, though global market volatility risks remain.",
-      "Futures tracked spot prices well, while option market implied volatility expectations rose, advising investors to stay flexible."
+      "The Hang Seng Index closed at 23,797.33, gaining 1.15% on the day, demonstrating a strong rebound momentum.",
+      "Market breadth was solid with 62 advancing stocks versus 32 decliners, showing broad-based positive sentiment.",
+      "Total market turnover reached HK$162.3 billion, reflecting active capital flow and increased market participation alongside the index gains.",
+      "Although southbound capital recorded a net outflow of HK$1.7 billion, it did not disrupt the overall positive technical support for the market.",
+      "The index stabilized above key resistance levels, improving short-term valuation appeal, though external risk factors warrant caution.",
+      "Stock futures moved in tandem with the cash market, indicating a cautiously optimistic outlook in the derivatives space for the near term."
     ]
   },
   "reports": [
     {
-      "zhT": "趨勢與技術面",
-      "enT": "Trend & Technicals",
-      "zhA": "恒生指數今日收報 23,715.87 點，升跌 +0.81%，展現出強劲的上攻動能。市場廣度達 64 上升對 30 下跌，顯示多方主導格局。短線看，指數在 23,700 點附近有初步支撐，技術形態偏正面。",
-      "enA": "The Hang S Index closed at 23,715.87, up +0.81%, showing strong upward momentum. Market breadth was positive at 64 up versus 30 down, indicating broad-based buying. Technically, the index found initial support near 23,700, keeping the short-term outlook positive.",
+      "zhT": "技術面突破反彈，市場人氣回暖",
+      "enT": "Technical Breakout and Rebound Momentum",
+      "zhA": "恒生指數今日收報 23,797.33 點，上漲 1.15%，成功突破短線阻力位。市場廣度表現優異，上升股份達 62 家，顯示多頭動能正在擴散。大市成交額放量至 162.3 億港元，為指數反彈提供了充足的流動性支撐。",
+      "enA": "The Hang Seng Index closed at 23,797.33, up 1.15%, successfully breaking short-term resistance levels. Market breadth was strong with 62 advancing stocks, showing that bullish momentum is spreading. Turnover expanded to HK$162.3 billion, providing ample liquidity support for the index's rebound.",
       "tags": {
         "zh": [
-          "趨勢",
-          "技術面"
+          "技術反彈",
+          "成交放量",
+          "廣度改善"
         ],
         "en": [
-          "Trend",
-          "Technicals"
+          "Technical Rebound",
+          "Expanding Turnover",
+          "Improved Breadth"
         ]
       },
       "sent": "bull",
@@ -39,18 +43,20 @@
       "read": 6
     },
     {
-      "zhT": "資金流向與北水動態",
-      "enT": "Capital Flows & Southbound",
-      "zhA": "大市成交額達 HK$111.8 億，反映市場交投活躍，吸引資金參與。然而，北水淨流出 HK$1.7B，顯示部分內地資金在獲利了結或調整倉位。需持續監控北水流向，以評估後續資金面的穩定性。",
-      "enA": "Turnover reached HK$111.8B, reflecting active market participation and strong liquidity. However, southbound net outflow was HK$1.7B, indicating some mainland capital taking profits or rebalancing. Continued monitoring of southbound flows is essential to assess future capital stability.",
+      "zhT": "北水淨流出但大盤成交活躍，資金結構待觀察",
+      "enT": "Southbound Outflow Amid Active Market Turnover",
+      "zhA": "儘管今日北水出現 1.7 億港元的淨流出，但大市成交額依然高達 162.3 億港元，顯示本地及國際資金仍具積極參與意願。短線資金分流屬正常現象，只要大盤成交量能維持，市場動能就不易快速消退。",
+      "enA": "Despite a net southbound outflow of HK$1.7 billion today, market turnover remained robust at HK$162.3 billion, showing continued interest from local and international capital. Short-term capital rotation is normal, and as long as volume is sustained, market momentum is unlikely to fade quickly.",
       "tags": {
         "zh": [
-          "資金流向",
-          "北水"
+          "北水流出",
+          "成交額",
+          "資金流向"
         ],
         "en": [
-          "Capital Flows",
-          "Southbound"
+          "Southbound Flow",
+          "Turnover",
+          "Capital Dynamics"
         ]
       },
       "sent": "neutral",
@@ -60,18 +66,20 @@
       "read": 6
     },
     {
-      "zhT": "期權與估值展望",
-      "enT": "Options & Valuation",
-      "zhA": "隨著指數上行，期權市場對後市波動性的預期可能有所上升，投資者可利用期權進行風險對衝。目前指數估值處於合理區間，短線具備吸引力，但外部宏觀風險仍存，宜保持謹慎。",
-      "enA": "As the index rises, option market expectations for future volatility may increase, offering hedging opportunities for investors. Current valuations remain reasonable and attractive in the short term, but external macro risks persist, suggesting a cautious approach.",
+      "zhT": "估值修复與衍生工具展望偏樂觀",
+      "enT": "Valuation Recovery and Optimistic Derivatives Outlook",
+      "zhA": "隨着指數企稳回升，恒生指數的估值吸引力在低波動環境下逐步改善。期指與現貨市場同步走高，反映市場對後市風險偏好有所提升。投資者可關注估值洼地，同時透過期權策略對冲潛在波動。",
+      "enA": "As the index stabilized and rebounded, the valuation appeal of the Hang Seng Index gradually improved in a low-volatility environment. Stock futures moved in tandem with the cash market, reflecting improved risk appetite. Investors can look for value opportunities while using options strategies to hedge potential volatility.",
       "tags": {
         "zh": [
-          "期權",
-          "估值"
+          "估值修复",
+          "期指展望",
+          "風險對冲"
         ],
         "en": [
-          "Options",
-          "Valuation"
+          "Valuation",
+          "Futures Outlook",
+          "Risk Management"
         ]
       },
       "sent": "caut",
