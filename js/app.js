@@ -1267,14 +1267,26 @@ function s7esc(s) {
 
 function getHKTWeekId() {
     var now = new Date();
-    var utc = now.getTime() + (now.getTimezoneOffset() * 60000);
-    var hkt = new Date(utc + (8 * 3600000));
-    if (hkt.getDay() === 1 && hkt.getHours() < 9) hkt.setDate(hkt.getDate() - 7);
-    var day = hkt.getDay();
+    var formatter = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'Asia/Hong_Kong',
+        year: 'numeric', month: 'numeric', day: 'numeric',
+        hour: 'numeric', hour12: false
+    });
+    var p = formatter.formatToParts(now).reduce(function(acc, part) {
+        if (part.type !== 'literal') acc[part.type] = parseInt(part.value, 10);
+        return acc;
+    }, {});
+    var hkt = new Date(p.year, p.month - 1, p.day, p.hour, 0, 0);
+    if (hkt.getDay() === 1 && hkt.getHours() < 9) {
+        hkt.setDate(hkt.getDate() - 7);
+    }
+    var day = hkt.getDay(); 
     var diff = (day === 0) ? -6 : 1 - day;
-    var monday = new Date(hkt);
-    monday.setDate(hkt.getDate() + diff);
-    return monday.toISOString().split('T')[0];
+    hkt.setDate(hkt.getDate() + diff);
+    var y = hkt.getFullYear();
+    var m = String(hkt.getMonth() + 1).padStart(2, '0');
+    var d = String(hkt.getDate()).padStart(2, '0');
+    return y + '-' + m + '-' + d;
 }
 
 /* Helper: countdown to Sunday 00:00 HKT. Returns null if voting is closed. */
