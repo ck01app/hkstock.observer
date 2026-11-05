@@ -2,36 +2,36 @@
   "score": 85,
   "lines": {
     "zh": [
-      "恒生指數收報 24,659.12，單日大升 3.09%，顯示強勢的上行動能。",
-      "市場廣度極為理想，79 家上升對 16 家下跌，無平盤個股，反映全面上揚格局。",
-      "大市成交額達 HK$127.8 億，配合指數大升，顯示資金活躍參與。",
-      "儘管大市強勢上揚，北水淨流出 HK$1.7B，或反映短線獲利了結與分歧。",
-      "全面上揚格局降低了選股風險，但北水流出提示需警惕資金流向變化。",
-      "強勢的廣度與成交配合指數突破，期權市場或短期波動率有望逐步回稳。"
+      "恒生指數收報24,740.49點，單日大升3.43%，創近期強勢反彈新高。",
+      "市場廣度表现優異，85家上漲、0家平盤、10家下跌，展現全面普漲格局。",
+      "大市成交額高達1,840億港元，交投旺盛，顯示市場资金流入意願強烈。",
+      "儘管大市強勢上揚，北水仍錄得17億港元淨流出，或為部分獲利盤流出。",
+      "估值隨指數反彈而修復，後市需持續關注外部宏觀風險對市場情緒的衝擊。",
+      "技術面突破關鍵阻力，期權市場的對沖布局將主導短期波動與支撐位變化。"
     ],
     "en": [
-      "HSI closed at 24,659.12, surging 3.09%, showing strong upward momentum.",
-      "Market breadth was highly positive with 79 gainers against 16 decliners and no flat stocks, reflecting a broad-based rally.",
-      "Turnover reached HK$127.8B, aligning with the index surge, indicating active capital participation.",
-      "Despite the strong market rise, southbound net outflow was HK$1.7B, possibly reflecting short-term profit-taking and divergence.",
-      "The broad-based rally reduced stock-picking risks, but the southbound outflow warns of capital flow changes.",
-      "Strong breadth and turnover accompanying the index breakout may suggest stabilizing short-term options volatility."
+      "The Hang Seng Index closed at 24,740.49, surging 3.43% in a strong single-session rebound.",
+      "Market breadth was exceptionally positive with 85 advancing stocks, 0 flat, and 10 declining, showing a broad rally.",
+      "Market turnover reached HK$184.0 billion, reflecting highly active trading and robust capital participation.",
+      "Despite the strong market surge, Southbound net outflow was HK$1.7 billion, suggesting some profit-taking.",
+      "Valuations are recovering alongside the index rebound, but external macroeconomic risks remain a key concern.",
+      "Technically, the index broke key resistance, and options hedging will be crucial for near-term volatility."
     ]
   },
   "reports": [
     {
-      "zhT": "指數強勢突破，廣度配合良好",
-      "enT": "Index Breaks Out with Strong Breadth Support",
-      "zhA": "恒生指數收報 24,659.12，單日大升 3.09%，技術面表現強勢。市場廣度極為理想，79 家上升對 16 家下跌，無平盤，顯示升勢具有廣泛基礎。大市成交額達 HK$127.8 億，為上行提供充足動能。",
-      "enA": "The Hang Seng Index closed at 24,659.12, surging 3.09%, showing strong technical momentum. Market breadth was highly positive with 79 up against 16 down and no flat stocks, indicating a broad-based rally. Turnover of HK$127.8B provided ample upward momentum.",
+      "zhT": "恒指強勢反彈，技術面創近期新高",
+      "enT": "HSI Surges 3.43%, Technical Rebound Strong",
+      "zhA": "恒生指數收報24,740.49點，單日強勢上揚3.43%，技術面展現強烈的反彈動能。市場廣度表现極佳，85家股份上漲遠超10家下跌，顯示多方力量主導市場。短期技術指標處於強勢區間，但需留意超買區間的震盪風險。",
+      "enA": "The Hang Seng Index closed at 24,740.49, surging 3.43% and showing strong technical rebound momentum. Market breadth was exceptionally positive with 85 advancing stocks versus 10 declining, indicating strong bullish dominance. Short-term technical indicators remain in strong territory, but consolidation risks in overbought zones should be monitored.",
       "tags": {
         "zh": [
           "技術走勢",
-          "市場廣度"
+          "指數反彈"
         ],
         "en": [
           "Technicals",
-          "Breadth"
+          "Index Rebound"
         ]
       },
       "sent": "bull",
@@ -41,42 +41,46 @@
       "read": 3
     },
     {
-      "zhT": "北水淨流出，短線資金分歧显现",
-      "enT": "Southbound Net Outflow Signals Short-term Divergence",
-      "zhA": "儘管大市強勢大升，北水淨流出達 HK$1.7B，顯示內地資金在高位或存在獲利了結的傾向。這可能為後市上行帶來一定的資金面壓力，需持續監控北水流向。",
-      "enA": "Despite the strong market rally, southbound net outflow reached HK$1.7B, indicating potential profit-taking by mainland capital at current levels. This may introduce mild capital pressure going forward, warranting continued monitoring of southbound flows.",
+      "zhT": "資金面：大市成交活躍但北水小幅流出",
+      "enT": "Capital Flows: Active Turnover but Mild Southbound Outflow",
+      "zhA": "大市總成交額達1,840億港元，顯示市場交投極度活躍，資金參與度高。與此同時，南向資金錄得17億港元的淨流出，反映部分資金在大升中進行獲利了結。整體資金流向仍需觀察後續北水回流情況。",
+      "enA": "Total market turnover reached HK$184.0 billion, reflecting highly active trading and strong capital participation. In contrast, Southbound net outflow stood at HK$1.7 billion, suggesting some profit-taking by mainland capital amid the sharp gains. Overall capital flow dynamics will require monitoring for sustained southbound reinvestment.",
       "tags": {
         "zh": [
           "資金流向",
-          "北水"
+          "北水流出",
+          "成交額"
         ],
         "en": [
           "Capital Flows",
-          "Southbound"
+          "Southbound",
+          "Turnover"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-11-05",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 68,
       "read": 5
     },
     {
-      "zhT": "普涨格局降低風險，估值修复可期",
-      "enT": "Broad Rally Mitigates Risk, Valuation Support in Focus",
-      "zhA": "79 家上升對 16 家下跌的全面上揚格局，有效降低了市場的選股風險與個股波動。配合高達 HK$127.8 億的成交額，反映市場風險偏好改善，有利於後市估值修复與期權波動率回稳。",
-      "enA": "The broad-based market breadth of 79 gainers versus 16 decliners effectively reduces stock-specific risks and volatility. Coupled with high turnover of HK$127.8B, this reflects improved risk appetite, supporting future valuation recovery and stabilizing options volatility.",
+      "zhT": "估值與期權：指數反彈下的估值修復與波動觀察",
+      "enT": "Valuation & Options: Valuation Repair Amid Index Rebound",
+      "zhA": "隨着指數大幅反彈，市場估值獲得一定程度的修復，提升了整體股價的吸引力。技術突破後，期權市場的對沖活動將成為短期波動率的關鍵驅動力。投資者需平衡估值修復紅利與期權對沖帶來的短期市場波動風險。",
+      "enA": "The sharp index rebound has restored part of the market's valuation appeal, enhancing overall share attractiveness. Following the technical breakout, options market hedging will be a key driver of near-term volatility. Investors should balance the valuation recovery benefits against potential short-term volatility from options hedging.",
       "tags": {
         "zh": [
           "估值",
-          "期權"
+          "期權市場",
+          "風險"
         ],
         "en": [
           "Valuation",
-          "Options"
+          "Options",
+          "Risk"
         ]
       },
-      "sent": "bull",
+      "sent": "caut",
       "date": "2026-11-05",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 79,
