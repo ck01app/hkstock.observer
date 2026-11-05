@@ -2,36 +2,36 @@
   "score": 85,
   "lines": {
     "zh": [
-      "恒生指數收報24,796.98點，單日大升3.67%，顯示強劲反彈勢頭。",
-      "市場廣度極為理想，上升股份達82家，而下跌股份僅13家，無平盤。",
-      "大市成交額高達3,567億港元，配合北水淨流出17億，交投活躍但资金流動性略偏謹慎。",
-      "指數在關鍵阻力附近获得強力支撐並大幅突破，估值吸引力逐步顯現。",
-      "儘管升幅顯著，但下跌家數少於上升家數，短期技術超買風險仍需密切監控。"
+      "恒生指數大幅收升 3.67%，報收 24,796.98 點，創近期新高，展現強烈的上攻態勢。",
+      "市場廣度極為理想，共有 82 家股份上漲，而下跌股份僅 13 家，無平盤個股。",
+      "大市成交額高達 3,567 億港元，顯示市場交投熱絡，資金參與度深。",
+      "儘管大市急升，北水今日淨流出 17 億港元，顯示部分資金在高位進行获利調節。",
+      "強勢上攻後需留意估值是否過度膨脹，高成交额配合大陽線或伴隨短線回調風險。",
+      "期指市場或跟隨現貨大步上行，但需密切監控北水流向與宏觀數據對後市的影響。"
     ],
     "en": [
-      "HSI closed at 24,796.98, surging 3.67% in a single day, showing strong rebound momentum.",
-      "Market breadth was highly positive with 82 advancing stocks and only 13 declining, zero flat.",
-      "Turnover reached HK$356.7B, paired with HK$1.7B southbound net outflow, showing active trading but slight caution in fund flows.",
-      "The index found strong support near key resistance and broke out sharply, gradually showing valuation appeal.",
-      "Despite the significant gain, declining stocks were fewer than advancing ones, but short-term technical overbought risk still needs close monitoring."
+      "Hang S Index surged 3.67% to close at 24,796.98, showing strong upward momentum and hitting recent highs.",
+      "Market breadth was highly positive with 82 advancing stocks versus 13 declining and zero flat.",
+      "Turnover reached HK$356.7 billion, reflecting high market liquidity and strong capital participation.",
+      "Despite the surge, southbound net outflow was HK$1.7B, indicating some profit-taking by mainland capital.",
+      "After a strong surge, valuations need monitoring as high turnover coupled with a large candle may signal short-term pullback risk.",
+      "Index futures likely followed the cash market higher, but continued monitoring of southbound flows and macro data is crucial."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指強勢反彈，技術指標改善",
-      "enT": "HSI Strong Rebound, Technical Indicators Improve",
-      "zhA": "恒生指數今日收報24,796.98點，大升3.67%，展現出強烈的反彈动能。市場廣度極佳，82家上升對13家下跌，為強勢上漲提供坚实基礎。短期技術圖表顯示指數已突破關鍵阻力，但快速升幅可能引發短線超買調整。",
-      "enA": "The Hang Seng Index closed at 24,796.98 today, surging 3.67%, demonstrating strong rebound momentum. Market breadth was excellent with 82 advancing versus 13 declining stocks, providing a solid foundation for the rally. Technical charts show the index broke key resistance levels, but the rapid rise may trigger short-term overbought corrections.",
+      "zhT": "恒指強勢突破，技術性反彈延續",
+      "enT": "HSI Strong Breakout, Technical Rebound Continues",
+      "zhA": "恒生指數今日大漲 3.67%，收報 24,796.98 點，市場廣度極佳（82 上 / 13 下），配合高達 3,567 億港元的成交額，顯示技術性反彈動能強劲。短線需关注 25,000 點心理關口的壓力測試。",
+      "enA": "Hang S Index rose 3.67% to close at 24,796.98, with excellent market breadth (82 up / 13 down) and high turnover of HK$356.7B, signaling strong technical rebound momentum. Short-term focus is on the psychological resistance at 25,000.",
       "tags": {
         "zh": [
           "技術走勢",
-          "恒生指數",
-          "反彈"
+          "大市成交"
         ],
         "en": [
           "Technicals",
-          "HSI",
-          "Rebound"
+          "Turnover"
         ]
       },
       "sent": "bull",
@@ -41,43 +41,39 @@
       "read": 3
     },
     {
-      "zhT": "北水淨流出1.7億，成交額創近期新高",
-      "enT": "Southbound Net Outflow of HK$1.7B, Turnover Hits Recent High",
-      "zhA": "今日大市成交額達3,567億港元，市場交投極為活躍。與此同時，北向资金出現淨流出17億港元，顯示部分短線資金在大升後選擇獲利了結。儘管资金流向略显保守，但巨量成交配合指數突破，反映市場參與度高。",
-      "enA": "Today's market turnover reached HK$356.7 billion, showing extremely active trading. Meanwhile, southbound net outflow was HK$1.7 billion, indicating some short-term capital chose to take profits after the surge. Although the fund flow appears slightly conservative, massive turnover paired with the index breakthrough reflects high market participation.",
+      "zhT": "北水微幅淨流出，高位获利調節需警惕",
+      "enT": "Mild Southbound Outflow Signals Caution at Highs",
+      "zhA": "儘管大市大幅上扬，北水今日錄得淨流出 17 億港元。這顯示部分內地資金在指數高位選擇獲利了結，可能對後市流動性造成微幅壓力，需持續監控北水流向。",
+      "enA": "Despite the market surge, southbound net outflow was HK$1.7B, suggesting mainland investors are taking profits at current highs. This mild capital rotation warrants monitoring for potential liquidity shifts in the near term.",
       "tags": {
         "zh": [
-          "资金流向",
-          "北水",
-          "成交額"
+          "北水流向",
+          "資金調節"
         ],
         "en": [
-          "Capital Flows",
-          "Southbound",
-          "Turnover"
+          "Southbound Flows",
+          "Capital Allocation"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-11-05",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 68,
       "read": 5
     },
     {
-      "zhT": "指數突破關鍵阻力，估值修复但仍需观察",
-      "enT": "Index Breaks Key Resistance, Valuation Repair Underway",
-      "zhA": "恒指成功站上關鍵阻力关口，市場估值吸引力逐步提升，吸引部分長線資金布局。然而，快速的單日大升3.67%可能使短期波動加劇，期权市場或面臨對沖需求增加。投資者應关注后续成交額能否維持，以確認反彈持久性。",
-      "enA": "The Hang Seng Index successfully broke above key resistance levels, enhancing valuation appeal and attracting some long-term capital. However, the rapid 3.67% single-day surge may intensify short-term volatility, and the options market might face increased hedging needs. Investors should monitor whether turnover can be sustained to confirm the persistence of the rebound.",
+      "zhT": "期指跟隨上行，估值修復但需防短線超買",
+      "enT": "Futures Follow Cash Higher, Valuation Recovery Faces Overbought Risk",
+      "zhA": "現貨大陽線帶動期指跟進，市場情绪轉向樂觀。然而，在單日大升 3.67% 後，部分板塊可能已進入超買區，期权市場波動率或有上升，投資者宜留意估值與技術指標的匹配度。",
+      "enA": "The large cash market candle likely drove index futures higher, shifting sentiment to optimistic. However, after a 3.67% single-day surge, some sectors may enter overbought territory, and option volatility could rise, requiring caution on valuation matches.",
       "tags": {
         "zh": [
-          "估值",
-          "期權",
-          "阻力位"
+          "期指",
+          "估值風險"
         ],
         "en": [
-          "Valuation",
           "Options",
-          "Resistance"
+          "Valuation"
         ]
       },
       "sent": "caut",
