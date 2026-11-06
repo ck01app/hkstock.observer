@@ -1,86 +1,88 @@
 {
-  "score": 85,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒生指數大幅收升 3.67%，報收 24,796.98 點，創近期新高，展現強烈的上攻態勢。",
-      "市場廣度極為理想，共有 82 家股份上漲，而下跌股份僅 13 家，無平盤個股。",
-      "大市成交額高達 3,567 億港元，顯示市場交投熱絡，資金參與度深。",
-      "儘管大市急升，北水今日淨流出 17 億港元，顯示部分資金在高位進行获利調節。",
-      "強勢上攻後需留意估值是否過度膨脹，高成交额配合大陽線或伴隨短線回調風險。",
-      "期指市場或跟隨現貨大步上行，但需密切監控北水流向與宏觀數據對後市的影響。"
+      "恒生指數收報24,796.98點，全日升跌為0.00%，市場近乎零波動。",
+      "市場廣度極度平淡，95家股份平盤，無升無跌，缺乏方向感。",
+      "大市成交額降至10億港元，交投極度疏落，流動性收緊。",
+      "北水全日淨流出1.7億港元，顯示內地資金對港股後市持謹慎态度。",
+      "低成交量與平緩走勢並存，短期大市缺少動能，波動率偏低。",
+      "恒指在24,800點關口拉鋸，技術面呈無方向性橫行，待消息突破。"
     ],
     "en": [
-      "Hang S Index surged 3.67% to close at 24,796.98, showing strong upward momentum and hitting recent highs.",
-      "Market breadth was highly positive with 82 advancing stocks versus 13 declining and zero flat.",
-      "Turnover reached HK$356.7 billion, reflecting high market liquidity and strong capital participation.",
-      "Despite the surge, southbound net outflow was HK$1.7B, indicating some profit-taking by mainland capital.",
-      "After a strong surge, valuations need monitoring as high turnover coupled with a large candle may signal short-term pullback risk.",
-      "Index futures likely followed the cash market higher, but continued monitoring of southbound flows and macro data is crucial."
+      "HSI closed flat at 24,796.98, recording a 0.00% change as the market saw almost zero volatility.",
+      "Market breadth was extremely flat with 95 constituents unchanged and zero advancing or declining stocks.",
+      "Market turnover fell to HK$10 billion, reflecting extremely dull trading activity and tightening liquidity.",
+      "Southbound net outflow reached HK$1.7 billion, indicating mainland investors are staying cautious on near-term outlook.",
+      "Low turnover combined with a flat trend suggests the market lacks immediate momentum and volatility remains subdued.",
+      "The Hang Seng Index is hovering around the 24,800 level, showing a directionless sideways technical pattern."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指強勢突破，技術性反彈延續",
-      "enT": "HSI Strong Breakout, Technical Rebound Continues",
-      "zhA": "恒生指數今日大漲 3.67%，收報 24,796.98 點，市場廣度極佳（82 上 / 13 下），配合高達 3,567 億港元的成交額，顯示技術性反彈動能強劲。短線需关注 25,000 點心理關口的壓力測試。",
-      "enA": "Hang S Index rose 3.67% to close at 24,796.98, with excellent market breadth (82 up / 13 down) and high turnover of HK$356.7B, signaling strong technical rebound momentum. Short-term focus is on the psychological resistance at 25,000.",
+      "zhT": "恒指窄幅盤整 技術面待突破",
+      "enT": "HSI Consolidates in Narrow Range, Awaits Technical Breakout",
+      "zhA": "恒生指數全日收平於24,796.98點，波動極窄。市場廣度平淡，95家股份平盤。技術上，大市在24,800點附近橫行，呈無方向性盤整格局，等待突破契機。",
+      "enA": "The Hang Seng Index closed flat at 24,796.98 with extremely narrow trading ranges. Market breadth was dull with 95 flat readings. Technically, the index is oscillating sideways around 24,800, showing a directionless consolidation pattern awaiting a breakout trigger.",
       "tags": {
         "zh": [
           "技術走勢",
-          "大市成交"
+          "橫行盤整"
         ],
         "en": [
           "Technicals",
-          "Turnover"
+          "Consolidation"
         ]
       },
-      "sent": "bull",
-      "date": "2026-11-05",
+      "sent": "neutral",
+      "date": "2026-11-06",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 69,
-      "read": 3
+      "read": 6
     },
     {
-      "zhT": "北水微幅淨流出，高位获利調節需警惕",
-      "enT": "Mild Southbound Outflow Signals Caution at Highs",
-      "zhA": "儘管大市大幅上扬，北水今日錄得淨流出 17 億港元。這顯示部分內地資金在指數高位選擇獲利了結，可能對後市流動性造成微幅壓力，需持續監控北水流向。",
-      "enA": "Despite the market surge, southbound net outflow was HK$1.7B, suggesting mainland investors are taking profits at current highs. This mild capital rotation warrants monitoring for potential liquidity shifts in the near term.",
+      "zhT": "北水淨流出 市場交投淡靜",
+      "enT": "Southbound Outflows Persist Amid Dull Market Turnover",
+      "zhA": "大市成交額僅10億港元，顯示市場交投極度疏落。北水全日淨流出1.7億港元，反映內地資金正在收緊對港股的配置，對後市态度趋于謹慎。",
+      "enA": "Market turnover remained extremely low at HK$10 billion, indicating sluggish trading activity. Southbound net outflow stood at HK$1.7 billion, reflecting mainland capital reducing exposure and adopting a cautious stance toward the Hong Kong market.",
       "tags": {
         "zh": [
-          "北水流向",
-          "資金調節"
+          "資金流向",
+          "北水流出"
         ],
         "en": [
-          "Southbound Flows",
-          "Capital Allocation"
+          "Capital Flows",
+          "Southbound"
         ]
       },
       "sent": "caut",
-      "date": "2026-11-05",
+      "date": "2026-11-06",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 68,
+      "conf": 65,
       "read": 5
     },
     {
-      "zhT": "期指跟隨上行，估值修復但需防短線超買",
-      "enT": "Futures Follow Cash Higher, Valuation Recovery Faces Overbought Risk",
-      "zhA": "現貨大陽線帶動期指跟進，市場情绪轉向樂觀。然而，在單日大升 3.67% 後，部分板塊可能已進入超買區，期权市場波動率或有上升，投資者宜留意估值與技術指標的匹配度。",
-      "enA": "The large cash market candle likely drove index futures higher, shifting sentiment to optimistic. However, after a 3.67% single-day surge, some sectors may enter overbought territory, and option volatility could rise, requiring caution on valuation matches.",
+      "zhT": "低成交量下的估值與波動风险",
+      "enT": "Valuation and Volatility Risks Under Low Turnover",
+      "zhA": "在成交額創近期新低的背景下，大市流動性風險顯著上升。極低的波動率與平緩的走勢暗示市場預期高度一致，但一旦有大單觸發，可能引發短線劇烈波動。",
+      "enA": "With turnover hitting recent lows, market liquidity risks have risen significantly. Extremely low volatility and flat price action suggest highly consensus market expectations, but any large block trade could trigger sharp short-term fluctuations.",
       "tags": {
         "zh": [
-          "期指",
-          "估值風險"
+          "估值",
+          "流動性風險",
+          "波動率"
         ],
         "en": [
-          "Options",
-          "Valuation"
+          "Valuation",
+          "Liquidity Risk",
+          "Volatility"
         ]
       },
       "sent": "caut",
-      "date": "2026-11-05",
+      "date": "2026-11-06",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 79,
-      "read": 3
+      "conf": 75,
+      "read": 4
     }
   ]
 }
