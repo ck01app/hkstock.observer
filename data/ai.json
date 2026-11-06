@@ -1,29 +1,27 @@
 {
-  "score": 15,
+  "score": 35,
   "lines": {
     "zh": [
-      "恒生指數今日收報 24,404.62 點，單日下跌 1.58%。",
-      "市場廣度表現疲弱，上升 11 家，下跌 74 家。",
-      "大市總成交額達 43 億港元，交投活躍。",
-      "北水今日淨流出 1.7 億港元，資金離場。",
-      "整體市場氣氛偏淡，估值面臨調整壓力。",
-      "期權等衍生品市場或正反映未來的不確定性。"
+      "恒生指數收報 24,589.78 點，全日下跌 0.84%，顯示市場面臨調整壓力。",
+      "市場廣度偏淡，上升股份 40 家，下跌股份 54 家，反映買盤力量不足。",
+      "大市成交額達 1,396 億港元，成交量配合指數下跌，顯示出貨迹象。",
+      "北水全日淨流出 17 億港元，顯示资金正撤離香港市場，對短線流動性利淡。",
+      "指數回调或使整體估值吸引力增加，但短期市場風險偏好降低，宜保持謹慎。"
     ],
     "en": [
-      "The Hang Seng Index closed at 24,404.62, falling 1.58% on the day.",
-      "Market breadth was weak with only 11 stocks rising versus 74 declining.",
-      "Total market turnover reached HK$43 billion in trading.",
-      "Southbound net outflow stood at HK$1.7 billion.",
-      "Overall market sentiment is cautious, putting pressure on valuations.",
-      "Derivatives markets are likely reflecting ongoing uncertainty."
+      "HSI closed at 24,589.78, down 0.84%, showing market consolidation.",
+      "Breadth was negative with 40 up and 54 down, showing weak momentum.",
+      "Turnover hit HK$139.6B, showing moderate liquidity on pullback.",
+      "Southbound net outflow was HK$1.7B, indicating capital withdrawal.",
+      "Pullback may lift valuation, but low risk appetite suggests caution."
     ]
   },
   "reports": [
     {
-      "zhT": "指數回調，廣度疲弱",
-      "enT": "Index Pullback with Weak Breadth",
-      "zhA": "恒生指數收報 24,404.62，單日下跌 1.58%。市場廣度表現疲弱，上升 11 家對下跌 74 家。技術面顯示指數短期面臨調整壓力。",
-      "enA": "The Hang Seng Index closed at 24,404.62, down 1.58%. Market breadth was weak with 11 ups versus 74 downs. Technically, the index faces near-term consolidation pressure.",
+      "zhT": "指數技術性回调",
+      "enT": "Index Technical Pullback",
+      "zhA": "恒生指數全日下跌 0.84%，收報 24,589.78 點。市場廣度偏淡，下跌股份數量多於上升股份，顯示短線走势偏弱，技術面臨調整壓力。",
+      "enA": "HSI fell 0.84% to close at 24,589.78. Market breadth was negative with more decliners than advancers, indicating weak short-term technical momentum and adjustment pressure.",
       "tags": {
         "zh": [
           "技術走勢",
@@ -31,23 +29,23 @@
         ],
         "en": [
           "Technicals",
-          "Breadth"
+          "Market Breadth"
         ]
       },
-      "sent": "bear",
+      "sent": "caut",
       "date": "2026-11-06",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 69,
       "read": 6
     },
     {
-      "zhT": "北水淨流出，資金離場",
-      "enT": "Southbound Net Outflow",
-      "zhA": "北水今日淨流出 1.7 億港元。大市成交額達 43 億港元。資金流向顯示部分資金正在撤離港股市場。",
-      "enA": "Southbound net outflow reached HK$1.7 billion. Total market turnover was HK$43 billion. The flow indicates some capital is exiting the Hong Kong market.",
+      "zhT": "北水淨流出资金",
+      "enT": "Southbound Capital Outflow",
+      "zhA": "北水全日淨流出 17 億港元，顯示部分资金撤離香港市場。配合大市成交額 1,396 億港元，资金流向值得關注，或對流動性造成短線壓力。",
+      "enA": "Southbound net outflow reached HK$1.7 billion, showing capital withdrawal from the Hong Kong market. Combined with turnover of HK$139.6 billion, fund flow dynamics warrant attention and might exert short-term liquidity pressure.",
       "tags": {
         "zh": [
-          "資金流向",
+          "资金流向",
           "北水"
         ],
         "en": [
@@ -62,18 +60,18 @@
       "read": 5
     },
     {
-      "zhT": "估值承壓，不確定性增加",
-      "enT": "Valuation Pressure and Uncertainty",
-      "zhA": "在指數下跌及疲弱廣度背景下，市場估值面臨壓力。衍生品市場可能反映未來更多的不確定性。",
-      "enA": "Amid the index decline and weak breadth, market valuations face pressure. The derivatives market likely reflects rising uncertainty ahead.",
+      "zhT": "估值回调與風險偏好",
+      "enT": "Valuation and Risk Appetite",
+      "zhA": "指數回调或许能提升整體估值的吸引力，但市場風險偏好正逐步降低。在缺乏利好催化下，短線宜保持謹慎，等待明確信號。",
+      "enA": "The index pullback may enhance overall valuation appeal, but market risk appetite is declining. Without positive catalysts, a cautious stance is recommended in the near term.",
       "tags": {
         "zh": [
           "估值",
-          "期權"
+          "風險"
         ],
         "en": [
           "Valuation",
-          "Options"
+          "Risk"
         ]
       },
       "sent": "caut",
