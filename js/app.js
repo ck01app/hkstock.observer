@@ -588,10 +588,12 @@ function renderOptions() {
     /* Emoji characters for legend */
     var ICON_A = '▌'; // Thick bar for A wall
     var ICON_B = '│'; // Thin bar for B wall
-    function getArrow(v) { return v > 0 ? '▲' : (v < 0 ? '▼' : '—'); }
+    //function getArrow(v) { return v > 0 ? '▲' : (v < 0 ? '▼' : '—'); }
+    function getArrow(v) { return v > 0 ? '↑' : (v < 0 ? '↓' : '—'); }
+
     
     //var MONO = 'font-family:IBM Plex Mono,ui-monospace,monospace;font-size:10.5px;font-weight:600;letter-spacing:-.2px;color:var(--ink)';
-    var MONO = 'font-family:"Courier New",Courier,monospace;font-size:11px;font-weight:700;letter-spacing:0px;color:var(--ink)';
+    var MONO = 'font-family:"Courier New",Courier,monospace;font-size:8px;font-weight:700;letter-spacing:0px;color:var(--ink)';
     var GRAD = 'linear-gradient(90deg,' +
         'color-mix(in srgb, var(--down) 16%, transparent) 0%,' +
         'color-mix(in srgb, var(--down) 55%, transparent) 50%,' +
