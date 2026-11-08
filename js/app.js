@@ -593,7 +593,7 @@ function renderOptions() {
 
     
     //var MONO = 'font-family:IBM Plex Mono,ui-monospace,monospace;font-size:10.5px;font-weight:600;letter-spacing:-.2px;color:var(--ink)';
-    var MONO = 'font-family:"Courier New",Courier,monospace;font-size:8px;font-weight:700;letter-spacing:0px;color:var(--ink)';
+    var MONO = 'font-family:"Droid Sans Mono","Lucida Console",monospace;font-size:10.5px;font-weight:400;letter-spacing:-0.1px;color:var(--ink)';
     var GRAD = 'linear-gradient(90deg,' +
         'color-mix(in srgb, var(--down) 16%, transparent) 0%,' +
         'color-mix(in srgb, var(--down) 55%, transparent) 50%,' +
