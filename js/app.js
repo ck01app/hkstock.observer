@@ -633,7 +633,7 @@ function renderOptions() {
             var isA = wall.id === 'A';
             var p = pos(wall.strike);
             var wallColor = isA ? 'var(--ink)' : 'var(--muted)';
-            var wallWidth = isA ? '2px' : '1px'; 
+            var wallWidth = isA ? '4px' : '2px'; 
             var wallOpacity = isA ? 0.85 : 0.5;
             // top:0 and bottom:0 now correctly stretch to 16px because parent is 16px
             var wallStyle = 'position:absolute;top:0;bottom:0;width:' + wallWidth + ';margin-left:-' + (isA ? '1px' : '0.5px') + ';border-radius:1px;background:' + wallColor + ';opacity:' + wallOpacity + ';left:' + p.toFixed(2) + '%';
