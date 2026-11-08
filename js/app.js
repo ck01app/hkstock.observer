@@ -593,7 +593,7 @@ function renderOptions() {
 
     
     //var MONO = 'font-family:IBM Plex Mono,ui-monospace,monospace;font-size:10.5px;font-weight:600;letter-spacing:-.2px;color:var(--ink)';
-    var MONO = 'font-family:"Droid Sans Mono","Lucida Console",monospace;font-size:8px;font-weight:400;letter-spacing:-0.1px;color:var(--ink)';
+    var MONO = 'font-family:Lucida Console,ui-monospace,monospace;font-size:11px;font-weight:400;letter-spacing:-0.1px;color:var(--ink)';
     var GRAD = 'linear-gradient(90deg,' +
         'color-mix(in srgb, var(--down) 16%, transparent) 0%,' +
         'color-mix(in srgb, var(--down) 55%, transparent) 50%,' +
@@ -654,7 +654,7 @@ function renderOptions() {
             var icon = wall.id === 'A' ? ICON_A : ICON_B;
             var arrow = getArrow(wall.oi);
             var oiStr = Math.abs(wall.oi || 0);
-            html += '<span style="white-space:nowrap">' + icon + ' ' + Math.round(wall.strike) + ' ' + arrow + oiStr + '</span>';
+            html += '<span style="white-space:nowrap">' + icon + Math.round(wall.strike) + ' ' + arrow + oiStr + '</span>';
         });
         html += '</div>';
         
@@ -664,7 +664,7 @@ function renderOptions() {
             var icon = wall.id === 'A' ? ICON_A : ICON_B;
             var arrow = getArrow(wall.oi);
             var oiStr = Math.abs(wall.oi || 0);
-            html += '<span style="white-space:nowrap">' + icon + ' ' + Math.round(wall.strike) + ' ' + arrow + oiStr + '</span>';
+            html += '<span style="white-space:nowrap">' + icon + Math.round(wall.strike) + ' ' + arrow + oiStr + '</span>';
         });
         html += '</div>';
         
