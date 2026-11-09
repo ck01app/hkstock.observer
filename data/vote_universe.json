@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-11-02",
-  "week_start": "2026-11-02",
+  "as_of": "2026-11-09",
+  "week_start": "2026-11-09",
   "exclusion_days": 90,
-  "eligible_count": 407,
+  "eligible_count": 406,
   "total_count": 409,
   "stocks": [
     {
@@ -260,10 +260,10 @@
       "symbol": "HK.00175",
       "zh": "吉利汽車",
       "en": "GEELY AUTO",
-      "eligible": true,
-      "status": "eligible",
-      "last_report_date": null,
-      "reopens_on": null
+      "eligible": false,
+      "status": "recent_report",
+      "last_report_date": "2026-11-08",
+      "reopens_on": "2027-02-06"
     },
     {
       "code": "00177",
