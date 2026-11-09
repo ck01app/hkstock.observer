@@ -11,220 +11,220 @@
   "usdhkd": 7.8374,
   "usdcnh": 6.6713,
   "gold": {
-    "v": 4127.9,
-    "c": 1.3
+    "v": 4130.2,
+    "c": 1.4
   },
   "brent": {
-    "v": 98.17,
-    "c": -0.2
+    "v": 98.37,
+    "c": 0.1
   },
   "vix": {
     "v": 25.64,
     "c": -9.0
   },
   "dxy": {
-    "v": 102.17,
+    "v": 102.16,
     "c": -0.1
   },
-  "short": 20.0,
+  "short": 19.0,
   "sbT": -16.7,
   "sbY": 398.3,
   "perf": {
     "HSI": {
-      "m1": 1.6,
-      "m3": -5.4,
+      "m1": 1.7,
+      "m3": -5.3,
       "ytd": -6.9
     },
     "HSTECH": {
-      "m1": -2.9,
-      "m3": -17.4,
-      "ytd": -29.0
+      "m1": -2.7,
+      "m3": -17.3,
+      "ytd": -28.9
     },
     "HSCEI": {
-      "m1": 2.5,
-      "m3": -3.7,
-      "ytd": -9.7
+      "m1": 2.6,
+      "m3": -3.6,
+      "ytd": -9.6
     }
   },
   "sectors": [
     {
       "zh": "手機產業鏈",
       "en": "Mobile phone industrial chain",
-      "c": 0.83,
-      "tv": 7022509120.0,
+      "c": 0.91,
+      "tv": 7392478420.0,
       "leader": {
         "c": "02038",
         "zh": "富智康集團",
         "en": "FIH",
-        "tv": 23262564.0
-      }
-    },
-    {
-      "zh": "高股息",
-      "en": "High Dividends",
-      "c": 0.63,
-      "tv": 6083493051.0,
-      "leader": {
-        "c": "01898",
-        "zh": "中煤能源",
-        "en": "CHINA COAL",
-        "tv": 60460365.0
+        "tv": 23998684.0
       }
     },
     {
       "zh": "光學通訊",
       "en": "Optical Communications",
-      "c": 1.59,
-      "tv": 5808482827.0,
+      "c": 1.41,
+      "tv": 6019662385.0,
       "leader": {
         "c": "01300",
         "zh": "俊知集團",
         "en": "TRIGIANT",
-        "tv": 5257056.0
-      }
-    },
-    {
-      "zh": "AI相關新股",
-      "en": "AI-related newly listed stocks",
-      "c": 1.77,
-      "tv": 4898655837.0,
-      "leader": {
-        "c": "00600",
-        "zh": "愛芯元智",
-        "en": "AXERA",
-        "tv": 5810173.0
+        "tv": 5597246.0
       }
     },
     {
       "zh": "創新藥",
       "en": "Innovative drug",
       "c": 1.38,
-      "tv": 4886977401.0,
+      "tv": 5100638306.0,
       "leader": {
         "c": "09688",
         "zh": "再鼎醫藥",
         "en": "ZAI LAB",
-        "tv": 131304874.0
+        "tv": 137522423.0
+      }
+    },
+    {
+      "zh": "AI相關新股",
+      "en": "AI-related newly listed stocks",
+      "c": 1.87,
+      "tv": 5100115068.0,
+      "leader": {
+        "c": "00600",
+        "zh": "愛芯元智",
+        "en": "AXERA",
+        "tv": 6199682.0
       }
     },
     {
       "zh": "半導體",
       "en": "Semiconductors",
-      "c": 1.5,
-      "tv": 4832253331.0,
+      "c": 1.53,
+      "tv": 5084438053.0,
       "leader": {
         "c": "03310",
         "zh": "雲英谷科技",
         "en": "VIEWTRIX TECH",
-        "tv": 26516936.0
+        "tv": 32843404.0
       }
     },
     {
       "zh": "生物科技",
       "en": "Biotechnology",
-      "c": 2.83,
-      "tv": 3566881867.0,
+      "c": 2.84,
+      "tv": 3702413841.0,
       "leader": {
         "c": "09688",
         "zh": "再鼎醫藥",
         "en": "ZAI LAB",
-        "tv": 131304874.0
+        "tv": 137522423.0
       }
     },
     {
       "zh": "數據儲存概念",
       "en": "Data storage concept",
-      "c": 1.05,
-      "tv": 2774170520.0,
+      "c": 1.15,
+      "tv": 3108376037.0,
       "leader": {
-        "c": "07747",
-        "zh": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
-        "en": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
-        "tv": 149171279.0
+        "c": "07709",
+        "zh": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
+        "en": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
+        "tv": 2378243024.0
       }
     },
     {
       "zh": "中國大陸銀行",
       "en": "China Mainland Banks",
-      "c": 0.66,
-      "tv": 2760442684.0,
+      "c": 0.7,
+      "tv": 2952846368.0,
       "leader": {
         "c": "03988",
         "zh": "中國銀行",
         "en": "BANK OF CHINA",
-        "tv": 706351994.0
+        "tv": 762285487.0
       }
     },
     {
       "zh": "有色金屬",
       "en": "Nonferrous Metals",
-      "c": 0.7,
-      "tv": 2519252997.0,
+      "c": 0.82,
+      "tv": 2671634971.0,
       "leader": {
         "c": "02245",
         "zh": "力勤資源",
         "en": "LYGEND RESOURCE",
-        "tv": 97576018.0
+        "tv": 98940322.0
       }
     },
     {
       "zh": "PCB概念",
       "en": "PCB concept",
-      "c": 2.5,
-      "tv": 2433895531.0,
+      "c": 2.46,
+      "tv": 2562679958.0,
       "leader": {
-        "c": "02384",
-        "zh": "東山精密",
-        "en": "DSBJ",
-        "tv": 62630822.0
+        "c": "03228",
+        "zh": "景旺電子",
+        "en": "KINWONG",
+        "tv": 93183310.0
       }
     },
     {
       "zh": "Physical AI",
       "en": "Physical AI",
-      "c": 2.73,
-      "tv": 2373811930.0,
+      "c": 2.52,
+      "tv": 2494053289.0,
       "leader": {
         "c": "02729",
         "zh": "凱樂士科技",
         "en": "GALAXIS TECH",
-        "tv": 159536158.0
+        "tv": 167763138.0
       }
     },
     {
       "zh": "近期IPO",
       "en": "Recent IPOs",
-      "c": 1.05,
-      "tv": 2372404082.0,
+      "c": 1.0,
+      "tv": 2475165168.0,
       "leader": {
         "c": "03310",
         "zh": "雲英谷科技",
         "en": "VIEWTRIX TECH",
-        "tv": 26516936.0
+        "tv": 32843404.0
       }
     },
     {
       "zh": "CRO",
       "en": "CRO",
-      "c": 2.89,
-      "tv": 2153138566.0,
+      "c": 2.99,
+      "tv": 2238441406.0,
       "leader": {
         "c": "01548",
         "zh": "金斯瑞生物科技",
         "en": "GENSCRIPT B-1K",
-        "tv": 772338587.0
+        "tv": 791309031.0
       }
     },
     {
       "zh": "功率半導體",
       "en": "Power semiconductor",
-      "c": 2.04,
-      "tv": 1879198327.0,
+      "c": 1.96,
+      "tv": 1943619850.0,
       "leader": {
         "c": "00117",
         "zh": "宇陽控股",
         "en": "EYANG HOLDINGS",
-        "tv": 3006630.0
+        "tv": 3116340.0
+      }
+    },
+    {
+      "zh": "液冷",
+      "en": "Liquid cooling",
+      "c": 1.16,
+      "tv": 1787633071.0,
+      "leader": {
+        "c": "06613",
+        "zh": "藍思科技",
+        "en": "LENS",
+        "tv": 93380774.0
       }
     }
   ],
