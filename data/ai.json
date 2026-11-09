@@ -2,34 +2,34 @@
   "score": 50,
   "lines": {
     "zh": [
-      "恒生指數收報 24,448.95 點，下跌 0.13%，顯示大市高位震盪。",
-      "市場廣度偏弱，上升 43 家對下跌 50 家，顯示個股下行壓力略有增加。",
-      "北水淨流出 HK$1.7B，大市成交 HK$173.7B，反映资金逢高套現。",
-      "大市成交放量配合指數微跌，短期估值調整風險與市場隱憂不容忽視。",
-      "在市場震盪加劇的背景下，期權對沖活動可能增加，後市波動性有上升空間。"
+      "恒生指數微跌0.13%，收報24,448.95點，顯示大市在高位出現轻微回吐壓力。",
+      "市場廣度偏弱，上升股份43家，下跌股份50家，反映市場內在動力略顯不足。",
+      "大市成交額達1,737億港元，成交活躍，但北水淨流出17億港元，資金呈流出态势。",
+      "面臨高位震盪風險，投資者需密切關注外圍股市走勢及美元指數變化對港股市場的衝擊。",
+      "期指與現貨出現轻微背離，市場對後市走向的分歧加大，短線波動率可能上升。"
     ],
     "en": [
-      "HSI closed at 24,448.95, down 0.13%, showing market consolidation at high levels.",
-      "Market breadth was weak with 43 gainers versus 50 decliners, indicating rising downward pressure on individual stocks.",
-      "Southbound net outflow reached HK$1.7B with turnover at HK$173.7B, reflecting capital profit-taking.",
-      "High turnover paired with a slight index decline suggests short-term valuation adjustment risks and market concerns.",
-      "In a more volatile market, options hedging activity may increase, potentially lifting future volatility."
+      "HSI closed 0.13% lower at 24,448.95, reflecting mild profit-taking pressure at high levels.",
+      "Market breadth was negative with 43 gainers and 50 losers, showing weak internal momentum.",
+      "Turnover reached HK$173.7B, but southbound net outflow of HK$1.7B signaled capital withdrawal.",
+      "Investors should watch external markets and USD index to manage potential volatility risks.",
+      "Futures-spot divergence suggests growing market disagreement, potentially raising short-term volatility."
     ]
   },
   "reports": [
     {
-      "zhT": "大市高位震盪調整",
-      "enT": "Market Consolidation at High Levels",
-      "zhA": "恒生指數收報 24,448.95 點，微跌 0.13%，高位出現技術性調整。市場廣度偏淡，上升 43 家對下跌 50 家，顯示個股下跌壓力略有增加。短期大市或面臨震盪整理。",
-      "enA": "HSI closed at 24,448.95, down 0.13%, showing a technical pullback at high levels. Market breadth was weak with 43 gainers versus 50 decliners, indicating rising downward pressure on stocks. The market may face consolidation in the short term.",
+      "zhT": "大市高位震盪，短線技術面偏中性",
+      "enT": "Index Consolidates at Highs, Technicals Neutral",
+      "zhA": "恒生指數微跌0.13%收報24,448.95，高位出現轻微回吐。市場廣度偏弱，上升股份43家對下跌50家，短線或需消化獲利盤。",
+      "enA": "HSI closed 0.13% lower at 24,448.95, showing mild profit-taking at high levels. With 43 gainers versus 50 losers, the index faces near-term consolidation to digest gains.",
       "tags": {
         "zh": [
-          "技術走勢",
+          "指數走勢",
           "市場廣度"
         ],
         "en": [
-          "Technicals",
-          "Breadth"
+          "Index Trend",
+          "Market Breadth"
         ]
       },
       "sent": "neutral",
@@ -39,18 +39,18 @@
       "read": 6
     },
     {
-      "zhT": "北水逢高減持流出",
-      "enT": "Southbound Capital Outflow and Profit-Taking",
-      "zhA": "大市成交額達 1,737 億港元，同時北水淨流出 17 億港元。這顯示內地資金在高位有套現減持的意願，短期市場资金面或面臨一定流出壓力。",
-      "enA": "Turnover reached HK$173.7B while southbound net outflow stood at HK$1.7B. This indicates mainland capital is inclined to take profits at current high levels, suggesting potential short-term outflow pressure on market liquidity.",
+      "zhT": "北水淨流出，資金面現流出信號",
+      "enT": "Southbound Capital Shows Net Outflow",
+      "zhA": "大市成交額達1,737億港元，交易依舊活躍。然而，北水淨流出17億港元，顯示部分資金開始撤離，後市需觀察資金流向。",
+      "enA": "Turnover reached HK$173.7B, showing active trading. However, southbound net outflow of HK$1.7B indicates some capital withdrawal, warranting close monitoring of future flows.",
       "tags": {
         "zh": [
-          "資金流向",
-          "北水"
+          "北水流向",
+          "成交額"
         ],
         "en": [
-          "Capital Flows",
-          "Southbound"
+          "Southbound Flows",
+          "Turnover"
         ]
       },
       "sent": "caut",
@@ -60,18 +60,18 @@
       "read": 5
     },
     {
-      "zhT": "期權對沖與估值風險",
-      "enT": "Options Hedging and Valuation Risks",
-      "zhA": "在指數微跌且成交放量的背景下，市場對沖需求可能上升，期指及期權波動性增加。結合偏淡的廣度，短期估值調整風險不容忽視，投資者宜注意波動。",
-      "enA": "Amidst the slight index decline and high turnover, market hedging demand may rise, increasing volatility in futures and options. Combined with weak breadth, short-term valuation adjustment risks cannot be ignored, and investors should watch for volatility.",
+      "zhT": "期現背離，短線波動率料上升",
+      "enT": "Futures-Spot Divergence Suggests Rising Volatility",
+      "zhA": "期指與現貨出現轻微背離，市場對後市分歧加大。在高位震盪與資金流出背景下，短線波動率可能上升，投資者宜保持謹慎。",
+      "enA": "Mild divergence between index futures and spot prices suggests growing market divergence. Amid high-level consolidation and capital outflows, short-term volatility may rise, advising investor caution.",
       "tags": {
         "zh": [
-          "期權",
-          "估值風險"
+          "期指",
+          "波動率"
         ],
         "en": [
-          "Options",
-          "Valuation"
+          "Futures",
+          "Volatility"
         ]
       },
       "sent": "caut",
