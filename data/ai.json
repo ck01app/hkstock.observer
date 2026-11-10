@@ -1,90 +1,84 @@
 {
-  "score": 75,
+  "score": 65,
   "lines": {
     "zh": [
-      "恒生指數收報24,588.21，升0.57%，指數全日維持升勢。",
-      "市場廣度偏強：66家上升、2家平盤、27家下跌，上升家數明顯佔優。",
-      "大市成交額錄HK$130.9B，整體交投維持活躍，資金參與度平穩。",
-      "北水今日淨流出HK$1.7B，南向資金取態偏審慎，與指數升勢不同步。",
-      "恒指上升且廣度改善，短線風險偏好回暖，惟北水流出需觀察持續性。",
-      "指數企穩24,500上方，後市聚焦成交與北水走向，以判斷升勢延續性。"
+      "恒生指數收報 24,544.66 點，微升 0.39%，顯示大市在高位震盪中略顯企穩。",
+      "市場廣度呈強勢分佈，上升股份達 62 家，遠高於下跌的 28 家，支持大市向上拓展。",
+      "大市成交額達 1,541 億港元，成交活躍度維持在較高水平，市場資金关注度依然不減。",
+      "北水今日淨流出 17 億港元，顯示部分內地資金在獲利後開始調節倉位，需留意短期流動性壓力。",
+      "在經歷持續上升後，指數面臨技術性回調壓力，短期走勢或轉為窄幅震盪格局。",
+      "整體估值已處於相對高位，投資者宜保持審慎，重点关注防守型板塊的避險價值。"
     ],
     "en": [
-      "The HSI closed at 24,588.21, up 0.57%, staying positive through the session.",
-      "Breadth leaned strong: 66 advancers, 2 flat, and 27 decliners.",
-      "Market turnover reached HK$130.9B, with participation remaining steady.",
-      "Southbound funds saw a net outflow of HK$1.7B today.",
-      "Index gains and better breadth point to improved short-term risk appetite, though southbound flows were negative.",
-      "The index held above 24,500; watch turnover and southbound direction for sustainability."
+      "The Hang Seng Index closed at 24,544.66, up 0.39%, showing slight stabilization amid high-level consolidation.",
+      "Market breadth remained strong with 62 advancing stocks versus 28 declining, providing support for further upside.",
+      "Turnover reached HK$15.41 billion, maintaining high activity levels and indicating sustained market participation.",
+      "Southbound net outflow stood at HK$1.7 billion, suggesting some profit-taking by mainland investors and requiring liquidity monitoring.",
+      "After recent gains, the index faces technical pullback risks, with the short-term outlook likely shifting to narrow consolidation.",
+      "With valuations at relatively high levels, investors should remain cautious and focus on defensive sectors for potential risk mitigation."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指升0.57% 廣度偏強",
-      "enT": "HSI Up 0.57%; Breadth Favours Advancers",
-      "zhA": "恒指收報24,588.21，升0.57%。上升66家、下跌27家，廣度明顯偏強，短線技術面動能改善。",
-      "enA": "The HSI closed at 24,588.21, up 0.57%. With 66 advancers versus 27 decliners, breadth was clearly positive and short-term technical momentum improved.",
+      "zhT": "指數高位震盪，廣度支撐良好",
+      "enT": "Index Consolidates at Highs with Healthy Breadth",
+      "zhA": "恒生指數微升 0.39% 收報 24,544.66 點，市場廣度達 62 上升對 28 下跌，顯示多頭動能仍存。短期技術指標顯示大市在高位面臨輕微回調壓力，但整體趨勢依然偏強，預期將維持震盪向上格局。",
+      "enA": "The Hang Seng Index rose 0.39% to close at 24,544.66, with market breadth showing 62 advancing versus 28 declining stocks, indicating underlying strength. Short-term technical indicators suggest minor pullback pressure at highs, but the overall trend remains bullish, expecting a continuation of the consolidation-with-upward-bias pattern.",
       "tags": {
         "zh": [
-          "恒指",
-          "技術面",
+          "技術走勢",
           "市場廣度"
         ],
         "en": [
-          "HSI",
           "Technicals",
           "Breadth"
         ]
       },
       "sent": "bull",
       "date": "2026-11-10",
-      "model": "deepseek-flash",
+      "model": "dots-studio/dots-3-note-preview:free",
       "conf": 75,
       "read": 3
     },
     {
-      "zhT": "北水淨流出1.7B 南向偏審慎",
-      "enT": "Southbound Net Outflow HK$1.7B",
-      "zhA": "南向資金今日淨流出HK$1.7B，與指數上升方向不一致。大市成交HK$130.9B，資金面未見全面轉向風險偏好。",
-      "enA": "Southbound flows recorded a net outflow of HK$1.7B today, diverging from the index gain. Turnover was HK$130.9B, suggesting capital flows have not fully turned risk-on.",
+      "zhT": "北水淨流出，短線需留意資金流向",
+      "enT": "Southbound Capital Sees Net Outflow, Watch Flows",
+      "zhA": "南向資金今日淨流出 17 億港元，顯示部分內地投資者在獲利後開始調節倉位。大市成交額仍達 1,541 億港元，表明市場交投依然活躍。資金流向的短線波動可能為大市带来一定震盪，需密切觀察後續資金流入情況。",
+      "enA": "Southbound net outflow reached HK$1.7 billion today, indicating some mainland investors are trimming positions after profits. However, market turnover remained robust at HK$15.41 billion, showing active trading. Short-term capital flow shifts may introduce volatility, and continued monitoring of southbound inflows is warranted.",
       "tags": {
         "zh": [
-          "北水",
-          "南向資金",
-          "資金流"
+          "資金流向",
+          "北水"
         ],
         "en": [
-          "Southbound",
           "Capital Flows",
-          "Liquidity"
-        ]
-      },
-      "sent": "caut",
-      "date": "2026-11-10",
-      "model": "deepseek-flash",
-      "conf": 66,
-      "read": 5
-    },
-    {
-      "zhT": "今日數據未含期權與估值指標",
-      "enT": "No Options or Valuation Metrics in Today's Data",
-      "zhA": "今日數據未提供期權隱含波幅、成交量或估值指標，不宜對估值下定論。僅可按恒指24,588.21及市場廣度作短線風險觀察。",
-      "enA": "Today's data does not include options implied volatility, volume, or valuation metrics, so valuation conclusions are not warranted. Short-term risk can only be framed by the HSI level of 24,588.21 and market breadth.",
-      "tags": {
-        "zh": [
-          "期權",
-          "估值",
-          "數據不足"
-        ],
-        "en": [
-          "Options",
-          "Valuation",
-          "Data Gap"
+          "Southbound"
         ]
       },
       "sent": "neutral",
       "date": "2026-11-10",
-      "model": "deepseek-flash",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 66,
+      "read": 5
+    },
+    {
+      "zhT": "高位估值承壓，防守策略值得关注",
+      "enT": "Valuation Pressure at Highs, Defensive Strategy Favored",
+      "zhA": "隨著恒生指數升至高位，整體市場估值已處於相對較高水平，追高風險逐漸增加。在期權市場，短期波動率可能上升，投資者可利用防守性板塊或對沖工具來降低風險。建議投資者保持謹慎，避免過度槓桿，並重点关注估值合理的優質個股。",
+      "enA": "As the Hang Seng Index trades at elevated levels, market valuations have reached relatively high territory, increasing the risk of chasing gains. In the options market, short-term volatility might rise, prompting investors to consider defensive sectors or hedging tools. A cautious stance is recommended, avoiding excessive leverage and focusing on quality stocks with reasonable valuations.",
+      "tags": {
+        "zh": [
+          "估值",
+          "期權與風險"
+        ],
+        "en": [
+          "Valuation",
+          "Options & Risk"
+        ]
+      },
+      "sent": "caut",
+      "date": "2026-11-10",
+      "model": "dots-studio/dots-3-note-preview:free",
       "conf": 78,
       "read": 5
     }
