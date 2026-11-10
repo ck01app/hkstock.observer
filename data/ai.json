@@ -2,83 +2,83 @@
   "score": 50,
   "lines": {
     "zh": [
-      "恒生指數微跌0.13%，收報24,448.95點，顯示大市在高位出現轻微回吐壓力。",
-      "市場廣度偏弱，上升股份43家，下跌股份50家，反映市場內在動力略顯不足。",
-      "大市成交額達1,737億港元，成交活躍，但北水淨流出17億港元，資金呈流出态势。",
-      "面臨高位震盪風險，投資者需密切關注外圍股市走勢及美元指數變化對港股市場的衝擊。",
-      "期指與現貨出現轻微背離，市場對後市走向的分歧加大，短線波動率可能上升。"
+      "恒生指數收報 24,448.95 點，全日微升 0.00%，表現平平。",
+      "市場廣度極度平淡，上升 0 家、平盤 95 家、下跌 0 家，交投沉悶。",
+      "大市成交額僅錄得 200 億港元，環比偏低，顯示市場觀望氣氛濃厚。",
+      "北水全日淨流出 17 億港元，資金外流或對後市流動性構成壓力。",
+      "指數橫行整理，估值缺乏方向，投資者宜注意風險控制。"
     ],
     "en": [
-      "HSI closed 0.13% lower at 24,448.95, reflecting mild profit-taking pressure at high levels.",
-      "Market breadth was negative with 43 gainers and 50 losers, showing weak internal momentum.",
-      "Turnover reached HK$173.7B, but southbound net outflow of HK$1.7B signaled capital withdrawal.",
-      "Investors should watch external markets and USD index to manage potential volatility risks.",
-      "Futures-spot divergence suggests growing market disagreement, potentially raising short-term volatility."
+      "The Hang Seng Index closed at 24,448.95, up 0.00%, showing a flat performance today.",
+      "Market breadth was extremely muted with 0 gainers, 95 flat, and 0 decliners, reflecting dull trading.",
+      "Turnover was only HK$20 billion, indicating low liquidity and a strong wait-and-see mood.",
+      "Southbound net outflow reached HK$1.7B, capital outflow may pressure market liquidity.",
+      "The index consolidated sideways with unclear valuation, investors should watch risk management."
     ]
   },
   "reports": [
     {
-      "zhT": "大市高位震盪，短線技術面偏中性",
-      "enT": "Index Consolidates at Highs, Technicals Neutral",
-      "zhA": "恒生指數微跌0.13%收報24,448.95，高位出現轻微回吐。市場廣度偏弱，上升股份43家對下跌50家，短線或需消化獲利盤。",
-      "enA": "HSI closed 0.13% lower at 24,448.95, showing mild profit-taking at high levels. With 43 gainers versus 50 losers, the index faces near-term consolidation to digest gains.",
+      "zhT": "恒指平收 觀望情绪浓厚",
+      "enT": "Hang Seng Index Flat Close, Wait-and-See Mood Prevails",
+      "zhA": "恒生指數收報 24,448.95 點，升跌持平。市場廣度極度平淡，無股份上升或下跌，反映多空力量均衡，投資者正等待突破契機。",
+      "enA": "The Hang Seng Index closed flat at 24,448.95. Market breadth was extremely muted with no stocks rising or falling, reflecting balanced bull and bear forces and investors waiting for a breakthrough catalyst.",
       "tags": {
         "zh": [
-          "指數走勢",
-          "市場廣度"
+          "技術走勢",
+          "橫行整理"
         ],
         "en": [
-          "Index Trend",
-          "Market Breadth"
+          "Technicals",
+          "Consolidation"
         ]
       },
       "sent": "neutral",
-      "date": "2026-11-09",
+      "date": "2026-11-10",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 65,
-      "read": 6
+      "conf": 75,
+      "read": 3
     },
     {
-      "zhT": "北水淨流出，資金面現流出信號",
-      "enT": "Southbound Capital Shows Net Outflow",
-      "zhA": "大市成交額達1,737億港元，交易依舊活躍。然而，北水淨流出17億港元，顯示部分資金開始撤離，後市需觀察資金流向。",
-      "enA": "Turnover reached HK$173.7B, showing active trading. However, southbound net outflow of HK$1.7B indicates some capital withdrawal, warranting close monitoring of future flows.",
+      "zhT": "北水淨流出 資金面承壓",
+      "enT": "Southbound Net Outflow, Capital Pressure",
+      "zhA": "北水全日淨流出 17 億港元，配合低成交額，顯示部分資金正在撤離。這可能對短期市場流動性及後市走勢带来進一步壓力。",
+      "enA": "Southbound net outflow reached HK$1.7B, coupled with low turnover, indicating some capital is withdrawing. This may put further pressure on short-term market liquidity and future trends.",
       "tags": {
         "zh": [
           "北水流向",
-          "成交額"
+          "資金流"
         ],
         "en": [
           "Southbound Flows",
-          "Turnover"
+          "Capital Flow"
         ]
       },
       "sent": "caut",
-      "date": "2026-11-09",
+      "date": "2026-11-10",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 67,
+      "conf": 66,
       "read": 5
     },
     {
-      "zhT": "期現背離，短線波動率料上升",
-      "enT": "Futures-Spot Divergence Suggests Rising Volatility",
-      "zhA": "期指與現貨出現轻微背離，市場對後市分歧加大。在高位震盪與資金流出背景下，短線波動率可能上升，投資者宜保持謹慎。",
-      "enA": "Mild divergence between index futures and spot prices suggests growing market divergence. Amid high-level consolidation and capital outflows, short-term volatility may rise, advising investor caution.",
+      "zhT": "估值停滯 缺乏催化劑",
+      "enT": "Stalled Valuation Lacking Catalysts",
+      "zhA": "指數平收且市場廣度全平，顯示估值缺乏方向。在成交低迷及資金流出背景下，大市上行或下行動力均不足，波動性或保持低企。",
+      "enA": "The flat close and completely muted breadth suggest valuation is stalled. With low turnover and capital outflow, both upward and downward momentum are weak, implying volatility may remain low.",
       "tags": {
         "zh": [
-          "期指",
-          "波動率"
+          "估值",
+          "波動性"
         ],
         "en": [
-          "Futures",
+          "Valuation",
           "Volatility"
         ]
       },
-      "sent": "caut",
-      "date": "2026-11-09",
+      "sent": "neutral",
+      "date": "2026-11-10",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 71,
-      "read": 3
+      "conf": 78,
+      "read": 5
     }
   ]
 }
