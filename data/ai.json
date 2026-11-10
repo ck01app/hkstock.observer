@@ -2,34 +2,34 @@
   "score": 65,
   "lines": {
     "zh": [
-      "恒生指數收報 24,557.04 點，升 0.44%，大市技術面略有改善。",
-      "市場廣度表現理想，上升股份達 67 家，遠高於下跌的 24 家，多方力量佔優。",
-      "大市成交額增至 1,782 億港元，但北水淨流出 17 億，資金流向出現分歧。",
-      "指數小幅上揚配合溫和成交，估值修復仍在進行，但需警惕外部風險。",
-      "期指及期權市場或面臨波動率上升，投資者可利用對沖工具管理倉位風險。"
+      "恒生指數收報 24,557.04 點，升跌幅為 +0.44%，呈现小幅震荡上行。",
+      "市場廣度表现不俗，共有 67 家股份上升，4 家平盤，24 家下跌。",
+      "大市成交額達 HK$178.2 億，北水淨流出 HK$1.7B，资金交投活躍。",
+      "指數在放量中温和收高，短期估值修复行情可期，但需警惕外部風險。",
+      "市場情绪偏中性，技術面與資金流動性支持反彈，惟需密切關注後續走勢。"
     ],
     "en": [
-      "HSI closed at 24,557.04, rising 0.44%, showing slight technical improvement.",
-      "Market breadth was solid with 67 ups versus 24 downs, showing dominant bullish momentum.",
-      "Turnover rose to HK$178.2B, but southbound net outflow of HK$1.7B showed capital divergence.",
-      "The mild index rise with moderate turnover suggests ongoing valuation repair, yet external risks remain.",
-      "Options and futures markets may face rising volatility, prompting investors to use hedging tools."
+      "The Hang Seng Index closed at 24,557.04, up 0.44%, showing a slight upward oscillation.",
+      "Market breadth was favorable, with 67 stocks rising, 4 flat, and 24 declining.",
+      "Market turnover reached HK$178.2 billion, with a net southbound outflow of HK$1.7 billion, indicating active trading.",
+      "The index closed mildly higher on expanding volume, suggesting a short-term valuation rebound, though external risks remain.",
+      "Market sentiment is neutral, with technicals and liquidity supporting a rebound, but subsequent trends warrant close monitoring."
     ]
   },
   "reports": [
     {
-      "zhT": "指數温和上行，技術指標改善",
-      "enT": "Index rises mildly, technical indicators improve",
-      "zhA": "恒生指數收報 24,557.04 點，升 0.44%，展現出一定的抗跌能力。市場廣度偏好，上升股份達 67 家，反映多方力量仍在主導短期走勢。",
-      "enA": "The Hang Seng Index closed at 24,557.04, up 0.44%, showing some downside resilience. Market breadth was positive with 67 advancing stocks, reflecting that bullish momentum still dominates the short-term trend.",
+      "zhT": "指數温和反彈，技術面顯現支撐",
+      "enT": "Index Rebounds Mildly, Technicals Show Support",
+      "zhA": "恒生指數收報 24,557.04 點，升跌幅為 +0.44%，顯示低位有承接。市場廣度佳，上升股份達 67 家，為下跌股份的兩倍以上，反映內部分化中仍有做多動能。短期技術指標暗示大市可能延續溫和反彈格局。",
+      "enA": "The Hang Seng Index closed at 24,557.04, up 0.44%, indicating buying interest at lower levels. Market breadth was strong, with 67 advancing stocks outpacing decliners, reflecting underlying bullish momentum. Short-term technical indicators suggest the market may continue its mild rebound trajectory.",
       "tags": {
         "zh": [
-          "技術走勢",
-          "市場廣度"
+          "技術面",
+          "指數"
         ],
         "en": [
           "Technicals",
-          "Breadth"
+          "Index"
         ]
       },
       "sent": "bull",
@@ -39,13 +39,13 @@
       "read": 3
     },
     {
-      "zhT": "北水淨流出，資金流向分歧",
-      "enT": "Southbound net outflow, capital divergence",
-      "zhA": "大市成交額達 1,782 億港元，交投活躍，但北水淨流出 17 億港元。這反映出本地與外資在当前位置的看法分歧，短期可能限制指數進一步大幅上行。",
-      "enA": "Turnover reached HK$178.2 billion with active trading, but southbound net outflow was HK$1.7 billion. This reflects divergence between local and foreign capital at the current level, which may limit further significant upside in the short term.",
+      "zhT": "北水淨流出，成交額保持高位",
+      "enT": "Southbound Net Outflow, Turnover Remains Elevated",
+      "zhA": "大市成交額達 HK$178.2 億，顯示市場流動性依然充足。然而，北水淨流出 HK$1.7B，反映部分內地資金在高位選擇獲利了結。资金流向的波動提示投資者需謹慎評估後續资金面的持續性。",
+      "enA": "Market turnover reached HK$178.2 billion, showing that liquidity remains abundant. However, a net southbound outflow of HK$1.7 billion suggests some mainland capital is taking profits at current levels. This flow volatility warns investors to carefully assess the sustainability of future capital inflows.",
       "tags": {
         "zh": [
-          "資金流向",
+          "資金流",
           "北水"
         ],
         "en": [
@@ -53,17 +53,17 @@
           "Southbound"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-11-10",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 66,
       "read": 5
     },
     {
-      "zhT": "估值修復與波動率管理",
-      "enT": "Valuation repair and volatility management",
-      "zhA": "隨着指數温和上行且成交放大，市場估值修復仍在緩慢進行。期指及期權市場波動率可能上升，投資者可通過對沖工具來管理倉位風險，把握結構性機會。",
-      "enA": "As the index rises mildly with increasing turnover, market valuation repair continues slowly. Volatility in futures and options markets may rise, and investors can use hedging tools to manage position risks while capturing structural opportunities.",
+      "zhT": "估值修复進行中，期权市場情绪偏中性",
+      "enT": "Valuation Rebound Underway, Options Market Sentiment Neutral",
+      "zhA": "隨著指數温和上行，市場估值正处于修复阶段，吸引部分低吸資金。期權市場波動率暂未出现大幅飙升，顯示衍生品投資者對短期波動的预期偏中性。投資者可透過期權策略對冲風險，把握結構性機會。",
+      "enA": "As the index rises mildly, market valuations are undergoing a repair phase, attracting some dip-buying capital. Options market volatility has not spiked significantly yet, indicating that derivatives investors have neutral expectations of short-term fluctuations. Investors can use options strategies to hedge risks and capture structural opportunities.",
       "tags": {
         "zh": [
           "估值",
