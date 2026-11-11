@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-11-11T09:03:44.742839",
+  "asOf": "2026-11-11T16:35:28.430052",
   "latest": {
     "date": "2026-11-11",
     "direction": 0,
     "prob": 0.5,
     "pred_zh": "震盪",
     "pred_en": "Neutral",
-    "actual_zh": null,
-    "actual_en": null,
-    "actual_direction": null,
+    "actual_zh": "陰",
+    "actual_en": "Bearish",
+    "actual_direction": -1,
     "is_correct": null
   },
   "win_rates": {
@@ -23,9 +23,9 @@
       "prob": 0.5,
       "pred_zh": "震盪",
       "pred_en": "Neutral",
-      "actual_zh": null,
-      "actual_en": null,
-      "actual_direction": null,
+      "actual_zh": "陰",
+      "actual_en": "Bearish",
+      "actual_direction": -1,
       "is_correct": null
     },
     {
