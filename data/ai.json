@@ -1,69 +1,71 @@
 {
-  "score": 65,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒生指數收報 24,557.04 點，升跌幅為 +0.44%，呈现小幅震荡上行。",
-      "市場廣度表现不俗，共有 67 家股份上升，4 家平盤，24 家下跌。",
-      "大市成交額達 HK$178.2 億，北水淨流出 HK$1.7B，资金交投活躍。",
-      "指數在放量中温和收高，短期估值修复行情可期，但需警惕外部風險。",
-      "市場情绪偏中性，技術面與資金流動性支持反彈，惟需密切關注後續走勢。"
+      "恒生指數收報 24,557.04，微升 0.00%，全日波動極度收斂。",
+      "市場廣度平淡無奇，95 家股份平盤，無升無跌，交投缺乏熱點。",
+      "大市成交額缩至 4 億港元，創近期新低，顯示市場流動性枯竭。",
+      "北水淨流出達 17 億港元，連續撤資顯示資金對後市抱有疑慮。",
+      "指數平收與極低成交並存，暗示市場正處於方向選擇的觀望期。",
+      "缺乏基本面催化下，短線技術性回調或震盪風險仍不可忽視。"
     ],
     "en": [
-      "The Hang Seng Index closed at 24,557.04, up 0.44%, showing a slight upward oscillation.",
-      "Market breadth was favorable, with 67 stocks rising, 4 flat, and 24 declining.",
-      "Market turnover reached HK$178.2 billion, with a net southbound outflow of HK$1.7 billion, indicating active trading.",
-      "The index closed mildly higher on expanding volume, suggesting a short-term valuation rebound, though external risks remain.",
-      "Market sentiment is neutral, with technicals and liquidity supporting a rebound, but subsequent trends warrant close monitoring."
+      "HSI closed at 24,557.04, up 0.00%, with extremely narrow intraday volatility.",
+      "Market breadth was flat with 95 unchanged stocks and no advancers or decliners, lacking hot spots.",
+      "Turnover shrank to HK$4 billion, hitting a recent low, indicating depleted market liquidity.",
+      "Southbound net outflow reached HK$1.7 billion, with continuous capital exit signaling investor skepticism.",
+      "A flat close accompanied by ultra-low volume suggests the market is in a wait-and-see phase.",
+      "Without fundamental catalysts, short-term technical pullback or volatility risks cannot be ignored."
     ]
   },
   "reports": [
     {
-      "zhT": "指數温和反彈，技術面顯現支撐",
-      "enT": "Index Rebounds Mildly, Technicals Show Support",
-      "zhA": "恒生指數收報 24,557.04 點，升跌幅為 +0.44%，顯示低位有承接。市場廣度佳，上升股份達 67 家，為下跌股份的兩倍以上，反映內部分化中仍有做多動能。短期技術指標暗示大市可能延續溫和反彈格局。",
-      "enA": "The Hang Seng Index closed at 24,557.04, up 0.44%, indicating buying interest at lower levels. Market breadth was strong, with 67 advancing stocks outpacing decliners, reflecting underlying bullish momentum. Short-term technical indicators suggest the market may continue its mild rebound trajectory.",
+      "zhT": "恒指平收交投低迷，技術面陷於窄幅橫行",
+      "enT": "HSI Closes Flat with Low Volume, Technicals in Narrow Range",
+      "zhA": "恒生指數收報 24,557.04，升跌 0.00%，全日波動極小。大市成交額僅 4 億港元，市場廣度平淡（95 家平盤），顯示多空雙方均陷入觀望，技術面維持窄幅震盪。",
+      "enA": "The Hang Seng Index closed at 24,557.04, unchanged at 0.00%, with minimal intraday volatility. Turnover was extremely low at HK$4 billion, and market breadth was flat (95 unchanged), indicating that both bulls and bears are in a wait-and-see mode, keeping the technical outlook in a narrow range.",
       "tags": {
         "zh": [
-          "技術面",
-          "指數"
+          "技術走勢",
+          "成交低迷"
         ],
         "en": [
           "Technicals",
-          "Index"
-        ]
-      },
-      "sent": "bull",
-      "date": "2026-11-10",
-      "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 75,
-      "read": 3
-    },
-    {
-      "zhT": "北水淨流出，成交額保持高位",
-      "enT": "Southbound Net Outflow, Turnover Remains Elevated",
-      "zhA": "大市成交額達 HK$178.2 億，顯示市場流動性依然充足。然而，北水淨流出 HK$1.7B，反映部分內地資金在高位選擇獲利了結。资金流向的波動提示投資者需謹慎評估後續资金面的持續性。",
-      "enA": "Market turnover reached HK$178.2 billion, showing that liquidity remains abundant. However, a net southbound outflow of HK$1.7 billion suggests some mainland capital is taking profits at current levels. This flow volatility warns investors to carefully assess the sustainability of future capital inflows.",
-      "tags": {
-        "zh": [
-          "資金流",
-          "北水"
-        ],
-        "en": [
-          "Capital Flows",
-          "Southbound"
+          "Low Volume"
         ]
       },
       "sent": "neutral",
-      "date": "2026-11-10",
+      "date": "2026-11-11",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 66,
+      "conf": 73,
       "read": 5
     },
     {
-      "zhT": "估值修复進行中，期权市場情绪偏中性",
-      "enT": "Valuation Rebound Underway, Options Market Sentiment Neutral",
-      "zhA": "隨著指數温和上行，市場估值正处于修复阶段，吸引部分低吸資金。期權市場波動率暂未出现大幅飙升，顯示衍生品投資者對短期波動的预期偏中性。投資者可透過期權策略對冲風險，把握結構性機會。",
-      "enA": "As the index rises mildly, market valuations are undergoing a repair phase, attracting some dip-buying capital. Options market volatility has not spiked significantly yet, indicating that derivatives investors have neutral expectations of short-term fluctuations. Investors can use options strategies to hedge risks and capture structural opportunities.",
+      "zhT": "北水連續淨流出，資金避險情绪升溫",
+      "enT": "Continuous Southbound Net Outflow Signals Rising Risk Aversion",
+      "zhA": "南向資金今日淨流出 17 億港元，顯示內地投資者對港股短線前景持審慎態度。在成交額萎縮的背景下，資金撤離進一步削弱了市場的上行動能，需持續關注後續資金流向。",
+      "enA": "Southbound net outflow reached HK$1.7 billion today, reflecting mainland investors' cautious stance on the short-term outlook of HK stocks. Against the backdrop of shrinking turnover, this capital exit further weakens the market's upward momentum, and continued monitoring of fund flows is required.",
+      "tags": {
+        "zh": [
+          "北水流出",
+          "資金流向"
+        ],
+        "en": [
+          "Southbound Flows",
+          "Capital Flow"
+        ]
+      },
+      "sent": "bear",
+      "date": "2026-11-11",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 67,
+      "read": 3
+    },
+    {
+      "zhT": "低成交平收格局下，估值與期權部署趋于防守",
+      "enT": "Low Volume and Flat Close Lead to Defensive Valuation and Options Positioning",
+      "zhA": "在市場廣度為零且成交創近期低點的背景下，港股估值缺乏即时催化因素支持。期權市場預期波動率偏低，投資者多采取防守性策略，短線股價面臨較大的橫盤風險。",
+      "enA": "With zero market breadth and turnover hitting recent lows, HK valuations lack immediate catalysts for a breakout. Options market expectations for volatility are low, and investors are mostly adopting defensive strategies, leaving stocks vulnerable to prolonged sideways consolidation in the near term.",
       "tags": {
         "zh": [
           "估值",
@@ -74,11 +76,11 @@
           "Options"
         ]
       },
-      "sent": "neutral",
-      "date": "2026-11-10",
+      "sent": "caut",
+      "date": "2026-11-11",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 78,
-      "read": 5
+      "conf": 75,
+      "read": 6
     }
   ]
 }

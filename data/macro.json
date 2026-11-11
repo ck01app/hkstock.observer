@@ -5,34 +5,34 @@
     "m3": 3.71
   },
   "us10": {
-    "v": 4.86,
+    "v": 4.88,
     "c": 0.4
   },
-  "usdhkd": 7.8417,
-  "usdcnh": 6.6728,
+  "usdhkd": 7.8449,
+  "usdcnh": 6.6703,
   "gold": {
-    "v": 4085.2,
-    "c": -0.7
+    "v": 4040.9,
+    "c": -1.8
   },
   "brent": {
-    "v": 89.94,
-    "c": -2.8
+    "v": 91.85,
+    "c": -0.8
   },
   "vix": {
-    "v": 20.1,
-    "c": 0.9
+    "v": 19.46,
+    "c": -2.3
   },
   "dxy": {
-    "v": 101.78,
-    "c": 0.1
+    "v": 102.24,
+    "c": 0.6
   },
   "short": 17.0,
   "sbT": -16.7,
   "sbY": 398.3,
   "perf": {
     "HSI": {
-      "m1": 3.2,
-      "m3": -3.8,
+      "m1": 1.4,
+      "m3": -4.3,
       "ytd": -6.8
     },
     "HSTECH": {
@@ -48,192 +48,36 @@
   },
   "sectors": [
     {
-      "zh": "手機產業鏈",
-      "en": "Mobile phone industrial chain",
-      "c": 2.47,
-      "tv": 13167842201.0,
-      "leader": {
-        "c": "02078",
-        "zh": "榮陽實業",
-        "en": "PANASIALUM",
-        "tv": 2081.0
-      }
+      "zh": "資訊科技",
+      "en": "Info Tech",
+      "w": 25,
+      "c": 1.8
     },
     {
-      "zh": "AI相關新股",
-      "en": "AI-related newly listed stocks",
-      "c": 6.57,
-      "tv": 12313073486.0,
-      "leader": {
-        "c": "00068",
-        "zh": "MANYCORE TECH",
-        "en": "MANYCORE TECH",
-        "tv": 847067288.0
-      }
+      "zh": "金融業",
+      "en": "Financials",
+      "w": 28,
+      "c": -0.4
     },
     {
-      "zh": "半導體",
-      "en": "Semiconductors",
-      "c": 4.1,
-      "tv": 10683145830.0,
-      "leader": {
-        "c": "03310",
-        "zh": "雲英谷科技",
-        "en": "VIEWTRIX TECH",
-        "tv": 91548722.0
-      }
+      "zh": "能源",
+      "en": "Energy",
+      "w": 6,
+      "c": 0.6
     },
     {
-      "zh": "光學通訊",
-      "en": "Optical Communications",
-      "c": 6.99,
-      "tv": 9573449814.0,
-      "leader": {
-        "c": "09856",
-        "zh": "納真科技",
-        "en": "LIGENT",
-        "tv": 48668330.0
-      }
-    },
-    {
-      "zh": "生物科技",
-      "en": "Biotechnology",
-      "c": 1.48,
-      "tv": 6277289687.0,
-      "leader": {
-        "c": "01548",
-        "zh": "金斯瑞生物科技",
-        "en": "GENSCRIPT B-1K",
-        "tv": 1360996282.0
-      }
-    },
-    {
-      "zh": "數據儲存概念",
-      "en": "Data storage concept",
-      "c": 4.76,
-      "tv": 5765401894.0,
-      "leader": {
-        "c": "07709",
-        "zh": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "en": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "tv": 4085687341.0
-      }
-    },
-    {
-      "zh": "Physical AI",
-      "en": "Physical AI",
-      "c": 4.68,
-      "tv": 4618632780.0,
-      "leader": {
-        "c": "00068",
-        "zh": "MANYCORE TECH",
-        "en": "MANYCORE TECH",
-        "tv": 847067288.0
-      }
-    },
-    {
-      "zh": "PCB概念",
-      "en": "PCB concept",
-      "c": 4.61,
-      "tv": 4599182623.0,
-      "leader": {
-        "c": "01989",
-        "zh": "廣合科技",
-        "en": "DELTON",
-        "tv": 162022342.0
-      }
-    },
-    {
-      "zh": "CRO",
-      "en": "CRO",
-      "c": 1.9,
-      "tv": 4235115546.0,
-      "leader": {
-        "c": "01521",
-        "zh": "方達控股",
-        "en": "FRONTAGE",
-        "tv": 79942091.0
-      }
-    },
-    {
-      "zh": "近期IPO",
-      "en": "Recent IPOs",
-      "c": 4.52,
-      "tv": 4116690853.0,
-      "leader": {
-        "c": "07656",
-        "zh": "瑞為技術",
-        "en": "RECONOVA",
-        "tv": 6324922.0
-      }
-    },
-    {
-      "zh": "小米生態系統",
-      "en": "Xiaomi Ecosystem",
-      "c": 1.6,
-      "tv": 3868323940.0,
-      "leader": {
-        "c": "01478",
-        "zh": "丘鈦科技",
-        "en": "Q TECH",
-        "tv": 18242419.0
-      }
-    },
-    {
-      "zh": "功率半導體",
-      "en": "Power semiconductor",
-      "c": 3.37,
-      "tv": 3639835978.0,
-      "leader": {
-        "c": "09971",
-        "zh": "基本半導體",
-        "en": "BASICSEMI",
-        "tv": 1405744.0
-      }
-    },
-    {
-      "zh": "液冷",
-      "en": "Liquid cooling",
-      "c": 1.62,
-      "tv": 3535496667.0,
-      "leader": {
-        "c": "00179",
-        "zh": "德昌電機控股",
-        "en": "JOHNSON ELEC H",
-        "tv": 67261574.0
-      }
-    },
-    {
-      "zh": "香港銀行",
-      "en": "Hong Kong Banks",
-      "c": 3.97,
-      "tv": 3031554220.0,
-      "leader": {
-        "c": "02888",
-        "zh": "渣打集團",
-        "en": "STANCHART",
-        "tv": 266221939.0
-      }
-    },
-    {
-      "zh": "銅礦概念股",
-      "en": "Copper mining stocks",
-      "c": 2.02,
-      "tv": 2589083647.0,
-      "leader": {
-        "c": "02099",
-        "zh": "中國黃金國際",
-        "en": "CHINAGOLDINTL",
-        "tv": 368233855.0
-      }
+      "zh": "地產建築",
+      "en": "Properties",
+      "w": 8,
+      "c": -0.8
     }
   ],
   "us3": {
-    "v": 4.19,
-    "c": 0.5
+    "v": 4.24,
+    "c": 1.2
   },
   "us2": {
-    "v": 4.51,
+    "v": 4.56,
     "c": 1.1
   },
   "sbDays": 0
