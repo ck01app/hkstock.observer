@@ -2,76 +2,76 @@
   "score": 25,
   "lines": {
     "zh": [
-      "恒生指數收報 23,860.21 點，下跌 0.62%，技術面臨 23,800 點支撐考驗。",
-      "市場廣度偏淡，仅 17 家上升對 75 家下跌，顯示拋售壓力廣泛分佈。",
-      "北水今日淨流出 1.7 億港元，資金離場迹象明显，市場情绪趋于保守。",
-      "大市成交額達 600 億港元，交投活躍但市況偏弱，短期估值面臨壓抑。",
-      "投資者需密切警惕全球宏觀風險對港股的溢出效應，並保持適度倉位以控管風險。"
+      "恒生指數收報 23,800.52 點，下跌 0.87%，顯示大市震盪偏弱。",
+      "今日市場廣度偏淡，上升 21 家對下跌 73 家，反映拋售壓力廣泛且分散。",
+      "大市成交額達 870 億港元，配合指數下跌，交投活躍但偏向出貨派發。",
+      "北水淨流出 17 億港元，與大市成交放大同步，顯示資金撤離跡象明顯。",
+      "技術面偏空且估值承壓，市場偏空情绪蔓延，需防範进一步下行風險。"
     ],
     "en": [
-      "HSI closed at 23,860.21, down 0.62%, technically testing support near the 23,800 level.",
-      "Market breadth is weak with 75 decliners against 17 advancers, indicating broad-based selling pressure.",
-      "Southbound net outflow stood at HK$1.7B, showing mainland investors are reducing exposure.",
-      "Turnover reached HK$60.0B, reflecting active trading but overall valuation pressure.",
-      "Investors should remain cautious on macro risks and monitor volatility closely in the near term."
+      "HSI closed at 23,800.52, down 0.87%, showing a weak market trend.",
+      "Market breadth was highly negative with 21 gainers versus 73 losers, reflecting broad selling pressure.",
+      "Turnover reached HK$87.0B, active trading accompanying the index decline, suggesting distribution.",
+      "Southbound net outflow of HK$1.7B highlighted capital withdrawal and rising market caution.",
+      "Technical indicators and valuation pressure suggest caution, with bearish sentiment dominating the market."
     ]
   },
   "reports": [
     {
-      "zhT": "恒生指數技術走勢與市場廣度分析",
-      "enT": "HSI Technical Trend and Market Breadth Analysis",
-      "zhA": "恒生指數下跌 0.62% 收報 23,860.21 點，技術面上需考驗 23,800 點支撐。市場廣度極度偏淡，下跌股份達 75 家，僅 17 家上升，顯示拋售壓力廣泛。",
-      "enA": "The Hang Seng Index fell 0.62% to close at 23,860.21, technically testing support near the 23,800 level. Market breadth remains extremely weak with 75 decliners versus 17 advancers, indicating broad-based selling pressure.",
+      "zhT": "恒指技術面偏空，震盪下行",
+      "enT": "HSI Technicals Bearish, Consolidating Lower",
+      "zhA": "恒生指數收報 23,800.52 點，下跌 0.87%，技術走勢偏弱。市場廣度極度分化，上升 21 家對下跌 73 家，顯示拋售壓力廣泛。短線需關注指數能否於現水平獲得支撐。",
+      "enA": "The Hang Seng Index closed at 23,800.52, down 0.87%, showing weak technical momentum. Market breadth was highly negative with 21 gainers versus 73 losers, reflecting broad selling pressure. Short-term focus is on whether the index can find support at current levels.",
       "tags": {
         "zh": [
-          "技術走勢",
-          "市場廣度"
+          "技術面",
+          "指數"
         ],
         "en": [
           "Technicals",
-          "Breadth"
+          "Index"
         ]
       },
-      "sent": "caut",
+      "sent": "bear",
       "date": "2026-11-13",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 78,
       "read": 6
     },
     {
-      "zhT": "資金流向與北水動態監控",
-      "enT": "Capital Flows and Southbound Dynamics",
-      "zhA": "今日北水淨流出 1.7 億港元，顯示內地資金對港股估值及後市前景持審慎態度。大市成交額達 600 億港元，配合指數下跌，反映市場交投活躍但偏向避險。",
-      "enA": "Southbound net outflow reached HK$1.7B today, indicating mainland investors remain cautious on HK valuations and near-term outlook. Combined with HK$60.0B turnover, the active trading volume alongside index declines suggests risk-off sentiment prevails.",
+      "zhT": "北水淨流出，資金撤離增加",
+      "enT": "Southbound Net Outflow, Capital Withdrawal",
+      "zhA": "今日北水淨流出達 17 億港元，配合大市成交額放大至 870 億港元，顯示部分資金隨大市撤離。這加劇了市場的流動性壓力，並增加後市的不確定性。短期內外資金流向將是市場焦點。",
+      "enA": "Southbound net outflow reached HK$1.7B today, coinciding with turnover of HK$87.0B, indicating active capital withdrawal. This movement added liquidity pressure to the market and increased uncertainty for the near term. Short-term domestic and foreign capital flows will be the main focus for investors.",
       "tags": {
         "zh": [
           "北水流出",
-          "資金流向"
+          "資金"
         ],
         "en": [
           "Southbound",
-          "Capital Flows"
+          "Flows"
         ]
       },
-      "sent": "caut",
+      "sent": "bear",
       "date": "2026-11-13",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 66,
       "read": 5
     },
     {
-      "zhT": "期權市場與估值面臨壓力分析",
-      "enT": "Options Market and Valuation Pressure Analysis",
-      "zhA": "在弱市廣度與資金流出背景下，港股估值面臨短期壓抑。期權市場可能加大对下行保護的需求，波動率有上升風險，投資者需关注支撐位附近的對沖成本。",
-      "enA": "Against the backdrop of weak market breadth and capital outflows, HK valuations face short-term pressure. Options markets may see increased demand for downside protection, posing volatility risks, and investors should monitor hedging costs near key support levels.",
+      "zhT": "估值承壓與期權市場風險",
+      "enT": "Valuation Pressure and Options Risk",
+      "zhA": "在指數下跌背景下，估值面臨進一步調整壓力。市場廣度不佳暗示盈利預期可能下調，加大了期權對沖成本。投資者宜保持謹慎，防範波動率上升風險。",
+      "enA": "Amid the index decline, valuation faces further adjustment pressure. The poor market breadth suggests potential downward earnings revisions, increasing hedging costs in the options space. Investors should remain cautious and guard against rising volatility risks.",
       "tags": {
         "zh": [
-          "期權",
-          "估值"
+          "估值",
+          "期權"
         ],
         "en": [
-          "Options",
-          "Valuation"
+          "Valuation",
+          "Options"
         ]
       },
       "sent": "caut",
