@@ -1,86 +1,86 @@
 {
-  "score": 25,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒生指數收報 24,008.55 點，全日下跌 1.26%，顯示大市面臨技術性調整壓力。",
-      "整體市場廣度偏淡，上升 21 家對下跌 71 家，反映大市股份普遍走弱，買盤不足。",
-      "大市全日成交額達 2,027 億港元，交投量活躍，但市場情绪偏向保守，成交量價配合欠佳。",
-      "北水全日淨流出 17 億港元，顯示內地資金對港股估值及後市持審慎態度，短期或持續影響大市。",
-      "指數回調或吸引部分價值買家布局，但全球宏觀風險仍需密切關注，市場波動可能加劇。",
-      "期權市場波動或隨大市加劇，投資者宜做好風險控制，避免在波動中過度追空或追多。"
+      "恒生指數收報24,008.55點，升跌為0.00%，全日几乎無波動。",
+      "市場廣度顯示極度平淡，95家股份平盤，無任何上升或下跌個股。",
+      "大市成交額降至190億港元，反映市場交投冷清，流動性不足。",
+      "北水全日淨流出17億港元，顯示內資對後市走向持審慎態度。",
+      "技術上看，大市呈极度窄幅整理，短期或面臨方向性突破的選擇。",
+      "低成交量可能放大個股波動，市場風險偏好目前依然偏低。"
     ],
     "en": [
-      "HSI closed at 24,008.55, down 1.26%, indicating the market is facing technical adjustment pressure.",
-      "Overall market breadth was weak, with 21 gainers versus 71 decliners, reflecting broad-based share weakness and insufficient buying interest.",
-      "Daily turnover reached HK$202.7 billion, showing active trading volume, but market sentiment leaned conservative with poor price-volume coordination.",
-      "Southbound net outflow reached HK$1.7 billion, showing mainland capital remains cautious on HK valuations and near-term outlook, which may continue to impact the market.",
-      "The index pullback may attract some value buyers, but global macro risks require close attention, and market volatility could intensify.",
-      "Options market volatility may intensify alongside the market; investors should manage risks and avoid chasing tops or bottoms during volatile swings."
+      "The Hang Seng Index closed flat at 24,008.55, showing virtually no price movement today.",
+      "Market breadth was extremely flat, with 95 stocks unchanged and zero gainers or losers.",
+      "Turnover fell to HK$19 billion, reflecting weak liquidity and quiet trading activity.",
+      "Southbound capital recorded a net outflow of HK$1.7 billion, signaling cautious sentiment.",
+      "Technically, the index is in a tight range, awaiting a potential breakout trigger.",
+      "Low volume could amplify individual stock volatility, keeping risk appetite subdued."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指技術性回調",
-      "enT": "HSI Technical Correction",
-      "zhA": "恒生指數全日下跌 1.26%，收報 24,008.55 點。市場廣度偏淡，下跌股份達 71 家，上升僅 21 家，顯示技術面臨調整壓力。",
-      "enA": "The Hang Seng Index fell 1.26% to close at 24,008.55. Market breadth was weak with 71 decliners versus 21 gainers, indicating technical pullback pressure.",
+      "zhT": "恒指窄幅整理 技術面臨突破",
+      "enT": "Hang Seng Index Consolidates, Technical Breakout Looming",
+      "zhA": "恒生指數全日收平於24,008.55點，波動幅度極度收窄。市場廣度近乎停頓，95家股份平盤，無上漲或下跌個股。技術面上，大市呈極窄幅整理格局，短期或面臨方向性突破。",
+      "enA": "The Hang Seng Index closed flat at 24,008.55 with extremely narrow trading ranges. Market breadth was virtually frozen with 95 flat readings. Technically, the index is consolidating in a tight range and faces a potential directional breakout soon.",
       "tags": {
         "zh": [
           "技術走勢",
-          "大市回調"
+          "恒生指數"
         ],
         "en": [
           "Technicals",
-          "HSI Trend"
-        ]
-      },
-      "sent": "bear",
-      "date": "2026-11-12",
-      "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 71,
-      "read": 3
-    },
-    {
-      "zhT": "北水淨流出 資金審慎",
-      "enT": "Southbound Net Outflow",
-      "zhA": "北水全日淨流出 17 億港元。這顯示內地資金對港股估值及後市持審慎態度。短期或持續影響大市资金流向。",
-      "enA": "Southbound net outflow reached HK$1.7 billion today. This reflects mainland investors' caution toward HK market valuations. It may continue to impact short-term market liquidity.",
-      "tags": {
-        "zh": [
-          "北水流向",
-          "資金流動"
-        ],
-        "en": [
-          "Southbound Flows",
-          "Capital Movement"
-        ]
-      },
-      "sent": "bear",
-      "date": "2026-11-12",
-      "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 79,
-      "read": 6
-    },
-    {
-      "zhT": "期權與估值 防禦布局",
-      "enT": "Options & Valuation",
-      "zhA": "大市成交額達 2,027 億港元，期權市場波動或隨之加劇。在指數回調後，部分股份估值渐具吸引力，投資者宜布局防禦性板塊。",
-      "enA": "Turnover hit HK$202.7 billion, suggesting options market volatility might increase. Following the index pullback, some sectors now offer attractive valuations, prompting defensive positioning.",
-      "tags": {
-        "zh": [
-          "期權波動",
-          "估值布局"
-        ],
-        "en": [
-          "Options",
-          "Valuation"
+          "Hang Seng Index"
         ]
       },
       "sent": "neutral",
-      "date": "2026-11-12",
+      "date": "2026-11-13",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 68,
+      "conf": 78,
+      "read": 6
+    },
+    {
+      "zhT": "北水淨流出17億 內資避險情绪升溫",
+      "enT": "Southbound Net Outflow of HK$1.7B Signals Risk-Off",
+      "zhA": "南向資金全日淨流出17億港元，顯示內資對當前點位持審慎態度。配合僅190億港元的低成交額，反映市場缺乏新资金介入。在缺乏明显利好催化下，短期资金面或继续承压。",
+      "enA": "Southbound net outflow reached HK$1.7 billion, reflecting mainland investors reducing exposure. Combined with low turnover of HK$19 billion, it highlights a lack of fresh capital inflows. This capital flight suggests risk-off sentiment is rising among mainland funds.",
+      "tags": {
+        "zh": [
+          "北水流向",
+          "資金流"
+        ],
+        "en": [
+          "Southbound Flows",
+          "Capital Flow"
+        ]
+      },
+      "sent": "caut",
+      "date": "2026-11-13",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 66,
       "read": 5
+    },
+    {
+      "zhT": "成交低迷估值陷僵局 期權市場等待突破",
+      "enT": "Low Turnover Traps Valuation, Options Await Breakout",
+      "zhA": "大市成交額降至190億港元，低流動性使得估值缺乏成交量配合，陷入僵局。在缺乏明確方向下，期權市場隐波或維持低位，但低成交量下突發波動的風險不容忽視。",
+      "enA": "Turnover dropped to HK$19 billion, trapping valuations in a liquidity vacuum without volume support. In the absence of clear direction, implied volatility in the options market may remain low. However, investors should remain alert to sudden price swings amid thin trading volumes.",
+      "tags": {
+        "zh": [
+          "估值",
+          "期權與波動率"
+        ],
+        "en": [
+          "Valuation",
+          "Options & Volatility"
+        ]
+      },
+      "sent": "caut",
+      "date": "2026-11-13",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 79,
+      "read": 6
     }
   ]
 }
