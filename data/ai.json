@@ -2,34 +2,34 @@
   "score": 25,
   "lines": {
     "zh": [
-      "恒生指數收報 23,709.91，單日下跌 1.24%，顯示指數面臨回吐壓力。",
-      "市場廣度明显偏淡，上升 22 家對下跌 73 家，下跌家數遠超上升家數。",
-      "大市總成交額達 1,126 億港元，顯示市場资金交投依然保持活躍。",
-      "北水今日淨流出達 17 億港元，其資金流向對大市短期支撐力值得持續關注。",
-      "個股呈现跌多升少格局，反映市場風險偏好明显降溫，整體拋壓分佈廣泛。"
+      "恒生指數收報 23,656.84 點，單日下跌 1.46%，大市面臨明顯調整壓力。",
+      "市場廣度偏弱，僅 18 家上升對比 74 家下跌，拋售壓力廣泛。",
+      "大市成交額達 1,456 億港元，且北水淨流出 17 億港元，資金離場迹象明顯。",
+      "指數大幅回吐或使估值吸引力增加，但短線需警惕进一步下行風險。",
+      "期權市場波動率或上升，投資者宜保持谨慎，关注重要支撐位。"
     ],
     "en": [
-      "HSI closed at 23,709.91, falling 1.24% on the day, showing pullback pressure.",
-      "Market breadth was clearly weak, with 22 up versus 73 down.",
-      "Total market turnover reached HK$112.6B, showing active trading.",
-      "Southbound net outflow was HK$1.7B, key to watch for support.",
-      "Stocks showed more declines than gains, reflecting cooled risk appetite."
+      "HSI closed at 23,656.84, down 1.46%, facing significant market correction pressure.",
+      "Market breadth was weak with only 18 stocks rising versus 74 declining, indicating broad selling.",
+      "Turnover reached HK$145.6B alongside HK$1.7B southbound net outflow, showing clear capital exit.",
+      "The sharp pullback may enhance valuation appeal, but short-term downside risks warrant caution.",
+      "Options market volatility likely to rise, investors should stay vigilant on key support levels."
     ]
   },
   "reports": [
     {
-      "zhT": "指數回吐與技術面觀察",
-      "enT": "Index Pullback and Technical Outlook",
-      "zhA": "恒生指數下跌 1.24% 收報 23,709.91。市場廣度疲弱，上升 22 家對下跌 73 家，顯示整體股份面臨廣泛拋壓，技術面呈现偏弱格局。",
-      "enA": "HSI fell 1.24% to close at 23,709.91. Market breadth was weak with 22 up versus 73 down, showing broad selling pressure across individual stocks, pointing to a technically weak setup.",
+      "zhT": "大市技術調整與廣度疲弱",
+      "enT": "Technical Pullback and Weak Breadth",
+      "zhA": "恒生指數下跌 1.46% 收於 23,656.84 點，市場廣度顯示 74 家下跌對 18 家上升，拋售壓力廣泛。短線技術走勢转弱，需关注支撐位。",
+      "enA": "The Hang Seng Index fell 1.46% to close at 23,656.84, with market breadth showing 74 decliners against 18 advancers, indicating broad selling pressure. Short-term technical momentum has weakened, and support levels will be critical.",
       "tags": {
         "zh": [
-          "技術面",
-          "恒生指數"
+          "技術走勢",
+          "市場廣度"
         ],
         "en": [
           "Technicals",
-          "HSI"
+          "Breadth"
         ]
       },
       "sent": "caut",
@@ -39,10 +39,10 @@
       "read": 6
     },
     {
-      "zhT": "北水淨流出與資金流向",
-      "enT": "Southbound Net Outflow and Capital Flows",
-      "zhA": "北水今日淨流出達 17 億港元，配合大市成交額 1,126 億港元，顯示部分資金正在獲利了結或避險離場，市場資金面短期面臨考驗。",
-      "enA": "Southbound capital recorded a net outflow of HK$1.7B today, alongside market turnover of HK$112.6B, indicating some capital is taking profits or exiting, testing short-term market liquidity.",
+      "zhT": "資金流出與北水淨賣出",
+      "enT": "Capital Outflows and Southbound Net Selling",
+      "zhA": "大市成交額達 1,456 億港元，同時北水淨流出 17 億港元，顯示內地資金正在撤離港股市場。資金面偏空對後市构成壓力。",
+      "enA": "Turnover reached HK$145.6B while southbound net outflow stood at HK$1.7B, indicating mainland capital is exiting the Hong Kong market. This capital outflow poses a headwind for market recovery.",
       "tags": {
         "zh": [
           "資金流向",
@@ -53,25 +53,25 @@
           "Southbound"
         ]
       },
-      "sent": "caut",
+      "sent": "bear",
       "date": "2026-11-13",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 66,
       "read": 5
     },
     {
-      "zhT": "估值調整與風險偏好",
-      "enT": "Valuation Adjustment and Risk Appetite",
-      "zhA": "在指數下跌與下跌家數達 73 家的背景下，市場風險偏好明显降溫。大市成交額保持在 1,126 億港元，反映市場仍在消化波動，需持續關注後續估值支撐。",
-      "enA": "Against the backdrop of a 1.24% index drop and 73 declining stocks, market risk appetite has clearly cooled. Turnover remained at HK$112.6B, reflecting market digesting volatility, while valuation support needs continuous monitoring.",
+      "zhT": "期權波動與估值調整風險",
+      "enT": "Options Volatility and Valuation Risks",
+      "zhA": "指數下跌令期權波動率預期上升，增加市場對沖成本。雖然估值吸引力隨回吐提升，但偏弱的市場情绪令投資者宜保持謹慎。",
+      "enA": "The index drop is expected to raise options volatility, increasing market hedging costs. Although valuation appeal improves with the pullback, weak market sentiment suggests investors should remain cautious.",
       "tags": {
         "zh": [
-          "估值",
-          "風險"
+          "期權",
+          "估值"
         ],
         "en": [
-          "Valuation",
-          "Risk"
+          "Options",
+          "Valuation"
         ]
       },
       "sent": "caut",
