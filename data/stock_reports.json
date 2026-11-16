@@ -1,6 +1,19 @@
 {
-  "last_updated": "2026-11-16T09:03:30.247927+08:00",
+  "last_updated": "2026-11-16T09:41:53.369225+08:00",
   "reports": [
+    {
+      "ticker": "001347",
+      "name_zh": "華虹半導體",
+      "name_en": "Hua Hong Semiconductor",
+      "report_date": "2026-11-15",
+      "filename_zh": "001347_20261115_1626_zh.html",
+      "filename_en": "001347_20261115_1626_en.html",
+      "summary_zh": "2026年第三季收入創新高9.87億美元(+19.9%)、毛利率24.6%(+7.6pp)、股東應佔溢利1.234億美元(+147.1%)，第四季指引10.8-10.9億美元、毛利率25-26%；華力微併表與無錫三期擴產帶動出貨展望。惟估值極高（FY25市盈率292.6倍、TTM 101.6倍、市賬率2.57倍），五年自由現金流累計-44億美元、短期貸款急升至19.4億美元；A股較H股溢價171.8%。獨立研究機構公允價值47港元（低於現價35%），券商平均目標153.4港元（高於現價112%），分歧極大。",
+      "summary_en": "Q3 2026 revenue hit a record US$987m (+19.9% YoY) with gross margin of 24.6% (+7.6pp) and attributable profit of US$123.4m (+147.1%); Q4 guidance is US$1.08-1.09bn revenue at 25-26% gross margin, helped by the Huali acquisition and Wuxi phase-3 expansion. Valuation is stretched: 292.6x FY25 PE, 101.6x TTM PE and 2.57x PB, with cumulative five-year free cash flow of -US$4.4bn and short-term borrowings up to US$1.94bn. A shares trade at a 171.8% premium to H shares. The independent research house fair value of HKD 47 is 35% below the price while the brokerage average target of HKD 153.4 is 112% above it, a very wide divergence.",
+      "rating_zh": "中性／區間操作",
+      "rating_en": "Neutral / Range trading",
+      "target_price_hkd": 100.0
+    },
     {
       "ticker": "00175",
       "name_zh": "吉利汽車",
@@ -39,19 +52,6 @@
       "rating_zh": "適度買入／分注低吸",
       "rating_en": "Moderate Buy / Accumulate in tranches",
       "target_price_hkd": 121.65
-    },
-    {
-      "ticker": "01347.HK",
-      "name_zh": "華虹半導體",
-      "name_en": "Hua Hong Semiconductor",
-      "report_date": "",
-      "filename_zh": "",
-      "filename_en": "",
-      "summary_zh": "",
-      "summary_en": "",
-      "rating_zh": "",
-      "rating_en": "",
-      "target_price_hkd": null
     }
   ]
 }
