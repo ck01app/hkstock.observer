@@ -2,58 +2,58 @@
   "score": 55,
   "lines": {
     "zh": [
-      "恒生指數收報 23,738.06，全日升幅 +0.43%，技術面初步企稳。",
-      "市場廣度方面，上升 57 家對下跌 36 家，買盤集中於權重股。",
-      "大市成交額录得 HK$151.6 億，成交量温和放大，提供一定流動性。",
-      "北水资金今日出現淨流出 HK$1.7B，顯示內地投資者情绪略顯保守。",
-      "指數估值依然吸引，但外部風險與北水流出或限制短期升幅。"
+      "恒生指數收報 23,753.84，升跌 +0.49%，延續溫和升勢。",
+      "市場廣度顯示上升 57 家、平盤 3 家、下跌 35 家，買盤集中度佳。",
+      "大市成交額達 HK$174.1 億，反映市場交投十分活躍，资金参与度高。",
+      "北水淨流出 HK$1.7B，顯示部分內地資金短期離場，市場觀望氣氛濃厚。",
+      "指數微升且廣度正面，惟北水流出需密切留意資金流向的持續變化。"
     ],
     "en": [
-      "HSI closed at 23,738.06, up +0.43% for the day, showing a preliminary stabilization technically.",
-      "Market breadth showed 57 advancing stocks against 36 declining ones, with buying focused on heavyweights.",
-      "Market turnover stood at HK$151.6 billion, reflecting moderate volume and providing some liquidity.",
-      "Southbound capital recorded a net outflow of HK$1.7B, indicating cautious sentiment from mainland investors.",
-      "Valuations look attractive, but external risks and southbound outflows may cap short-term upside."
+      "HSI closed at 23,753.84, up 0.49%, continuing a mild upward trend.",
+      "Market breadth showed 57 up, 3 flat, and 35 down, indicating concentrated buying.",
+      "Turnover reached HK$174.1B, reflecting active market participation.",
+      "Southbound net outflow was HK$1.7B, suggesting some capital exiting and market caution.",
+      "Index rose with positive breadth, but southbound outflow needs close monitoring."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指技術性反彈，短線或面臨壓力",
-      "enT": "HSI Technical Rebound, Short-term Pressure Ahead",
-      "zhA": "恒生指數收報 23,738.06，全日微升 0.43%，顯示短線有支撐。市場廣度上升 57 家對下跌 36 家，買盤集中。惟成交額未見大幅放量，技術面仍需觀察能否突破關鍵阻力。",
-      "enA": "The Hang Seng Index closed at 23,738.06, up 0.43%, showing short-term support. Market breadth was positive with 57 up against 36 down. However, turnover was moderate, and the technical outlook requires observing a breakout above key resistance.",
+      "zhT": "恒指微升 延續震盪",
+      "enT": "HSI Mildly Up, Continues Volatility",
+      "zhA": "恒生指數收報 23,753.84，升幅 +0.49%。市場廣度為 57 上升、3 平盤、35 下跌，顯示升勢略有支撐。大市成交額達 HK$174.1 億，交投保持活躍。",
+      "enA": "HSI closed at 23,753.84, up 0.49%. Market breadth was 57 up, 3 flat, 35 down, showing the uptrend has some support. Turnover reached HK$174.1B, keeping trading active.",
       "tags": {
         "zh": [
+          "恒指",
           "技術走勢",
-          "恒生指數",
           "市場廣度"
         ],
         "en": [
-          "Technicals",
           "HSI",
-          "Market Breadth"
+          "Technicals",
+          "Breadth"
         ]
       },
-      "sent": "neutral",
+      "sent": "bull",
       "date": "2026-11-16",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 73,
       "read": 4
     },
     {
-      "zhT": "北水淨流出，資金流向待觀察",
-      "enT": "Southbound Net Outflow, Capital Flow Watch",
-      "zhA": "今日北水出現淨流出 HK$1.7B，反映內地資金對港股後市持審慎態度。在大市成交 HK$151.6 億的背景下，資金流向的持續性將是決定指數能否进一步上攻的關鍵。",
-      "enA": "Today's southbound net outflow of HK$1.7B reflects cautious sentiment among mainland investors. With market turnover at HK$151.6B, the persistence of capital flows will be key to determining whether the index can advance further.",
+      "zhT": "北水淨流出 資金觀望",
+      "enT": "Southbound Net Outflow, Capital on Watch",
+      "zhA": "北水淨流出 HK$1.7B，顯示部分內地資金短期離場。結合大市成交額 HK$174.1 億，市場整體交投仍算活躍，但需留意資金流向的持續性。",
+      "enA": "Southbound net outflow was HK$1.7B, showing some mainland capital exiting short-term. Combined with turnover of HK$174.1B, overall market activity remains active, but sustainability of flows needs attention.",
       "tags": {
         "zh": [
-          "北水流向",
-          "資金流",
+          "北水",
+          "資金流向",
           "成交額"
         ],
         "en": [
-          "Southbound Flows",
-          "Capital Flow",
+          "Southbound",
+          "Capital Flows",
           "Turnover"
         ]
       },
@@ -64,20 +64,20 @@
       "read": 4
     },
     {
-      "zhT": "估值偏低，期權市場防禦性布局",
-      "enT": "Valuation Attractive, Defensive Options Positioning",
-      "zhA": "恒指目前估值處於相對低位，具備長期投資吸引力。期權市場可能偏向防禦性布局，投資者可留意短期波動率變化及支撐位，逢低布局但需控制倉位風險。",
-      "enA": "The HSI currently trades at relatively low valuations, offering long-term attraction. Options markets may lean towards defensive positioning, and investors should watch for short-term volatility and support levels, buying on dips while managing position risks.",
+      "zhT": "波動温和 估值待察",
+      "enT": "Mild Volatility, Valuation in Watch",
+      "zhA": "指數微升 0.49% 且廣度偏正，市場短期未現劇烈波動。在成交額 HK$174.1 億的配合下，估值與期權市場表現平穩，惟外圍因素仍可能带来不确定性。",
+      "enA": "Index rose 0.49% with positive breadth, showing no intense short-term volatility. With turnover at HK$174.1B, valuation and options markets performed steadily, but external factors could still bring uncertainty.",
       "tags": {
         "zh": [
-          "估值",
           "期權",
-          "風險管理"
+          "估值",
+          "波動"
         ],
         "en": [
-          "Valuation",
           "Options",
-          "Risk Management"
+          "Valuation",
+          "Volatility"
         ]
       },
       "sent": "neutral",
