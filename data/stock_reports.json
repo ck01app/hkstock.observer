@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-09T09:04:35.961204+08:00",
+  "last_updated": "2026-11-16T09:03:30.247927+08:00",
   "reports": [
     {
       "ticker": "00175",
@@ -39,6 +39,19 @@
       "rating_zh": "適度買入／分注低吸",
       "rating_en": "Moderate Buy / Accumulate in tranches",
       "target_price_hkd": 121.65
+    },
+    {
+      "ticker": "01347.HK",
+      "name_zh": "華虹半導體",
+      "name_en": "Hua Hong Semiconductor",
+      "report_date": "",
+      "filename_zh": "",
+      "filename_en": "",
+      "summary_zh": "",
+      "summary_en": "",
+      "rating_zh": "",
+      "rating_en": "",
+      "target_price_hkd": null
     }
   ]
 }
