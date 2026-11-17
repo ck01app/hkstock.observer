@@ -2,26 +2,28 @@
   "score": 35,
   "lines": {
     "zh": [
-      "恒生指數收報 23,596.20 點，下跌 0.66%，大市震盪整理。",
-      "市場廣度偏弱，上升 40 家對下跌 52 家，個股跌多升少。",
-      "大市成交額達 1,003 億港元，交投活躍但方向偏淡。",
-      "北水淨流出 42 億港元，顯示內地資金對港股後市持審慎態度。",
-      "技術指標顯示恒指於 23,500 點附近尋求支撐，短線波動或加劇。"
+      "恒生指數收報 23,571.61 點，單日下跌 0.77%，技術面臨調整壓力。",
+      "市場廣度偏弱，37 家上升對 57 家下跌，下跌個股佔多數。",
+      "大市總成交額達 1,079 億港元，交投活躍但未能阻止指數下滑。",
+      "北水今日淨流出 42 億港元，資金離場顯示對後市趋于審慎。",
+      "指數下跌配合資金流出，短期市場風險偏好降低，宜控制倉位。",
+      "在成交額放量下跌下，估值吸引力增加，但短期宜观察企稳信號。"
     ],
     "en": [
-      "HSI closed at 23,596.20, down 0.66%, showing market consolidation.",
-      "Market breadth was weak with 52 stocks falling versus 40 rising.",
-      "Turnover reached HK$100.3B, indicating active but bearish trading.",
-      "Southbound net outflow stood at HK$4.2B, reflecting cautious sentiment.",
-      "Technical indicators suggest HSI is testing support near 23,500."
+      "HSI closed at 23,571.61, down 0.77%, facing technical adjustment pressure.",
+      "Market breadth was weak, with 37 gainers versus 57 losers, showing broad-based declines.",
+      "Main board turnover reached HK$107.9B, active trading but failing to support the index.",
+      "Southbound net outflow was HK$4.2B, capital exit signaling a cautious outlook.",
+      "Index decline coupled with capital outflow lowers short-term risk appetite, warranting caution.",
+      "While volume-weighted declines may offer valuation appeal, short-term stabilization signals are needed."
     ]
   },
   "reports": [
     {
-      "zhT": "指數回調測試支撐",
-      "enT": "Index Pullback Tests Support",
-      "zhA": "恒生指數下跌 0.66% 收報 23,596.20 點。市場廣度偏弱，跌多升少，短線技術面需尋找支撐。",
-      "enA": "The Hang Seng Index fell 0.66% to close at 23,596.20. Market breadth was negative with more decliners than advancers, suggesting a short-term technical correction.",
+      "zhT": "指數技術性回調",
+      "enT": "Index Technical Correction",
+      "zhA": "恒生指數今日下跌 0.77%，收報 23,571.61 點，技術面臨調整。市場廣度偏弱，下跌股份達 57 家，遠多於上升的 37 家。短期技術面需观察关键支撐位能否守住。",
+      "enA": "The Hang Seng Index fell 0.77% today, closing at 23,571.61, facing technical adjustment. Market breadth was weak, with 57 losers significantly outpacing 37 gainers. The short-term technical outlook requires observation of whether key support levels can hold.",
       "tags": {
         "zh": [
           "技術面",
@@ -41,40 +43,40 @@
     {
       "zhT": "北水淨流出资金",
       "enT": "Southbound Capital Outflow",
-      "zhA": "北水淨流出達 42 億港元，顯示內地資金對當前估值持保留態度，可能限制大市反彈高度。",
-      "enA": "Southbound net outflow reached HK$4.2B, indicating mainland investors remain cautious on current valuations, which may cap any near-term rebound.",
+      "zhA": "今日北水淨流出 42 億港元，顯示內地資金對港股後市持審慎態度。在指數回調期間，資金離場可能加劇短期波動。投資者宜密切關注後續資金流向，以判斷市場底氣。",
+      "enA": "Today's southbound net outflow was HK$4.2B, indicating that mainland capital remains cautious about the post-market outlook. During the index correction, capital exit may exacerbate short-term volatility. Investors should closely monitor subsequent capital flow trends to gauge market resilience.",
       "tags": {
         "zh": [
-          "資金流向",
-          "北水"
+          "北水",
+          "資金流向"
         ],
         "en": [
-          "Flows",
-          "Southbound"
+          "Southbound",
+          "Capital Flows"
         ]
       },
-      "sent": "bear",
+      "sent": "caut",
       "date": "2026-11-17",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 69,
       "read": 5
     },
     {
-      "zhT": "估值與期權市場觀察",
-      "enT": "Valuation and Options Outlook",
-      "zhA": "大市成交額達 1,003 億港元，配合指數下跌，反映市場對後市估值分歧加大。期權市場或波動加劇。",
-      "enA": "Turnover reached HK$100.3B alongside the index decline, highlighting diverging views on valuation. Options market volatility may increase in the near term.",
+      "zhT": "估值與成交額觀察",
+      "enT": "Valuation and Turnover Insights",
+      "zhA": "大市成交額達 1,079 億港元，放量下跌反映市場拋售壓力。随着指數回调，部分股份估值吸引力或逐步提升。然而，在恐慌情绪未消退前，估值優勢仍需配合基本面利好才能吸引資金。",
+      "enA": "Main board turnover reached HK$107.9B, with volume-weighted declines reflecting selling pressure. As the index corrects, the valuation appeal of certain stocks may improve. However, until panic subsides, valuation advantages will need fundamental catalysts to attract sustained buying.",
       "tags": {
         "zh": [
           "估值",
-          "期權"
+          "成交額"
         ],
         "en": [
           "Valuation",
-          "Options"
+          "Turnover"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-11-17",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 78,
