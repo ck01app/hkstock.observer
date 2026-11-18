@@ -1,27 +1,27 @@
 {
-  "score": 35,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒生指數收報 23,508.17 點，單日下跌 1.03%，大市延續回吐走勢。",
-      "市場廣度偏弱，上升 41 家對下跌 52 家，顯示個股普遍面臨拋壓。",
-      "大市成交額達 1,981 億港元，交投活躍但呈放量下跌特徵。",
-      "北水淨流出 42 億港元，反映內地資金對港股後市持觀望態度。",
-      "指數回調幅度加深，短線宜关注重要支撐位及外部風險。"
+      "恒生指數收報 23,508.17 點，全日持平，市場交投平靜。",
+      "市場廣度極度平淡，上升與下跌家數皆為零，95 家平盤。",
+      "大市成交額 32 億港元，配合北水淨流出 4.2 億，資金面偏保守。",
+      "指數於 23,500 點关口窄幅震盪，估值底部支撐與外部風險並存。",
+      "衍生品市場缺乏明显方向，短線操作宜控制倉位與波動風險。"
     ],
     "en": [
-      "The Hang Seng Index closed at 23,508.17, down 1.03%, extending the pullback trend.",
-      "Market breadth was weak with 52 decliners vs 41 advancers, showing widespread selling pressure.",
-      "Market turnover reached HK$19.81 billion, active but characterized by a volume-driven decline.",
-      "Southbound net outflow was HK$4.2 billion, reflecting mainland capital's cautious outlook.",
-      "The index pullback deepened, warranting attention to key support levels and external risks."
+      "HSI closed at 23,508.17, unchanged as market trading remained quiet.",
+      "Market breadth was extremely flat with 0 up, 95 flat, and 0 down stocks.",
+      "Turnover reached HK$3.2B with HK$4.2B southbound net outflow, showing capital caution.",
+      "HSI hovered near the 23,500 support level, balancing valuations with external risks.",
+      "Derivatives show no clear direction, suggesting position control and vigilance on volatility."
     ]
   },
   "reports": [
     {
-      "zhT": "指數回吐延續，技術面尋底",
-      "enT": "Index Pullback Continues, Technical Bottom-Seeking",
-      "zhA": "恒生指數下跌 1.03% 收報 23,508.17，市場廣度偏淡（下跌 52 家對上升 41 家），顯示技術面仍未摆脫弱勢。大市成交額達 1,981 億港元，放量下跌暗示拋售壓力仍在。短線需关注重要均線及支撐位的測試情況。",
-      "enA": "The Hang Seng Index fell 1.03% to close at 23,508.17, with weak market breadth (52 down vs 41 up) indicating technical weakness persists. Market turnover reached HK$19.81 billion, with the volume-driven decline suggesting ongoing selling pressure. Investors should monitor key moving averages and support levels in the near term.",
+      "zhT": "指數窄幅震盪 市場缺乏方向",
+      "enT": "HSI Narrowly Consolidates as Market Lacks Direction",
+      "zhA": "恒生指數全日微升 0.00%，收報 23,508.17 點。市場廣度極度平淡，上升與下跌家數皆為零，95 家平盤，反映多空力量均衡。短線技術指標處於中性區間，預期指數將在 23,500 點附近進行窄幅震盪。",
+      "enA": "HSI closed marginally up 0.00% at 23,508.17. Market breadth was extremely flat with 0 up, 95 flat, and 0 down stocks, reflecting balanced bullish and bearish forces. Technical indicators remain neutral, suggesting HSI will likely consolidate narrowly around the 23,500 level.",
       "tags": {
         "zh": [
           "技術走勢",
@@ -34,56 +34,56 @@
           "Market Breadth"
         ]
       },
-      "sent": "bear",
-      "date": "2026-11-17",
+      "sent": "neutral",
+      "date": "2026-11-18",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 68,
+      "conf": 78,
       "read": 5
     },
     {
-      "zhT": "北水淨流出，資金面偏保守",
-      "enT": "Southbound Net Outflow, Conservative Capital Flow",
-      "zhA": "今日北水淨流出 42 億港元，顯示內地資金對港股當前估值及後市走向持謹慎態度。在大市回吐背景下，資金流向凸顯 risk-off 情緒。投資者需密切觀察後續資金流向的持續性。",
-      "enA": "Today saw a southbound net outflow of HK$4.2 billion, showing mainland capital remains cautious about current valuations and future trends. Amid the market pullback, capital flows highlight risk-off sentiment. Investors should monitor the sustainability of these outflows in the coming sessions.",
+      "zhT": "北水淨流出 資金面偏保守",
+      "enT": "Southbound Net Outflow Signals Capital Caution",
+      "zhA": "大市成交額達 32 億港元，同時北水淨流出 4.2 億港元。這顯示內地資金短期對港股市場持觀望態度，偏好保留現金。在流動性偏緊的情況下，市場上行動能受限，需密切關注後續資金流向。",
+      "enA": "Turnover reached HK$3.2B alongside HK$4.2B southbound net outflow. This indicates mainland capital is adopting a cautious stance on Hong Kong stocks in the short term, preferring to hold cash. With tighter liquidity, market upward momentum is limited, and further fund flow trends should be closely watched.",
       "tags": {
         "zh": [
-          "北水流向",
-          "資金流",
-          "估值"
+          "資金流向",
+          "北水",
+          "成交額"
         ],
         "en": [
-          "Southbound Flows",
-          "Capital Flow",
-          "Valuation"
+          "Capital Flows",
+          "Southbound",
+          "Turnover"
         ]
       },
       "sent": "caut",
-      "date": "2026-11-17",
+      "date": "2026-11-18",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 69,
+      "conf": 67,
       "read": 5
     },
     {
-      "zhT": "期權與估值展望，波動風險上升",
-      "enT": "Options & Valuation Outlook, Rising Volatility Risk",
-      "zhA": "隨著指數回吐及成交放大，港股估值吸引力有所提升，但短期波動風險亦隨之上升。期權市場或反映投資者對後市方向的分歧。建議投資者利用期權工具對衝風險，並等待估值與技術面共振后再作佈局。",
-      "enA": "As the index pulls back and turnover rises, HK stocks' valuation appeal improves, but short-term volatility risk also increases. The options market may reflect growing divergence among investors on future direction. Investors are advised to use options to hedge risks and wait for valuation and technical alignment before positioning.",
+      "zhT": "估值底部支撐 衍生品波動偏低",
+      "enT": "Valuation Support with Low Derivative Volatility",
+      "zhA": "指數在 23,500 點關口獲得一定估值底部支撐，吸引部分長線資金布局。同時，衍生品市場缺乏重大催化因素， implied volatility 偏低，反映市場對短期大幅波動的預期不高。投資者可利用期權對沖風險，把握結構性機會。",
+      "enA": "HSI found some valuation support around the 23,500 level, attracting long-term investors. Meanwhile, the derivatives market lacks major catalysts, with low implied volatility reflecting expectations of limited short-term fluctuations. Investors can use options to hedge risks while capturing structural opportunities.",
       "tags": {
         "zh": [
-          "期權",
           "估值",
+          "期權",
           "波動率"
         ],
         "en": [
-          "Options",
           "Valuation",
+          "Options",
           "Volatility"
         ]
       },
-      "sent": "caut",
-      "date": "2026-11-17",
+      "sent": "neutral",
+      "date": "2026-11-18",
       "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 78,
+      "conf": 75,
       "read": 4
     }
   ]
