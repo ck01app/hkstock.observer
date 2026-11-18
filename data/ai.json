@@ -2,57 +2,59 @@
   "score": 25,
   "lines": {
     "zh": [
-      "恒生指數收報 23,274.77 點，全日下跌 0.99%，大市延續震盪調整走勢。",
-      "市場廣度偏淡，上升 26 家對下跌 65 家，個股普遍面臨拋售壓力。",
-      "大市成交額達 811 億港元，配合指數下跌，顯示出貨迹象明顯。",
-      "北水全日淨流出 42 億港元，資金外流對港股構成下行壓力。",
-      "恒指估值已回落至歷史中低位，中長線投資价值逐漸显现。",
-      "技術指標偏弱，恒指若失守 23,200 點支撐，下探風險將增加。"
+      "今日恒生指數收報23,241.48點，較前收盤下跌1.13%。",
+      "市場廣度顯示上升25家、平盤3家、下跌67家，個股表現分化明顯。",
+      "截至收盤，今日大市成交額達869億港元，顯示市場交易保持活躍。",
+      "今日北水淨流出42億港元，資金離場跡象明顯，加劇市場下行壓力。",
+      "今日市場風險偏好下降，指數下跌且個股普遍承壓，投資者需保持謹慎。"
     ],
     "en": [
-      "HSI closed at 23,274.77, down 0.99%, continuing the market's consolidation and adjustment phase.",
-      "Market breadth was weak with 26 ups versus 65 downs, indicating widespread selling pressure on individual stocks.",
-      "Turnover reached HK$81.1B alongside the index decline, signaling clear distribution signs.",
-      "Southbound net outflow was HK$4.2B, with capital outflow exerting downward pressure on HK stocks.",
-      "HSI valuation has fallen to mid-to-low historical levels, gradually revealing long-term investment value.",
-      "Technical indicators are weak; if HSI falls below the 23,200 support, downside risk will increase."
+      "The Hang S Index closed at 23,241.48, down 1.13% from the previous close.",
+      "Market breadth showed 25 stocks up, 3 flat, and 67 down, indicating divergent performance.",
+      "Turnover reached HK$86.9 billion by close, reflecting active trading activity.",
+      "Southbound net outflow was HK$4.2 billion, signaling capital withdrawal and intensifying downward pressure.",
+      "Risk appetite declined today as the index fell and most stocks faced pressure, urging investor caution."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指技術面偏弱，調整壓力加大",
-      "enT": "HSI Technicals Show Weakness, Correction Pressure Mounts",
-      "zhA": "恒生指數全日下跌 0.99% 至 23,274.77 點，技術面偏弱。市場廣度為 26 升對 65 跌，顯示多頭動能不足。若指数未能守住 23,200 點，短線或將面臨更大調整壓力。",
-      "enA": "HSI fell 0.99% to 23,274.77, showing weak technical momentum. Market breadth stood at 26 ups versus 65 downs, indicating insufficient buying power. If the index fails to hold the 23,200 level, short-term correction pressure may intensify.",
+      "zhT": "趨勢與技術面分析",
+      "enT": "Trend and Technicals",
+      "zhA": "恒生指數今日下跌1.13%至23,241.48點，市場廣度偏淡，上升個股僅25家，下跌個股達67家。技術面顯示指數承壓，短線走勢偏弱。",
+      "enA": "The Hang S Index fell 1.13% to 23,241.48 today, with negative breadth as only 25 stocks rose versus 67 declines. Technically, the index faces pressure, suggesting a weak short-term trend.",
       "tags": {
         "zh": [
-          "技術走勢",
-          "恒生指數"
+          "指數",
+          "下跌",
+          "技術面"
         ],
         "en": [
-          "Technicals",
-          "HSI"
+          "HSI",
+          "decline",
+          "technicals"
         ]
       },
-      "sent": "caut",
+      "sent": "bear",
       "date": "2026-11-18",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 78,
       "read": 5
     },
     {
-      "zhT": "北水淨流出 42 億，資金面偏保守",
-      "enT": "Southbound Net Outflow Hits HK$4.2B, Flows Turn Conservative",
-      "zhA": "大市成交額達 811 億港元，北水全日淨流出 42 億港元。資金外流顯示投資者對短線後市持謹慎态度，外資亦可能在同步沽貨，對大市構成下行壓力。",
-      "enA": "Turnover reached HK$81.1B, with southbound net outflow at HK$4.2B. Capital outflow indicates investors remain cautious on the short-term outlook, potentially alongside foreign selling, which poses downside risk to the market.",
+      "zhT": "資金流向與北水動態",
+      "enT": "Capital Flows and Southbound",
+      "zhA": "北水淨流出42億港元，顯示內地資金離場，加劇市場下行壓力。大市成交額達869億港元，反映交易活躍但偏向拋售。",
+      "enA": "Southbound net outflow reached HK$4.2 billion, indicating capital withdrawal from the mainland, which intensified downward pressure. Turnover was HK$86.9 billion, showing active but sell-oriented trading.",
       "tags": {
         "zh": [
-          "北水流出",
+          "北水",
+          "淨流出",
           "資金流向"
         ],
         "en": [
-          "Southbound Flows",
-          "Capital Flow"
+          "Southbound",
+          "outflow",
+          "capital flows"
         ]
       },
       "sent": "bear",
@@ -62,21 +64,23 @@
       "read": 5
     },
     {
-      "zhT": "估值吸引力上升，期權對沖需求增加",
-      "enT": "Valuation Attractiveness Rises, Options Hedging Demand Increases",
-      "zhA": "在指數回調背景下，恒指估值已逐漸吸引，但市場情绪偏弱。期權市場或存在對沖需求，短線波動率可能上升。投資者可关注低吸机会，但需控制倉位風險。",
-      "enA": "Amidst the index pullback, HSI valuation has become increasingly attractive, though market sentiment remains weak. Hedging demand in the options market may rise, potentially increasing short-term volatility. Investors can look for buying opportunities but should manage position risks.",
+      "zhT": "期權與估值展望",
+      "enT": "Options and Valuation",
+      "zhA": "指數下跌至23,241點水平，市場估值面臨調整壓力。雖然缺乏期權數據，但風險偏好下降暗示投資者對後市持謹慎態度。",
+      "enA": "The index declined to 23,241.48, putting valuation under adjustment pressure. Although options data is lacking, declining risk appetite suggests investors are adopting a cautious stance.",
       "tags": {
         "zh": [
           "估值",
+          "風險",
           "期權"
         ],
         "en": [
-          "Valuation",
-          "Options"
+          "valuation",
+          "risk",
+          "options"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-11-18",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 75,
