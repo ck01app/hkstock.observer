@@ -2,36 +2,34 @@
   "score": 15,
   "lines": {
     "zh": [
-      "恒生指數收報 22,844.65 點，單日下跌 1.93%，大市面臨顯著調整壓力。",
-      "市場廣度偏淡，上升股份僅 12 家，而下跌股份達 83 家，無平盤股份。",
-      "大市成交額達 1,135 億港元，配合北水淨流出 42 億港元，資金離場迹象明顯。",
-      "在成交放量與廣度疲弱背景下，市場風險偏好大幅降低，投資者宜保持謹慎。",
-      "恒生指數在 22,844.65 點遇阻，技術面偏弱，短線或有進一步震盪。",
-      "北水淨流出 42 億港元，顯示內地市場資金對港股後市持保守觀望态度。"
+      "恒生指數收報 22,855.46 點，下跌 1.89%，反映大市面臨調整壓力。",
+      "市場廣度偏淡，上升個股 12 家，下跌個股 82 家，平盤 1 家，顯示跌勢廣泛。",
+      "大市總成交額達 HK$123.4 億港元，反映交投活躍，但市場拋壓沉重。",
+      "北水淨流出 HK$4.2 億港元，顯示內地資金對後市走向持審慎態度。",
+      "綜合指數跌幅、疲弱的市場廣度與資金流出趨勢，短期市場風險偏好明显下降，需保持警惕。"
     ],
     "en": [
-      "HSI closed at 22,844.65, down 1.93%, showing significant market adjustment pressure.",
-      "Market breadth was weak with only 12 gaining stocks versus 83 decliners and zero flat.",
-      "Turnover reached HK$113.5B, accompanied by HK$4.2B southbound net outflow, showing clear capital exit.",
-      "With active turnover and weak breadth, market risk appetite has cooled, urging investor caution.",
-      "HSI met resistance at 22,844.65, showing weak technical momentum and potential short-term volatility.",
-      "Southbound net outflow of HK$4.2B indicates mainland market investors remain cautious about the outlook."
+      "HSI closed at 22,855.46, down 1.89%, reflecting market adjustment pressure.",
+      "Market breadth was weak, with 12 stocks rising, 82 falling, and 1 flat, indicating broad-based selling.",
+      "Total market turnover reached HK$123.4 billion, reflecting active trading but heavy selling pressure.",
+      "Southbound net outflow was HK$4.2 billion, showing mainland investors remain cautious on outlook.",
+      "Combining index decline, weak market breadth, and capital outflows, short-term risk appetite clearly decreased, requiring vigilance."
     ]
   },
   "reports": [
     {
-      "zhT": "大市調整，技術指標偏弱",
-      "enT": "Market Correction and Weak Technicals",
-      "zhA": "恒生指數下跌 1.93% 至 22,844.65 點，市場廣度極度疲弱，上升股份僅 12 家對 83 家下跌。技術面上，大市面臨顯著調整壓力，短線走勢偏淡。",
-      "enA": "The Hang Seng Index fell 1.93% to 22,844.65, with market breadth extremely weak as only 12 stocks rose versus 83 declined. Technically, the index faces significant adjustment pressure, suggesting a bearish short-term trend.",
+      "zhT": "指數技術性回調，市場廣度疲弱",
+      "enT": "Technical Correction with Weak Market Breadth",
+      "zhA": "恒生指數今日下跌 1.89% 至 22,855.46 點，技術面承壓。市場廣度極度偏淡，下跌個股達 82 家，遠超上升的 12 家，顯示跌勢廣泛。",
+      "enA": "HSI fell 1.89% to 22,855.46, facing technical pressure. Market breadth was extremely weak, with 82 decliners far outnumbering 12 advancers, indicating broad-based selling.",
       "tags": {
         "zh": [
-          "技術走勢",
-          "大市調整"
+          "技術面",
+          "市場廣度"
         ],
         "en": [
           "Technicals",
-          "Market Correction"
+          "Breadth"
         ]
       },
       "sent": "bear",
@@ -41,39 +39,39 @@
       "read": 3
     },
     {
-      "zhT": "北水淨流出，資金離場觀望",
-      "enT": "Southbound Capital Outflow and Capital Flight",
-      "zhA": "大市成交額達 1,135 億港元，同時北水淨流出 42 億港元。這顯示內地資金對港股後市持保守态度，資金離場迹象明顯，利淡後市。",
-      "enA": "Turnover reached HK$113.5B, while southbound net outflow stood at HK$4.2B. This indicates that mainland investors are adopting a cautious stance, with clear capital exit signals pointing to a negative outlook.",
+      "zhT": "北水淨流出，資金面臨收斂",
+      "enT": "Southbound Capital Net Outflow",
+      "zhA": "今日北水淨流出 HK$4.2 億港元，顯示內地資金對港股市場持審慎或避險態度。配合大市成交額達 HK$123.4 億，資金流出趨勢值得關注。",
+      "enA": "Southbound net outflow reached HK$4.2 billion today, showing mainland capital adopting a cautious or risk-off stance. Combined with a turnover of HK$123.4 billion, the capital outflow trend warrants attention.",
       "tags": {
         "zh": [
-          "北水流出",
+          "北水",
           "資金流向"
         ],
         "en": [
-          "Southbound Flows",
-          "Capital Flow"
+          "Southbound",
+          "Capital Flows"
         ]
       },
-      "sent": "bear",
+      "sent": "caut",
       "date": "2026-11-19",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 77,
       "read": 3
     },
     {
-      "zhT": "風險偏好降溫，估值承壓",
-      "enT": "Cooling Risk Appetite and Valuation Pressure",
-      "zhA": "在廣度疲弱與資金流出的雙重打壓下，市場風險偏好大幅降低。恒指在 22,844.65 點面臨估值與技術雙重壓力，投資者宜保持謹慎，等待企稳信號。",
-      "enA": "Under the dual pressure of weak breadth and capital outflows, market risk appetite has cooled significantly. The HSI faces both valuation and technical pressures at 22,844.65, and investors should remain cautious for stabilization signals.",
+      "zhT": "市場估值與波動風險",
+      "enT": "Valuation and Volatility Risks",
+      "zhA": "在大市下跌 1.89% 且廣度疲弱背景下，市場估值有所回落，但短線波動風險上升。投資者需关注後续资金流向與指數支撐位，保持謹慎。",
+      "enA": "Amidst the 1.89% index decline and weak breadth, market valuations adjusted downward, but short-term volatility risks are rising. Investors should monitor support levels and capital flows, maintaining caution.",
       "tags": {
         "zh": [
           "估值",
-          "風險偏好"
+          "風險"
         ],
         "en": [
           "Valuation",
-          "Risk Appetite"
+          "Risk"
         ]
       },
       "sent": "caut",
