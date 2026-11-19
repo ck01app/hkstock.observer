@@ -2,81 +2,89 @@
   "score": 15,
   "lines": {
     "zh": [
-      "恒生指數收報 22,841.62 點，單日下跌 1.95%，顯示大市面臨調整壓力。",
-      "市場廣度偏弱，上升股份僅 17 家，而下跌股份達 78 家，反映市場情緒轉趨悲觀。",
-      "北水淨流出 HK$4.2 億，顯示內地資金在近期市況波動中採取觀望或避險策略。",
-      "大市成交額達 HK$229.6 億，配合指數顯著下跌，暗示市場避險情緒及套現需求正在上升。",
-      "在高成交與下跌並存下，市場波動性可能上升，投資者宜密切關注技術支撐位及資金流向。"
+      "恒指收報22,841.62點，全日跌1.95%，單日跌幅明顯。",
+      "市場廣度全面轉弱，上升17家、下跌78家，跌勢覆蓋面廣。",
+      "大市成交額HK$2,296億，交投未見恐慌式放大。",
+      "北水淨流出HK$4.2B，南下資金取態轉為審慎。",
+      "下跌家數為上升家數逾四倍，短線情緒明顯偏弱。",
+      "後市留意成交與北水走向能否同步回穩。"
     ],
     "en": [
-      "HSI closed at 22,841.62, down 1.95%, indicating market correction pressure.",
-      "Market breadth was weak with only 17 gainers versus 78 losers, reflecting a shift to pessimistic sentiment.",
-      "Southbound net outflow reached HK$4.2B, showing mainland investors adopting a cautious or risk-off stance.",
-      "Turnover reached HK$229.6B alongside a significant index drop, suggesting rising risk-off sentiment and profit-taking.",
-      "High turnover coupled with declines suggests rising volatility; investors should closely monitor technical supports and capital flows."
+      "HSI closed at 22,841.62, down 1.95% on the day.",
+      "Breadth deteriorated across the board: 17 advancers versus 78 decliners.",
+      "Turnover was HK$229.6B, with no sign of panic-level volume.",
+      "Southbound flows recorded a net outflow of HK$4.2B, signalling a more cautious stance.",
+      "Decliners outnumbered advancers by more than four to one, pointing to weak near-term sentiment.",
+      "Watch whether turnover and southbound flows can stabilise together."
     ]
   },
   "reports": [
     {
-      "zhT": "指數大幅回調，技術面臨支撐考驗",
-      "enT": "Index Correction, Technical Support Test",
-      "zhA": "恒生指數單日下跌近 2%，呈現明顯的回調走勢。當前市場廣度極低，下跌家數遠超上漲家數，短期技術指標已轉弱。指數正面臨重要支撐區域的考驗，若跌破則下行空間可能打開。",
-      "enA": "The Hang Seng Index fell nearly 2% in a single day, presenting a clear correction trend. Current market breadth is extremely low, with losers far outnumbering gainers, and short-term technical indicators have weakened. The index is testing key support levels; a breakdown could open up further downside space.",
+      "zhT": "技術面轉弱，廣度全面受壓",
+      "enT": "Technicals Soften as Breadth Comes Under Pressure",
+      "zhA": "恒指單日下跌1.95%，收報22,841.62點。市場廣度為17升78跌，下跌家數佔絕大多數，顯示跌勢並非集中於少數權重股。成交額HK$2,296億，暫未見恐慌性放量，短線走勢仍偏弱。",
+      "enA": "The HSI fell 1.95% to close at 22,841.62. Breadth stood at 17 advancers against 78 decliners, showing the pullback was broad rather than confined to a few heavyweights. Turnover of HK$229.6B did not point to panic selling, though the near-term trend remains weak.",
       "tags": {
         "zh": [
-          "技術面",
-          "回調"
+          "恒指",
+          "市場廣度",
+          "技術走勢"
         ],
         "en": [
-          "Technicals",
-          "Correction"
+          "HSI",
+          "Breadth",
+          "Technicals"
         ]
       },
       "sent": "bear",
       "date": "2026-11-19",
-      "model": "dots-studio/dots-3-note-preview:free",
+      "model": "deepseek-flash",
       "conf": 73,
       "read": 3
     },
     {
-      "zhT": "北水淨流出，資金避險情緒升溫",
-      "enT": "Southbound Outflow, Rising Risk-Off Sentiment",
-      "zhA": "南向資金單日淨流出 HK$4.2 億，表明內地投資者對短期後市持謹慎態度。結合高達 HK$229.6 億的成交額，大規模的資金流出與高成交量反映出市場當前的恐慌與套現需求。資金面的流出趨勢若持續，將對指數反彈構成壓制。",
-      "enA": "Southbound funds recorded a net outflow of HK$4.2B in a single day, showing mainland investors' caution on near-term market prospects. Combined with turnover as high as HK$229.6B, the large-scale capital outflow alongside high volume reflects current market panic and profit-taking needs. If the capital outflow trend continues, it will suppress any index rebound.",
+      "zhT": "北水轉淨流出，資金面趨審慎",
+      "enT": "Southbound Turns to Net Outflow as Flows Turn Cautious",
+      "zhA": "南向資金錄得HK$4.2B淨流出，與大市跌勢同步。在廣度偏弱、成交未放大的背景下，資金面取態轉為觀望。北水能否回穩，將是短期氣氛的關鍵觀察點。",
+      "enA": "Southbound flows recorded a net outflow of HK$4.2B, moving in step with the market drop. With breadth weak and turnover unremarkable, positioning has turned more watchful. Whether southbound money stabilises will be a key near-term signal.",
       "tags": {
         "zh": [
-          "北水流出",
-          "避險"
+          "北水",
+          "資金流向",
+          "南向通"
         ],
         "en": [
-          "Southbound Flows",
-          "Risk-Off"
-        ]
-      },
-      "sent": "bear",
-      "date": "2026-11-19",
-      "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 77,
-      "read": 3
-    },
-    {
-      "zhT": "波動率或上升，估值吸引力逐步顯現",
-      "enT": "Volatility Risks, Valuation Attractiveness",
-      "zhA": "在市場大幅下跌且廣度不佳的背景下，期權市場的隱含波動率可能面臨上升壓力，短線交易風險增加。然而，随着指數估值回調，部分優質股份的長期配置價值開始顯現。投資者可關注超跌反彈機會，但需控制好倉位以應對短期波動。",
-      "enA": "Against the backdrop of a sharp market decline and poor breadth, implied volatility in the options market may face upward pressure, increasing short-term trading risks. However, as index valuations adjust, the long-term allocation value of some quality stocks begins to emerge. Investors can look for oversold bounce opportunities but should manage positions carefully to cope with short-term volatility.",
-      "tags": {
-        "zh": [
-          "期權",
-          "估值"
-        ],
-        "en": [
-          "Options",
-          "Valuation"
+          "Southbound",
+          "Fund Flows",
+          "Stock Connect"
         ]
       },
       "sent": "caut",
       "date": "2026-11-19",
-      "model": "dots-studio/dots-3-note-preview:free",
+      "model": "deepseek-flash",
+      "conf": 77,
+      "read": 3
+    },
+    {
+      "zhT": "估值與期權數據從缺，風險偏好成焦點",
+      "enT": "Valuation and Options Data Absent; Risk Appetite in Focus",
+      "zhA": "今日數據未提供期權及估值指標，難以量化引伸波幅或估值水平。現有訊號以廣度17升78跌及北水淨流出HK$4.2B為主，反映風險偏好降溫。在成交僅HK$2,296億下，宜以防守為先。",
+      "enA": "No options or valuation metrics were provided today, so implied volatility and valuation levels cannot be quantified. The available signals — breadth of 17 up versus 78 down and a HK$4.2B southbound outflow — point to cooling risk appetite. With turnover at just HK$229.6B, a defensive tilt looks prudent.",
+      "tags": {
+        "zh": [
+          "風險偏好",
+          "期權",
+          "估值"
+        ],
+        "en": [
+          "Risk Appetite",
+          "Options",
+          "Valuation"
+        ]
+      },
+      "sent": "neutral",
+      "date": "2026-11-19",
+      "model": "deepseek-flash",
       "conf": 70,
       "read": 4
     }
