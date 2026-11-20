@@ -1,91 +1,91 @@
 {
-  "score": 15,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒指收報22,841.62點，全日跌1.95%，單日跌幅明顯。",
-      "市場廣度全面轉弱，上升17家、下跌78家，跌勢覆蓋面廣。",
-      "大市成交額HK$2,296億，交投未見恐慌式放大。",
-      "北水淨流出HK$4.2B，南下資金取態轉為審慎。",
-      "下跌家數為上升家數逾四倍，短線情緒明顯偏弱。",
-      "後市留意成交與北水走向能否同步回穩。"
+      "恒生指數今日收報 22,841.62 點，升跌幅度為 0.00%，市場表現極度平淡。",
+      "市場廣度極度平淡，上升股份為 0 家，平盤股份達 95 家，無股份下跌。",
+      "大市總成交額僅達 6 億港元，反映出市場交投疏落，資金觀望氣氛濃厚。",
+      "北水今日淨流出 4.2 億港元，顯示內地資金對港股後市走向持審慎態度。",
+      "指數平收且成交低迷，顯示估值缺乏方向，市場面臨低位震盪的風險。",
+      "期權與衍生品市場目前或缺乏即時催化，期指短線可能維持窄幅波動格局。"
     ],
     "en": [
-      "HSI closed at 22,841.62, down 1.95% on the day.",
-      "Breadth deteriorated across the board: 17 advancers versus 78 decliners.",
-      "Turnover was HK$229.6B, with no sign of panic-level volume.",
-      "Southbound flows recorded a net outflow of HK$4.2B, signalling a more cautious stance.",
-      "Decliners outnumbered advancers by more than four to one, pointing to weak near-term sentiment.",
-      "Watch whether turnover and southbound flows can stabilise together."
+      "Hang Seng Index closed flat at 22,841.62, a change of +0.00%, showing a muted session.",
+      "Market breadth showed zero advancing stocks, ninety-five flat, and zero declining, reflecting flat momentum.",
+      "Turnover was thin at HK$6 billion, reflecting light trading activity and high capital caution.",
+      "Southbound net outflow stood at HK$4.2 billion, showing mainland investors pulling back.",
+      "Flat index close with low volume suggests valuation is directionless, risking low-range volatility.",
+      "Options and futures markets lack immediate catalysts, likely keeping short-term volatility compressed."
     ]
   },
   "reports": [
     {
-      "zhT": "技術面轉弱，廣度全面受壓",
-      "enT": "Technicals Soften as Breadth Comes Under Pressure",
-      "zhA": "恒指單日下跌1.95%，收報22,841.62點。市場廣度為17升78跌，下跌家數佔絕大多數，顯示跌勢並非集中於少數權重股。成交額HK$2,296億，暫未見恐慌性放量，短線走勢仍偏弱。",
-      "enA": "The HSI fell 1.95% to close at 22,841.62. Breadth stood at 17 advancers against 78 decliners, showing the pullback was broad rather than confined to a few heavyweights. Turnover of HK$229.6B did not point to panic selling, though the near-term trend remains weak.",
+      "zhT": "恒指平收觀望，技術面陷窄幅震盪",
+      "enT": "Hang Seng Index closes flat, technicals stuck in narrow range",
+      "zhA": "恒生指數收報 22,841.62 點，升跌 0.00%，市場廣度全平，無股份上升或下跌。大市成交額僅 6 億港元，反映市場交投極度疏落。技術指標顯示，指數目前缺乏方向，短線或多維持低位盤整格局。",
+      "enA": "The Hang Seng Index closed flat at 22,841.62, showing zero market breadth with 95 flat stocks. Turnover was extremely thin at HK$6 billion, indicating a highly cautious session. Technically, the index lacks directional momentum and is likely to remain in a narrow consolidation phase.",
       "tags": {
         "zh": [
-          "恒指",
-          "市場廣度",
-          "技術走勢"
+          "技術走勢",
+          "平盤",
+          "低成交"
         ],
         "en": [
-          "HSI",
-          "Breadth",
-          "Technicals"
-        ]
-      },
-      "sent": "bear",
-      "date": "2026-11-19",
-      "model": "deepseek-flash",
-      "conf": 73,
-      "read": 3
-    },
-    {
-      "zhT": "北水轉淨流出，資金面趨審慎",
-      "enT": "Southbound Turns to Net Outflow as Flows Turn Cautious",
-      "zhA": "南向資金錄得HK$4.2B淨流出，與大市跌勢同步。在廣度偏弱、成交未放大的背景下，資金面取態轉為觀望。北水能否回穩，將是短期氣氛的關鍵觀察點。",
-      "enA": "Southbound flows recorded a net outflow of HK$4.2B, moving in step with the market drop. With breadth weak and turnover unremarkable, positioning has turned more watchful. Whether southbound money stabilises will be a key near-term signal.",
-      "tags": {
-        "zh": [
-          "北水",
-          "資金流向",
-          "南向通"
-        ],
-        "en": [
-          "Southbound",
-          "Fund Flows",
-          "Stock Connect"
-        ]
-      },
-      "sent": "caut",
-      "date": "2026-11-19",
-      "model": "deepseek-flash",
-      "conf": 77,
-      "read": 3
-    },
-    {
-      "zhT": "估值與期權數據從缺，風險偏好成焦點",
-      "enT": "Valuation and Options Data Absent; Risk Appetite in Focus",
-      "zhA": "今日數據未提供期權及估值指標，難以量化引伸波幅或估值水平。現有訊號以廣度17升78跌及北水淨流出HK$4.2B為主，反映風險偏好降溫。在成交僅HK$2,296億下，宜以防守為先。",
-      "enA": "No options or valuation metrics were provided today, so implied volatility and valuation levels cannot be quantified. The available signals — breadth of 17 up versus 78 down and a HK$4.2B southbound outflow — point to cooling risk appetite. With turnover at just HK$229.6B, a defensive tilt looks prudent.",
-      "tags": {
-        "zh": [
-          "風險偏好",
-          "期權",
-          "估值"
-        ],
-        "en": [
-          "Risk Appetite",
-          "Options",
-          "Valuation"
+          "Technicals",
+          "Flat Close",
+          "Low Turnover"
         ]
       },
       "sent": "neutral",
-      "date": "2026-11-19",
-      "model": "deepseek-flash",
-      "conf": 70,
+      "date": "2026-11-20",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 80,
+      "read": 4
+    },
+    {
+      "zhT": "北水淨流出 4.2 億，資金觀望态度明显",
+      "enT": "Southbound net outflow of HK$4.2B, capital remains cautious",
+      "zhA": "今日北水淨流出達 4.2 億港元，顯示內地資金對港股市場持審慎態度。配合大市成交額不足 6 億，反映出市場資金面偏緊，短期內外资金流動皆顯保守。後市需觀察北水流向是否轉向，以判斷資金面何時迎來拐點。",
+      "enA": "Southbound net outflow reached HK$4.2 billion today, showing mainland capital remains cautious on HK equities. Combined with turnover falling below HK$6 billion, it reflects tight liquidity and conservative capital flow. Investors should monitor whether southbound flows reverse to identify a potential turning point in fund sentiment.",
+      "tags": {
+        "zh": [
+          "北水流出",
+          "資金流向",
+          "成交額"
+        ],
+        "en": [
+          "Southbound Flows",
+          "Capital Flow",
+          "Turnover"
+        ]
+      },
+      "sent": "caut",
+      "date": "2026-11-20",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 73,
+      "read": 4
+    },
+    {
+      "zhT": "衍生品缺乏催化，估值低震盪中",
+      "enT": "Derivatives lack catalysts, valuation remains range-bound",
+      "zhA": "指數平收且廣度為零，顯示市場估值缺乏實質催化與方向。期權與期指市場短線缺乏明確指引，預期波動率將維持在低位。在沒有重大消息面刺激下，估值大概率將在當前低位進行窄幅震盪。",
+      "enA": "The flat close and zero market breadth suggest valuation lacks substantial catalysts and direction. Options and index futures lack clear short-term guidance, with implied volatility expected to stay low. Without major catalysts, valuation is highly likely to undergo narrow range-bound fluctuations at current levels.",
+      "tags": {
+        "zh": [
+          "期權",
+          "估值",
+          "波動率"
+        ],
+        "en": [
+          "Options",
+          "Valuation",
+          "Volatility"
+        ]
+      },
+      "sent": "neutral",
+      "date": "2026-11-20",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 79,
       "read": 4
     }
   ]
