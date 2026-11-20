@@ -2,36 +2,36 @@
   "score": 15,
   "lines": {
     "zh": [
-      "恒生指數收報22,410.80點，下跌1.89%，市場廣度偏弱，上升6家、平盤5家、下跌84家。",
-      "大市成交額達2,703億港元，配合北水連續三日淨流入，顯示資金交投活躍。",
-      "北水今日再淨流入40億港元，連續三日為港股注入資金，支撐低估值板塊。",
-      "技術指標偏弱且下跌家數高達84家，短線操作宜控制倉位，提防波動風險。",
-      "優質股估值已具吸引力，但大市動能不足，建議等待明確反彈訊號再作佈局。"
+      "恒生指數收報 22,410.80 點，單日下跌 1.89%，市場情緒偏向謹慎。",
+      "市場廣度偏淡，上升 6 家、平盤 5 家、下跌 84 家，顯示跌勢頗為廣泛。",
+      "大市成交額達 2,703 億港元，配合北水連續第四日淨流入 118 億港元。",
+      "在指數回調背景下，高成交額與廣泛的下跌股票比例暗示短期波動風險仍存。",
+      "投資者需關注估值修正與外圍市場動向，以評估 22,400 點附近的支撐力度。"
     ],
     "en": [
-      "HSI closed at 22,410.80, down 1.89%, with weak breadth showing 6 up, 5 flat, and 84 down.",
-      "Turnover reached HK$270.3B, alongside a 3-day southbound net inflow streak, showing active capital movement.",
-      "Southbound net inflow of HK$4.0B today, marking a 3-day streak, provides capital support to low-valued HK sectors.",
-      "Technicals are weak with 84 stocks declining; short-term traders should control positions and manage volatility risk.",
-      "Quality stocks look attractive on valuation, but market momentum is lacking; wait for clearer signals before positioning."
+      "HSI closed at 22,410.80, down 1.89%, reflecting cautious market sentiment.",
+      "Market breadth was weak with 6 up, 5 flat, and 84 down, indicating a broad-based decline.",
+      "Turnover reached HK$270.3B, while Southbound flows stayed positive with a 4-day net inflow streak.",
+      "High turnover combined with a wide ratio of declining stocks suggests short-term volatility risks remain elevated.",
+      "Investors are monitoring valuation adjustments and support levels near the 22,400 mark amid global headwinds."
     ]
   },
   "reports": [
     {
-      "zhT": "技術面偏弱，大市廣度不佳",
-      "enT": "Technicals Weak, Market Breadth Poor",
-      "zhA": "恒生指數下跌1.89%收報22,410.80點，市場廣度分化，上升6家、平盤5家、下跌84家。技術面顯示短線動能不足，但超賣情況可能引發反彈。",
-      "enA": "HSI fell 1.89% to close at 22,410.80, with skewed market breadth showing 6 up, 5 flat, and 84 down. Technicals suggest weak short-term momentum, but oversold conditions may trigger a bounce.",
+      "zhT": "恒指回調測試支撐，技術面偏弱",
+      "enT": "HSI Pullback Tests Support, Technicals Weak",
+      "zhA": "恒生指數單日下跌 1.89% 收報 22,410.80 點，市場廣度偏淡（下跌 84 家對上升 6 家）。短線技術指標轉弱，投資者需密切关注 22,400 點附近的支撐力度。",
+      "enA": "The Hang Seng Index fell 1.89% to close at 22,410.80, with weak market breadth (84 down vs 6 up). Short-term technical indicators have turned cautious, and support near the 22,400 level will be critical.",
       "tags": {
         "zh": [
-          "技術指標",
-          "市場廣度",
-          "恒生指數"
+          "技術面",
+          "恒生指數",
+          "市場廣度"
         ],
         "en": [
           "Technicals",
-          "Breadth",
-          "HSI"
+          "HSI",
+          "Breadth"
         ]
       },
       "sent": "caut",
@@ -41,20 +41,20 @@
       "read": 4
     },
     {
-      "zhT": "北水連續流入，低估值底部支撐",
-      "enT": "Southbound Flows Streak, Valuation Support",
-      "zhA": "北水連續第三日淨流入，今日再有40億港元南下，大市成交額達2,703億港元。長線資金持續佈局低估值港股，為大市提供底部支撐。",
-      "enA": "Southbound net inflow continued for a third day with another HK$4.0B, while turnover reached HK$270.3B. Long-term capital continues to accumulate low-valued HK equities, providing a floor for the market.",
+      "zhT": "北水逆市淨流入，連續四日支撐大市",
+      "enT": "Southbound Capital Inflows Provide Continuous Support",
+      "zhA": "儘管大市下跌，北水連續第四日淨流入，金額達 118 億港元。這股持續的資金流動為市場提供了重要的流動性支撐，部分抵消了拋售壓力。",
+      "enA": "Despite the market decline, Southbound capital recorded a net inflow of HK$11.8B for the fourth consecutive day. This persistent capital flow provides key liquidity support, partially offsetting the selling pressure.",
       "tags": {
         "zh": [
           "北水流入",
-          "成交額",
-          "估值"
+          "資金流向",
+          "流動性"
         ],
         "en": [
           "Southbound Flows",
-          "Turnover",
-          "Valuation"
+          "Capital Flow",
+          "Liquidity"
         ]
       },
       "sent": "neutral",
@@ -64,19 +64,19 @@
       "read": 4
     },
     {
-      "zhT": "估值吸引力上升，波動風險仍需留意",
-      "enT": "Valuation Attractive, Volatility Risk Remains",
-      "zhA": "優質股估值已具吸引力，但市場廣度不佳，上升6家、平盤5家、下跌84家显示風險偏好低。短線波動可能加劇，投資者宜控制倉位，等待明確的技術反彈訊號。",
-      "enA": "Quality stocks look attractive on valuation, but market breadth is poor (6 up, 5 flat, 84 down), showing low risk appetite. Short-term volatility may intensify; investors should control positions and wait for clear technical rebound signals.",
+      "zhT": "高成交额下的估值修正與波動風險",
+      "enT": "Valuation Adjustment and Volatility on High Turnover",
+      "zhA": "大市成交額達 2,703 億港元，配合廣泛的個股下跌，顯示市場正進行估值重調。高成交量與偏弱的廣度可能加劇短期波動，期權對沖需求料將上升。",
+      "enA": "Turnover reached HK$270.3B alongside a broad-based decline, indicating a market-wide valuation adjustment. High volume coupled with weak breadth may exacerbate short-term volatility, potentially driving up options hedging demand.",
       "tags": {
         "zh": [
-          "估值",
-          "風險管理",
-          "波動"
+          "估值修正",
+          "成交額",
+          "波動風險"
         ],
         "en": [
           "Valuation",
-          "Risk Management",
+          "Turnover",
           "Volatility"
         ]
       },
