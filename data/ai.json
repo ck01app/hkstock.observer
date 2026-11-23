@@ -2,89 +2,87 @@
   "score": 25,
   "lines": {
     "zh": [
-      "恒指收報22,285.98點，跌0.56%，全日走勢偏軟。",
-      "市場廣度懸殊，上升28家、下跌64家，跌勢明顯主導。",
-      "大市成交HK$119.1B，交投未見顯著放大。",
-      "北水淨流入HK$11.8B，連續4個交易日錄得淨買入。",
-      "指數回落但北水持續流入，價格與資金面出現分歧。",
-      "廣度疲弱下短線風險偏向下行，宜觀察升跌家數能否改善。"
+      "恒生指數收報 22,267.10 點，微跌 0.64%，短線面臨技術性調整壓力。",
+      "市場廣度偏弱，下跌股份達 64 家，上升股份僅 30 家，內部分化顯著。",
+      "儘管大市回吐，北水淨流入已达 HK$11.8 億，連續 4 日顯示長線資金逢低佈局。",
+      "大市成交額達 HK$128.3 億，市場流動性充足但獲利了結意願有所升温。",
+      "指數回吐提升了估值吸引力，短線需密切關注 22,200 點的心理關口支撐。"
     ],
     "en": [
-      "HSI closed at 22,285.98, down 0.56% on a soft session.",
-      "Breadth was lopsided: 28 advancers versus 64 decliners.",
-      "Turnover came in at HK$119.1B, with no clear pickup in activity.",
-      "Southbound net inflow reached HK$11.8B, a fourth straight day of buying.",
-      "The index fell while southbound flows kept coming in, a price-versus-flow divergence.",
-      "With breadth this weak, near-term risk leans to the downside; watch whether advancers broaden."
+      "Hang S Index closed at 22,267.10, down 0.64%, facing short-term technical adjustment pressure.",
+      "Market breadth was weak with 64 decliners against 30 advancers, showing significant internal divergence.",
+      "Despite market pullback, southbound net inflow reached HK$11.8B for 4 consecutive days, indicating long-term accumulation.",
+      "Turnover reached HK$128.3B, showing ample liquidity but warming profit-taking sentiment.",
+      "The pullback enhances valuation appeal, but short-term support at the 22,200 level needs close monitoring."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指跌0.56% 廣度一面倒偏弱",
-      "enT": "HSI Down 0.56% as Breadth Turns One-Sided",
-      "zhA": "恒指收報22,285.98點，跌0.56%。升跌家數為28升、3平、64跌，下跌股份明顯佔多數，反映跌勢集中而非全面。成交僅HK$119.1B，缺乏承接動能，短線技術面偏弱。",
-      "enA": "The HSI closed at 22,285.98, down 0.56%. Breadth stood at 28 up, 3 flat and 64 down, showing the pullback was broad rather than isolated. Turnover of just HK$119.1B suggests limited buying support, leaving the near-term technical picture soft.",
+      "zhT": "指數技術回調，市場廣度偏淡",
+      "enT": "Index Technical Pullback, Bearish Breadth",
+      "zhA": "恒生指數收跌 0.64% 至 22,267.10 點，市場廣度顯示下跌股份達 64 家，遠多於上升的 30 家。短線技術指標顯示市場面臨獲利回吐壓力，需警惕震盪風險。",
+      "enA": "Hang S Index fell 0.64% to 22,267.10, with market breadth showing 64 decliners versus 30 advancers. Short-term technical indicators suggest selling pressure, warranting caution on near-term volatility.",
       "tags": {
         "zh": [
+          "技術面",
           "恒生指數",
-          "市場廣度",
-          "技術走勢"
+          "市場廣度"
         ],
         "en": [
+          "Technicals",
           "HSI",
-          "Market Breadth",
-          "Technicals"
-        ]
-      },
-      "sent": "bear",
-      "date": "2026-11-23",
-      "model": "deepseek-flash",
-      "conf": 67,
-      "read": 3
-    },
-    {
-      "zhT": "北水連續4日淨流入 逆市承接港股",
-      "enT": "Southbound Buying Extends to Four Days",
-      "zhA": "北水今日淨流入HK$11.8B，為連續第4個交易日錄得淨買入。恒指同日下跌0.56%，資金流向與指數方向背馳，顯示內地資金在弱市中仍維持配置意願。",
-      "enA": "Southbound net inflow reached HK$11.8B today, the fourth consecutive session of net buying. The HSI fell 0.56% on the same day, so flows ran against the index direction, suggesting mainland money kept up its allocation appetite despite the soft tape.",
-      "tags": {
-        "zh": [
-          "北水",
-          "資金流向",
-          "港股"
-        ],
-        "en": [
-          "Southbound",
-          "Capital Flows",
-          "Hong Kong Equities"
-        ]
-      },
-      "sent": "bull",
-      "date": "2026-11-23",
-      "model": "deepseek-flash",
-      "conf": 80,
-      "read": 4
-    },
-    {
-      "zhT": "今日未提供波幅及估值數據 以廣度與成交判讀",
-      "enT": "No Volatility or Valuation Data Today; Reading Breadth and Turnover",
-      "zhA": "今日數據未涵蓋波幅指數、期權倉位或估值指標，難以直接評估定價風險。僅以28升64跌的廣度及HK$119.1B成交判斷，市場風險胃納偏保守。北水連續4日淨流入HK$11.8B，為估值面提供一定緩衝，但未足以扭轉弱勢。",
-      "enA": "Today's data set does not include a volatility index, options positioning or valuation metrics, so pricing risk cannot be assessed directly. Judging by the 28-up/64-down breadth and HK$119.1B turnover, risk appetite looks conservative. Four days of southbound inflow totalling today's HK$11.8B offer some valuation support but have not been enough to reverse the soft tone.",
-      "tags": {
-        "zh": [
-          "風險胃納",
-          "成交額",
-          "估值觀察"
-        ],
-        "en": [
-          "Risk Appetite",
-          "Turnover",
-          "Valuation Watch"
+          "Market Breadth"
         ]
       },
       "sent": "caut",
       "date": "2026-11-23",
-      "model": "deepseek-flash",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 67,
+      "read": 3
+    },
+    {
+      "zhT": "北水連續淨流入，長線資金逢低佈局",
+      "enT": "Continuous Southbound Net Inflow, Long-term Accumulation",
+      "zhA": "儘管大市下跌，北水淨流入已达 HK$11.8 億，連續第 4 日淨流入。這顯示內地長線資金對港股估值吸引力認可，逆勢加倉以佈局中線反彈。",
+      "enA": "Despite the market decline, southbound net inflow reached HK$11.8B, marking the fourth consecutive day of net inflows. This indicates mainland long-term capital recognizes the valuation appeal of Hong Kong stocks, accumulating during dips for a mid-term rebound.",
+      "tags": {
+        "zh": [
+          "北水",
+          "資金流向",
+          "估值"
+        ],
+        "en": [
+          "Southbound",
+          "Capital Flows",
+          "Valuation"
+        ]
+      },
+      "sent": "bull",
+      "date": "2026-11-23",
+      "model": "dots-studio/dots-3-note-preview:free",
+      "conf": 80,
+      "read": 4
+    },
+    {
+      "zhT": "回吐提升估值吸引力，期權市場保持謹慎",
+      "enT": "Pullback Enhances Valuation, Options Remain Cautious",
+      "zhA": "指數回吐使恒生指數估值處於更具吸引力的區間，但期權市場 implied volatility 可能上升。短線投資者可关注估值合理的優質股，同時利用期權對沖下行風險。",
+      "enA": "The index pullback makes HSI valuations more attractive, though implied volatility in the options market may rise. Investors can look for quality stocks with reasonable valuations while using options to hedge downside risks.",
+      "tags": {
+        "zh": [
+          "期權",
+          "估值",
+          "風險管理"
+        ],
+        "en": [
+          "Options",
+          "Valuation",
+          "Risk Management"
+        ]
+      },
+      "sent": "neutral",
+      "date": "2026-11-23",
+      "model": "dots-studio/dots-3-note-preview:free",
       "conf": 70,
       "read": 3
     }
