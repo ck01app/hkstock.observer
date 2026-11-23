@@ -2,7 +2,7 @@
   "as_of": "2026-11-23",
   "week_start": "2026-11-23",
   "exclusion_days": 90,
-  "eligible_count": 405,
+  "eligible_count": 404,
   "total_count": 409,
   "stocks": [
     {
@@ -1960,10 +1960,10 @@
       "symbol": "HK.01810",
       "zh": "小米集團－Ｗ",
       "en": "XIAOMI-W",
-      "eligible": true,
-      "status": "eligible",
-      "last_report_date": null,
-      "reopens_on": null
+      "eligible": false,
+      "status": "recent_report",
+      "last_report_date": "2026-11-23",
+      "reopens_on": "2027-02-21"
     },
     {
       "code": "01816",

@@ -1,6 +1,19 @@
 {
-  "last_updated": "2026-11-16T10:50:16.326171+08:00",
+  "last_updated": "2026-11-23T10:23:17.356203+08:00",
   "reports": [
+    {
+      "ticker": "01810",
+      "name_zh": "小米集團－W",
+      "name_en": "Xiaomi Corporation - W",
+      "report_date": "2026-11-23",
+      "filename_zh": "01810_20261123_0947_zh.html",
+      "filename_en": "01810_20261123_0947_en.html",
+      "summary_zh": "2026年第二季收入1,089.2億元（-6.1%）、毛利率19.8%（-2.7pp）、經調整淨利潤62.2億元（-42.6%），手機毛利率降至8.5%歷史低位，汽車交付10.42萬輛（+28.2%）但分部仍虧26億元。現價27.16港元、市帳率2.21倍、2026E經調整市盈率24.1倍；淨現金約1,800億元人民幣相當於市值30%。第三季業績11月24日公布，市場預期經調整淨利潤再跌約56%。",
+      "summary_en": "Q2 2026 revenue was RMB 108.9bn (-6.1% YoY) with a 19.8% gross margin (-2.7pp) and adjusted net profit of RMB 6.22bn (-42.6%), as smartphone gross margin fell to a record-low 8.5%; EV deliveries reached 104,199 units (+28.2%) but the segment still lost RMB 2.6bn. At HKD 27.16 the stock trades at 2.21x PB and 24.1x 2026E adjusted PE, with net cash of about RMB 180bn equal to 30% of market cap. Q3 results are due on 24 November, with consensus expecting another 56% drop in adjusted profit.",
+      "rating_zh": "中性／候業績後分注",
+      "rating_en": "Neutral / Accumulate after results",
+      "target_price_hkd": 33.0
+    },
     {
       "ticker": "01347",
       "name_zh": "華虹半導體",
