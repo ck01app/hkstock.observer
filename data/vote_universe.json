@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-11-16",
-  "week_start": "2026-11-16",
+  "as_of": "2026-11-23",
+  "week_start": "2026-11-23",
   "exclusion_days": 90,
-  "eligible_count": 406,
+  "eligible_count": 405,
   "total_count": 409,
   "stocks": [
     {
@@ -1580,10 +1580,10 @@
       "symbol": "HK.01347",
       "zh": "華虹宏力",
       "en": "HUA HONG GRACE",
-      "eligible": true,
-      "status": "eligible",
-      "last_report_date": null,
-      "reopens_on": null
+      "eligible": false,
+      "status": "recent_report",
+      "last_report_date": "2026-11-15",
+      "reopens_on": "2027-02-13"
     },
     {
       "code": "01357",

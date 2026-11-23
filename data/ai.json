@@ -1,90 +1,92 @@
 {
-  "score": 15,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒生指數收報 22,410.80 點，單日下跌 1.89%，市場情緒偏向謹慎。",
-      "市場廣度偏淡，上升 6 家、平盤 5 家、下跌 84 家，顯示跌勢頗為廣泛。",
-      "大市成交額達 2,703 億港元，配合北水連續第四日淨流入 118 億港元。",
-      "在指數回調背景下，高成交額與廣泛的下跌股票比例暗示短期波動風險仍存。",
-      "投資者需關注估值修正與外圍市場動向，以評估 22,400 點附近的支撐力度。"
+      "恒指收報22,410.80點，全日升跌0.00%，指數表現持平。",
+      "市場廣度顯示0家上升、95家平盤、0家下跌，整體明顯缺乏方向。",
+      "大市成交額僅HK$7億，整體交投明顯淡靜，短線缺乏突破動能。",
+      "北水錄得淨流入HK$11.8B，連續4日吸資，資金面明顯偏暖。",
+      "恒指橫行走勢且整體成交偏低，短線缺乏明確突破催化，後市宜觀望。",
+      "短線資金流入與淡靜交投並存，後市宜觀察資金持續性及成交變化。"
     ],
     "en": [
-      "HSI closed at 22,410.80, down 1.89%, reflecting cautious market sentiment.",
-      "Market breadth was weak with 6 up, 5 flat, and 84 down, indicating a broad-based decline.",
-      "Turnover reached HK$270.3B, while Southbound flows stayed positive with a 4-day net inflow streak.",
-      "High turnover combined with a wide ratio of declining stocks suggests short-term volatility risks remain elevated.",
-      "Investors are monitoring valuation adjustments and support levels near the 22,400 mark amid global headwinds."
+      "HSI closed at 22,410.80, flat with a 0.00% change.",
+      "Breadth showed 0 up, 95 flat and 0 down, with no clear direction.",
+      "Market turnover was only HK$7B, with visibly thin trading and limited short-term momentum.",
+      "Southbound recorded net inflow of HK$11.8B, a fourth straight day of buying and a clearly warmer funding backdrop.",
+      "The index is moving sideways with overall turnover low, lacking a clear short-term breakout catalyst; stay observant.",
+      "Short-term inflows coexist with thin trading; watch funding sustainability and turnover changes."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指回調測試支撐，技術面偏弱",
-      "enT": "HSI Pullback Tests Support, Technicals Weak",
-      "zhA": "恒生指數單日下跌 1.89% 收報 22,410.80 點，市場廣度偏淡（下跌 84 家對上升 6 家）。短線技術指標轉弱，投資者需密切关注 22,400 點附近的支撐力度。",
-      "enA": "The Hang Seng Index fell 1.89% to close at 22,410.80, with weak market breadth (84 down vs 6 up). Short-term technical indicators have turned cautious, and support near the 22,400 level will be critical.",
+      "zhT": "恒指持平 成交淡靜限制方向",
+      "enT": "HSI Flat as Thin Turnover Caps Direction",
+      "zhA": "恒指收報22,410.80點，全日升跌0.00%，指數表現持平。市場廣度為0家上升、95家平盤、0家下跌，加上成交額僅HK$7億，顯示短線缺乏方向性動力。",
+      "enA": "The HSI closed at 22,410.80 with a 0.00% change, flat on the day. Breadth stood at 0 up, 95 flat and 0 down, while turnover was only HK$7B, indicating limited short-term directional impulse.",
       "tags": {
         "zh": [
-          "技術面",
-          "恒生指數",
-          "市場廣度"
+          "恒指",
+          "技術走勢",
+          "成交"
         ],
         "en": [
-          "Technicals",
           "HSI",
-          "Breadth"
+          "Technicals",
+          "Turnover"
         ]
       },
-      "sent": "caut",
-      "date": "2026-11-20",
-      "model": "dots-studio/dots-3-note-preview:free",
+      "sent": "neutral",
+      "date": "2026-11-23",
+      "model": "deepseek-flash",
+      "conf": 67,
+      "read": 3
+    },
+    {
+      "zhT": "北水連續4日淨流入 支撐資金面",
+      "enT": "Southbound Inflow Streak Extends to Four Days",
+      "zhA": "北水淨流入HK$11.8B，已連續4日吸資，資金面偏暖。惟大市成交額僅HK$7億且廣度全數平盤，流入對盤面的即時傳導仍待觀察。",
+      "enA": "Southbound net inflow reached HK$11.8B, extending the buying streak to four days. However, with turnover at only HK$7B and breadth entirely flat, the immediate read-through to the broader market still needs monitoring.",
+      "tags": {
+        "zh": [
+          "北水",
+          "淨流入",
+          "資金面"
+        ],
+        "en": [
+          "Southbound",
+          "Net Inflow",
+          "Liquidity"
+        ]
+      },
+      "sent": "bull",
+      "date": "2026-11-23",
+      "model": "deepseek-flash",
       "conf": 80,
       "read": 4
     },
     {
-      "zhT": "北水逆市淨流入，連續四日支撐大市",
-      "enT": "Southbound Capital Inflows Provide Continuous Support",
-      "zhA": "儘管大市下跌，北水連續第四日淨流入，金額達 118 億港元。這股持續的資金流動為市場提供了重要的流動性支撐，部分抵消了拋售壓力。",
-      "enA": "Despite the market decline, Southbound capital recorded a net inflow of HK$11.8B for the fourth consecutive day. This persistent capital flow provides key liquidity support, partially offsetting the selling pressure.",
+      "zhT": "缺乏估值及期權數據 指數橫行待變",
+      "enT": "No Valuation or Options Data; Flat Index Awaits Catalyst",
+      "zhA": "本次未提供估值或期權相關數據，難以評估定價與倉位。恒指收報22,410.80點持平，成交額僅HK$7億，短線走勢仍以橫行觀察為主。",
+      "enA": "No valuation or options metrics were provided, limiting the read on pricing and positioning. The HSI was flat at 22,410.80 with turnover of only HK$7B, so the short-term setup remains one of sideways observation.",
       "tags": {
         "zh": [
-          "北水流入",
-          "資金流向",
-          "流動性"
-        ],
-        "en": [
-          "Southbound Flows",
-          "Capital Flow",
-          "Liquidity"
-        ]
-      },
-      "sent": "neutral",
-      "date": "2026-11-20",
-      "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 73,
-      "read": 4
-    },
-    {
-      "zhT": "高成交额下的估值修正與波動風險",
-      "enT": "Valuation Adjustment and Volatility on High Turnover",
-      "zhA": "大市成交額達 2,703 億港元，配合廣泛的個股下跌，顯示市場正進行估值重調。高成交量與偏弱的廣度可能加劇短期波動，期權對沖需求料將上升。",
-      "enA": "Turnover reached HK$270.3B alongside a broad-based decline, indicating a market-wide valuation adjustment. High volume coupled with weak breadth may exacerbate short-term volatility, potentially driving up options hedging demand.",
-      "tags": {
-        "zh": [
-          "估值修正",
-          "成交額",
-          "波動風險"
+          "估值",
+          "期權",
+          "恒指"
         ],
         "en": [
           "Valuation",
-          "Turnover",
-          "Volatility"
+          "Options",
+          "HSI"
         ]
       },
-      "sent": "caut",
-      "date": "2026-11-20",
-      "model": "dots-studio/dots-3-note-preview:free",
-      "conf": 79,
-      "read": 4
+      "sent": "neutral",
+      "date": "2026-11-23",
+      "model": "deepseek-flash",
+      "conf": 70,
+      "read": 3
     }
   ]
 }

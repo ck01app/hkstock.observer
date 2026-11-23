@@ -1,6 +1,13 @@
 {
-  "generated_at": 1794791010,
+  "generated_at": 1795395743,
   "weeks": [
+    {
+      "week_start": "2026-11-16",
+      "winner_ticker": "01810",
+      "winner_votes": 2,
+      "total_votes": 2,
+      "status": "completed"
+    },
     {
       "week_start": "2026-11-09",
       "winner_ticker": "01347",
