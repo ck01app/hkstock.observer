@@ -1,52 +1,52 @@
 {
-  "score": 35,
+  "score": 25,
   "lines": {
     "zh": [
-      "恒生指數收報 22,286.11，下跌 0.44%，顯示大市轻微回吐。",
-      "今日市場廣度偏淡，上升 29 家對下跌 64 家，反映個股普遍面临下行壓力。",
-      "今日北水淨流出達 96 億港元，顯示內地資金對港股短線前景持保守態度。",
-      "今日大市成交額達 1,365 億港元，配合指數回吐，市場拋壓有所增加。",
-      "短線技術支撐面臨實質考驗，投資者宜密切留意低位買盤承接信號。"
+      "恒生指數收報22,230.47點，單日下跌0.68%，技術面臨調整壓力。",
+      "市場廣度偏弱，上升25家對比下跌70家，下跌個股明顯佔優。",
+      "大市成交額录得1,621億港元，配合北水淨流出96億港元。",
+      "資金淨流出配合指數下跌，顯示市場避險情緒正逐步升溫。",
+      "短線技術指標偏弱，期權市場波動預期或進一步上升。"
     ],
     "en": [
-      "HSI closed at 22,286.11, down 0.44%, indicating mild profit-taking today.",
-      "Market breadth was weak, with 29 advancing stocks versus 64 declining ones.",
-      "Southbound net outflow hit HK$9.6B, showing mainland investors remain cautious on HK stocks.",
-      "Turnover hit HK$136.5B, reflecting active trading alongside rising selling pressure.",
-      "Short-term technical support faces a real test, watch for buying signals at lows."
+      "HSI closed at 22,230.47, down 0.68%, showing technical pressure.",
+      "Market breadth was weak with 25 gainers and 70 decliners.",
+      "Turnover hit HK$162.1B, alongside a net southbound outflow of HK$9.6B.",
+      "Net outflows and index drop suggest rising market risk aversion.",
+      "Technical indicators are weak, while option market volatility may rise."
     ]
   },
   "reports": [
     {
-      "zhT": "指數回吐與技術指標調整",
-      "enT": "Index Pullback and Technical Consolidation",
-      "zhA": "恒生指數今日下跌 0.44% 收報 22,286.11，市場廣度偏淡，上升 29 家對下跌 64 家。短線大市面臨技術性回壓，但成交額仍維持在 1,365 億港元的活躍水平，顯示低位承接力仍待觀察。",
-      "enA": "The Hang Seng Index closed 0.44% lower at 22,286.11, with weak market breadth of 29 advancing versus 64 declining stocks. While short-term technical pullback persists, turnover remained active at HK$136.5 billion, suggesting liquidity remains supportive but buying strength at lows needs confirmation.",
+      "zhT": "恒指技術性回調，短線偏弱",
+      "enT": "HSI Technical Correction, Short-term Weakness",
+      "zhA": "恒生指數下跌0.68%至22,230.47點。市場廣度顯示下跌股份達70家，遠超上升的25家，短線技術指標偏弱。",
+      "enA": "The Hang Seng Index fell 0.68% to 22,230.47. Market breadth showed 70 decliners versus 25 gainers, and short-term technicals remain weak.",
       "tags": {
         "zh": [
           "技術走勢",
-          "大市回吐"
+          "恒生指數"
         ],
         "en": [
           "Technicals",
-          "Index Pullback"
+          "HSI"
         ]
       },
-      "sent": "caut",
+      "sent": "bear",
       "date": "2026-11-24",
       "model": "dots-studio/dots-3-note-preview:free",
       "conf": 80,
       "read": 3
     },
     {
-      "zhT": "北水淨流出與資金流向觀察",
-      "enT": "Capital Flows and Southbound Outflow",
-      "zhA": "今日北水淨流出達 96 億港元，顯示內地投資者對港股短線前景持謹慎態度，部分資金選擇獲利了結。在大市成交額放大的背景下，資金流出可能加劇短期波動，需持續追蹤後續資金流向以判斷底部信號。",
-      "enA": "Southbound net outflow reached HK$9.6 billion today, reflecting mainland investors' caution and profit-taking in Hong Kong equities. This capital withdrawal amid active turnover could increase short-term volatility, and continued monitoring of flow trends is essential to gauge market bottoming signals.",
+      "zhT": "北水淨流出，資金離場觀望",
+      "enT": "Southbound Capital Outflow, Market Caution",
+      "zhA": "今日北水淨流出達96億港元，配合大市成交額1,621億港元，顯示部分資金正在離場。這反映投資者在內外部風險交织下，選擇持幣觀望。",
+      "enA": "Southbound net outflow reached HK$9.6B today, alongside a turnover of HK$162.1B, indicating capital exit. This reflects investors holding cash amid mixed internal and external risks.",
       "tags": {
         "zh": [
           "資金流向",
-          "北水流出"
+          "北水"
         ],
         "en": [
           "Capital Flows",
@@ -60,18 +60,18 @@
       "read": 3
     },
     {
-      "zhT": "估值調整與期權市場反應",
-      "enT": "Valuation and Options Market Sentiment",
-      "zhA": "隨著大市回吐，港股估值进一步得到修正，短線偏高的估值壓力有所緩解。市場廣度下跌家數多於上漲家數，反映悲觀情绪在期權及現貨市場中略有蔓延。投資者可留意低位估值吸引的板塊，同時警惕波動率上升風險。",
-      "enA": "The market pullback has helped correct short-term valuations, easing some overvaluation pressure in Hong Kong equities. Weak market breadth suggests cautious sentiment is permeating both the cash and options markets. Investors may seek value in oversold sectors while remaining alert to potential volatility spikes.",
+      "zhT": "估值與波動率展望",
+      "enT": "Valuation and Volatility Outlook",
+      "zhA": "在指數回調背景下，期權市場的隐含波動率可能正在上升。估值方面，大市下跌後或存在超賣反彈機會，但需等待成交量配合。",
+      "enA": "Amid the index pullback, implied volatility in the options market may be rising. Valuation-wise, the market dip could present oversold rebound opportunities, but volume confirmation is needed.",
       "tags": {
         "zh": [
-          "估值",
-          "期權波動"
+          "期權",
+          "估值"
         ],
         "en": [
-          "Valuation",
-          "Options"
+          "Options",
+          "Valuation"
         ]
       },
       "sent": "neutral",
