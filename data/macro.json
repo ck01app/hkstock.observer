@@ -11,19 +11,19 @@
   "usdhkd": 7.8409,
   "usdcnh": 6.6647,
   "gold": {
-    "v": 3654.7,
-    "c": 0.1
+    "v": 3634.5,
+    "c": -0.5
   },
   "brent": {
-    "v": 86.37,
-    "c": -3.4
+    "v": 86.58,
+    "c": -3.1
   },
   "vix": {
     "v": 26.62,
     "c": -25.8
   },
   "dxy": {
-    "v": 104.23,
+    "v": 104.26,
     "c": -0.1
   },
   "short": 19.0,
@@ -31,200 +31,176 @@
   "sbY": 4226.1,
   "perf": {
     "HSI": {
-      "m1": -2.9,
-      "m3": -12.7,
-      "ytd": -14.8
+      "m1": -3.4,
+      "m3": -13.2,
+      "ytd": -15.3
     },
     "HSTECH": {
-      "m1": -9.2,
-      "m3": -25.2,
-      "ytd": -38.7
+      "m1": -10.3,
+      "m3": -26.2,
+      "ytd": -39.5
     },
     "HSCEI": {
-      "m1": -2.9,
-      "m3": -11.9,
-      "ytd": -17.9
+      "m1": -3.7,
+      "m3": -12.6,
+      "ytd": -18.5
     }
   },
   "sectors": [
     {
-      "zh": "手機產業鏈",
-      "en": "Mobile phone industrial chain",
-      "c": 1.2,
-      "tv": 11597300955.0,
-      "leader": {
-        "c": "02038",
-        "zh": "富智康集團",
-        "en": "FIH",
-        "tv": 25599883.0
-      }
-    },
-    {
       "zh": "半導體",
       "en": "Semiconductors",
-      "c": 3.55,
-      "tv": 8959913454.0,
+      "c": 1.9,
+      "tv": 11123988364.0,
       "leader": {
         "c": "06939",
         "zh": "美佳音控股",
         "en": "MEGAIN",
-        "tv": 17020.0
+        "tv": 36600.0
       }
     },
     {
       "zh": "光學通訊",
       "en": "Optical Communications",
-      "c": 6.45,
-      "tv": 8573005074.0,
+      "c": 4.81,
+      "tv": 10538743877.0,
       "leader": {
         "c": "03757",
         "zh": "羅博特科",
         "en": "ROBOTECHNIK",
-        "tv": 92716425.0
+        "tv": 116894118.0
       }
     },
     {
       "zh": "AI相關新股",
       "en": "AI-related newly listed stocks",
-      "c": 2.95,
-      "tv": 6642409705.0,
+      "c": 0.48,
+      "tv": 8610738048.0,
       "leader": {
         "c": "09630",
         "zh": "芯碁微裝",
         "en": "CFMEE",
-        "tv": 70516885.0
+        "tv": 98912245.0
       }
     },
     {
       "zh": "穩定幣概念股",
       "en": "Stablecoin Stocks",
-      "c": 1.38,
-      "tv": 4512040141.0,
+      "c": 0.92,
+      "tv": 6026540977.0,
       "leader": {
         "c": "01911",
         "zh": "華興資本控股",
         "en": "CR HOLDINGS",
-        "tv": 1325648.0
-      }
-    },
-    {
-      "zh": "功率半導體",
-      "en": "Power semiconductor",
-      "c": 3.24,
-      "tv": 4213413560.0,
-      "leader": {
-        "c": "00522",
-        "zh": "ASMPT",
-        "en": "ASMPT",
-        "tv": 182252019.0
+        "tv": 1878045.0
       }
     },
     {
       "zh": "螞蟻集團生態系統",
       "en": "Ant Group Ecosystem",
-      "c": 0.76,
-      "tv": 3887832705.0,
+      "c": 0.23,
+      "tv": 5349809312.0,
       "leader": {
-        "c": "01428",
-        "zh": "耀才證券金融",
-        "en": "BRIGHT SMART",
-        "tv": 13619700.0
+        "c": "02601",
+        "zh": "中國太保",
+        "en": "CPIC",
+        "tv": 224822461.0
+      }
+    },
+    {
+      "zh": "功率半導體",
+      "en": "Power semiconductor",
+      "c": 1.62,
+      "tv": 5216241325.0,
+      "leader": {
+        "c": "02658",
+        "zh": "天域半導體",
+        "en": "TIANYU SEMI",
+        "tv": 259828.0
       }
     },
     {
       "zh": "PCB概念",
       "en": "PCB concept",
-      "c": 7.75,
-      "tv": 3126133314.0,
+      "c": 5.57,
+      "tv": 3869827329.0,
       "leader": {
         "c": "01377",
         "zh": "鼎泰高科",
         "en": "DTECH",
-        "tv": 47513120.0
+        "tv": 54941345.0
       }
     },
     {
       "zh": "近期IPO",
       "en": "Recent IPOs",
-      "c": 5.11,
-      "tv": 2618798389.0,
+      "c": 4.07,
+      "tv": 3325960922.0,
       "leader": {
-        "c": "03757",
-        "zh": "羅博特科",
-        "en": "ROBOTECHNIK",
-        "tv": 92716425.0
+        "c": "02272",
+        "zh": "科拓股份",
+        "en": "KEYTOP PARKING",
+        "tv": 91193124.0
       }
     },
     {
       "zh": "液冷",
       "en": "Liquid cooling",
-      "c": 1.61,
-      "tv": 2565514219.0,
+      "c": 0.92,
+      "tv": 3214720667.0,
       "leader": {
-        "c": "00992",
-        "zh": "聯想集團",
-        "en": "LENOVO GROUP",
-        "tv": 2006892383.0
+        "c": "01651",
+        "zh": "津上機床中國",
+        "en": "TSUGAMI CHINA",
+        "tv": 29699709.0
       }
     },
     {
       "zh": "數據儲存概念",
       "en": "Data storage concept",
-      "c": 5.47,
-      "tv": 2195120868.0,
+      "c": 3.67,
+      "tv": 2894824048.0,
       "leader": {
-        "c": "07709",
-        "zh": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "en": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "tv": 1311946655.0
-      }
-    },
-    {
-      "zh": "生物科技",
-      "en": "Biotechnology",
-      "c": 0.75,
-      "tv": 1928001507.0,
-      "leader": {
-        "c": "09688",
-        "zh": "再鼎醫藥",
-        "en": "ZAI LAB",
-        "tv": 23862445.0
+        "c": "07747",
+        "zh": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
+        "en": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
+        "tv": 164779661.0
       }
     },
     {
       "zh": "鋰電池",
       "en": "Lithium Battery",
-      "c": 1.9,
-      "tv": 1353129899.0,
+      "c": 1.38,
+      "tv": 1829406883.0,
       "leader": {
-        "c": "08137",
-        "zh": "洪橋集團",
-        "en": "HONBRIDGE",
-        "tv": 112920.0
+        "c": "06067",
+        "zh": "星源材質",
+        "en": "SENIOR MATERIAL",
+        "tv": 3466227.0
       }
     },
     {
-      "zh": "Physical AI",
-      "en": "Physical AI",
-      "c": 0.93,
-      "tv": 1336638184.0,
+      "zh": "大灣區",
+      "en": "Greater Bay Area",
+      "c": 0.9,
+      "tv": 1155814976.0,
       "leader": {
-        "c": "02431",
-        "zh": "佑駕創新",
-        "en": "MINIEYE",
-        "tv": 97882.0
+        "c": "08191",
+        "zh": "鴻偉亞洲",
+        "en": "HONG WEI ASIA",
+        "tv": 324510.0
       }
     },
     {
-      "zh": "CRO",
-      "en": "CRO",
-      "c": 0.72,
-      "tv": 1157685132.0,
+      "zh": "香港銀行",
+      "en": "Hong Kong Banks",
+      "c": 1.86,
+      "tv": 1140227457.0,
       "leader": {
-        "c": "06127",
-        "zh": "昭衍新藥",
-        "en": "JOINN",
-        "tv": 54224223.0
+        "c": "02888",
+        "zh": "渣打集團",
+        "en": "STANCHART",
+        "tv": 124093207.0
       }
     }
   ],
