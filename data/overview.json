@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-11-23T21:22:50+08:00",
+  "asOf": "2026-11-24T09:01:54+08:00",
   "ticker": [
     {
       "code": "HSI",
       "zh": "恒生指數",
       "en": "HSI",
       "px": 22383.74,
-      "prev": 22410.8,
-      "chg": -0.12,
+      "prev": 22383.74,
+      "chg": 0.0,
       "d": 2
     },
     {
@@ -15,8 +15,8 @@
       "zh": "恒生科技",
       "en": "HSTECH",
       "px": 3508.0,
-      "prev": 3511.14,
-      "chg": -0.09,
+      "prev": 3508.0,
+      "chg": 0.0,
       "d": 2
     },
     {
@@ -24,16 +24,16 @@
       "zh": "國企指數",
       "en": "HSCEI",
       "px": 7527.98,
-      "prev": 7554.37,
-      "chg": -0.35,
+      "prev": 7527.98,
+      "chg": 0.0,
       "d": 2
     },
     {
       "code": "USDHKD",
       "zh": "美元兌港元",
       "en": "USD/HKD",
-      "px": 7.8407,
-      "prev": 7.8463,
+      "px": 7.8408,
+      "prev": 7.8461,
       "chg": -0.07,
       "d": 3
     },
@@ -41,159 +41,159 @@
       "code": "USDCNH",
       "zh": "美元兌離岸人民幣",
       "en": "USD/CNH",
-      "px": 6.667,
-      "prev": 6.6736,
-      "chg": -0.1,
+      "px": 6.6662,
+      "prev": 6.6662,
+      "chg": 0.0,
       "d": 3
     },
     {
       "code": "USDJPY",
       "zh": "美元兌日圓",
       "en": "USD/JPY",
-      "px": 159.042,
-      "prev": 159.523,
-      "chg": -0.3,
+      "px": 158.942,
+      "prev": 159.504,
+      "chg": -0.35,
       "d": 2
+    },
+    {
+      "code": "09961",
+      "zh": "攜程集團－Ｓ",
+      "en": "TRIP.COM-S",
+      "px": 318.0,
+      "chg": 0.0,
+      "d": 2,
+      "prev": 318.0
     },
     {
       "code": "00006",
       "zh": "電能實業",
       "en": "POWER ASSETS",
       "px": 66.4,
-      "chg": -0.75,
-      "d": 2,
-      "prev": 66.9
-    },
-    {
-      "code": "01109",
-      "zh": "華潤置地",
-      "en": "CHINA RES LAND",
-      "px": 27.44,
-      "chg": -1.72,
-      "d": 2,
-      "prev": 27.92
-    },
-    {
-      "code": "01378",
-      "zh": "中國宏橋",
-      "en": "CHINAHONGQIAO",
-      "px": 17.23,
-      "chg": -0.23,
-      "d": 2,
-      "prev": 17.27
-    },
-    {
-      "code": "02057",
-      "zh": "中通快遞－Ｗ",
-      "en": "ZTO EXPRESS-W",
-      "px": 160.1,
       "chg": 0.0,
       "d": 2,
-      "prev": 160.1
+      "prev": 66.4
+    },
+    {
+      "code": "00267",
+      "zh": "中信股份",
+      "en": "CITIC",
+      "px": 12.6,
+      "chg": 3.28,
+      "d": 2,
+      "prev": 12.2
     },
     {
       "code": "00883",
       "zh": "中國海洋石油",
       "en": "CNOOC",
-      "px": 21.28,
-      "chg": -1.94,
+      "px": 21.0,
+      "chg": -1.32,
       "d": 2,
-      "prev": 21.7
+      "prev": 21.28
     },
     {
-      "code": "01088",
-      "zh": "中國神華",
-      "en": "CHINA SHENHUA",
-      "px": 41.94,
-      "chg": -0.14,
+      "code": "01398",
+      "zh": "工商銀行",
+      "en": "ICBC",
+      "px": 7.96,
+      "chg": 2.45,
       "d": 2,
-      "prev": 42.0
+      "prev": 7.77
     },
     {
       "code": "00003",
       "zh": "香港中華煤氣",
       "en": "HK & CHINA GAS",
-      "px": 7.27,
-      "chg": -0.82,
+      "px": 7.28,
+      "chg": 0.14,
       "d": 2,
-      "prev": 7.33
+      "prev": 7.27
     },
     {
-      "code": "03968",
-      "zh": "招商銀行",
-      "en": "CM BANK",
-      "px": 53.4,
-      "chg": -0.65,
+      "code": "02388",
+      "zh": "中銀香港",
+      "en": "BOC HONG KONG",
+      "px": 45.0,
+      "chg": -1.96,
       "d": 2,
-      "prev": 53.75
+      "prev": 45.9
     },
     {
-      "code": "09992",
-      "zh": "泡泡瑪特",
-      "en": "POP MART",
-      "px": 139.8,
-      "chg": -0.43,
+      "code": "01299",
+      "zh": "友邦保險",
+      "en": "AIA",
+      "px": 65.0,
+      "chg": -12.16,
       "d": 2,
-      "prev": 140.4
+      "prev": 74.0
     },
     {
       "code": "00388",
       "zh": "香港交易所",
       "en": "HKEX",
-      "px": 351.4,
-      "chg": -1.57,
+      "px": 352.0,
+      "chg": 0.17,
       "d": 2,
-      "prev": 357.0
+      "prev": 351.4
+    },
+    {
+      "code": "09999",
+      "zh": "網易",
+      "en": "NTES",
+      "px": 173.8,
+      "chg": 8.97,
+      "d": 2,
+      "prev": 159.5
     }
   ],
   "hsi": {
     "px": 22383.74,
-    "chg": -0.12,
-    "prev": 22410.8,
-    "open": 22168.19,
-    "high": 22436.18,
-    "low": 21998.05,
+    "chg": 0.0,
+    "prev": 22383.74,
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
     "vol": 0.0,
-    "turnover": 253091722261.511,
-    "up": 33,
-    "flat": 6,
-    "down": 56
+    "turnover": 4575914005.417,
+    "up": 0,
+    "flat": 95,
+    "down": 0
   },
   "hstech": {
     "px": 3508.0,
-    "chg": -0.09,
-    "prev": 3511.14,
-    "open": 3443.76,
-    "high": 3524.74,
-    "low": 3395.38,
+    "chg": 0.0,
+    "prev": 3508.0,
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
     "vol": 0.0,
-    "turnover": 68677486876.0,
-    "up": 10,
-    "flat": 1,
-    "down": 19
+    "turnover": 0.0,
+    "up": 0,
+    "flat": 30,
+    "down": 0
   },
   "hscei": {
     "px": 7527.98,
-    "chg": -0.35,
-    "prev": 7554.37,
-    "open": 7472.52,
-    "high": 7550.51,
-    "low": 7406.35,
+    "chg": 0.0,
+    "prev": 7527.98,
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
     "vol": 0.0,
-    "turnover": 80626783069.0,
-    "up": 13,
-    "flat": 4,
-    "down": 33
+    "turnover": 0.0,
+    "up": 0,
+    "flat": 50,
+    "down": 0
   },
   "hsi_fut": {
-    "px": 22340.0,
-    "chg": -0.14,
+    "px": 22465.0,
+    "chg": 0.42,
     "prev": 22371.0,
     "open": 22388.0,
-    "high": 22434.0,
-    "low": 22302.0,
+    "high": 22620.0,
+    "low": 22282.0,
     "vol": 0.0,
-    "turnover": 97931016.0,
+    "turnover": 560705293.0,
     "up": 0,
     "flat": 0,
     "down": 0
@@ -4246,6 +4246,14 @@
       "l": 21998.05,
       "c": 22383.74,
       "v": 253091722261.511
+    },
+    {
+      "t": "2026-11-24",
+      "o": 22383.74,
+      "h": 22383.74,
+      "l": 22383.74,
+      "c": 22383.74,
+      "v": 4575933986.417
     }
   ],
   "fut_hist": [
@@ -8296,62 +8304,68 @@
       "l": 22000.0,
       "c": 22370.0,
       "v": 2822348049.0
+    },
+    {
+      "t": "2026-11-24",
+      "o": 22388.0,
+      "h": 22620.0,
+      "l": 22282.0,
+      "c": 22527.0,
+      "v": 560705293.0
     }
   ],
   "kpis": {
     "hstech": {
       "px": 3508.0,
-      "chg": -0.09
+      "chg": 0.0
     },
     "hscei": {
       "px": 7527.98,
-      "chg": -0.35
+      "chg": 0.0
     },
-    "turnover": 2530.9
+    "turnover": 45.8
   },
   "breadth": {
-    "up": 33,
-    "flat": 6,
-    "down": 56
+    "up": 0,
+    "flat": 95,
+    "down": 0
   },
   "highlights": {
     "zh": [
-      "成交額突破二千億 (2530 億)。",
-      "市場廣度偏淡，下跌家數居多。"
+      "大市窄幅震盪，觀望情緒濃厚。"
     ],
     "en": [
-      "Turnover exceeds HK$200B (2530B).",
-      "Market breadth is bearish, decliners dominate."
+      "Market trades in a narrow range, sentiment remains cautious."
     ]
   },
   "options": {
     "call_strike_0a": 22600.0,
     "call_strike_0b": 23400.0,
-    "put_strike_0a": 22000.0,
-    "put_strike_0b": 21400.0,
-    "call_oi_chg_0a": 2965.0,
-    "call_oi_chg_0b": 1042.0,
-    "put_oi_chg_0a": 1056.0,
-    "put_oi_chg_0b": 1305.0,
-    "pcr_oi_ratio_0": 1.2481979719969942,
+    "put_strike_0a": 21400.0,
+    "put_strike_0b": 21200.0,
+    "call_oi_chg_0a": 148.0,
+    "call_oi_chg_0b": 824.0,
+    "put_oi_chg_0a": 542.0,
+    "put_oi_chg_0b": 838.0,
+    "pcr_oi_ratio_0": 1.2366764427939494,
     "call_strike_1a": 25000.0,
     "call_strike_1b": 29000.0,
     "put_strike_1a": 20000.0,
     "put_strike_1b": 22600.0,
-    "call_oi_chg_1a": -97.0,
+    "call_oi_chg_1a": 37.0,
     "call_oi_chg_1b": 0.0,
-    "put_oi_chg_1a": -76.0,
-    "put_oi_chg_1b": 5.0,
-    "pcr_oi_ratio_1": 1.0053646454811807,
+    "put_oi_chg_1a": -4.0,
+    "put_oi_chg_1b": -60.0,
+    "pcr_oi_ratio_1": 0.9966391462714111,
     "call_strike_2a": 25000.0,
     "call_strike_2b": 26000.0,
     "put_strike_2a": 23400.0,
     "put_strike_2b": 22400.0,
-    "call_oi_chg_2a": -5.0,
-    "call_oi_chg_2b": 2.0,
+    "call_oi_chg_2a": 5.0,
+    "call_oi_chg_2b": -5.0,
     "put_oi_chg_2a": 0.0,
-    "put_oi_chg_2b": 41.0,
-    "pcr_oi_ratio_2": 1.114222951361277,
-    "date_key": "2026-11-20"
+    "put_oi_chg_2b": 0.0,
+    "pcr_oi_ratio_2": 1.1702127627653771,
+    "date_key": "2026-11-23"
   }
 }
