@@ -6,24 +6,24 @@
   },
   "us10": {
     "v": 4.92,
-    "c": -2.4
+    "c": 0.0
   },
-  "usdhkd": 7.8409,
-  "usdcnh": 6.6647,
+  "usdhkd": 7.8418,
+  "usdcnh": 6.6645,
   "gold": {
-    "v": 3635.5,
-    "c": -0.4
+    "v": 3548.8,
+    "c": -2.8
   },
   "brent": {
-    "v": 87.2,
-    "c": -2.4
+    "v": 88.59,
+    "c": -0.9
   },
   "vix": {
-    "v": 28.85,
-    "c": 8.4
+    "v": 26.36,
+    "c": -1.0
   },
   "dxy": {
-    "v": 103.88,
+    "v": 103.86,
     "c": -0.4
   },
   "short": 21.0,
@@ -31,8 +31,8 @@
   "sbY": 4288.2,
   "perf": {
     "HSI": {
-      "m1": -3.8,
-      "m3": -13.5,
+      "m1": -4.3,
+      "m3": -14.6,
       "ytd": -15.6
     },
     "HSTECH": {
@@ -48,193 +48,37 @@
   },
   "sectors": [
     {
-      "zh": "半導體",
-      "en": "Semiconductors",
-      "c": 1.15,
-      "tv": 16476394062.0,
-      "leader": {
-        "c": "03661",
-        "zh": "聖邦股份",
-        "en": "SG MICRO",
-        "tv": 81927002.0
-      }
+      "zh": "資訊科技",
+      "en": "Info Tech",
+      "w": 25,
+      "c": 1.8
     },
     {
-      "zh": "光學通訊",
-      "en": "Optical Communications",
-      "c": 1.56,
-      "tv": 15522852084.0,
-      "leader": {
-        "c": "01879",
-        "zh": "曦智科技－Ｐ",
-        "en": "XIZHI TECH-P",
-        "tv": 321143971.0
-      }
+      "zh": "金融業",
+      "en": "Financials",
+      "w": 28,
+      "c": -0.4
     },
     {
-      "zh": "穩定幣概念股",
-      "en": "Stablecoin Stocks",
-      "c": 0.11,
-      "tv": 12580566439.0,
-      "leader": {
-        "c": "01911",
-        "zh": "華興資本控股",
-        "en": "CR HOLDINGS",
-        "tv": 3048025.0
-      }
+      "zh": "能源",
+      "en": "Energy",
+      "w": 6,
+      "c": 0.6
     },
     {
-      "zh": "螞蟻集團生態系統",
-      "en": "Ant Group Ecosystem",
-      "c": -0.27,
-      "tv": 11063297599.0,
-      "leader": {
-        "c": "02601",
-        "zh": "中國太保",
-        "en": "CPIC",
-        "tv": 577614102.0
-      }
-    },
-    {
-      "zh": "功率半導體",
-      "en": "Power semiconductor",
-      "c": 2.25,
-      "tv": 7481982737.0,
-      "leader": {
-        "c": "00522",
-        "zh": "ASMPT",
-        "en": "ASMPT",
-        "tv": 488682796.0
-      }
-    },
-    {
-      "zh": "PCB概念",
-      "en": "PCB concept",
-      "c": 0.86,
-      "tv": 5591129568.0,
-      "leader": {
-        "c": "02476",
-        "zh": "勝宏科技",
-        "en": "VGT",
-        "tv": 1249012547.0
-      }
-    },
-    {
-      "zh": "液冷",
-      "en": "Liquid cooling",
-      "c": 0.28,
-      "tv": 5481724646.0,
-      "leader": {
-        "c": "01651",
-        "zh": "津上機床中國",
-        "en": "TSUGAMI CHINA",
-        "tv": 58297561.0
-      }
-    },
-    {
-      "zh": "近期IPO",
-      "en": "Recent IPOs",
-      "c": 1.97,
-      "tv": 5137387894.0,
-      "leader": {
-        "c": "07772",
-        "zh": "CSOP KIOXIA Daily Max (1.25x) Leveraged Product",
-        "en": "CSOP KIOXIA Daily Max (1.25x) Leveraged Product",
-        "tv": 4153512.0
-      }
-    },
-    {
-      "zh": "數據儲存概念",
-      "en": "Data storage concept",
-      "c": 1.7,
-      "tv": 4914145758.0,
-      "leader": {
-        "c": "07747",
-        "zh": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
-        "en": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
-        "tv": 285665136.0
-      }
-    },
-    {
-      "zh": "5G",
-      "en": "5G",
-      "c": -0.29,
-      "tv": 4130874140.0,
-      "leader": {
-        "c": "00947",
-        "zh": "摩比發展",
-        "en": "MOBI DEV",
-        "tv": 22898.0
-      }
-    },
-    {
-      "zh": "鋰電池",
-      "en": "Lithium Battery",
-      "c": 0.79,
-      "tv": 3736905564.0,
-      "leader": {
-        "c": "06067",
-        "zh": "星源材質",
-        "en": "SENIOR MATERIAL",
-        "tv": 10596545.0
-      }
-    },
-    {
-      "zh": "Physical AI",
-      "en": "Physical AI",
-      "c": 1.1,
-      "tv": 3014972283.0,
-      "leader": {
-        "c": "06810",
-        "zh": "商米科技－Ｗ",
-        "en": "SUNMI TECH-W",
-        "tv": 141570830.0
-      }
-    },
-    {
-      "zh": "大灣區",
-      "en": "Greater Bay Area",
-      "c": 0.12,
-      "tv": 3007684069.0,
-      "leader": {
-        "c": "08191",
-        "zh": "鴻偉亞洲",
-        "en": "HONG WEI ASIA",
-        "tv": 969690.0
-      }
-    },
-    {
-      "zh": "世界盃概念股",
-      "en": "World Cup concept stocks",
-      "c": -0.24,
-      "tv": 2419172311.0,
-      "leader": {
-        "c": "01876",
-        "zh": "百威亞太",
-        "en": "BUD APAC",
-        "tv": 63792843.0
-      }
-    },
-    {
-      "zh": "香港銀行",
-      "en": "Hong Kong Banks",
-      "c": 0.87,
-      "tv": 2313151272.0,
-      "leader": {
-        "c": "02888",
-        "zh": "渣打集團",
-        "en": "STANCHART",
-        "tv": 181501732.0
-      }
+      "zh": "地產建築",
+      "en": "Properties",
+      "w": 8,
+      "c": -0.8
     }
   ],
   "us3": {
-    "v": 4.32,
-    "c": -0.5
+    "v": 4.37,
+    "c": 1.2
   },
   "us2": {
     "v": 4.63,
-    "c": -2.7
+    "c": 0.0
   },
   "sbDays": 1
 }
