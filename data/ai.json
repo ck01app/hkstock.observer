@@ -1,39 +1,39 @@
 {
-  "score": 50,
+  "score": 65,
   "lines": {
     "zh": [
-      "恒指收報22,226.88，升跌0.00%，全日零方向。",
-      "市場廣度極端：95家平盤，上升0家、下跌0家。",
-      "大市成交僅HK$4億，交投異常淡靜，流動性偏低。",
-      "北水淨流出HK$21.4B，南向資金取態明顯偏淡。",
-      "指數零變動配合全平廣度，短線技術訊號幾近失效。",
-      "成交薄弱下，進出成本與滑價風險同時上升。"
+      "恒生指數收報22,263.70，全日微升0.17%，升勢溫和。",
+      "市場廣度上升50家、下跌21家，升跌比例約2.4比1，廣度偏強。",
+      "大市成交額僅HK$17億，交投明顯淡靜，指數上升缺乏量能配合。",
+      "北水淨流出HK$21.4B，流出規模高於全日成交額，資金面偏審慎。",
+      "恒指企穩22,000點上方，短線走勢靠穩，惟薄弱成交令突破力度存疑。",
+      "平盤24家佔比不低，個股表現分化，選股較跟隨大市方向更關鍵。"
     ],
     "en": [
-      "HSI closed at 22,226.88, unchanged at +0.00% on the day.",
-      "Breadth was extreme: 95 flat, with 0 advancers and 0 decliners.",
-      "Turnover was only HK$4B, exceptionally thin and low-liquidity.",
-      "Southbound saw a net outflow of HK$21.4B, a clearly bearish posture.",
-      "A zero index move with fully flat breadth leaves short-term technical signals with little to read.",
-      "With such thin turnover, entry and exit costs and slippage risk both rise."
+      "HSI closed at 22,263.70, up 0.17% on the day — a modest gain.",
+      "Breadth positive: 50 advancers versus 21 decliners, a ratio of about 2.4 to 1.",
+      "Turnover was only HK$17B, with thin volume offering no confirmation for the index gain.",
+      "Southbound recorded a net outflow of HK$21.4B, larger than the day's total turnover.",
+      "The index holds above 22,000, but thin turnover leaves the breakout unconvincing.",
+      "With 24 stocks flat, dispersion is wide and stock selection matters more than direction."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指零變動 廣度全平 技術面進入真空",
-      "enT": "HSI Flat, Breadth Fully Neutral: Technicals in a Vacuum",
-      "zhA": "恒指收報22,226.88，升跌0.00%，全日無方向。市場廣度為上升0家、平盤95家、下跌0家，屬全面持平格局。指數與個股同步零變動，短線趨勢與動能指標缺乏有效訊號。",
-      "enA": "The HSI closed at 22,226.88 with a 0.00% change, showing no direction on the day. Breadth was fully neutral at 0 advancers, 95 flat and 0 decliners. With both the index and constituent moves at zero, short-term trend and momentum indicators offer little usable signal.",
+      "zhT": "恒指微升0.17% 薄弱成交限制突破力度",
+      "enT": "HSI Edges Up 0.17% as Thin Turnover Caps Breakout",
+      "zhA": "恒指收報22,263.70，升0.17%，維持22,000點上方。市場廣度為50升、24平、21跌，升勢分佈較指數表現為佳。惟成交額僅HK$17億，技術走勢缺乏量能確認，突破力度有限。",
+      "enA": "The HSI closed at 22,263.70, up 0.17% and holding above 22,000. Breadth of 50 advancers, 24 flat and 21 decliners was firmer than the index move alone suggests. However, turnover of just HK$17B provides no volume confirmation for a technical breakout.",
       "tags": {
         "zh": [
           "恒生指數",
-          "市場廣度",
-          "技術面"
+          "技術走勢",
+          "市場廣度"
         ],
         "en": [
           "HSI",
-          "Market Breadth",
-          "Technicals"
+          "Technicals",
+          "Breadth"
         ]
       },
       "sent": "neutral",
@@ -43,46 +43,46 @@
       "read": 3
     },
     {
-      "zhT": "北水淨流出214億 成交僅4億 資金面偏淡",
-      "enT": "Southbound Outflow HK$21.4B, Turnover HK$4B: Flows Lean Bearish",
-      "zhA": "南向資金錄得HK$21.4B淨流出，屬明顯的資金撤離訊號。同時大市成交額僅HK$4億，交投異常淡靜。低成交配合淨流出，反映承接力薄弱。",
-      "enA": "Southbound flows recorded a net outflow of HK$21.4B, a clear sign of capital withdrawal. Meanwhile total market turnover was just HK$4B, exceptionally quiet. Thin turnover combined with net outflow points to weak buying support.",
+      "zhT": "北水淨流出21.4B 規模高於全日成交",
+      "enT": "Southbound Net Outflow of HK$21.4B Exceeds Daily Turnover",
+      "zhA": "南向資金今日淨流出HK$21.4B，流出規模高於大市HK$17億成交額，反映內地資金取態審慎。在本地成交本已淡靜下，資金外流進一步削弱承接力。後續北水方向仍是短線關鍵變數。",
+      "enA": "Southbound flows showed a net outflow of HK$21.4B today, exceeding the HK$17B total market turnover and pointing to a cautious stance among mainland investors. With local volume already thin, the outflow further weakens the buying base. The direction of southbound flows remains the key near-term variable.",
       "tags": {
         "zh": [
           "北水",
-          "南向資金",
-          "成交額"
+          "資金流向",
+          "南向通"
         ],
         "en": [
           "Southbound",
-          "Capital Flows",
-          "Turnover"
+          "Fund Flows",
+          "Stock Connect"
         ]
       },
-      "sent": "bear",
+      "sent": "caut",
       "date": "2026-11-27",
       "model": "deepseek-flash",
       "conf": 68,
       "read": 4
     },
     {
-      "zhT": "流動性偏低 衍生工具定價與對沖環境受限",
-      "enT": "Thin Liquidity Constrains Derivatives Pricing and Hedging",
-      "zhA": "恒指零變動、成交僅HK$4億，市場缺乏價格發現條件。在此流動性環境下，期權等衍生工具的買賣差價與對沖成本面對上行壓力。本日數據未提供估值指標，判斷宜以流動性風險為主軸。",
-      "enA": "With the index unchanged and turnover at only HK$4B, conditions for price discovery are limited. In this liquidity environment, bid-ask spreads and hedging costs for derivatives such as options face upward pressure. No valuation metrics were provided today, so the read should center on liquidity risk.",
+      "zhT": "成交低迷下價格發現效率下降 估值參考性受限",
+      "enT": "Low Turnover Weakens Price Discovery and Valuation Signals",
+      "zhA": "全日成交僅HK$17億，加上24家平盤，價格發現效率下降，估值信號的參考性受限。指數微升0.17%主要由廣度支撐，而非資金推動。在資金面偏弱下，短線宜以個股分化為前提審視估值。",
+      "enA": "With turnover at only HK$17B and 24 stocks closing flat, price discovery is less efficient and valuation signals carry less weight. The 0.17% index gain rested on breadth rather than capital inflow. Given the weak funding backdrop, valuation should be read stock by stock rather than at the index level.",
       "tags": {
         "zh": [
-          "流動性",
-          "期權",
-          "對沖成本"
+          "估值",
+          "成交額",
+          "波動風險"
         ],
         "en": [
-          "Liquidity",
-          "Options",
-          "Hedging Cost"
+          "Valuation",
+          "Turnover",
+          "Volatility Risk"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-11-27",
       "model": "deepseek-flash",
       "conf": 75,
