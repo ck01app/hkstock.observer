@@ -1,86 +1,92 @@
 {
-  "score": 75,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒指收報22,226.88，單日升1.19%，大市氣氛偏暖。",
-      "今日市場廣度錄78家上升、17家下跌，升跌比例明顯傾向上行。",
-      "大市成交額錄HK$212.4B，交投活躍度需配合後續數據觀察。",
-      "北水全日淨流出HK$21.4B，與指數上升方向形成對比。",
-      "今日上升家數78對下跌17，短線廣度支持指數即日表現。",
-      "今日數據未提供期權及估值指標，相關判斷不宜作出過度延伸。"
+      "恒指收報22,226.88，升跌0.00%，全日零方向。",
+      "市場廣度極端：95家平盤，上升0家、下跌0家。",
+      "大市成交僅HK$4億，交投異常淡靜，流動性偏低。",
+      "北水淨流出HK$21.4B，南向資金取態明顯偏淡。",
+      "指數零變動配合全平廣度，短線技術訊號幾近失效。",
+      "成交薄弱下，進出成本與滑價風險同時上升。"
     ],
     "en": [
-      "HSI closed at 22,226.88, up 1.19% on the day; market tone was firmer.",
-      "Breadth showed 78 advancers and 17 decliners, a clearly positive skew.",
-      "Turnover was HK$212.4B; participation remains a key follow-through gauge.",
-      "Southbound flows recorded a net outflow of HK$21.4B, contrasting with the index gain.",
-      "The 78-to-17 advance-decline count supported intraday index performance.",
-      "No options or valuation metrics were provided today; avoid over-extrapolating."
+      "HSI closed at 22,226.88, unchanged at +0.00% on the day.",
+      "Breadth was extreme: 95 flat, with 0 advancers and 0 decliners.",
+      "Turnover was only HK$4B, exceptionally thin and low-liquidity.",
+      "Southbound saw a net outflow of HK$21.4B, a clearly bearish posture.",
+      "A zero index move with fully flat breadth leaves short-term technical signals with little to read.",
+      "With such thin turnover, entry and exit costs and slippage risk both rise."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指單日升1.19% 廣度偏強",
-      "enT": "HSI Up 1.19%; Breadth Firm",
-      "zhA": "恒指收報22,226.88，單日升1.19%。上升78家、下跌17家，市場廣度明顯偏向上行，短線技術面獲支持。",
-      "enA": "The HSI closed at 22,226.88, up 1.19% on the day. With 78 advancers versus 17 decliners, breadth skewed clearly positive and supported the short-term technical picture.",
+      "zhT": "恒指零變動 廣度全平 技術面進入真空",
+      "enT": "HSI Flat, Breadth Fully Neutral: Technicals in a Vacuum",
+      "zhA": "恒指收報22,226.88，升跌0.00%，全日無方向。市場廣度為上升0家、平盤95家、下跌0家，屬全面持平格局。指數與個股同步零變動，短線趨勢與動能指標缺乏有效訊號。",
+      "enA": "The HSI closed at 22,226.88 with a 0.00% change, showing no direction on the day. Breadth was fully neutral at 0 advancers, 95 flat and 0 decliners. With both the index and constituent moves at zero, short-term trend and momentum indicators offer little usable signal.",
       "tags": {
         "zh": [
-          "恒指",
-          "市場廣度"
+          "恒生指數",
+          "市場廣度",
+          "技術面"
         ],
         "en": [
           "HSI",
-          "Breadth"
-        ]
-      },
-      "sent": "bull",
-      "date": "2026-11-26",
-      "model": "deepseek-flash",
-      "conf": 68,
-      "read": 5
-    },
-    {
-      "zhT": "北水淨流出 與指數升勢背馳",
-      "enT": "Southbound Outflow Contrasts With Index Gain",
-      "zhA": "北水全日淨流出HK$21.4B，與恒指上升1.19%形成對比。成交額錄HK$212.4B，資金流向仍是後市確認指標。",
-      "enA": "Southbound flows showed a net outflow of HK$21.4B, contrasting with the HSI's 1.19% gain. Turnover was HK$212.4B, leaving fund-flow direction as a key confirmation signal.",
-      "tags": {
-        "zh": [
-          "北水",
-          "資金流向"
-        ],
-        "en": [
-          "Southbound",
-          "Fund flows"
-        ]
-      },
-      "sent": "caut",
-      "date": "2026-11-26",
-      "model": "deepseek-flash",
-      "conf": 75,
-      "read": 4
-    },
-    {
-      "zhT": "期權與估值數據未提供 不宜推斷",
-      "enT": "No Options or Valuation Data; Avoid Inference",
-      "zhA": "今日數據未包含期權及估值指標，無法就波動率或估值水平作具體判斷。可觀察恒指22,226.88及廣度表現，但不宜過度延伸。",
-      "enA": "Today's data does not include options or valuation metrics, so no specific read on volatility or valuation is possible. The HSI close at 22,226.88 and breadth can be noted, but should not be over-extrapolated.",
-      "tags": {
-        "zh": [
-          "期權",
-          "估值"
-        ],
-        "en": [
-          "Options",
-          "Valuation"
+          "Market Breadth",
+          "Technicals"
         ]
       },
       "sent": "neutral",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
+      "model": "deepseek-flash",
+      "conf": 69,
+      "read": 3
+    },
+    {
+      "zhT": "北水淨流出214億 成交僅4億 資金面偏淡",
+      "enT": "Southbound Outflow HK$21.4B, Turnover HK$4B: Flows Lean Bearish",
+      "zhA": "南向資金錄得HK$21.4B淨流出，屬明顯的資金撤離訊號。同時大市成交額僅HK$4億，交投異常淡靜。低成交配合淨流出，反映承接力薄弱。",
+      "enA": "Southbound flows recorded a net outflow of HK$21.4B, a clear sign of capital withdrawal. Meanwhile total market turnover was just HK$4B, exceptionally quiet. Thin turnover combined with net outflow points to weak buying support.",
+      "tags": {
+        "zh": [
+          "北水",
+          "南向資金",
+          "成交額"
+        ],
+        "en": [
+          "Southbound",
+          "Capital Flows",
+          "Turnover"
+        ]
+      },
+      "sent": "bear",
+      "date": "2026-11-27",
+      "model": "deepseek-flash",
+      "conf": 68,
+      "read": 4
+    },
+    {
+      "zhT": "流動性偏低 衍生工具定價與對沖環境受限",
+      "enT": "Thin Liquidity Constrains Derivatives Pricing and Hedging",
+      "zhA": "恒指零變動、成交僅HK$4億，市場缺乏價格發現條件。在此流動性環境下，期權等衍生工具的買賣差價與對沖成本面對上行壓力。本日數據未提供估值指標，判斷宜以流動性風險為主軸。",
+      "enA": "With the index unchanged and turnover at only HK$4B, conditions for price discovery are limited. In this liquidity environment, bid-ask spreads and hedging costs for derivatives such as options face upward pressure. No valuation metrics were provided today, so the read should center on liquidity risk.",
+      "tags": {
+        "zh": [
+          "流動性",
+          "期權",
+          "對沖成本"
+        ],
+        "en": [
+          "Liquidity",
+          "Options",
+          "Hedging Cost"
+        ]
+      },
+      "sent": "caut",
+      "date": "2026-11-27",
       "model": "deepseek-flash",
       "conf": 75,
-      "read": 3
+      "read": 6
     }
   ]
 }

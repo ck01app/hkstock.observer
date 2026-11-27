@@ -8,30 +8,30 @@
     "v": 4.91,
     "c": -0.2
   },
-  "usdhkd": 7.838,
-  "usdcnh": 6.6757,
+  "usdhkd": 7.8374,
+  "usdcnh": 6.6602,
   "gold": {
-    "v": 3590.7,
-    "c": 1.6
+    "v": 3588.6,
+    "c": 1.5
   },
   "brent": {
-    "v": 91.29,
-    "c": -3.5
+    "v": 92.01,
+    "c": -2.7
   },
   "vix": {
-    "v": 27.09,
-    "c": -4.2
+    "v": 26.8,
+    "c": -5.3
   },
   "dxy": {
-    "v": 103.74,
-    "c": 0.1
+    "v": 103.85,
+    "c": 0.2
   },
   "short": 19.0,
   "sbT": -213.5,
   "sbY": 4139.0,
   "perf": {
     "HSI": {
-      "m1": -3.5,
+      "m1": -3.8,
       "m3": -12.9,
       "ytd": -15.6
     },
@@ -48,184 +48,28 @@
   },
   "sectors": [
     {
-      "zh": "港股通核心資產",
-      "en": "Core Stock Connect Assets",
-      "c": 1.45,
-      "tv": 47098343514.0,
-      "leader": {
-        "c": "02015",
-        "zh": "理想汽車－Ｗ",
-        "en": "LI AUTO-W",
-        "tv": 1573505933.0
-      }
+      "zh": "資訊科技",
+      "en": "Info Tech",
+      "w": 25,
+      "c": 1.8
     },
     {
-      "zh": "中國國有企業",
-      "en": "Chinese SOEs",
-      "c": 1.74,
-      "tv": 30554464440.0,
-      "leader": {
-        "c": "00311",
-        "zh": "聯泰控股",
-        "en": "LUEN THAI",
-        "tv": 0.0
-      }
+      "zh": "金融業",
+      "en": "Financials",
+      "w": 28,
+      "c": -0.4
     },
     {
-      "zh": "降息受益概念股",
-      "en": "Fed Rate Cut Beneficiaries",
-      "c": 1.63,
-      "tv": 27446130292.0,
-      "leader": {
-        "c": "00857",
-        "zh": "中國石油股份",
-        "en": "PETROCHINA",
-        "tv": 1018360418.0
-      }
+      "zh": "能源",
+      "en": "Energy",
+      "w": 6,
+      "c": 0.6
     },
     {
-      "zh": "雙十一銷售",
-      "en": "Singles Day Sales",
-      "c": 1.42,
-      "tv": 21596166227.0,
-      "leader": {
-        "c": "06988",
-        "zh": "樂享集團",
-        "en": "JOY SPREADER",
-        "tv": 469739.0
-      }
-    },
-    {
-      "zh": "港交所第二上市",
-      "en": "HKEX Secondary Listings",
-      "c": 1.65,
-      "tv": 18372405699.0,
-      "leader": {
-        "c": "02076",
-        "zh": "ＢＯＳＳ直聘－Ｗ",
-        "en": "BOSS ZHIPIN-W",
-        "tv": 7632289.0
-      }
-    },
-    {
-      "zh": "高股息",
-      "en": "High Dividends",
-      "c": 2.07,
-      "tv": 16437301925.0,
-      "leader": {
-        "c": "00123",
-        "zh": "越秀地產",
-        "en": "YUEXIU PROPERTY",
-        "tv": 34550009.0
-      }
-    },
-    {
-      "zh": "AI相關新股",
-      "en": "AI-related newly listed stocks",
-      "c": 1.95,
-      "tv": 10152358164.0,
-      "leader": {
-        "c": "01392",
-        "zh": "海清智元",
-        "en": "HQVT",
-        "tv": 111808225.0
-      }
-    },
-    {
-      "zh": "光學通訊",
-      "en": "Optical Communications",
-      "c": 4.48,
-      "tv": 8232633038.0,
-      "leader": {
-        "c": "02384",
-        "zh": "東山精密",
-        "en": "DSBJ",
-        "tv": 99019050.0
-      }
-    },
-    {
-      "zh": "中國大陸銀行",
-      "en": "China Mainland Banks",
-      "c": 1.92,
-      "tv": 8105030909.0,
-      "leader": {
-        "c": "01916",
-        "zh": "江西銀行",
-        "en": "JIANGXI BANK",
-        "tv": 146087.0
-      }
-    },
-    {
-      "zh": "碳中和",
-      "en": "Carbon Neutral",
-      "c": 1.92,
-      "tv": 7333100947.0,
-      "leader": {
-        "c": "00750",
-        "zh": "水發興業能源",
-        "en": "SFSY ENERGY",
-        "tv": 4021.0
-      }
-    },
-    {
-      "zh": "有色金屬",
-      "en": "Nonferrous Metals",
-      "c": 3.24,
-      "tv": 5125058476.0,
-      "leader": {
-        "c": "02259",
-        "zh": "紫金黃金國際",
-        "en": "ZIJIN GOLD INTL",
-        "tv": 756488210.0
-      }
-    },
-    {
-      "zh": "巴以衝突",
-      "en": "Israel-Palestine Conflict",
-      "c": 3.65,
-      "tv": 4984395575.0,
-      "leader": {
-        "c": "00857",
-        "zh": "中國石油股份",
-        "en": "PETROCHINA",
-        "tv": 1018360418.0
-      }
-    },
-    {
-      "zh": "功率半導體",
-      "en": "Power semiconductor",
-      "c": 2.5,
-      "tv": 4046880217.0,
-      "leader": {
-        "c": "09971",
-        "zh": "基本半導體",
-        "en": "BASICSEMI",
-        "tv": 9273064.0
-      }
-    },
-    {
-      "zh": "近期IPO",
-      "en": "Recent IPOs",
-      "c": 2.25,
-      "tv": 3581745118.0,
-      "leader": {
-        "c": "02272",
-        "zh": "科拓股份",
-        "en": "KEYTOP PARKING",
-        "tv": 276107764.0
-      }
-    },
-    {
-      "zh": "石油",
-      "en": "Petroleum",
-      "c": 3.52,
-      "tv": 3497184787.0,
-      "leader": {
-        "c": "00857",
-        "zh": "中國石油股份",
-        "en": "PETROCHINA",
-        "tv": 1018360418.0
-      }
+      "zh": "地產建築",
+      "en": "Properties",
+      "w": 8,
+      "c": -0.8
     }
   ],
   "us3": {
