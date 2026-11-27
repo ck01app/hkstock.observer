@@ -2,36 +2,38 @@
   "score": 85,
   "lines": {
     "zh": [
-      "恒指收報22,683.61，單日升2.05%，指數表現偏強。",
-      "市場廣度73升1平21跌，上升家數明顯佔優。",
-      "大市成交額HK$137.8B，資金活躍度可作後續觀察。",
-      "北水淨流出HK$21.4B，與指數上升形成反差。",
-      "本次數據未提供估值及期權指標，不宜過度推斷。",
-      "風險角度：升勢配合廣度，但北水流出需留意。"
+      "恒生指數收報22,685.75點，單日上升2.06%，走勢表現強勢。",
+      "整體市場廣度錄67升、2平、26跌，上升股份數目明顯佔多數。",
+      "大市成交額報188.5B港元，交投活躍度仍需配合資金流向觀察。",
+      "今日北水錄淨流出HK$21.4B，與恒指上升方向形成明顯對比。",
+      "恒指升百分之二點零六但北水錄淨流出，短線需留意資金流向分歧。",
+      "今日數據未提供期權及估值指標，暫難據此評估風險溢價與定價水平。"
     ],
     "en": [
-      "HSI closed at 22,683.61, up 2.05% on the day, showing a firm index tone.",
-      "Breadth was 73 up, 1 flat and 21 down, with advancers clearly ahead.",
-      "Turnover was HK$137.8B; liquidity activity remains a follow-up gauge.",
-      "Southbound recorded a net outflow of HK$21.4B, contrasting with the index gain.",
-      "No valuation or options metrics were provided; avoid over-extrapolating.",
-      "Risk view: gains were breadth-supported, but southbound outflow warrants attention."
+      "HSI closed at 22,685.75, up 2.06% on the day, showing a strong session.",
+      "Overall breadth stood at 67 advancers, 2 flat and 26 decliners, with gainers clearly dominating.",
+      "Turnover was HK$188.5B, with activity still to be read alongside fund flows.",
+      "Today's southbound net outflow was HK$21.4B, contrasting sharply with the HSI gain.",
+      "The HSI rose 2.06% while southbound funds flowed out, flagging short-term flow divergence.",
+      "Today's data did not include options or valuation metrics, so risk premium and pricing levels cannot be assessed."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指升2.05% 廣度強勢",
-      "enT": "HSI Up 2.05% With Strong Breadth",
-      "zhA": "恒指收報22,683.61，升2.05%。市場廣度73升1平21跌，上升家數明顯佔優，短線技術面偏強。惟成交額HK$137.8B，需觀察升勢能否延續。",
-      "enA": "The HSI closed at 22,683.61, up 2.05%. Breadth was 73 up, 1 flat and 21 down, with advancers clearly ahead, pointing to a firm short-term technical tone. Turnover was HK$137.8B, so follow-through in the rally still needs monitoring.",
+      "zhT": "恒指單日升2.06%，市場廣度偏強",
+      "enT": "HSI Gains 2.06% as Breadth Stays Firm",
+      "zhA": "恒指收報22,685.75點，單日上升2.06%。市場廣度為67升、2平、26跌，上升股份明顯佔多。大市成交額報HK$188.5B，短線走勢偏強，但未提供技術指標作進一步確認。",
+      "enA": "The HSI closed at 22,685.75, up 2.06% on the day. Breadth was 67 advancers, 2 flat and 26 decliners, with gainers clearly dominating. Turnover was HK$188.5B, pointing to a firm short-term tone, though no technical indicators were provided for confirmation.",
       "tags": {
         "zh": [
           "恒指",
-          "市場廣度"
+          "市場廣度",
+          "技術走勢"
         ],
         "en": [
           "HSI",
-          "Breadth"
+          "breadth",
+          "technicals"
         ]
       },
       "sent": "bull",
@@ -41,18 +43,20 @@
       "read": 3
     },
     {
-      "zhT": "北水淨流出HK$21.4B 與升市背馳",
-      "enT": "Southbound Outflow of HK$21.4B Diverges From Rally",
-      "zhA": "北水今日淨流出HK$21.4B，與恒指升2.05%形成反差。大市成交額HK$137.8B，資金流向未見同步支持。短線需留意南向資金持續流出對情緒的影響。",
-      "enA": "Southbound recorded a net outflow of HK$21.4B today, contrasting with the HSI's 2.05% gain. Turnover was HK$137.8B, and fund flows did not show synchronous support. Near term, watch whether continued southbound outflows weigh on sentiment.",
+      "zhT": "北水淨流出HK$21.4B，與升市背馳",
+      "enT": "Southbound Outflow of HK$21.4B Diverges from Rally",
+      "zhA": "北水今日錄淨流出HK$21.4B。恒指同期上升2.06%，資金流向與指數表現方向相反。大市成交額報HK$188.5B，需留意南向資金流出的持續性。",
+      "enA": "Southbound funds recorded a net outflow of HK$21.4B today. The HSI rose 2.06% over the same period, putting fund flows in the opposite direction to index performance. With turnover at HK$188.5B, the persistence of southbound outflows warrants attention.",
       "tags": {
         "zh": [
           "北水",
+          "南向資金",
           "資金流向"
         ],
         "en": [
-          "Southbound",
-          "Fund flows"
+          "southbound",
+          "net outflow",
+          "capital flows"
         ]
       },
       "sent": "caut",
@@ -62,18 +66,20 @@
       "read": 4
     },
     {
-      "zhT": "估值與期權數據未提供 僅供指數參考",
-      "enT": "No Valuation or Options Data; Index Metrics Only",
-      "zhA": "本次數據未包含估值或期權指標，無法就定價水平作具體判斷。可參考恒指升2.05%、廣度73升21跌及成交額HK$137.8B。整體宜以中性態度看待，等待更多數據。",
-      "enA": "The provided data does not include valuation or options metrics, so no specific judgment on pricing levels can be made. Reference points are the HSI's 2.05% gain, breadth of 73 up and 21 down, and turnover of HK$137.8B. A neutral stance is appropriate while awaiting more data.",
+      "zhT": "期權與估值數據未提供，暫難判斷定價",
+      "enT": "Options and Valuation Data Absent, Pricing Hard to Gauge",
+      "zhA": "今日數據未提供期權及估值指標。僅能觀察恒指升2.06%及成交額HK$188.5B。在缺乏期權與估值數據下，風險溢價與定價水平暫難評估。",
+      "enA": "Today's data did not include options or valuation metrics. Only the HSI's 2.06% gain and HK$188.5B turnover can be observed. Without options and valuation data, risk premium and pricing levels are difficult to assess.",
       "tags": {
         "zh": [
+          "期權",
           "估值",
-          "期權"
+          "數據不足"
         ],
         "en": [
-          "Valuation",
-          "Options"
+          "options",
+          "valuation",
+          "data gap"
         ]
       },
       "sent": "neutral",
