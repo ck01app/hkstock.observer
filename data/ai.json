@@ -2,51 +2,51 @@
   "score": 65,
   "lines": {
     "zh": [
-      "恒指收報22,868.91，升0.77%，全日維持溫和向上格局。",
-      "市場廣度偏正：56家上升、38家下跌，升跌比約1.5比1。",
-      "大市成交2,238億元，交投活躍但未見明顯放量突破。",
-      "北水淨流入46億元，連續1日淨買入，延續時間仍短。",
-      "僅1家平盤，反映資金取態明確，集中於少數板塊。",
-      "風險點：升勢由少數股份帶動，廣度未算全面。"
+      "恒生指數收報22,902.43點，單日上升0.92%，走勢延續上行。",
+      "市場廣度偏強：59家上升、3家平盤、33家下跌，升多跌少。",
+      "大市成交額錄得HK$319.9B，交投活躍度需配合廣度觀察。",
+      "北水淨流入HK$4.6B，連續1日淨買入，資金面略見支持。",
+      "指數今日上升，但下跌家數仍達33家，個股表現並非全面一致。",
+      "短線風險在於成交與北水持續性，未有其他估值或波幅數據可參考。"
     ],
     "en": [
-      "HSI closed at 22,868.91, up 0.77%, holding a modest upward tone through the session.",
-      "Breadth tilted positive: 56 advancers against 38 decliners, a ratio of about 1.5 to 1.",
-      "Turnover reached HK$223.8B, active but without a clear breakout in volume.",
-      "Southbound net inflow was HK$4.6B, a first straight day of net buying — still a short streak.",
-      "Only 1 stock was flat, suggesting funds took clear directional positions.",
-      "Risk: gains are narrow, with breadth not yet fully broad-based."
+      "HSI closed at 22,902.43, up 0.92% on the day, extending its upward move.",
+      "Breadth was positive: 59 up, 3 flat and 33 down, with advancers outnumbering decliners.",
+      "Market turnover reached HK$319.9B; activity should be read alongside breadth.",
+      "Southbound net inflow was HK$4.6B, a one-day buying streak, offering mild support to flows.",
+      "The index rose today, but 33 stocks still fell, so individual performance was not uniformly strong.",
+      "Near-term risk lies in the sustainability of turnover and southbound inflows; no other valuation or volatility data were provided."
     ]
   },
   "reports": [
     {
-      "zhT": "技術走勢：溫和上行，仍未確認方向",
-      "enT": "Technicals: Modest Uptick, Direction Unconfirmed",
-      "zhA": "恒指收報22,868.91，升0.77%，延續溫和向上走勢。市場廣度為56升、1平、38跌，上升股份明顯佔多，短線氣氛偏穩。惟單日升幅有限，且缺乏成交放量配合，趨勢確認仍需更多交易日觀察。",
-      "enA": "The HSI closed at 22,868.91, up 0.77%, extending a modest upward move. Breadth stood at 56 advancers, 1 flat and 38 decliners, with gainers clearly in the majority and sentiment steady short term. Still, the single-day gain was limited and volume did not expand notably, so trend confirmation needs more sessions.",
+      "zhT": "恒指升0.92% 廣度偏強",
+      "enT": "HSI Up 0.92%; Breadth Positive",
+      "zhA": "恒生指數收報22,902.43點，單日上升0.92%，短線走勢偏正面。市場廣度為59升、3平、33跌，上升家數明顯較多，但未提供技術指標，趨勢持續性仍需觀察。",
+      "enA": "The HSI closed at 22,902.43, up 0.92% on the day, with a mildly positive short-term tone. Breadth stood at 59 up, 3 flat and 33 down, with advancers clearly outnumbering decliners, but no technical indicators were provided, so trend sustainability still needs monitoring.",
       "tags": {
         "zh": [
           "恒指",
-          "技術走勢",
-          "市場廣度"
+          "市場廣度",
+          "短線趨勢"
         ],
         "en": [
           "HSI",
-          "technicals",
-          "breadth"
+          "breadth",
+          "short-term trend"
         ]
       },
-      "sent": "neutral",
+      "sent": "bull",
       "date": "2026-11-30",
       "model": "deepseek-flash",
       "conf": 71,
       "read": 5
     },
     {
-      "zhT": "資金流向：北水轉淨流入，但僅一日",
-      "enT": "Flows: Southbound Turns Positive, But Only for One Day",
-      "zhA": "北水今日淨流入46億元，為連續1日錄得淨買入，扭轉早前流出局面。大市成交2,238億元，北水佔比約2%，屬溫和支撐而非主導力量。由於淨流入僅維持一日，資金持續性仍待本周餘下交易日驗證。",
-      "enA": "Southbound funds recorded a net inflow of HK$4.6B today, the first straight day of net buying after earlier outflows. Against HK$223.8B turnover, southbound accounted for roughly 2%, a mild support rather than a dominant force. With the inflow lasting only one day, sustainability still needs validation over the rest of the week.",
+      "zhT": "北水淨流入4.6B 連續1日",
+      "enT": "Southbound Inflow HK$4.6B, 1-Day Streak",
+      "zhA": "北水今日淨流入HK$4.6B，連續1日淨買入，與恒指上升0.92%同向。大市成交額HK$319.9B，資金面略見支持，但連續性仍短，宜觀察後續流向。",
+      "enA": "Southbound net inflow was HK$4.6B today, a one-day buying streak, moving in the same direction as the HSI's 0.92% gain. Market turnover reached HK$319.9B, offering mild support to flows, but the streak is still short and follow-through should be watched.",
       "tags": {
         "zh": [
           "北水",
@@ -55,34 +55,34 @@
         ],
         "en": [
           "southbound",
-          "fund flows",
+          "capital flows",
           "turnover"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-11-30",
       "model": "deepseek-flash",
       "conf": 76,
       "read": 6
     },
     {
-      "zhT": "估值與風險：缺乏期權及估值數據，宜審慎",
-      "enT": "Valuation and Risk: No Options or Valuation Data, Stay Prudent",
-      "zhA": "今日數據未提供期權倉位、引伸波幅或估值指標，難以判斷市場定價與對沖需求。可觀察的風險訊號在於廣度：38家下跌對56家上升，升勢集中而非全面。若北水淨流入未能延續，指數上行動能或受考驗。",
-      "enA": "Today's data set contains no options positioning, implied volatility or valuation metrics, so market pricing and hedging demand cannot be assessed. The observable risk signal is breadth: 38 decliners against 56 advancers shows gains are concentrated rather than broad. If southbound inflows do not persist, index momentum could be tested.",
+      "zhT": "期權與估值數據未提供 焦點回到現貨",
+      "enT": "No Options or Valuation Data; Focus on Cash Market",
+      "zhA": "今日數據未提供期權、波幅或估值指標，難以評估引申波幅與定價水平。現有資訊僅限指數、市場廣度、成交及北水，判斷宜以現貨表現為主。",
+      "enA": "Today's data did not include options, volatility or valuation metrics, making it difficult to assess implied volatility or pricing levels. Available information is limited to the index, breadth, turnover and southbound flows, so judgment should focus on cash-market performance.",
       "tags": {
         "zh": [
-          "風險",
-          "市場廣度",
-          "資金持續性"
+          "期權數據",
+          "估值",
+          "數據限制"
         ],
         "en": [
-          "risk",
-          "breadth",
-          "flow sustainability"
+          "options data",
+          "valuation",
+          "data limitations"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-11-30",
       "model": "deepseek-flash",
       "conf": 74,
