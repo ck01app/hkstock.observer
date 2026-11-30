@@ -11,19 +11,19 @@
   "usdhkd": 7.8282,
   "usdcnh": 6.6544,
   "gold": {
-    "v": 3708.7,
-    "c": 1.9
+    "v": 3690.7,
+    "c": 1.4
   },
   "brent": {
-    "v": 90.42,
-    "c": -5.3
+    "v": 91.08,
+    "c": -4.6
   },
   "vix": {
     "v": 23.81,
     "c": -11.2
   },
   "dxy": {
-    "v": 104.18,
+    "v": 104.19,
     "c": 0.2
   },
   "short": 17.0,
@@ -31,45 +31,165 @@
   "sbY": 4184.9,
   "perf": {
     "HSI": {
-      "m1": -0.7,
-      "m3": -11.1,
-      "ytd": -13.4
+      "m1": -1.0,
+      "m3": -11.4,
+      "ytd": -13.7
     },
     "HSTECH": {
-      "m1": -1.7,
-      "m3": -20.5,
-      "ytd": -35.9
+      "m1": -3.8,
+      "m3": -22.1,
+      "ytd": -37.2
     },
     "HSCEI": {
-      "m1": -1.1,
-      "m3": -10.1,
-      "ytd": -16.4
+      "m1": -1.4,
+      "m3": -10.4,
+      "ytd": -16.6
     }
   },
   "sectors": [
     {
-      "zh": "資訊科技",
-      "en": "Info Tech",
-      "w": 25,
-      "c": 1.8
+      "zh": "昨日升幅榜",
+      "en": "Top Gainers Yesterday",
+      "c": 1.65,
+      "tv": 22081974221.0,
+      "leader": {
+        "c": "02687",
+        "zh": "卓越睿新",
+        "en": "ABLE DIGITAL",
+        "tv": 204897620.0
+      }
     },
     {
-      "zh": "金融業",
-      "en": "Financials",
-      "w": 28,
-      "c": -0.4
+      "zh": "半導體",
+      "en": "Semiconductors",
+      "c": 2.12,
+      "tv": 9322273563.0,
+      "leader": {
+        "c": "06082",
+        "zh": "壁仞科技",
+        "en": "BIREN TECH",
+        "tv": 626222442.0
+      }
     },
     {
-      "zh": "能源",
-      "en": "Energy",
-      "w": 6,
-      "c": 0.6
+      "zh": "AI相關新股",
+      "en": "AI-related newly listed stocks",
+      "c": 2.97,
+      "tv": 6474989571.0,
+      "leader": {
+        "c": "01956",
+        "zh": "中科聞歌",
+        "en": "WENGE AI",
+        "tv": 134885821.0
+      }
     },
     {
-      "zh": "地產建築",
-      "en": "Properties",
-      "w": 8,
-      "c": -0.8
+      "zh": "騰訊生態系統",
+      "en": "Tencent Ecosystem",
+      "c": 0.68,
+      "tv": 3976971258.0,
+      "leader": {
+        "c": "02013",
+        "zh": "微盟集團",
+        "en": "WEIMOB INC",
+        "tv": 19353720.0
+      }
+    },
+    {
+      "zh": "功率半導體",
+      "en": "Power semiconductor",
+      "c": 1.48,
+      "tv": 3604911628.0,
+      "leader": {
+        "c": "09971",
+        "zh": "基本半導體",
+        "en": "BASICSEMI",
+        "tv": 2504364.0
+      }
+    },
+    {
+      "zh": "創新藥",
+      "en": "Innovative drug",
+      "c": 0.85,
+      "tv": 2958451667.0,
+      "leader": {
+        "c": "06855",
+        "zh": "亞盛醫藥",
+        "en": "ASCENTAGE",
+        "tv": 98958107.0
+      }
+    },
+    {
+      "zh": "PCB概念",
+      "en": "PCB concept",
+      "c": 1.19,
+      "tv": 2286319727.0,
+      "leader": {
+        "c": "00148",
+        "zh": "建滔集團",
+        "en": "KINGBOARD HLDG",
+        "tv": 362075495.0
+      }
+    },
+    {
+      "zh": "數據儲存概念",
+      "en": "Data storage concept",
+      "c": 4.88,
+      "tv": 2128199268.0,
+      "leader": {
+        "c": "07709",
+        "zh": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
+        "en": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
+        "tv": 1237214141.0
+      }
+    },
+    {
+      "zh": "Physical AI",
+      "en": "Physical AI",
+      "c": 2.56,
+      "tv": 2039136708.0,
+      "leader": {
+        "c": "02729",
+        "zh": "凱樂士科技",
+        "en": "GALAXIS TECH",
+        "tv": 158894952.0
+      }
+    },
+    {
+      "zh": "大灣區",
+      "en": "Greater Bay Area",
+      "c": 1.66,
+      "tv": 1848124752.0,
+      "leader": {
+        "c": "02318",
+        "zh": "中國平安",
+        "en": "PING AN",
+        "tv": 1466604307.0
+      }
+    },
+    {
+      "zh": "阿里生態系統",
+      "en": "Alibaba Ecosystem",
+      "c": 3.43,
+      "tv": 1721095832.0,
+      "leader": {
+        "c": "02048",
+        "zh": "易居企業控股",
+        "en": "E-HOUSE ENT",
+        "tv": 14608.0
+      }
+    },
+    {
+      "zh": "生物科技",
+      "en": "Biotechnology",
+      "c": 0.69,
+      "tv": 1688388496.0,
+      "leader": {
+        "c": "02162",
+        "zh": "康諾亞－Ｂ",
+        "en": "KEYMED BIO-B",
+        "tv": 83481937.0
+      }
     }
   ],
   "us3": {
