@@ -2,57 +2,61 @@
   "score": 25,
   "lines": {
     "zh": [
-      "恒指收報22,550.64點，全日跌1.10%，以偏弱局面收市。",
-      "市場廣度一面倒：上升16家、下跌76家、平盤3家。",
-      "大市成交額HK$101.9億，跌市中成交未見明顯放大。",
-      "北水淨流入HK$1.3B，連續3日錄得淨買入。",
-      "跌多升少配合成交偏淡，短線氣氛趨向審慎。",
-      "指數跌幅與廣度同步向下，壓力分布於大多數個股。"
+      "恒指收報22,659.06點，跌0.62%，全日走勢偏弱。",
+      "市場廣度明顯轉差：上升28家、平盤1家、下跌66家。",
+      "大市成交額HK$121.9B，交投未見明顯放大。",
+      "北水淨流入HK$1.3B，連續3日淨買入，續成短線支持。",
+      "估值與期權數據未隨今日資料提供，暫難作相關定價判斷。",
+      "下跌66家遠多於上升28家，市場廣度偏淡，短線風險偏好受壓。"
     ],
     "en": [
-      "HSI closed at 22,550.64, down 1.10% on the day.",
-      "Breadth was one-sided: 16 up, 76 down, 3 flat.",
-      "Turnover was HK$101.9B, with no clear pickup on the decline.",
-      "Southbound net inflow was HK$1.3B, a third straight day of net buying.",
-      "Broad declines on light turnover point to a cautious near-term tone.",
-      "Index losses and breadth moved together, with pressure spread across most stocks."
+      "HSI closed at 22,659.06, down 0.62%, with a soft intraday tone.",
+      "Breadth deteriorated: 28 advancers, 1 flat and 66 decliners.",
+      "Turnover was HK$121.9B, showing no clear pickup in activity.",
+      "Southbound net inflow was HK$1.3B, a third straight session of net buying.",
+      "Valuation and options data were not provided today, limiting related pricing assessment.",
+      "Decliners far outnumbered advancers, with 66 down versus 28 up, pressuring near-term risk appetite."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指跌1.10% 廣度一面倒",
-      "enT": "HSI Down 1.10% as Breadth Turns One-Sided",
-      "zhA": "恒指收報22,550.64點，單日跌1.10%。市場廣度明顯偏弱，上升16家對下跌76家，僅3家平盤，顯示跌勢覆蓋大多數個股。成交額HK$101.9億，未見恐慌式放量。",
-      "enA": "The HSI closed at 22,550.64, down 1.10% on the day. Breadth was clearly weak at 16 advancers against 76 decliners with 3 unchanged, indicating the pullback covered most stocks. Turnover of HK$101.9B showed no panic-style expansion.",
+      "zhT": "恒指偏弱，廣度轉差",
+      "enT": "HSI Soft, Breadth Weakens",
+      "zhA": "恒指收報22,659.06點，跌0.62%，走勢偏弱。市場廣度轉差，上升28家、平盤1家、下跌66家，下跌家數明顯佔多。成交額HK$121.9B，未見放量支持。",
+      "enA": "The HSI closed at 22,659.06, down 0.62%, a soft session. Breadth weakened with 28 advancers, 1 flat and 66 decliners, so decliners clearly dominated. Turnover was HK$121.9B, with no clear volume support.",
       "tags": {
         "zh": [
           "恒指",
-          "市場廣度"
+          "市場廣度",
+          "技術走勢"
         ],
         "en": [
           "HSI",
-          "Breadth"
+          "breadth",
+          "technicals"
         ]
       },
-      "sent": "bear",
+      "sent": "caut",
       "date": "2026-12-02",
       "model": "deepseek-flash",
       "conf": 79,
       "read": 4
     },
     {
-      "zhT": "北水連續3日淨流入HK$1.3B",
-      "enT": "Southbound Inflow Reaches HK$1.3B for Third Day",
-      "zhA": "北水今日淨流入HK$1.3B，連續3日維持淨買入。指數下跌1.10%之際資金仍見流入，與偏弱的市場廣度形成對比。惟單日金額相對成交額有限，支持力度待觀察。",
-      "enA": "Southbound flows recorded a net inflow of HK$1.3B today, the third consecutive day of net buying. Inflows persisted even as the index fell 1.10%, contrasting with the weak breadth. Still, the daily amount is limited relative to turnover, so the scale of support bears watching.",
+      "zhT": "北水連續3日淨流入",
+      "enT": "Southbound Inflow Streak Reaches 3 Days",
+      "zhA": "北水今日淨流入HK$1.3B，連續3日錄得淨買入，對港股提供一定承接。惟大市成交額HK$121.9B，配合廣度偏弱，資金支持暫未扭轉整體弱勢。",
+      "enA": "Southbound net inflow was HK$1.3B today, marking a third consecutive session of net buying and offering some support to Hong Kong stocks. However, with turnover at HK$121.9B and breadth weak, the flow support has not yet reversed the broader soft tone.",
       "tags": {
         "zh": [
           "北水",
-          "資金流"
+          "資金流",
+          "南向通"
         ],
         "en": [
-          "Southbound",
-          "Flows"
+          "southbound",
+          "capital flows",
+          "Stock Connect"
         ]
       },
       "sent": "neutral",
@@ -62,21 +66,23 @@
       "read": 5
     },
     {
-      "zhT": "缺乏波幅與估值數據 以成交廣度觀察",
-      "enT": "No Volatility or Valuation Data; Watching Turnover and Breadth",
-      "zhA": "今日數據未提供期權或估值指標，僅能以成交額HK$101.9億與16升76跌的廣度作參考。跌市下成交未見放大，廣度疲弱，短線風險偏向下方。",
-      "enA": "No options or valuation metrics were provided today, leaving turnover of HK$101.9B and breadth of 16 up versus 76 down as the available gauges. With no turnover expansion on the decline and weak breadth, near-term risk leans to the downside.",
+      "zhT": "期權與估值數據未提供",
+      "enT": "Options and Valuation Data Not Provided",
+      "zhA": "今日資料未包含估值或期權相關指標，無法就定價與倉位作具體判斷。僅從指數跌0.62%及廣度偏弱來看，短線風險管理仍以走勢與資金流為主。",
+      "enA": "Today's data set does not include valuation or options metrics, so a specific assessment of pricing and positioning is not possible. Based only on the 0.62% index decline and weak breadth, near-term risk management should focus on price action and flows.",
       "tags": {
         "zh": [
-          "成交額",
-          "風險"
+          "估值",
+          "期權",
+          "風險管理"
         ],
         "en": [
-          "Turnover",
-          "Risk"
+          "valuation",
+          "options",
+          "risk management"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-12-02",
       "model": "deepseek-flash",
       "conf": 65,
