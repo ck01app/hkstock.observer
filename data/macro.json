@@ -11,11 +11,11 @@
   "usdhkd": 7.8377,
   "usdcnh": 6.6646,
   "gold": {
-    "v": 3605.4,
-    "c": -0.6
+    "v": 3603.2,
+    "c": -0.7
   },
   "brent": {
-    "v": 92.27,
+    "v": 92.33,
     "c": -3.5
   },
   "vix": {
@@ -23,7 +23,7 @@
     "c": -12.3
   },
   "dxy": {
-    "v": 104.75,
+    "v": 104.73,
     "c": 0.3
   },
   "short": 19.0,
@@ -31,45 +31,153 @@
   "sbY": 4250.8,
   "perf": {
     "HSI": {
-      "m1": -3.2,
-      "m3": -11.5,
-      "ytd": -14.1
+      "m1": -3.7,
+      "m3": -12.0,
+      "ytd": -14.5
     },
     "HSTECH": {
-      "m1": -7.1,
-      "m3": -22.5,
-      "ytd": -37.8
+      "m1": -8.1,
+      "m3": -23.4,
+      "ytd": -38.5
     },
     "HSCEI": {
-      "m1": -3.7,
-      "m3": -10.3,
-      "ytd": -17.0
+      "m1": -4.2,
+      "m3": -10.8,
+      "ytd": -17.4
     }
   },
   "sectors": [
     {
-      "zh": "資訊科技",
-      "en": "Info Tech",
-      "w": 25,
-      "c": 1.8
+      "zh": "半導體",
+      "en": "Semiconductors",
+      "c": 0.5,
+      "tv": 5051381534.0,
+      "leader": {
+        "c": "03310",
+        "zh": "雲英谷科技",
+        "en": "VIEWTRIX TECH",
+        "tv": 170860143.0
+      }
     },
     {
-      "zh": "金融業",
-      "en": "Financials",
-      "w": 28,
-      "c": -0.4
+      "zh": "AI相關新股",
+      "en": "AI-related newly listed stocks",
+      "c": 0.22,
+      "tv": 4976686031.0,
+      "leader": {
+        "c": "03625",
+        "zh": "傅里葉",
+        "en": "FOURSEMI",
+        "tv": 129131589.0
+      }
     },
     {
-      "zh": "能源",
-      "en": "Energy",
-      "w": 6,
-      "c": 0.6
+      "zh": "光學通訊",
+      "en": "Optical Communications",
+      "c": 0.37,
+      "tv": 4188937585.0,
+      "leader": {
+        "c": "06869",
+        "zh": "長飛光纖光纜",
+        "en": "YOFC",
+        "tv": 1338167394.0
+      }
     },
     {
-      "zh": "地產建築",
-      "en": "Properties",
-      "w": 8,
-      "c": -0.8
+      "zh": "數據儲存概念",
+      "en": "Data storage concept",
+      "c": 1.25,
+      "tv": 1995152420.0,
+      "leader": {
+        "c": "07772",
+        "zh": "CSOP KIOXIA Daily Max (1.25x) Leveraged Product",
+        "en": "CSOP KIOXIA Daily Max (1.25x) Leveraged Product",
+        "tv": 884812.0
+      }
+    },
+    {
+      "zh": "PCB概念",
+      "en": "PCB concept",
+      "c": 1.89,
+      "tv": 1846790362.0,
+      "leader": {
+        "c": "03323",
+        "zh": "中國建材",
+        "en": "CNBM",
+        "tv": 52697230.0
+      }
+    },
+    {
+      "zh": "穩定幣概念股",
+      "en": "Stablecoin Stocks",
+      "c": -0.45,
+      "tv": 1844770029.0,
+      "leader": {
+        "c": "00290",
+        "zh": "國富量子",
+        "en": "GOFINTECH QUANT",
+        "tv": 45174447.0
+      }
+    },
+    {
+      "zh": "近期IPO",
+      "en": "Recent IPOs",
+      "c": 0.49,
+      "tv": 1523698672.0,
+      "leader": {
+        "c": "06067",
+        "zh": "星源材質",
+        "en": "SENIOR MATERIAL",
+        "tv": 95407355.0
+      }
+    },
+    {
+      "zh": "功率半導體",
+      "en": "Power semiconductor",
+      "c": 0.19,
+      "tv": 1494866949.0,
+      "leader": {
+        "c": "00522",
+        "zh": "ASMPT",
+        "en": "ASMPT",
+        "tv": 122904484.0
+      }
+    },
+    {
+      "zh": "昨日升幅榜",
+      "en": "Top Gainers Yesterday",
+      "c": 0.77,
+      "tv": 1388811067.0,
+      "leader": {
+        "c": "01778",
+        "zh": "彩生活",
+        "en": "COLOUR LIFE",
+        "tv": 165159.0
+      }
+    },
+    {
+      "zh": "Physical AI",
+      "en": "Physical AI",
+      "c": 0.4,
+      "tv": 1157814991.0,
+      "leader": {
+        "c": "06810",
+        "zh": "商米科技－Ｗ",
+        "en": "SUNMI TECH-W",
+        "tv": 14908288.0
+      }
+    },
+    {
+      "zh": "巴以衝突",
+      "en": "Israel-Palestine Conflict",
+      "c": -0.28,
+      "tv": 1119530891.0,
+      "leader": {
+        "c": "02883",
+        "zh": "中海油田服務",
+        "en": "CHINA OILFIELD",
+        "tv": 9847630.0
+      }
     }
   ],
   "us3": {
