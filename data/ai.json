@@ -1,39 +1,39 @@
 {
-  "score": 50,
+  "score": 55,
   "lines": {
     "zh": [
-      "恒指收報22,663.35，全日變動0.00%，方向未明。",
-      "市場廣度極端：0升95平0跌，全線缺乏方向。",
-      "大市成交僅HK$7億，交投明顯偏淡。",
-      "北水淨流入HK$7.5B，連續4日淨買入。",
-      "平盤家數主導，短線缺乏明確升跌訊號。",
-      "低成交配合北水流入，資金面與價格面背馳。"
+      "恒生指數收報22,692.47點，升0.13%，全日走勢窄幅上落。",
+      "市場廣度：上升35家、平盤38家、下跌22家，方向未明。",
+      "大市成交額HK$22億，交投偏薄，動能有限。",
+      "北水淨流入HK$7.5B，連續4個交易日錄得淨買入。",
+      "平盤股份38家多於上升35家，短線觀望情緒明顯。",
+      "低成交配合微升，指數短線波幅受限，方向待確認。"
     ],
     "en": [
-      "HSI closed at 22,663.35, unchanged at +0.00%.",
-      "Breadth fully flat: 0 up, 95 flat, 0 down.",
-      "Turnover was only HK$7B, notably thin.",
-      "Southbound net inflow HK$7.5B, a fourth straight day.",
-      "Flat breadth leaves no clear short-term directional signal.",
-      "Thin turnover alongside southbound buying shows flows and prices diverging."
+      "HSI closed at 22,692.47, up 0.13% in a narrow-range session.",
+      "Breadth: 35 advancers, 38 unchanged, 22 decliners; direction unclear.",
+      "Turnover was HK$22B, thin and offering limited momentum.",
+      "Southbound net inflow reached HK$7.5B, a fourth straight buying day.",
+      "With 38 flat stocks versus 35 gainers, near-term sentiment stays watchful.",
+      "Thin turnover with a marginal gain caps index range; direction still unconfirmed."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指零變動 技術面待變",
-      "enT": "HSI Flat as Technicals Await Direction",
-      "zhA": "恒指收報22,663.35，全日變動0.00%，95家平盤、無升跌，顯示方向未明。大市成交僅HK$7億，動能不足，短線技術走勢偏向橫行整固。",
-      "enA": "The HSI closed at 22,663.35, unchanged at +0.00%, with 95 flat and no gainers or losers, indicating no clear direction. Turnover was just HK$7B, leaving momentum weak and the short-term technical picture range-bound.",
+      "zhT": "恒指微升0.13% 窄幅待變",
+      "enT": "HSI Edges Up 0.13% in Rangebound Trade",
+      "zhA": "恒指收報22,692.47點，升0.13%，全日走勢缺乏明確方向。市場廣度為35升、38平、22跌，平盤家數最多，反映多空拉鋸。成交額僅HK$22億，技術上未見突破條件。",
+      "enA": "The HSI closed at 22,692.47, up 0.13%, with no clear intraday direction. Breadth of 35 advancers, 38 unchanged and 22 decliners shows a tug-of-war. Turnover of just HK$22B offers no technical breakout signal.",
       "tags": {
         "zh": [
           "恒指",
-          "技術面",
-          "橫行"
+          "技術走勢",
+          "市場廣度"
         ],
         "en": [
           "HSI",
-          "technicals",
-          "range-bound"
+          "Technicals",
+          "Breadth"
         ]
       },
       "sent": "neutral",
@@ -43,46 +43,46 @@
       "read": 6
     },
     {
-      "zhT": "北水連續4日淨流入 低成交下托市",
+      "zhT": "北水連續4日淨流入 累計動能待觀察",
       "enT": "Southbound Inflow Extends to Fourth Day",
-      "zhA": "北水今日淨流入HK$7.5B，連續4個交易日淨買入，資金面持續偏暖。惟大市成交僅HK$7億，流入規模相對突出，短線支持力度仍待觀察。",
-      "enA": "Southbound net inflow reached HK$7.5B today, marking a fourth consecutive day of net buying and keeping flows supportive. However, with turnover at only HK$7B, the inflow stands out relative to volume, and its near-term support still needs confirmation.",
+      "zhA": "北水今日淨流入HK$7.5B，為連續第4個交易日淨買入，資金面相對指數表現更為積極。惟大市成交額僅HK$22億，流入對整體交投的邊際影響仍需觀察。",
+      "enA": "Southbound funds recorded a net inflow of HK$7.5B, the fourth consecutive buying session, with flows looking firmer than the index. However, with total turnover at only HK$22B, the marginal impact on overall liquidity still needs monitoring.",
       "tags": {
         "zh": [
           "北水",
-          "資金流",
-          "南向"
+          "資金流向",
+          "南向通"
         ],
         "en": [
-          "southbound",
-          "capital flows",
-          "net inflow"
+          "Southbound",
+          "Flows",
+          "Stock Connect"
         ]
       },
-      "sent": "neutral",
+      "sent": "bull",
       "date": "2026-12-03",
       "model": "deepseek-flash",
       "conf": 79,
       "read": 4
     },
     {
-      "zhT": "估值與期權數據待補 平盤格局待突破",
-      "enT": "Valuation and Options Data Pending",
-      "zhA": "今日數據未涵蓋估值及期權指標，難以判斷定價與引伸波幅水平。恒指零變動、成交偏低，短線或維持區間上落，待新催化劑打破僵局。",
-      "enA": "Today's metrics do not include valuation or options indicators, making it difficult to assess pricing and implied volatility levels. With the HSI unchanged and turnover low, the index may stay range-bound until a new catalyst breaks the deadlock.",
+      "zhT": "估值與期權數據未提供 波幅線索有限",
+      "enT": "No Valuation or Options Data; Volatility Clues Limited",
+      "zhA": "今日數據未涵蓋估值及期權指標，本節不作推算。可觀察的是成交額HK$22億偏低，配合38家平盤，顯示市場參與者取態審慎、對波幅定價意願不高。方向確認前宜控制風險。",
+      "enA": "Today's data set contains no valuation or options metrics, so nothing is inferred here. What is observable: turnover of HK$22B is thin and 38 stocks were unchanged, suggesting cautious participation and low willingness to price volatility. Risk control is warranted until direction confirms.",
       "tags": {
         "zh": [
           "估值",
           "期權",
-          "區間上落"
+          "風險管理"
         ],
         "en": [
-          "valuation",
-          "options",
-          "range trading"
+          "Valuation",
+          "Options",
+          "Risk Management"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-12-03",
       "model": "deepseek-flash",
       "conf": 74,
