@@ -11,19 +11,19 @@
   "usdhkd": 7.8364,
   "usdcnh": 6.6605,
   "gold": {
-    "v": 3687.8,
-    "c": 1.7
+    "v": 3683.0,
+    "c": 0.1
   },
   "brent": {
-    "v": 92.65,
-    "c": -2.3
+    "v": 92.47,
+    "c": -3.0
   },
   "vix": {
     "v": 18.38,
     "c": -4.6
   },
   "dxy": {
-    "v": 104.97,
+    "v": 105.02,
     "c": 0.2
   },
   "short": 22.0,
@@ -31,176 +31,200 @@
   "sbY": 4325.9,
   "perf": {
     "HSI": {
-      "m1": -4.3,
-      "m3": -12.0,
-      "ytd": -14.5
+      "m1": -4.6,
+      "m3": -12.2,
+      "ytd": -14.8
     },
     "HSTECH": {
-      "m1": -9.3,
-      "m3": -24.1,
+      "m1": -9.4,
+      "m3": -24.2,
       "ytd": -38.9
     },
     "HSCEI": {
-      "m1": -5.2,
-      "m3": -11.5,
-      "ytd": -17.9
+      "m1": -5.5,
+      "m3": -11.9,
+      "ytd": -18.2
     }
   },
   "sectors": [
     {
       "zh": "手機產業鏈",
       "en": "Mobile phone industrial chain",
-      "c": 0.23,
-      "tv": 5502239756.0,
+      "c": 0.09,
+      "tv": 7819561814.0,
       "leader": {
         "c": "02018",
         "zh": "瑞聲科技",
         "en": "AAC TECH",
-        "tv": 74987923.0
+        "tv": 116954099.0
       }
     },
     {
       "zh": "半導體",
       "en": "Semiconductors",
-      "c": 0.39,
-      "tv": 5049081179.0,
+      "c": 0.54,
+      "tv": 6839808647.0,
       "leader": {
-        "c": "02658",
-        "zh": "天域半導體",
-        "en": "TIANYU SEMI",
-        "tv": 146391.0
+        "c": "02166",
+        "zh": "芯智控股",
+        "en": "SMART-CORE",
+        "tv": 677060.0
       }
     },
     {
       "zh": "創新藥",
       "en": "Innovative drug",
-      "c": 1.26,
-      "tv": 4745316021.0,
+      "c": 1.02,
+      "tv": 5875166751.0,
       "leader": {
         "c": "09926",
         "zh": "康方生物",
         "en": "AKESO",
-        "tv": 1863218010.0
+        "tv": 2118513628.0
       }
     },
     {
       "zh": "光學通訊",
       "en": "Optical Communications",
-      "c": 0.42,
-      "tv": 3653371427.0,
+      "c": 0.07,
+      "tv": 4921158080.0,
       "leader": {
         "c": "01300",
         "zh": "俊知集團",
         "en": "TRIGIANT",
-        "tv": 7978570.0
+        "tv": 9841220.0
       }
     },
     {
       "zh": "生物科技",
       "en": "Biotechnology",
-      "c": 1.69,
-      "tv": 3331562135.0,
+      "c": 1.5,
+      "tv": 4013125568.0,
       "leader": {
         "c": "09926",
         "zh": "康方生物",
         "en": "AKESO",
-        "tv": 1863218010.0
+        "tv": 2118513628.0
       }
     },
     {
       "zh": "碳中和",
       "en": "Carbon Neutral",
-      "c": 0.07,
-      "tv": 1989836503.0,
+      "c": -0.08,
+      "tv": 2905377950.0,
       "leader": {
-        "c": "00743",
-        "zh": "亞洲水泥（中國）",
-        "en": "ASIA CEMENT CH",
-        "tv": 517445.0
+        "c": "00189",
+        "zh": "東岳集團",
+        "en": "DONGYUE GROUP",
+        "tv": 129446186.0
       }
     },
     {
       "zh": "穩定幣概念股",
       "en": "Stablecoin Stocks",
-      "c": -0.07,
-      "tv": 1903465192.0,
+      "c": -0.12,
+      "tv": 2740971372.0,
       "leader": {
         "c": "09923",
         "zh": "移卡",
         "en": "YEAHKA",
-        "tv": 49692.0
+        "tv": 104332.0
       }
     },
     {
       "zh": "功率半導體",
       "en": "Power semiconductor",
-      "c": 1.61,
-      "tv": 1779011902.0,
+      "c": 1.88,
+      "tv": 2446901440.0,
       "leader": {
         "c": "02658",
         "zh": "天域半導體",
         "en": "TIANYU SEMI",
-        "tv": 146391.0
-      }
-    },
-    {
-      "zh": "數據儲存概念",
-      "en": "Data storage concept",
-      "c": -0.08,
-      "tv": 1345141802.0,
-      "leader": {
-        "c": "07747",
-        "zh": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
-        "en": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
-        "tv": 84651937.0
-      }
-    },
-    {
-      "zh": "近期IPO",
-      "en": "Recent IPOs",
-      "c": -0.02,
-      "tv": 1291181814.0,
-      "leader": {
-        "c": "06745",
-        "zh": "濱化股份",
-        "en": "BEFAR GROUP",
-        "tv": 88023295.0
-      }
-    },
-    {
-      "zh": "鋰電池",
-      "en": "Lithium Battery",
-      "c": 0.06,
-      "tv": 1288397792.0,
-      "leader": {
-        "c": "06067",
-        "zh": "星源材質",
-        "en": "SENIOR MATERIAL",
-        "tv": 46529077.0
+        "tv": 191340.0
       }
     },
     {
       "zh": "有色金屬",
       "en": "Nonferrous Metals",
-      "c": 0.8,
-      "tv": 1275723380.0,
+      "c": 0.29,
+      "tv": 2017771079.0,
       "leader": {
-        "c": "03330",
-        "zh": "靈寶黃金",
-        "en": "LINGBAO GOLD",
-        "tv": 127706430.0
+        "c": "02245",
+        "zh": "力勤資源",
+        "en": "LYGEND RESOURCE",
+        "tv": 72868882.0
+      }
+    },
+    {
+      "zh": "數據儲存概念",
+      "en": "Data storage concept",
+      "c": 0.23,
+      "tv": 1911171011.0,
+      "leader": {
+        "c": "07747",
+        "zh": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
+        "en": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
+        "tv": 127352190.0
+      }
+    },
+    {
+      "zh": "近期IPO",
+      "en": "Recent IPOs",
+      "c": -0.05,
+      "tv": 1811634158.0,
+      "leader": {
+        "c": "06745",
+        "zh": "濱化股份",
+        "en": "BEFAR GROUP",
+        "tv": 157032305.0
+      }
+    },
+    {
+      "zh": "鋰電池",
+      "en": "Lithium Battery",
+      "c": 0.58,
+      "tv": 1754519052.0,
+      "leader": {
+        "c": "06067",
+        "zh": "星源材質",
+        "en": "SENIOR MATERIAL",
+        "tv": 51597282.0
       }
     },
     {
       "zh": "PCB概念",
       "en": "PCB concept",
-      "c": 0.45,
-      "tv": 1270257918.0,
+      "c": 0.64,
+      "tv": 1737303779.0,
       "leader": {
-        "c": "01377",
-        "zh": "鼎泰高科",
-        "en": "DTECH",
-        "tv": 19839630.0
+        "c": "00189",
+        "zh": "東岳集團",
+        "en": "DONGYUE GROUP",
+        "tv": 129446186.0
+      }
+    },
+    {
+      "zh": "CRO",
+      "en": "CRO",
+      "c": 1.16,
+      "tv": 1154925241.0,
+      "leader": {
+        "c": "01548",
+        "zh": "金斯瑞生物科技",
+        "en": "GENSCRIPT B-1K",
+        "tv": 317681416.0
+      }
+    },
+    {
+      "zh": "黃金",
+      "en": "Gold",
+      "c": 0.48,
+      "tv": 1137205696.0,
+      "leader": {
+        "c": "00815",
+        "zh": "中國白銀集團",
+        "en": "CHI SILVER GP",
+        "tv": 283742.0
       }
     }
   ],
