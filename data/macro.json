@@ -5,33 +5,33 @@
     "m3": 3.71
   },
   "us10": {
-    "v": 4.93,
-    "c": -0.2
+    "v": 5.06,
+    "c": 2.6
   },
-  "usdhkd": 7.8377,
-  "usdcnh": 6.6646,
+  "usdhkd": 7.8364,
+  "usdcnh": 6.6605,
   "gold": {
-    "v": 3658.9,
-    "c": 0.9
-  },
-  "brent": {
-    "v": 95.91,
+    "v": 3669.9,
     "c": 1.2
   },
+  "brent": {
+    "v": 92.77,
+    "c": -2.1
+  },
   "vix": {
-    "v": 19.47,
-    "c": 1.1
+    "v": 18.38,
+    "c": -4.6
   },
   "dxy": {
-    "v": 104.76,
-    "c": 0.0
+    "v": 104.85,
+    "c": 0.1
   },
   "short": 22.0,
   "sbT": 75.0,
   "sbY": 4325.9,
   "perf": {
     "HSI": {
-      "m1": -3.1,
+      "m1": -3.7,
       "m3": -11.4,
       "ytd": -14.0
     },
@@ -48,193 +48,37 @@
   },
   "sectors": [
     {
-      "zh": "半導體",
-      "en": "Semiconductors",
-      "c": 1.04,
-      "tv": 15732025727.0,
-      "leader": {
-        "c": "03310",
-        "zh": "雲英谷科技",
-        "en": "VIEWTRIX TECH",
-        "tv": 382555171.0
-      }
+      "zh": "資訊科技",
+      "en": "Info Tech",
+      "w": 25,
+      "c": 1.8
     },
     {
-      "zh": "光學通訊",
-      "en": "Optical Communications",
-      "c": 0.27,
-      "tv": 12802655014.0,
-      "leader": {
-        "c": "06869",
-        "zh": "長飛光纖光纜",
-        "en": "YOFC",
-        "tv": 3941101166.0
-      }
+      "zh": "金融業",
+      "en": "Financials",
+      "w": 28,
+      "c": -0.4
     },
     {
-      "zh": "創新藥",
-      "en": "Innovative drug",
-      "c": 0.04,
-      "tv": 9327930496.0,
-      "leader": {
-        "c": "02563",
-        "zh": "華昊中天醫藥－Ｂ",
-        "en": "BIOSTAR PHARM-B",
-        "tv": 133382.0
-      }
+      "zh": "能源",
+      "en": "Energy",
+      "w": 6,
+      "c": 0.6
     },
     {
-      "zh": "中國大陸銀行",
-      "en": "China Mainland Banks",
-      "c": -0.02,
-      "tv": 7388298224.0,
-      "leader": {
-        "c": "03866",
-        "zh": "青島銀行",
-        "en": "BQD",
-        "tv": 28712247.0
-      }
-    },
-    {
-      "zh": "穩定幣概念股",
-      "en": "Stablecoin Stocks",
-      "c": 0.01,
-      "tv": 7084987893.0,
-      "leader": {
-        "c": "00290",
-        "zh": "國富量子",
-        "en": "GOFINTECH QUANT",
-        "tv": 169634737.0
-      }
-    },
-    {
-      "zh": "生物科技",
-      "en": "Biotechnology",
-      "c": 0.02,
-      "tv": 6117767319.0,
-      "leader": {
-        "c": "09926",
-        "zh": "康方生物",
-        "en": "AKESO",
-        "tv": 1859886215.0
-      }
-    },
-    {
-      "zh": "PCB概念",
-      "en": "PCB concept",
-      "c": 0.96,
-      "tv": 5335063563.0,
-      "leader": {
-        "c": "09630",
-        "zh": "芯碁微裝",
-        "en": "CFMEE",
-        "tv": 420288499.0
-      }
-    },
-    {
-      "zh": "功率半導體",
-      "en": "Power semiconductor",
-      "c": 1.09,
-      "tv": 4990517134.0,
-      "leader": {
-        "c": "00580",
-        "zh": "賽晶科技",
-        "en": "SUN.KING TECH",
-        "tv": 3320720.0
-      }
-    },
-    {
-      "zh": "數據儲存概念",
-      "en": "Data storage concept",
-      "c": 1.14,
-      "tv": 4986900810.0,
-      "leader": {
-        "c": "07709",
-        "zh": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "en": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "tv": 3200525877.0
-      }
-    },
-    {
-      "zh": "Physical AI",
-      "en": "Physical AI",
-      "c": 2.08,
-      "tv": 3306264518.0,
-      "leader": {
-        "c": "06810",
-        "zh": "商米科技－Ｗ",
-        "en": "SUNMI TECH-W",
-        "tv": 59641692.0
-      }
-    },
-    {
-      "zh": "CRO",
-      "en": "CRO",
-      "c": 0.47,
-      "tv": 2786640191.0,
-      "leader": {
-        "c": "02269",
-        "zh": "藥明生物",
-        "en": "WUXI BIO",
-        "tv": 1267084915.0
-      }
-    },
-    {
-      "zh": "一帶一路倡議",
-      "en": "Belt & Road Initiative",
-      "c": 0.14,
-      "tv": 1958232990.0,
-      "leader": {
-        "c": "01919",
-        "zh": "中遠海控",
-        "en": "COSCO SHIP HOLD",
-        "tv": 299512332.0
-      }
-    },
-    {
-      "zh": "香港銀行",
-      "en": "Hong Kong Banks",
-      "c": 0.53,
-      "tv": 1385973739.0,
-      "leader": {
-        "c": "00005",
-        "zh": "匯豐控股",
-        "en": "HSBC HOLDINGS",
-        "tv": 651832494.0
-      }
-    },
-    {
-      "zh": "短片",
-      "en": "Short Videos",
-      "c": 1.07,
-      "tv": 1211797549.0,
-      "leader": {
-        "c": "01351",
-        "zh": "輝煌明天",
-        "en": "BRIGHT FUTURE",
-        "tv": 553942.0
-      }
-    },
-    {
-      "zh": "氫能",
-      "en": "Hydrogen Energy",
-      "c": 0.54,
-      "tv": 1083122480.0,
-      "leader": {
-        "c": "03899",
-        "zh": "中集安瑞科",
-        "en": "CIMC ENRIC",
-        "tv": 27338575.0
-      }
+      "zh": "地產建築",
+      "en": "Properties",
+      "w": 8,
+      "c": -0.8
     }
   ],
   "us3": {
     "v": 4.32,
-    "c": -0.7
+    "c": 0.0
   },
   "us2": {
-    "v": 4.74,
-    "c": 1.1
+    "v": 4.84,
+    "c": 2.1
   },
   "sbDays": 4
 }
