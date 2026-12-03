@@ -11,19 +11,19 @@
   "usdhkd": 7.8364,
   "usdcnh": 6.6605,
   "gold": {
-    "v": 3667.3,
-    "c": 1.1
+    "v": 3687.8,
+    "c": 1.7
   },
   "brent": {
-    "v": 92.98,
-    "c": -1.9
+    "v": 92.65,
+    "c": -2.3
   },
   "vix": {
     "v": 18.38,
     "c": -4.6
   },
   "dxy": {
-    "v": 104.92,
+    "v": 104.97,
     "c": 0.2
   },
   "short": 22.0,
@@ -31,45 +31,177 @@
   "sbY": 4325.9,
   "perf": {
     "HSI": {
-      "m1": -3.5,
-      "m3": -11.2,
-      "ytd": -13.8
+      "m1": -4.3,
+      "m3": -12.0,
+      "ytd": -14.5
     },
     "HSTECH": {
-      "m1": -8.3,
-      "m3": -23.2,
-      "ytd": -38.2
+      "m1": -9.3,
+      "m3": -24.1,
+      "ytd": -38.9
     },
     "HSCEI": {
-      "m1": -4.3,
-      "m3": -10.7,
-      "ytd": -17.1
+      "m1": -5.2,
+      "m3": -11.5,
+      "ytd": -17.9
     }
   },
   "sectors": [
     {
-      "zh": "資訊科技",
-      "en": "Info Tech",
-      "w": 25,
-      "c": 1.8
+      "zh": "手機產業鏈",
+      "en": "Mobile phone industrial chain",
+      "c": 0.23,
+      "tv": 5502239756.0,
+      "leader": {
+        "c": "02018",
+        "zh": "瑞聲科技",
+        "en": "AAC TECH",
+        "tv": 74987923.0
+      }
     },
     {
-      "zh": "金融業",
-      "en": "Financials",
-      "w": 28,
-      "c": -0.4
+      "zh": "半導體",
+      "en": "Semiconductors",
+      "c": 0.39,
+      "tv": 5049081179.0,
+      "leader": {
+        "c": "02658",
+        "zh": "天域半導體",
+        "en": "TIANYU SEMI",
+        "tv": 146391.0
+      }
     },
     {
-      "zh": "能源",
-      "en": "Energy",
-      "w": 6,
-      "c": 0.6
+      "zh": "創新藥",
+      "en": "Innovative drug",
+      "c": 1.26,
+      "tv": 4745316021.0,
+      "leader": {
+        "c": "09926",
+        "zh": "康方生物",
+        "en": "AKESO",
+        "tv": 1863218010.0
+      }
     },
     {
-      "zh": "地產建築",
-      "en": "Properties",
-      "w": 8,
-      "c": -0.8
+      "zh": "光學通訊",
+      "en": "Optical Communications",
+      "c": 0.42,
+      "tv": 3653371427.0,
+      "leader": {
+        "c": "01300",
+        "zh": "俊知集團",
+        "en": "TRIGIANT",
+        "tv": 7978570.0
+      }
+    },
+    {
+      "zh": "生物科技",
+      "en": "Biotechnology",
+      "c": 1.69,
+      "tv": 3331562135.0,
+      "leader": {
+        "c": "09926",
+        "zh": "康方生物",
+        "en": "AKESO",
+        "tv": 1863218010.0
+      }
+    },
+    {
+      "zh": "碳中和",
+      "en": "Carbon Neutral",
+      "c": 0.07,
+      "tv": 1989836503.0,
+      "leader": {
+        "c": "00743",
+        "zh": "亞洲水泥（中國）",
+        "en": "ASIA CEMENT CH",
+        "tv": 517445.0
+      }
+    },
+    {
+      "zh": "穩定幣概念股",
+      "en": "Stablecoin Stocks",
+      "c": -0.07,
+      "tv": 1903465192.0,
+      "leader": {
+        "c": "09923",
+        "zh": "移卡",
+        "en": "YEAHKA",
+        "tv": 49692.0
+      }
+    },
+    {
+      "zh": "功率半導體",
+      "en": "Power semiconductor",
+      "c": 1.61,
+      "tv": 1779011902.0,
+      "leader": {
+        "c": "02658",
+        "zh": "天域半導體",
+        "en": "TIANYU SEMI",
+        "tv": 146391.0
+      }
+    },
+    {
+      "zh": "數據儲存概念",
+      "en": "Data storage concept",
+      "c": -0.08,
+      "tv": 1345141802.0,
+      "leader": {
+        "c": "07747",
+        "zh": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
+        "en": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
+        "tv": 84651937.0
+      }
+    },
+    {
+      "zh": "近期IPO",
+      "en": "Recent IPOs",
+      "c": -0.02,
+      "tv": 1291181814.0,
+      "leader": {
+        "c": "06745",
+        "zh": "濱化股份",
+        "en": "BEFAR GROUP",
+        "tv": 88023295.0
+      }
+    },
+    {
+      "zh": "鋰電池",
+      "en": "Lithium Battery",
+      "c": 0.06,
+      "tv": 1288397792.0,
+      "leader": {
+        "c": "06067",
+        "zh": "星源材質",
+        "en": "SENIOR MATERIAL",
+        "tv": 46529077.0
+      }
+    },
+    {
+      "zh": "有色金屬",
+      "en": "Nonferrous Metals",
+      "c": 0.8,
+      "tv": 1275723380.0,
+      "leader": {
+        "c": "03330",
+        "zh": "靈寶黃金",
+        "en": "LINGBAO GOLD",
+        "tv": 127706430.0
+      }
+    },
+    {
+      "zh": "PCB概念",
+      "en": "PCB concept",
+      "c": 0.45,
+      "tv": 1270257918.0,
+      "leader": {
+        "c": "01377",
+        "zh": "鼎泰高科",
+        "en": "DTECH",
+        "tv": 19839630.0
+      }
     }
   ],
   "us3": {
