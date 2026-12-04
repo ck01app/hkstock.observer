@@ -11,65 +11,209 @@
   "usdhkd": 7.8329,
   "usdcnh": 6.6587,
   "gold": {
-    "v": 3762.6,
-    "c": 2.3
+    "v": 3747.6,
+    "c": -0.6
   },
   "brent": {
-    "v": 90.25,
-    "c": -5.3
+    "v": 89.92,
+    "c": -3.2
   },
   "vix": {
     "v": 18.46,
     "c": 0.4
   },
   "dxy": {
-    "v": 105.15,
-    "c": 0.3
+    "v": 105.09,
+    "c": 0.2
   },
   "short": 19.0,
   "sbT": 12.1,
   "sbY": 4338.0,
   "perf": {
     "HSI": {
-      "m1": -6.1,
-      "m3": -11.3,
-      "ytd": -14.7
+      "m1": -5.9,
+      "m3": -11.1,
+      "ytd": -14.5
     },
     "HSTECH": {
-      "m1": -10.7,
-      "m3": -22.8,
-      "ytd": -38.8
+      "m1": -10.4,
+      "m3": -22.5,
+      "ytd": -38.5
     },
     "HSCEI": {
-      "m1": -6.8,
-      "m3": -11.3,
-      "ytd": -18.1
+      "m1": -6.7,
+      "m3": -11.2,
+      "ytd": -18.0
     }
   },
   "sectors": [
     {
-      "zh": "資訊科技",
-      "en": "Info Tech",
-      "w": 25,
-      "c": 1.8
+      "zh": "人工智能",
+      "en": "Artificial Intelligence",
+      "c": 0.32,
+      "tv": 29780946676.0,
+      "leader": {
+        "c": "00100",
+        "zh": "MINIMAX-W",
+        "en": "MINIMAX-W",
+        "tv": 6859677945.0
+      }
     },
     {
-      "zh": "金融業",
-      "en": "Financials",
-      "w": 28,
-      "c": -0.4
+      "zh": "AI應用概念股",
+      "en": "AI applications stocks",
+      "c": 0.07,
+      "tv": 20574061092.0,
+      "leader": {
+        "c": "00100",
+        "zh": "MINIMAX-W",
+        "en": "MINIMAX-W",
+        "tv": 6859677945.0
+      }
     },
     {
-      "zh": "能源",
-      "en": "Energy",
-      "w": 6,
-      "c": 0.6
+      "zh": "OpenClaw概念股",
+      "en": "OpenClaw Concept Stocks",
+      "c": 0.08,
+      "tv": 18040841071.0,
+      "leader": {
+        "c": "00100",
+        "zh": "MINIMAX-W",
+        "en": "MINIMAX-W",
+        "tv": 6859677945.0
+      }
     },
     {
-      "zh": "地產建築",
-      "en": "Properties",
-      "w": 8,
-      "c": -0.8
+      "zh": "AI相關新股",
+      "en": "AI-related newly listed stocks",
+      "c": 6.36,
+      "tv": 16981812364.0,
+      "leader": {
+        "c": "00100",
+        "zh": "MINIMAX-W",
+        "en": "MINIMAX-W",
+        "tv": 6859677945.0
+      }
+    },
+    {
+      "zh": "昨日升幅榜",
+      "en": "Top Gainers Yesterday",
+      "c": 3.53,
+      "tv": 7706389521.0,
+      "leader": {
+        "c": "00100",
+        "zh": "MINIMAX-W",
+        "en": "MINIMAX-W",
+        "tv": 6859677945.0
+      }
+    },
+    {
+      "zh": "半導體",
+      "en": "Semiconductors",
+      "c": 2.14,
+      "tv": 6427596725.0,
+      "leader": {
+        "c": "02701",
+        "zh": "國民技術",
+        "en": "NSING TECH",
+        "tv": 137234749.0
+      }
+    },
+    {
+      "zh": "光學通訊",
+      "en": "Optical Communications",
+      "c": 0.72,
+      "tv": 4521932056.0,
+      "leader": {
+        "c": "01879",
+        "zh": "曦智科技－Ｐ",
+        "en": "XIZHI TECH-P",
+        "tv": 91619562.0
+      }
+    },
+    {
+      "zh": "數據儲存概念",
+      "en": "Data storage concept",
+      "c": 4.95,
+      "tv": 2882273007.0,
+      "leader": {
+        "c": "03986",
+        "zh": "兆易創新",
+        "en": "GIGADEVICE",
+        "tv": 882999664.0
+      }
+    },
+    {
+      "zh": "創新藥",
+      "en": "Innovative drug",
+      "c": 1.07,
+      "tv": 2557010222.0,
+      "leader": {
+        "c": "02563",
+        "zh": "華昊中天醫藥－Ｂ",
+        "en": "BIOSTAR PHARM-B",
+        "tv": 67900.0
+      }
+    },
+    {
+      "zh": "生物科技",
+      "en": "Biotechnology",
+      "c": 1.42,
+      "tv": 1743776670.0,
+      "leader": {
+        "c": "02268",
+        "zh": "藥明合聯",
+        "en": "WUXI XDC",
+        "tv": 59433462.0
+      }
+    },
+    {
+      "zh": "PCB概念",
+      "en": "PCB concept",
+      "c": 0.66,
+      "tv": 1724477896.0,
+      "leader": {
+        "c": "02476",
+        "zh": "勝宏科技",
+        "en": "VGT",
+        "tv": 449606369.0
+      }
+    },
+    {
+      "zh": "近期IPO",
+      "en": "Recent IPOs",
+      "c": 0.44,
+      "tv": 1610831436.0,
+      "leader": {
+        "c": "06132",
+        "zh": "華健未來－Ｂ",
+        "en": "HJ SCIENCE-B",
+        "tv": 894426.0
+      }
+    },
+    {
+      "zh": "功率半導體",
+      "en": "Power semiconductor",
+      "c": 0.27,
+      "tv": 1587922328.0,
+      "leader": {
+        "c": "02658",
+        "zh": "天域半導體",
+        "en": "TIANYU SEMI",
+        "tv": 161044.0
+      }
+    },
+    {
+      "zh": "液冷",
+      "en": "Liquid cooling",
+      "c": 0.5,
+      "tv": 1160530519.0,
+      "leader": {
+        "c": "00992",
+        "zh": "聯想集團",
+        "en": "LENOVO GROUP",
+        "tv": 798842939.0
+      }
     }
   ],
   "us3": {
