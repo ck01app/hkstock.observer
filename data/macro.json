@@ -5,34 +5,34 @@
     "m3": 3.71
   },
   "us10": {
-    "v": 5.07,
+    "v": 5.08,
     "c": 0.2
   },
-  "usdhkd": 7.8329,
-  "usdcnh": 6.6587,
+  "usdhkd": 7.8338,
+  "usdcnh": 6.6706,
   "gold": {
-    "v": 3658.4,
-    "c": -3.0
+    "v": 3832.1,
+    "c": 1.3
   },
   "brent": {
-    "v": 90.5,
-    "c": -2.6
+    "v": 91.58,
+    "c": -0.1
   },
   "vix": {
-    "v": 20.04,
-    "c": 8.6
+    "v": 21.67,
+    "c": 17.4
   },
   "dxy": {
-    "v": 105.2,
-    "c": 0.2
+    "v": 104.95,
+    "c": 0.0
   },
   "short": 20.0,
   "sbT": 37.8,
   "sbY": 4375.8,
   "perf": {
     "HSI": {
-      "m1": -6.9,
-      "m3": -12.1,
+      "m1": -10.2,
+      "m3": -12.0,
       "ytd": -15.4
     },
     "HSTECH": {
@@ -48,181 +48,37 @@
   },
   "sectors": [
     {
-      "zh": "港股通核心資產",
-      "en": "Core Stock Connect Assets",
-      "c": -0.77,
-      "tv": 54608585590.0,
-      "leader": {
-        "c": "06690",
-        "zh": "海爾智家",
-        "en": "HAIER SMARTHOME",
-        "tv": 1224260994.0
-      }
+      "zh": "資訊科技",
+      "en": "Info Tech",
+      "w": 25,
+      "c": 1.8
     },
     {
-      "zh": "中國國有企業",
-      "en": "Chinese SOEs",
-      "c": -0.75,
-      "tv": 33236967784.0,
-      "leader": {
-        "c": "00604",
-        "zh": "深圳控股",
-        "en": "SHENZHEN INVEST",
-        "tv": 546606498.0
-      }
+      "zh": "金融業",
+      "en": "Financials",
+      "w": 28,
+      "c": -0.4
     },
     {
-      "zh": "高股息",
-      "en": "High Dividends",
-      "c": -0.35,
-      "tv": 17363103551.0,
-      "leader": {
-        "c": "00270",
-        "zh": "粵海投資",
-        "en": "GUANGDONG INV",
-        "tv": 132648915.0
-      }
+      "zh": "能源",
+      "en": "Energy",
+      "w": 6,
+      "c": 0.6
     },
     {
-      "zh": "昨日升幅榜",
-      "en": "Top Gainers Yesterday",
-      "c": 4.02,
-      "tv": 16630418191.0,
-      "leader": {
-        "c": "07399",
-        "zh": "CSOP MicroStrategy Daily (-2x) Inverse Product",
-        "en": "CSOP MicroStrategy Daily (-2x) Inverse Product",
-        "tv": 19765853.0
-      }
-    },
-    {
-      "zh": "中國大陸銀行",
-      "en": "China Mainland Banks",
-      "c": 0.38,
-      "tv": 7640600665.0,
-      "leader": {
-        "c": "01551",
-        "zh": "廣州農商銀行",
-        "en": "GRCB",
-        "tv": 158830.0
-      }
-    },
-    {
-      "zh": "液冷",
-      "en": "Liquid cooling",
-      "c": 0.37,
-      "tv": 7215532789.0,
-      "leader": {
-        "c": "00300",
-        "zh": "美的集團",
-        "en": "MIDEA GROUP",
-        "tv": 1464516359.0
-      }
-    },
-    {
-      "zh": "Physical AI",
-      "en": "Physical AI",
-      "c": -0.47,
-      "tv": 5249697629.0,
-      "leader": {
-        "c": "06810",
-        "zh": "商米科技－Ｗ",
-        "en": "SUNMI TECH-W",
-        "tv": 87946047.0
-      }
-    },
-    {
-      "zh": "大灣區",
-      "en": "Greater Bay Area",
-      "c": -0.83,
-      "tv": 3446350555.0,
-      "leader": {
-        "c": "00604",
-        "zh": "深圳控股",
-        "en": "SHENZHEN INVEST",
-        "tv": 546606498.0
-      }
-    },
-    {
-      "zh": "世界盃概念股",
-      "en": "World Cup concept stocks",
-      "c": -0.26,
-      "tv": 3207418054.0,
-      "leader": {
-        "c": "00291",
-        "zh": "華潤啤酒",
-        "en": "CHINA RES BEER",
-        "tv": 297785527.0
-      }
-    },
-    {
-      "zh": "家電",
-      "en": "Home Appliances",
-      "c": 2.09,
-      "tv": 2831269878.0,
-      "leader": {
-        "c": "00300",
-        "zh": "美的集團",
-        "en": "MIDEA GROUP",
-        "tv": 1464516359.0
-      }
-    },
-    {
-      "zh": "電信",
-      "en": "Telecommunications",
-      "c": -0.68,
-      "tv": 2063799069.0,
-      "leader": {
-        "c": "00552",
-        "zh": "中國通信服務",
-        "en": "CHINACOMSERVICE",
-        "tv": 22893063.0
-      }
-    },
-    {
-      "zh": "電力公用事業",
-      "en": "Electric Utilities",
-      "c": -0.4,
-      "tv": 1369707086.0,
-      "leader": {
-        "c": "01608",
-        "zh": "偉能集團",
-        "en": "VPOWER GROUP",
-        "tv": 205085.0
-      }
-    },
-    {
-      "zh": "數碼健康",
-      "en": "Digital Health",
-      "c": 0.38,
-      "tv": 1354477016.0,
-      "leader": {
-        "c": "06086",
-        "zh": "方舟健客",
-        "en": "FANGZHOU JIANKE",
-        "tv": 975667.0
-      }
-    },
-    {
-      "zh": "體育用品",
-      "en": "Sporting Goods",
-      "c": -0.34,
-      "tv": 1065607118.0,
-      "leader": {
-        "c": "03818",
-        "zh": "中國動向",
-        "en": "CHINA DONGXIANG",
-        "tv": 1528921.0
-      }
+      "zh": "地產建築",
+      "en": "Properties",
+      "w": 8,
+      "c": -0.8
     }
   ],
   "us3": {
-    "v": 4.33,
+    "v": 4.34,
     "c": 0.2
   },
   "us2": {
     "v": 4.86,
-    "c": 0.4
+    "c": 0.0
   },
   "sbDays": 6
 }
