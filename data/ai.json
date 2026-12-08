@@ -1,91 +1,91 @@
 {
-  "score": 65,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒生指數收報22,351.86，升0.36%，指數溫和向上。",
-      "市場廣度偏強，上升68家、平盤1家、下跌26家，升多跌少。",
-      "大市成交額HK$197.3B，整體交投活躍度需配合資金流觀察。",
-      "北水今日錄得淨流出HK$9.6B，短線與指數上升方向明顯背離。",
-      "今日數據未提供估值及期權相關指標，暫難完整評估市場風險溢價。",
-      "短線風險在於北水流出延續，指數升幅或受制約，須留意資金面變化。"
+      "恒生指數收報22,351.86，升跌幅0.00%，全日原地踏步。",
+      "市場廣度極端：上升0家、下跌0家，95家全數平盤。",
+      "大市成交額僅HK$7億，交投異常淡靜。",
+      "北水淨流出HK$9.6B，規模超過全日大市成交額。",
+      "零升跌配合全線平盤，當日缺乏有效價格發現。",
+      "指數於22,351點水平橫行，主要風險集中於流動性。"
     ],
     "en": [
-      "HSI closed at 22,351.86, up 0.36%, a mild upward move.",
-      "Breadth was positive: 68 advancers, 1 flat and 26 decliners.",
-      "Turnover was HK$197.3B; activity should be read alongside fund flows.",
-      "Southbound net outflow reached HK$9.6B, diverging from the index gain.",
-      "No valuation or options metrics were provided today, limiting risk-premium assessment.",
-      "Near-term risk is a continuation of southbound outflows, which may cap index gains."
+      "Hang Seng Index closed at 22,351.86, a flat 0.00% move for the session.",
+      "Breadth was extreme: 0 advancers, 0 decliners, all 95 names unchanged.",
+      "Turnover was just HK$7B, an unusually thin session.",
+      "Southbound net outflow reached HK$9.6B, larger than total market turnover.",
+      "Zero change with an all-flat board points to little effective price discovery.",
+      "The index stalled around 22,351, with risk concentrated in liquidity."
     ]
   },
   "reports": [
     {
-      "zhT": "指數溫和收升，廣度偏強",
-      "enT": "Index Edges Up; Breadth Positive",
-      "zhA": "恒指收報22,351.86，升0.36%。上升68家、下跌26家，市場廣度偏強。惟今日數據未含移動平均線及技術指標，趨勢確認仍有限。",
-      "enA": "The HSI closed at 22,351.86, up 0.36%. Breadth was positive with 68 advancers versus 26 decliners. However, no moving averages or technical indicators were provided, so trend confirmation remains limited.",
+      "zhT": "恒指零升跌 技術面缺乏方向",
+      "enT": "Flat Close Leaves Technicals Without Direction",
+      "zhA": "恒指收報22,351.86，升跌幅0.00%，日內並無向上或向下突破。95家平盤、上升與下跌同為零，技術指標未見新訊號。在成交薄弱的背景下，短線趨勢難以確認。",
+      "enA": "The Hang Seng Index closed at 22,351.86 with a 0.00% change and no directional break either way. With 95 names unchanged and zero advancers or decliners, technical indicators generated no fresh signals. On thin turnover, the near-term trend remains hard to confirm.",
       "tags": {
         "zh": [
-          "恒指",
-          "市場廣度",
-          "短線趨勢"
+          "恒生指數",
+          "技術面",
+          "平盤"
         ],
         "en": [
           "HSI",
-          "breadth",
-          "short-term trend"
+          "technicals",
+          "flat"
         ]
       },
       "sent": "neutral",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "model": "deepseek-flash",
-      "conf": 76,
+      "conf": 74,
       "read": 3
     },
     {
-      "zhT": "北水淨流出，與指數升勢背離",
-      "enT": "Southbound Outflow Diverges From Index Gain",
-      "zhA": "北水今日淨流出HK$9.6B。大市成交額為HK$197.3B。指數上升但資金流出，短線需留意資金面壓力。",
-      "enA": "Southbound funds recorded a net outflow of HK$9.6B today. Market turnover was HK$197.3B. The index rose while flows left, so near-term funding pressure warrants attention.",
+      "zhT": "北水淨流出 規模高於大市成交",
+      "enT": "Southbound Outflow Exceeds Total Turnover",
+      "zhA": "南向資金今日淨流出HK$9.6B，金額高於全日大市成交額HK$7億。資金流向與極淡的交投同時出現，反映本港市場承接力偏弱。此組合值得留意短期資金面壓力。",
+      "enA": "Southbound funds recorded a net outflow of HK$9.6B today, larger than the session's total turnover of HK$7B. The outflow coincided with exceptionally thin trading, pointing to weak absorption capacity in the local market. The combination warrants attention for near-term funding pressure.",
       "tags": {
         "zh": [
           "北水",
-          "資金流",
-          "成交額"
+          "資金流向",
+          "流動性"
         ],
         "en": [
           "southbound",
           "fund flows",
-          "turnover"
+          "liquidity"
         ]
       },
       "sent": "caut",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "model": "deepseek-flash",
-      "conf": 68,
+      "conf": 69,
       "read": 5
     },
     {
-      "zhT": "估值與期權數據缺席，風險評估受限",
-      "enT": "Valuation and Options Data Absent, Limiting Risk Assessment",
-      "zhA": "今日提供數據未包括估值及期權指標。因此無法以市盈率、波動率或期權倉位判斷風險溢價。焦點宜放回指數走勢與北水流向。",
-      "enA": "Today’s data set does not include valuation or options metrics. Hence risk premium cannot be assessed via P/E, volatility or options positioning. Focus should stay on index trend and southbound flows.",
+      "zhT": "估值與期權數據缺席 定價靠現貨",
+      "enT": "No Valuation or Options Data; Pricing Rests on Cash Market",
+      "zhA": "今日數據僅涵蓋指數收市、市場廣度、成交額及北水流向，未提供估值或期權相關指標。在全線平盤的情況下，現貨價格為唯一參考。缺乏波幅與估值訊號，不宜對後市方向作過度推論。",
+      "enA": "Today's dataset covers only the index close, breadth, turnover and southbound flows, with no valuation or options metrics provided. With every stock unchanged, the cash price is the sole reference point. Without volatility or valuation signals, over-reading direction would be unwarranted.",
       "tags": {
         "zh": [
           "估值",
           "期權",
-          "風險"
+          "數據不足"
         ],
         "en": [
           "valuation",
           "options",
-          "risk"
+          "data gaps"
         ]
       },
       "sent": "neutral",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "model": "deepseek-flash",
-      "conf": 69,
+      "conf": 68,
       "read": 5
     }
   ]
