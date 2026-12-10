@@ -11,11 +11,11 @@
   "usdhkd": 7.8276,
   "usdcnh": 6.6744,
   "gold": {
-    "v": 3820.5,
-    "c": 0.5
+    "v": 3797.7,
+    "c": -0.1
   },
   "brent": {
-    "v": 87.92,
+    "v": 87.93,
     "c": -2.0
   },
   "vix": {
@@ -31,123 +31,135 @@
   "sbY": 4414.7,
   "perf": {
     "HSI": {
-      "m1": -8.7,
-      "m3": -11.8,
-      "ytd": -14.9
+      "m1": -8.5,
+      "m3": -11.6,
+      "ytd": -14.7
     },
     "HSTECH": {
-      "m1": -13.0,
-      "m3": -21.5,
+      "m1": -12.9,
+      "m3": -21.4,
       "ytd": -38.0
     },
     "HSCEI": {
-      "m1": -8.7,
-      "m3": -10.5,
-      "ytd": -17.7
+      "m1": -8.6,
+      "m3": -10.3,
+      "ytd": -17.6
     }
   },
   "sectors": [
     {
       "zh": "AI相關新股",
       "en": "AI-related newly listed stocks",
-      "c": 3.01,
-      "tv": 12504454485.0,
+      "c": 2.93,
+      "tv": 14069138998.0,
       "leader": {
         "c": "02701",
         "zh": "國民技術",
         "en": "NSING TECH",
-        "tv": 168491320.0
-      }
-    },
-    {
-      "zh": "半導體",
-      "en": "Semiconductors",
-      "c": 1.5,
-      "tv": 10950274299.0,
-      "leader": {
-        "c": "02701",
-        "zh": "國民技術",
-        "en": "NSING TECH",
-        "tv": 168491320.0
+        "tv": 209775326.0
       }
     },
     {
       "zh": "光學通訊",
       "en": "Optical Communications",
-      "c": 1.88,
-      "tv": 7194895653.0,
+      "c": 1.94,
+      "tv": 8155452703.0,
       "leader": {
         "c": "01879",
         "zh": "曦智科技－Ｐ",
         "en": "XIZHI TECH-P",
-        "tv": 116096658.0
+        "tv": 169668213.0
+      }
+    },
+    {
+      "zh": "電動車",
+      "en": "Electric Vehicles",
+      "c": 1.45,
+      "tv": 3539523071.0,
+      "leader": {
+        "c": "09868",
+        "zh": "小鵬集團－Ｗ",
+        "en": "XPENG-W",
+        "tv": 473797263.0
+      }
+    },
+    {
+      "zh": "汽車",
+      "en": "Automobile",
+      "c": 1.39,
+      "tv": 3517516024.0,
+      "leader": {
+        "c": "09868",
+        "zh": "小鵬集團－Ｗ",
+        "en": "XPENG-W",
+        "tv": 473797263.0
       }
     },
     {
       "zh": "數據儲存概念",
       "en": "Data storage concept",
-      "c": 2.1,
-      "tv": 2798485925.0,
+      "c": 1.53,
+      "tv": 3231759268.0,
       "leader": {
-        "c": "07709",
-        "zh": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "en": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
-        "tv": 1470772807.0
+        "c": "07747",
+        "zh": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
+        "en": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
+        "tv": 295188722.0
       }
     },
     {
       "zh": "假期",
       "en": "Holidays",
-      "c": 2.02,
-      "tv": 2413441261.0,
+      "c": 2.38,
+      "tv": 3000501724.0,
       "leader": {
         "c": "06862",
         "zh": "海底撈",
         "en": "HAIDILAO",
-        "tv": 197761246.0
+        "tv": 285674968.0
       }
     },
     {
       "zh": "黃金",
       "en": "Gold",
-      "c": 1.84,
-      "tv": 2057312838.0,
+      "c": 1.29,
+      "tv": 2539293649.0,
       "leader": {
-        "c": "06693",
-        "zh": "赤峰黃金",
-        "en": "CHIFENG GOLD",
-        "tv": 207419968.0
-      }
-    },
-    {
-      "zh": "PCB概念",
-      "en": "PCB concept",
-      "c": 1.39,
-      "tv": 1983836285.0,
-      "leader": {
-        "c": "02476",
-        "zh": "勝宏科技",
-        "en": "VGT",
-        "tv": 350654207.0
+        "c": "00340",
+        "zh": "潼關黃金",
+        "en": "TONGGUAN GOLD",
+        "tv": 92499090.0
       }
     },
     {
       "zh": "Physical AI",
       "en": "Physical AI",
-      "c": 3.47,
-      "tv": 1460839202.0,
+      "c": 4.35,
+      "tv": 1701037112.0,
       "leader": {
         "c": "06675",
         "zh": "SENASIC",
         "en": "SENASIC",
-        "tv": 91171004.0
+        "tv": 98477468.0
+      }
+    },
+    {
+      "zh": "特斯拉生態系統",
+      "en": "Tesla Ecosystem",
+      "c": 1.56,
+      "tv": 1654786196.0,
+      "leader": {
+        "c": "00838",
+        "zh": "億和控股",
+        "en": "EVA HOLDINGS",
+        "tv": 568860.0
       }
     },
     {
       "zh": "中國大陸房地產",
       "en": "China Mainland Real Estate",
-      "c": 2.86,
-      "tv": 1294253746.0,
+      "c": 2.93,
+      "tv": 1646147387.0,
       "leader": {
         "c": "02772",
         "zh": "中梁控股",
@@ -156,15 +168,15 @@
       }
     },
     {
-      "zh": "特斯拉生態系統",
-      "en": "Tesla Ecosystem",
-      "c": 1.32,
-      "tv": 1242452636.0,
+      "zh": "製藥公司",
+      "en": "Pharmaceutical Companies",
+      "c": 2.91,
+      "tv": 1123980212.0,
       "leader": {
-        "c": "01211",
-        "zh": "比亞迪股份",
-        "en": "BYD COMPANY",
-        "tv": 706261229.0
+        "c": "02105",
+        "zh": "來凱醫藥－Ｂ",
+        "en": "LAEKNA-B",
+        "tv": 3516885.0
       }
     }
   ],
