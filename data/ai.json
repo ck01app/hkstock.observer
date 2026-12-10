@@ -2,38 +2,38 @@
   "score": 55,
   "lines": {
     "zh": [
-      "恒指收報22,439.60點，全日微跌0.02%，表現接近持平。",
-      "市場廣度上升56家、平盤2家、下跌37家，升跌比例約1.5比1，傾向偏暖。",
-      "大市成交額HK$911億，交投未見放量，資金取態審慎。",
-      "北水淨流入HK$3.7B，連續2日淨買入，為大市提供底部支持。",
-      "指數全日窄幅上落，方向未明，短線缺乏明顯催化劑。",
-      "風險提示：成交偏薄下，指數對資金流向的敏感度上升。"
+      "恒指收報22,435.41點，全日微跌0.04%，走勢近乎持平。",
+      "市場廣度偏暖，上升58家、下跌32家，平盤5家，中小股表現較指數佳。",
+      "大市成交額HK$107.1B，交投未見明顯放大，資金取態審慎。",
+      "北水淨流入HK$3.7B，連續2日淨買入，為大市提供溫和承接。",
+      "指數微跌但升多跌少，短線風險偏好尚可，惟成交偏薄令方向未明。",
+      "在成交未放大下，指數波幅風險仍存，宜控制倉位並關注北水持續性。"
     ],
     "en": [
-      "HSI closed at 22,439.60, down 0.02% on the day, essentially flat.",
-      "Breadth stood at 56 up / 2 flat / 37 down, an advance-decline ratio near 1.5 to 1, leaning positive.",
-      "Turnover was HK$91.1B, with no volume expansion as investors stayed cautious.",
-      "Southbound net inflow reached HK$3.7B, a second straight day of net buying, offering support.",
-      "The index traded in a narrow band with no clear direction and few near-term catalysts.",
-      "Risk note: with thin turnover, the index is more sensitive to fund flow swings."
+      "HSI closed at 22,435.41, down 0.04%, essentially flat on the day.",
+      "Breadth was positive: 58 advancers, 32 decliners and 5 unchanged, with smaller stocks outpacing the index.",
+      "Turnover was HK$107.1B, showing no clear pickup in trading activity.",
+      "Southbound net inflow reached HK$3.7B, marking a second straight day of net buying.",
+      "The index edged lower but advancers outnumbered decliners, keeping short-term risk appetite steady.",
+      "With turnover thin, index volatility risk remains; watch whether southbound flows persist."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指橫行整固，日內波動收窄",
-      "enT": "HSI Consolidates Sideways as Intraday Range Narrows",
-      "zhA": "恒指收報22,439.60點，全日僅跌0.02%，延續橫行格局。市場廣度為56升、37跌，個股表現略優於指數，反映升勢集中度不高。在缺乏新催化劑下，短線走勢仍以區間整固為主。",
-      "enA": "The HSI closed at 22,439.60, down just 0.02%, extending a sideways pattern. Breadth of 56 gainers versus 37 losers suggests individual names slightly outpaced the index, with gains spread rather than concentrated. Absent fresh catalysts, range-bound consolidation remains the near-term base case.",
+      "zhT": "恒指微跌近乎持平 短線缺乏突破動力",
+      "enT": "HSI Edges Lower, Near Flat; No Short-Term Breakout Driver",
+      "zhA": "恒指收報22,435.41點，全日僅跌0.04%，走勢接近橫行。市場廣度偏暖，上升58家、下跌32家，顯示個股表現優於指數。成交額HK$107.1B未見放大，短線技術面缺乏明確方向。",
+      "enA": "The HSI closed at 22,435.41, down just 0.04% and essentially sideways. Breadth was positive with 58 advancers versus 32 decliners, suggesting underlying stocks outperformed the index. Turnover of HK$107.1B showed no expansion, leaving the short-term technical picture without a clear direction.",
       "tags": {
         "zh": [
           "恒指",
           "技術走勢",
-          "區間整固"
+          "市場廣度"
         ],
         "en": [
           "HSI",
           "Technicals",
-          "Range-bound"
+          "Breadth"
         ]
       },
       "sent": "neutral",
@@ -43,46 +43,46 @@
       "read": 4
     },
     {
-      "zhT": "北水連續兩日淨流入，支撐大市底部",
-      "enT": "Southbound Inflow Extends to Second Day, Cushioning the Downside",
-      "zhA": "北水今日淨流入HK$3.7B，為連續第2日淨買入，與恒指接近平收的走勢一致。在成交僅HK$911億的環境下，南向資金成為主要的邊際買盤。惟流入規模未見放大，暫不足以推動指數突破。",
-      "enA": "Southbound funds recorded a net inflow of HK$3.7B today, the second consecutive day of net buying, consistent with the HSI's near-flat close. With turnover at only HK$91.1B, southbound money is the main marginal buyer. The inflow size has yet to expand, so it is not yet enough to drive a breakout.",
+      "zhT": "北水連續兩日淨流入 溫和支撐大市",
+      "enT": "Southbound Inflow Extends to Two Days, Mildly Supporting Market",
+      "zhA": "北水今日淨流入HK$3.7B，連續2日錄得淨買入，為大市提供溫和承接。惟大市成交額僅HK$107.1B，資金規模相對有限，暫未見強烈方向性訊號。",
+      "enA": "Southbound net inflow was HK$3.7B today, the second consecutive day of net buying, offering mild support to the market. However, turnover was only HK$107.1B, so the flow size is relatively limited and no strong directional signal has emerged.",
       "tags": {
         "zh": [
           "北水",
           "資金流向",
-          "南向資金"
+          "港股"
         ],
         "en": [
           "Southbound",
           "Fund Flows",
-          "Net Inflow"
+          "HK Equities"
         ]
       },
-      "sent": "bull",
+      "sent": "neutral",
       "date": "2026-12-10",
       "model": "deepseek-flash",
       "conf": 78,
       "read": 3
     },
     {
-      "zhT": "成交偏薄下的窄幅格局，估值與波幅待觀察",
-      "enT": "Narrow Range on Thin Turnover; Valuation and Volatility in Focus",
-      "zhA": "大市成交額回落至HK$911億，配合恒指0.02%的近乎持平收市，顯示短線波幅預期偏低。北水連續2日淨流入提供了部分緩衝，但資金流向集中度高，一旦轉向指數敏感度會上升。估值讀數未在本次數據中提供，宜待更多指標確認。",
-      "enA": "Turnover eased to HK$91.1B alongside a near-flat 0.02% close, pointing to subdued near-term volatility expectations. Two days of southbound net inflow provide some cushion, but flows are concentrated, so the index's sensitivity would rise if they reverse. Valuation readings were not part of this dataset and warrant confirmation from further metrics.",
+      "zhT": "估值與期權數據未見 短線方向信心有限",
+      "enT": "Valuation and Options Data Absent; Limited Directional Conviction",
+      "zhA": "今日提供的數據未包括估值或期權指標，難以評估定價與引伸波幅水平。恒指近乎持平且成交未放大，反映短線方向信心有限，宜以中性取態應對。",
+      "enA": "The metrics provided today do not include valuation or options indicators, making it difficult to assess pricing or implied volatility levels. With the HSI near flat and turnover unexpanded, short-term directional conviction appears limited, warranting a neutral stance.",
       "tags": {
         "zh": [
-          "成交額",
-          "波幅",
+          "估值",
+          "期權",
           "風險管理"
         ],
         "en": [
-          "Turnover",
-          "Volatility",
+          "Valuation",
+          "Options",
           "Risk Management"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-12-10",
       "model": "deepseek-flash",
       "conf": 65,
