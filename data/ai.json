@@ -2,33 +2,33 @@
   "score": 35,
   "lines": {
     "zh": [
-      "恒指收報22,229.30點，跌0.87%，全日走勢偏軟。",
-      "市場廣度轉弱，上升32家、下跌60家，跌市股數接近一倍。",
-      "大市成交約HK$1,193億，交投未見明顯放大。",
-      "北水淨流出HK$76億，南向資金轉為淨賣出。",
-      "跌勢分佈廣泛，上升股份不足三分一，短線承接力受考驗。",
-      "資金流與市場廣度同步偏淡，風險偏好降溫。"
+      "恒生指數收報22,241.81點，全日下跌0.81%，整體走勢偏弱。",
+      "市場廣度錄39升、56跌、0平，下跌家數明顯較多，顯示賣壓較集中。",
+      "大市成交額錄HK$146.6B，交投規模仍是短線觀察重點。",
+      "今日北水淨流出HK$7.6B，南向資金取態偏向審慎。",
+      "指數跌幅雖溫和，但市場廣度轉差，短線下行風險未完全消退。",
+      "本次數據未提供估值及期權指標，不宜就相關水平作直接推斷。"
     ],
     "en": [
-      "HSI closed at 22,229.30, down 0.87%, softer through the session.",
-      "Breadth weakened: 32 up versus 60 down, decliners nearly double advancers.",
-      "Turnover was about HK$119.3B, with no clear pick-up in activity.",
-      "Southbound funds turned sellers, with a net outflow of HK$7.6B.",
-      "Declines were broad-based; fewer than one-third of names advanced, testing near-term support.",
-      "Flows and breadth both lean soft, pointing to cooler risk appetite."
+      "HSI closed at 22,241.81, down 0.81% on the day, with an overall soft tone.",
+      "Breadth stood at 39 advancers, 56 decliners and 0 unchanged, with declines outnumbering gains.",
+      "Turnover was HK$146.6B, keeping trading activity in focus for the near term.",
+      "Southbound funds recorded a net outflow of HK$7.6B today, reflecting a cautious posture.",
+      "The index decline was modest, but weaker breadth leaves short-term downside risk intact.",
+      "This dataset does not include valuation or options metrics, so related inferences are not made."
     ]
   },
   "reports": [
     {
-      "zhT": "技術走勢：廣度轉弱，短線偏淡",
-      "enT": "Trend & Technicals: Weaker Breadth, Short-Term Bias Lower",
-      "zhA": "恒指回落0.87%至22,229.30點，下跌股份60家對上升32家，跌勢明顯較廣。成交僅約HK$1,193億，反彈缺乏成交量配合，短線走勢偏淡，需留意承接力能否回穩。",
-      "enA": "The HSI fell 0.87% to 22,229.30, with 60 decliners against 32 advancers, showing a broad-based pullback. Turnover of about HK$119.3B offers little volume support for a rebound, keeping the short-term bias lower until buying interest stabilises.",
+      "zhT": "恒指偏軟 廣度轉弱",
+      "enT": "HSI Softens as Breadth Weakens",
+      "zhA": "恒指收報22,241.81點，跌0.81%。市場廣度為39升、56跌、0平，下跌家數佔多，短線技術面偏審慎。",
+      "enA": "The HSI closed at 22,241.81, down 0.81%. Breadth was negative at 39 advancers versus 56 decliners, keeping the short-term technical tone cautious.",
       "tags": {
         "zh": [
           "恒指",
           "市場廣度",
-          "技術走勢"
+          "技術面"
         ],
         "en": [
           "HSI",
@@ -36,26 +36,26 @@
           "Technicals"
         ]
       },
-      "sent": "bear",
+      "sent": "caut",
       "date": "2026-12-11",
       "model": "deepseek-flash",
       "conf": 80,
       "read": 3
     },
     {
-      "zhT": "資金流向：北水轉淨流出HK$76億",
-      "enT": "Capital Flows: Southbound Turns to HK$7.6B Net Outflow",
-      "zhA": "南向資金今日錄得HK$7.6B淨流出，與大市跌勢同步。在成交未見放大的情況下，資金撤出令短線支持力度減弱，需觀察流出是否持續。",
-      "enA": "Southbound flows recorded a net outflow of HK$7.6B, in step with the index decline. With turnover not expanding, capital withdrawal reduces near-term support; watch whether the outflow persists.",
+      "zhT": "北水淨流出 南向取態審慎",
+      "enT": "Southbound Outflow Signals Caution",
+      "zhA": "今日北水淨流出HK$7.6B，南向資金未見淨流入支持。配合大市成交HK$146.6B，資金面短線偏向審慎。",
+      "enA": "Southbound funds saw a net outflow of HK$7.6B today, offering no net inflow support. With turnover at HK$146.6B, the near-term flow backdrop is cautious.",
       "tags": {
         "zh": [
           "北水",
-          "南向資金",
-          "資金流"
+          "資金流",
+          "南向資金"
         ],
         "en": [
           "Southbound",
-          "Flows",
+          "Capital Flows",
           "Liquidity"
         ]
       },
@@ -66,23 +66,23 @@
       "read": 5
     },
     {
-      "zhT": "期權與估值：數據未涵蓋，宜以風險管理為先",
-      "enT": "Options & Valuation: Data Not Provided, Prioritise Risk Control",
-      "zhA": "今日數據未包含期權隱含波動率、未平倉合約或估值指標，暫難以量化引申波幅與定價水平。在廣度偏弱、北水淨流出的組合下，宜先控制倉位與風險，待更多數據再作判斷。",
-      "enA": "Today's data set does not include option implied volatility, open interest or valuation metrics, so implied volatility and pricing levels cannot be quantified here. With weak breadth combined with southbound outflows, prioritise position and risk control until more data is available.",
+      "zhT": "估值與期權數據未見 宜審慎解讀",
+      "enT": "Valuation and Options Data Absent; Read with Caution",
+      "zhA": "本次數據未提供估值及期權指標，難以判斷相關水平。投資者宜以指數走勢、廣度及北水變化作為主要參考。",
+      "enA": "The dataset does not include valuation or options metrics, so related levels cannot be assessed. Investors should rely mainly on index moves, breadth and southbound flows.",
       "tags": {
         "zh": [
-          "期權",
           "估值",
-          "風險管理"
+          "期權",
+          "數據限制"
         ],
         "en": [
-          "Options",
           "Valuation",
-          "Risk Management"
+          "Options",
+          "Data Limitation"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-12-11",
       "model": "deepseek-flash",
       "conf": 68,
