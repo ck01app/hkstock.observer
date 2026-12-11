@@ -1,88 +1,88 @@
 {
-  "score": 50,
+  "score": 15,
   "lines": {
     "zh": [
-      "恒生指數收報22,424.43，全日變動0.00%，收市持平無升跌。",
-      "市場廣度罕見：上升0家、下跌0家、平盤95家，方向完全缺失。",
-      "大市成交額僅HK$4億，交投極度淡靜，指數點位參考性下降。",
-      "北水今日淨流出HK$7.6B，南向資金明顯撤離，短線資金面添壓。",
-      "零升零跌的廣度配合薄弱成交，即市缺乏方向，短線風險偏高。",
-      "成交薄弱之下，技術指標與估值訊號的可信度均見削弱，宜待量能回升。"
+      "恒指收報22,044.12點，全日跌1.70%，走勢偏弱。",
+      "市場廣度一面倒，上升3家、平盤8家、下跌84家，跌勢全面。",
+      "大市成交僅HK$22億，交投明顯收縮，低位缺乏承接。",
+      "北水淨流出HK$7.6B，南向資金由買轉沽，短線支持減弱。",
+      "跌市股份佔絕大多數，反映避險情緒主導，短線波幅或擴大。",
+      "指數回落至22,000點水平，後市須留意能否守穩此關口。"
     ],
     "en": [
-      "Hang Seng Index closed at 22,424.43, unchanged at 0.00% on the day.",
-      "Breadth was highly unusual: 0 up, 0 down, 95 flat, with no directional signal.",
-      "Turnover was only HK$4B, extremely thin, weakening the relevance of index levels.",
-      "Southbound flows showed a net outflow of HK$7.6B, adding pressure on liquidity.",
-      "Zero-up, zero-down breadth alongside thin turnover leaves no intraday direction and elevated near-term risk.",
-      "With turnover this light, both technical and valuation signals carry reduced credibility until volume returns."
+      "HSI closed at 22,044.12, down 1.70% on the day.",
+      "Breadth was heavily negative: 3 advancers, 8 unchanged and 84 decliners.",
+      "Turnover was just HK$22B, pointing to thin participation and weak support.",
+      "Southbound saw a net outflow of HK$7.6B, removing a recent source of support.",
+      "Decliners dominated the tape, reflecting risk-off sentiment and room for wider swings.",
+      "The index sits near the 22,000 level; whether it holds is the near-term focus."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指原地踏步 技術面缺乏方向",
-      "enT": "HSI Flatlines as Technicals Lose Direction",
-      "zhA": "恒指收報22,424.43，全日變動0.00%，收市完全持平。市場廣度為上升0家、下跌0家、平盤95家，即市並無有效方向可言。在缺乏升跌股份的情況下，趨勢與動能讀數難以成立，技術面宜視為中性待變。",
-      "enA": "The Hang Seng Index closed at 22,424.43, unchanged at 0.00% for the session. Breadth showed 0 advancers, 0 decliners and 95 unchanged, leaving no effective intraday direction. With no moving constituents, trend and momentum readings are not meaningful, and the technical picture should be treated as neutral pending a clearer signal.",
+      "zhT": "恒指跌1.70% 市場廣度一面倒",
+      "enT": "HSI Falls 1.70% as Market Breadth Collapses",
+      "zhA": "恒指收報22,044.12點，跌1.70%，回落至22,000點附近。上升3家、平盤8家、下跌84家，跌勢覆蓋絕大部分個股，屬全面性下滑。短線須觀察指數能否守穩22,000點關口。",
+      "enA": "The HSI closed at 22,044.12, down 1.70%, pulling back toward the 22,000 mark. With 3 advancers, 8 unchanged and 84 decliners, the pullback was broad rather than concentrated. The near-term test is whether the index can hold the 22,000 level.",
       "tags": {
         "zh": [
-          "恒生指數",
-          "技術面",
+          "恒指",
+          "技術走勢",
           "市場廣度"
         ],
         "en": [
-          "Hang Seng Index",
+          "HSI",
           "Technicals",
           "Breadth"
         ]
       },
-      "sent": "neutral",
+      "sent": "bear",
       "date": "2026-12-11",
       "model": "deepseek-flash",
       "conf": 80,
       "read": 3
     },
     {
-      "zhT": "北水淨流出HK$7.6B 薄成交下資金面偏弱",
-      "enT": "Southbound Outflow of HK$7.6B Weighs on Thin Turnover",
-      "zhA": "南向資金今日淨流出HK$7.6B，與此同時大市成交額僅HK$4億，資金面明顯偏弱。在成交薄弱的環境下，外流對指數的邊際影響會被放大。短線宜留意北水方向是否持續。",
-      "enA": "Southbound flows recorded a net outflow of HK$7.6B today, while total market turnover was just HK$4B, pointing to a soft liquidity backdrop. In such thin conditions, the marginal impact of outflows on the index is amplified. Near-term attention should stay on whether the southbound selling persists.",
+      "zhT": "北水轉淨流出HK$7.6B 成交縮至22億",
+      "enT": "Southbound Turns Net Seller; Turnover Dries Up to HK$22B",
+      "zhA": "南向資金今日淨流出HK$7.6B，由近期支持轉為淨沽。同時大市成交僅HK$22億，交投明顯收縮，承接力有限。資金面與成交面同步轉弱，短線支持力度下降。",
+      "enA": "Southbound flows turned negative today with a net outflow of HK$7.6B, reversing a recent source of support. Total turnover was only HK$22B, indicating thin participation and limited absorption of selling. Weaker flows alongside light volume reduce near-term support.",
       "tags": {
         "zh": [
           "北水",
-          "南向資金",
+          "資金流向",
           "成交額"
         ],
         "en": [
           "Southbound",
-          "Capital Flows",
+          "Fund Flows",
           "Turnover"
         ]
       },
-      "sent": "caut",
+      "sent": "bear",
       "date": "2026-12-11",
       "model": "deepseek-flash",
       "conf": 73,
       "read": 5
     },
     {
-      "zhT": "零升零跌廣度 估值與期權訊號受限",
-      "enT": "Zero-Move Breadth Limits Valuation and Options Read",
-      "zhA": "今日廣度為0升0跌95平，配合僅HK$4億成交，價格發現功能明顯受限。在此背景下，估值與期權層面的訊號可信度下降，不宜過度解讀單日讀數。投資者宜待成交與廣度回歸正常後再作判斷。",
-      "enA": "Breadth of 0 up, 0 down and 95 flat, combined with only HK$4B turnover, shows clearly impaired price discovery. Against this backdrop, valuation and options-based signals carry lower credibility and single-day readings should not be over-interpreted. Investors may prefer to wait for turnover and breadth to normalise before drawing conclusions.",
+      "zhT": "今日數據未含期權及估值指標 聚焦成交與廣度",
+      "enT": "No Options or Valuation Metrics Today; Focus Stays on Turnover and Breadth",
+      "zhA": "今日提供的數據集中於指數點位、市場廣度、成交額及北水流向，未包含期權或估值指標，因此不宜就已引伸波幅或估值水平作結論。可觀察的是HK$22億的低成交配合一面倒廣度，反映參與度不足。後續宜待成交與北水數據改善再作判斷。",
+      "enA": "Today's data set covers index level, market breadth, turnover and southbound flows only; no options or valuation metrics were provided, so no conclusion on implied volatility or valuation is drawn. What is observable is thin HK$22B turnover combined with one-sided breadth, pointing to low participation. A clearer read requires improvement in both turnover and southbound flows.",
       "tags": {
         "zh": [
-          "估值",
           "期權",
-          "價格發現"
+          "估值",
+          "風險提示"
         ],
         "en": [
-          "Valuation",
           "Options",
-          "Price Discovery"
+          "Valuation",
+          "Risk Note"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-12-11",
       "model": "deepseek-flash",
       "conf": 68,
