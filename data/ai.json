@@ -1,61 +1,38 @@
 {
-  "score": 75,
+  "score": 65,
   "lines": {
     "zh": [
-      "恒指收報22,388.17點，單日升0.72%，指數走勢偏穩。",
-      "市場廣度為62升19平14跌，上升家數較多，短線氣氛偏正面。",
-      "今日大市成交額HK$23億，交投規模相對有限，未見明顯放量。",
-      "今日北水淨流入HK$8.8B，連續1日，短線資金面略偏支持。",
-      "期權價位牆在Put 20,000與Call 25,000，區間參考明確。",
-      "短線風險留意大市成交偏薄，且北水僅連續1日，持續性仍待觀察。"
+      "恒指收報22,347點，升0.54%，扭轉近日弱勢，惟升幅溫和。",
+      "市場廣度59升3平33跌，升跌比例約1.8比1，屬偏強但非全面。",
+      "北水淨流入88億元，連續1日，為大市提供短線承接。",
+      "大市成交僅646億元，量能未配合指數上行，動力待確認。",
+      "期權行使價牆設於Put 20,000／Call 25,000，指數現處區間中軸。",
+      "風險：成交薄弱，若北水流向逆轉，回試20,000機會上升。"
     ],
     "en": [
-      "HSI closed at 22,388.17, up 0.72% on the day; index tone stayed firm.",
-      "Breadth was 62 up / 19 flat / 14 down, with advancers clearly ahead.",
-      "Turnover was HK$23B, a relatively light trading base.",
-      "Southbound net inflow was HK$8.8B, a 1-day streak, offering mild support.",
-      "Options walls sit at Put 20,000 / Call 25,000, marking a clear range reference.",
-      "Watch thin turnover and only a 1-day southbound streak; durability needs confirmation."
+      "HSI closed at 22,347, up 0.54%, snapping recent weakness but with a modest gain.",
+      "Breadth at 59 up / 3 flat / 33 down, an advance-decline ratio near 1.8 to 1.",
+      "Southbound net inflow of HK$8.8B for a 1-day streak, offering short-term support.",
+      "Turnover was only HK$64.5B; volume did not confirm the index move.",
+      "Options walls sit at Put 20,000 / Call 25,000, leaving the index mid-range.",
+      "Risk: thin turnover means any southbound reversal raises odds of a 20,000 retest."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指偏穩上行，廣度配合",
-      "enT": "HSI Firms Up with Breadth Support",
-      "zhA": "恒指收報22,388.17點，升0.72%，走勢偏穩。市場廣度為62升19平14跌，上升家數明顯較多，短線技術面有廣度配合。",
-      "enA": "The HSI closed at 22,388.17, up 0.72%, with a firm tone. Breadth was 62 up / 19 flat / 14 down, giving short-term technicals some breadth support.",
+      "zhT": "恒指溫和反彈 量能未見配合",
+      "enT": "Modest HSI Rebound Without Volume Confirmation",
+      "zhA": "恒指收報22,347.18點，升0.54%，扭轉近日偏弱走勢。市場廣度59升33跌，升勢覆蓋面尚可，但成交僅646億元，量能明顯未配合。指數目前仍處於20,000至25,000的區間格局，方向未明。",
+      "enA": "The HSI closed at 22,347.18, up 0.54%, reversing a softer recent run. Breadth of 59 gainers against 33 decliners shows reasonable participation, but turnover of just HK$64.5B did not confirm the move. The index remains within a 20,000–25,000 range with no clear direction.",
       "tags": {
         "zh": [
           "恒指",
-          "技術面",
-          "市場廣度"
+          "技術走勢",
+          "成交額"
         ],
         "en": [
           "HSI",
           "Technicals",
-          "Breadth"
-        ]
-      },
-      "sent": "bull",
-      "date": "2026-12-14",
-      "model": "deepseek-flash",
-      "conf": 74,
-      "read": 4
-    },
-    {
-      "zhT": "北水淨流入8.8B，連續1日",
-      "enT": "Southbound Inflow at HK$8.8B, 1-Day Streak",
-      "zhA": "北水今日淨流入HK$8.8B，連續1日，資金面略見支持。惟大市成交額僅HK$23億，交投偏薄，流入持續性仍需觀察。",
-      "enA": "Southbound net inflow was HK$8.8B today, a 1-day streak, offering mild support. However, turnover was only HK$23B, so the durability of inflows still needs watching.",
-      "tags": {
-        "zh": [
-          "北水",
-          "資金流",
-          "成交額"
-        ],
-        "en": [
-          "Southbound",
-          "Flows",
           "Turnover"
         ]
       },
@@ -63,26 +40,49 @@
       "date": "2026-12-14",
       "model": "deepseek-flash",
       "conf": 74,
+      "read": 4
+    },
+    {
+      "zhT": "北水淨流入88億元 連續1日",
+      "enT": "Southbound Inflow HK$8.8B, 1-Day Streak",
+      "zhA": "南向資金今日淨流入88億元，連續1日錄得淨買入，為大市提供一定承接力。在成交偏薄環境下，北水成為主要邊際買盤。惟連續日數僅1日，持續性仍待觀察。",
+      "enA": "Southbound funds recorded a net inflow of HK$8.8B today, a 1-day buying streak that lent the market some support. With turnover thin, southbound money is the main marginal buyer. But with only one day of inflows, durability remains unproven.",
+      "tags": {
+        "zh": [
+          "北水",
+          "資金流向",
+          "南向通"
+        ],
+        "en": [
+          "Southbound",
+          "Fund Flows",
+          "Stock Connect"
+        ]
+      },
+      "sent": "bull",
+      "date": "2026-12-14",
+      "model": "deepseek-flash",
+      "conf": 74,
       "read": 3
     },
     {
-      "zhT": "期權牆定區間，留意兩端",
-      "enT": "Options Walls Define Range; Watch Both Ends",
-      "zhA": "期權行使價牆在Put 20,000與Call 25,000，上方與下方參考位清晰。若成交未見放大，指數短線或較大機會在價位牆之間運行。",
-      "enA": "Options walls sit at Put 20,000 and Call 25,000, giving clear reference levels above and below. Without a pickup in turnover, the index may be more likely to trade within these walls short term.",
+      "zhT": "期權牆2萬／2.5萬 指數居中軸",
+      "enT": "Options Walls at 20k/25k Keep Index Mid-Range",
+      "zhA": "期權行使價牆分布於Put 20,000與Call 25,000，指數現價22,347點處於兩牆中軸附近。此結構意味短線上下皆有對沖力量，突破需成交配合。以現時646億元成交衡量，區間整固機會較大。",
+      "enA": "Options open interest walls sit at the 20,000 put and 25,000 call, with the index at 22,347 near the midpoint. This structure implies hedging pressure on both sides, and a breakout would need volume. On HK$64.5B turnover, range consolidation looks more likely.",
       "tags": {
         "zh": [
           "期權",
           "行使價牆",
-          "區間"
+          "區間整固"
         ],
         "en": [
           "Options",
           "Strike Walls",
-          "Range"
+          "Range Trading"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-12-14",
       "model": "deepseek-flash",
       "conf": 76,
