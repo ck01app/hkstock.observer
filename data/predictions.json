@@ -1,20 +1,20 @@
 {
-  "asOf": "2026-12-16T09:02:36.193784",
+  "asOf": "2026-12-16T16:33:31.459272",
   "latest": {
     "date": "2026-12-16",
     "direction": 1,
     "prob": 0.5882602927097723,
     "pred_zh": "陽",
     "pred_en": "Bullish",
-    "actual_zh": null,
-    "actual_en": null,
-    "actual_direction": null,
-    "is_correct": null
+    "actual_zh": "陽",
+    "actual_en": "Bullish",
+    "actual_direction": 1,
+    "is_correct": 1
   },
   "win_rates": {
-    "7d": 0.5714285714285714,
+    "7d": 0.7142857142857143,
     "30d": 0.5333333333333333,
-    "all": 0.5792079207920792
+    "all": 0.5812807881773399
   },
   "history": [
     {
@@ -23,10 +23,10 @@
       "prob": 0.5882602927097723,
       "pred_zh": "陽",
       "pred_en": "Bullish",
-      "actual_zh": null,
-      "actual_en": null,
-      "actual_direction": null,
-      "is_correct": null
+      "actual_zh": "陽",
+      "actual_en": "Bullish",
+      "actual_direction": 1,
+      "is_correct": 1
     },
     {
       "date": "2026-12-15",
