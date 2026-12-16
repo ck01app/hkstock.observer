@@ -1,92 +1,92 @@
 {
-  "score": 25,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒指收報22,126.36點，跌0.92%，指數延續回調格局。",
-      "市場廣度轉差：25家上升、2家平盤、68家下跌，跌多升少。",
-      "大市成交額HK$165.8億，交投未見放大，入市意欲審慎。",
-      "北水淨流入HK$10.3B，連續3日淨買入，逆市提供承接。",
-      "期權行使價牆位於Put 20,000與Call 25,000，界定短期區間。",
-      "風險面：廣度疲弱配合成交偏淡，若北水轉向，20,000關成考驗。"
+      "恒指收報22,126.36點，全日升跌0.00%，走勢完全橫行。",
+      "市場廣度一面倒：上升0家、下跌0家、平盤95家，方向未明。",
+      "大市成交僅HK$13億，流動性偏低，入市意欲疲弱。",
+      "北水淨流入HK$10.3B，連續3日淨買，為主要承接力。",
+      "期權行使價牆Put 20,000／Call 25,000，上下界線清晰。",
+      "指數零方向、成交與廣度同步收縮，留意波幅收窄後突破。"
     ],
     "en": [
-      "HSI closed at 22,126.36, down 0.92%, extending its pullback.",
-      "Breadth deteriorated: 25 up, 2 flat, 68 down — decliners clearly dominate.",
-      "Turnover was HK$165.8B, with no sign of volume expansion or aggressive dip-buying.",
-      "Southbound net inflow reached HK$10.3B, a third straight session of net buying.",
-      "Options walls sit at Put 20,000 and Call 25,000, framing the near-term range.",
-      "Key risk: with breadth weak and turnover light, a southbound reversal puts 20,000 in focus."
+      "HSI closed at 22,126.36, unchanged at +0.00% — a fully flat session.",
+      "Breadth was one-sided: 0 up, 0 down, 95 flat — no directional conviction.",
+      "Market turnover was just HK$13B, thin liquidity with weak participation.",
+      "Southbound net inflow reached HK$10.3B, a third straight day of buying.",
+      "Options walls sit at Put 20,000 / Call 25,000, framing clear boundaries.",
+      "Index directionless as turnover and breadth both contract — watch for a range break."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指回調0.92%，廣度疲弱成主要拖累",
-      "enT": "HSI Down 0.92% as Weak Breadth Drags",
-      "zhA": "恒指收報22,126.36，跌0.92%，走勢偏軟。市場廣度為25升、2平、68跌，下跌家數遠多於上升，顯示跌勢具廣泛性。成交額HK$165.8億，未見放量承接，技術面短線仍以防守為主。",
-      "enA": "The HSI closed at 22,126.36, down 0.92%, with the tone leaning defensive. Breadth stood at 25 up, 2 flat and 68 down, showing the decline was broad-based rather than isolated. Turnover of HK$165.8B offered no sign of volume-backed support, keeping the technical picture cautious near term.",
+      "zhT": "恒指零升跌收官 廣度全平待變",
+      "enT": "HSI Ends Flat as Breadth Freezes",
+      "zhA": "恒指收報22,126.36點，升跌0.00%，技術上完全橫行。市場廣度顯示上升0家、下跌0家、平盤95家，缺乏方向訊號。大市成交僅HK$13億，量能收縮，指數走勢偏弱，但同時意味拋壓有限。",
+      "enA": "The HSI closed at 22,126.36, exactly flat on the day, leaving the index technically range-bound. Breadth showed 0 advancers, 0 decliners and 95 unchanged, with no directional signal. Turnover of just HK$13B points to a thin, low-conviction tape, though it also implies limited selling pressure.",
       "tags": {
         "zh": [
-          "趨勢",
-          "市場廣度",
-          "技術面"
+          "恒指",
+          "技術走勢",
+          "市場廣度"
         ],
         "en": [
-          "trend",
-          "breadth",
-          "technicals"
+          "HSI",
+          "Technicals",
+          "Breadth"
         ]
       },
-      "sent": "bear",
-      "date": "2026-12-15",
+      "sent": "neutral",
+      "date": "2026-12-16",
       "model": "deepseek-flash",
-      "conf": 70,
-      "read": 6
+      "conf": 68,
+      "read": 5
     },
     {
-      "zhT": "北水連續3日淨流入HK$10.3B，逆市提供承接",
-      "enT": "Southbound Inflow of HK$10.3B Marks Third Straight Session",
-      "zhA": "北水今日淨流入HK$10.3B，已連續3日錄得淨買入。在指數跌0.92%、市場廣度偏弱的背景下，南向資金成為少數正面訊號。惟流入能否延續，仍取决於整體成交是否配合放大。",
-      "enA": "Southbound net inflow came in at HK$10.3B, the third consecutive session of net buying. Against an index decline of 0.92% and weak breadth, mainland flows stand out as one of the few positive signals. Whether the streak persists depends on overall turnover picking up alongside it.",
+      "zhT": "北水三日連買 撐住淡靜大市",
+      "enT": "Southbound Buying Offsets a Quiet Tape",
+      "zhA": "北水淨流入HK$10.3B，連續3日淨買，在大市成交僅HK$13億的環境下，成為主要承接力量。資金面與量能面出現背馳，短線支持指數靠穩。後續需觀察北水流入是否延續，以確認支持力度。",
+      "enA": "Southbound net inflow of HK$10.3B marked a third consecutive day of buying and was the main source of support in a session with only HK$13B turnover. Flows and volume are diverging, which helps steady the index near term. Whether the inflow streak persists is the key follow-up question.",
       "tags": {
         "zh": [
           "北水",
-          "資金流",
-          "南向資金"
+          "資金流向",
+          "成交額"
         ],
         "en": [
-          "southbound",
-          "capital flows",
-          "mainland demand"
+          "Southbound",
+          "Capital Flows",
+          "Turnover"
         ]
       },
       "sent": "bull",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "model": "deepseek-flash",
-      "conf": 77,
-      "read": 3
+      "conf": 71,
+      "read": 5
     },
     {
-      "zhT": "期權行使價牆20,000/25,000，界定短線區間",
-      "enT": "Options Walls at Put 20,000 / Call 25,000 Frame Near-Term Range",
-      "zhA": "期權行使價牆集中於Put 20,000與Call 25,000，現貨22,126.36位處區間中下方。下方20,000為市場關注的支持參考，上方25,000為主要阻力區。廣度偏弱下，短線或維持區間上落格局。",
-      "enA": "Options open interest clusters at the Put 20,000 and Call 25,000 strikes, with spot at 22,126.36 sitting in the lower-middle of that band. The 20,000 put wall is the downside reference, while 25,000 marks the main upside barrier. With breadth soft, range-bound trading is the base case near term.",
+      "zhT": "期權牆界定區間 上下空間對稱",
+      "enT": "Options Walls Frame a Symmetric Range",
+      "zhA": "期權行使價牆集中於Put 20,000與Call 25,000，距恒指現貨22,126.36約-9.6%及+13.0%。下方支持與上方阻力均屬遠價區間，短線走勢受制於區間震盪。在成交低迷下，兩端倉位變化值得留意。",
+      "enA": "Options walls sit at the 20,000 put and the 25,000 call, roughly -9.6% and +13.0% from the HSI spot of 22,126.36. Both boundaries lie well away from the money, pointing to range-bound trading near term. With turnover so light, positioning shifts at either strike are worth watching.",
       "tags": {
         "zh": [
           "期權",
           "行使價牆",
-          "區間交易"
+          "估值區間"
         ],
         "en": [
-          "options",
-          "strike walls",
-          "range trading"
+          "Options",
+          "Strike Walls",
+          "Valuation Range"
         ]
       },
-      "sent": "neutral",
-      "date": "2026-12-15",
+      "sent": "caut",
+      "date": "2026-12-16",
       "model": "deepseek-flash",
       "conf": 70,
-      "read": 3
+      "read": 4
     }
   ]
 }
