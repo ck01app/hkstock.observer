@@ -11,172 +11,220 @@
   "usdhkd": 7.8343,
   "usdcnh": 6.7118,
   "gold": {
-    "v": 3699.0,
+    "v": 3701.8,
     "c": 1.7
   },
   "brent": {
-    "v": 86.28,
-    "c": 0.1
+    "v": 86.4,
+    "c": 0.3
   },
   "vix": {
     "v": 23.77,
     "c": -6.4
   },
   "dxy": {
-    "v": 106.49,
+    "v": 106.48,
     "c": -0.1
   },
-  "short": 19.0,
+  "short": 17.0,
   "sbT": 65.1,
   "sbY": 4645.0,
   "perf": {
     "HSI": {
-      "m1": -6.9,
-      "m3": -12.2,
-      "ytd": -16.9
+      "m1": -6.8,
+      "m3": -12.0,
+      "ytd": -16.8
     },
     "HSTECH": {
-      "m1": -5.6,
-      "m3": -17.9,
-      "ytd": -38.2
+      "m1": -5.5,
+      "m3": -17.8,
+      "ytd": -38.1
     },
     "HSCEI": {
-      "m1": -5.5,
-      "m3": -9.8,
-      "ytd": -18.5
+      "m1": -5.3,
+      "m3": -9.6,
+      "ytd": -18.3
     }
   },
   "sectors": [
     {
+      "zh": "中國國有企業",
+      "en": "Chinese SOEs",
+      "c": 0.71,
+      "tv": 11786701299.0,
+      "leader": {
+        "c": "00181",
+        "zh": "閩港控股",
+        "en": "FUJIAN HOLDINGS",
+        "tv": 12120.0
+      }
+    },
+    {
       "zh": "AI相關新股",
       "en": "AI-related newly listed stocks",
-      "c": 1.37,
-      "tv": 8058936092.0,
+      "c": 1.77,
+      "tv": 8491210331.0,
       "leader": {
-        "c": "01956",
-        "zh": "中科聞歌",
-        "en": "WENGE AI",
-        "tv": 105453030.0
+        "c": "00100",
+        "zh": "MINIMAX-W",
+        "en": "MINIMAX-W",
+        "tv": 3059272682.0
+      }
+    },
+    {
+      "zh": "高股息",
+      "en": "High Dividends",
+      "c": 0.76,
+      "tv": 6401308641.0,
+      "leader": {
+        "c": "01199",
+        "zh": "中遠海運港口",
+        "en": "COSCO SHIP PORT",
+        "tv": 10523874.0
       }
     },
     {
       "zh": "光學通訊",
       "en": "Optical Communications",
-      "c": 1.4,
-      "tv": 5312188864.0,
+      "c": 1.48,
+      "tv": 5489288058.0,
       "leader": {
         "c": "01729",
         "zh": "匯聚科技",
         "en": "TIME INTERCON",
-        "tv": 74159548.0
+        "tv": 76888300.0
       }
     },
     {
       "zh": "半導體",
       "en": "Semiconductors",
-      "c": 0.65,
-      "tv": 4458581608.0,
+      "c": 0.71,
+      "tv": 4654094332.0,
       "leader": {
         "c": "03625",
         "zh": "傅里葉",
         "en": "FOURSEMI",
-        "tv": 27311156.0
+        "tv": 28288032.0
+      }
+    },
+    {
+      "zh": "中國大陸銀行",
+      "en": "China Mainland Banks",
+      "c": 0.89,
+      "tv": 3432244949.0,
+      "leader": {
+        "c": "01288",
+        "zh": "農業銀行",
+        "en": "ABC",
+        "tv": 371733853.0
+      }
+    },
+    {
+      "zh": "創新藥",
+      "en": "Innovative drug",
+      "c": 0.52,
+      "tv": 3349295526.0,
+      "leader": {
+        "c": "01548",
+        "zh": "金斯瑞生物科技",
+        "en": "GENSCRIPT B-1K",
+        "tv": 696890226.0
       }
     },
     {
       "zh": "Physical AI",
       "en": "Physical AI",
-      "c": 1.74,
-      "tv": 2178687285.0,
+      "c": 1.17,
+      "tv": 2312389876.0,
       "leader": {
         "c": "02729",
         "zh": "凱樂士科技",
         "en": "GALAXIS TECH",
-        "tv": 213397051.0
+        "tv": 235150673.0
       }
     },
     {
       "zh": "近期IPO",
       "en": "Recent IPOs",
-      "c": 1.54,
-      "tv": 2146214236.0,
+      "c": 1.62,
+      "tv": 2237780260.0,
       "leader": {
-        "c": "07772",
-        "zh": "CSOP KIOXIA Daily Max (1.25x) Leveraged Product",
-        "en": "CSOP KIOXIA Daily Max (1.25x) Leveraged Product",
-        "tv": 448877.0
+        "c": "06802",
+        "zh": "歡創科技",
+        "en": "CAMSENSE",
+        "tv": 146919161.0
       }
     },
     {
       "zh": "生物科技",
       "en": "Biotechnology",
-      "c": 0.58,
-      "tv": 2045405807.0,
+      "c": 0.72,
+      "tv": 2156605653.0,
       "leader": {
         "c": "01548",
         "zh": "金斯瑞生物科技",
         "en": "GENSCRIPT B-1K",
-        "tv": 685804806.0
+        "tv": 696890226.0
       }
     },
     {
       "zh": "數據儲存概念",
       "en": "Data storage concept",
-      "c": 1.48,
-      "tv": 1867695473.0,
+      "c": 1.54,
+      "tv": 2041919222.0,
       "leader": {
         "c": "07772",
         "zh": "CSOP KIOXIA Daily Max (1.25x) Leveraged Product",
         "en": "CSOP KIOXIA Daily Max (1.25x) Leveraged Product",
-        "tv": 448877.0
+        "tv": 573767.0
       }
     },
     {
       "zh": "PCB概念",
       "en": "PCB concept",
-      "c": 1.15,
-      "tv": 1714637463.0,
+      "c": 1.07,
+      "tv": 1786312928.0,
       "leader": {
         "c": "01989",
         "zh": "廣合科技",
         "en": "DELTON",
-        "tv": 87497356.0
-      }
-    },
-    {
-      "zh": "液冷",
-      "en": "Liquid cooling",
-      "c": 0.83,
-      "tv": 1601602250.0,
-      "leader": {
-        "c": "00179",
-        "zh": "德昌電機控股",
-        "en": "JOHNSON ELEC H",
-        "tv": 37277146.0
+        "tv": 88614426.0
       }
     },
     {
       "zh": "有色金屬",
       "en": "Nonferrous Metals",
-      "c": 1.36,
-      "tv": 1575632369.0,
+      "c": 0.98,
+      "tv": 1756778226.0,
       "leader": {
         "c": "03330",
         "zh": "靈寶黃金",
         "en": "LINGBAO GOLD",
-        "tv": 165378587.0
+        "tv": 187582348.0
+      }
+    },
+    {
+      "zh": "液冷",
+      "en": "Liquid cooling",
+      "c": 0.71,
+      "tv": 1702876861.0,
+      "leader": {
+        "c": "00179",
+        "zh": "德昌電機控股",
+        "en": "JOHNSON ELEC H",
+        "tv": 42593977.0
       }
     },
     {
       "zh": "CRO",
       "en": "CRO",
-      "c": 1.0,
-      "tv": 1501888427.0,
+      "c": 1.15,
+      "tv": 1564639387.0,
       "leader": {
         "c": "01548",
         "zh": "金斯瑞生物科技",
         "en": "GENSCRIPT B-1K",
-        "tv": 685804806.0
+        "tv": 696890226.0
       }
     }
   ],
