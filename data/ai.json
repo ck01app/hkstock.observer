@@ -1,92 +1,92 @@
 {
-  "score": 45,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒指收報21,872.67點，跌0.38%，跌幅溫和但方向偏軟。",
-      "市場廣度明顯轉弱：上升32家、平盤2家、下跌61家，跌多升少。",
-      "大市成交額HK$150.4B，交投維持活躍，未見恐慌性放量。",
-      "北水淨流入HK$2.2B，連續5日淨買入，資金面續見支持。",
-      "期權行使價牆Put 20,000／Call 25,000，界定短期參考區間。",
-      "恒指處於期權區間中段，下方20,000緩衝較上方25,000為近。"
+      "恒指收報21,872.67點，全日升跌0.00%，指數走勢完全橫行。",
+      "市場廣度極端一面倒：95家平盤、零上升零下跌，反映交易近乎停頓。",
+      "大市成交額僅HK$11億，流動性顯著偏低，方向未見確立。",
+      "北水淨流入HK$2.2B，連續5日錄得淨買入，資金面相對靠穩。",
+      "期權行使價牆位於Put 20,000與Call 25,000，界定短線區間上下限。",
+      "恒指困於20,000至25,000區間內，須待成交放大方可突破。"
     ],
     "en": [
-      "HSI closed at 21,872.67, down 0.38% — a modest loss with a soft tilt.",
-      "Breadth clearly weak: 32 up, 2 flat, 61 down; decliners dominate.",
-      "Turnover HK$150.4B, still active but with no panic-style expansion.",
-      "Southbound net inflow HK$2.2B, a fifth straight session of net buying.",
-      "Options walls at Put 20,000 / Call 25,000 define the near-term reference range.",
-      "Index sits mid-range between the walls, with the 20,000 buffer nearer than 25,000."
+      "The Hang Seng Index closed at 21,872.67, unchanged at +0.00% in a fully flat session.",
+      "Breadth was extreme: 95 stocks flat, zero up and zero down, signalling trading near a standstill.",
+      "Market turnover was only HK$11B, leaving liquidity notably thin and direction unconfirmed.",
+      "Southbound net inflow reached HK$2.2B, marking a fifth straight day of net buying and a steadier funding backdrop.",
+      "The options wall sits at Put 20,000 and Call 25,000, framing the short-term range boundaries.",
+      "The index remains boxed between 20,000 and 25,000, awaiting a turnover pickup to break out."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指小幅收跌 廣度疲弱成主要拖累",
-      "enT": "HSI Slips Mildly as Weak Breadth Does the Damage",
-      "zhA": "恒指收報21,872.67點，跌0.38%，跌幅本身不大，但市場廣度顯示壓力集中在多數個股：上升32家、下跌61家，跌市比例接近三分之二。成交額HK$150.4B屬活躍水平，反映沽壓有序而非恐慌性拋售。短線看，指數方向偏軟，但未見失速跡象。",
-      "enA": "The HSI closed at 21,872.67, down 0.38% — a small headline loss, but breadth shows the pressure was broad: 32 advancers against 61 decliners. Turnover of HK$150.4B was active, suggesting orderly selling rather than capitulation. Near term the index leans soft without signs of acceleration to the downside.",
+      "zhT": "恒指零升跌橫行，成交冰封待變",
+      "enT": "Hang Seng Flatlines as Turnover Freezes",
+      "zhA": "恒指收報21,872.67點，升跌0.00%，全日僅95家平盤、零上升零下跌，市場廣度呈罕見的完全靜止狀態。大市成交額縮至HK$11億，缺乏方向性資金推動，技術上處於待變格局。短線須待成交明顯放大，方可確認突破方向。",
+      "enA": "The Hang Seng Index closed at 21,872.67, unchanged at +0.00%, with 95 stocks flat and none up or down — an unusually motionless breadth reading. Turnover shrank to HK$11B, leaving no directional catalyst in play. Technically the market is in a wait-and-see setup until volume expands to confirm a break.",
       "tags": {
         "zh": [
           "恒指",
-          "市場廣度",
-          "技術面"
+          "技術走勢",
+          "成交萎縮"
         ],
         "en": [
-          "HSI",
-          "market breadth",
-          "technicals"
+          "Hang Seng Index",
+          "Technicals",
+          "Turnover"
         ]
       },
-      "sent": "caut",
-      "date": "2026-12-17",
+      "sent": "neutral",
+      "date": "2026-12-18",
       "model": "deepseek-flash",
-      "conf": 72,
-      "read": 3
-    },
-    {
-      "zhT": "北水連續5日淨流入 資金面成短線支撐",
-      "enT": "Fifth Straight Day of Southbound Inflow Underpins the Market",
-      "zhA": "南向資金今日淨流入HK$2.2B，已連續5個交易日錄得淨買入，與恒指偏軟及廣度疲弱的走勢形成對比。在成交額HK$150.4B的背景下，北水屬穩定的邊際買盤。若連續淨流入勢頭延續，可為指數提供下方承接。",
-      "enA": "Southbound flows added a net HK$2.2B today, extending the net-buying streak to five consecutive sessions — a contrast with the soft index and weak breadth. Against HK$150.4B turnover, mainland money remains a steady marginal buyer. A sustained streak would help absorb selling pressure below the market.",
-      "tags": {
-        "zh": [
-          "北水",
-          "南向資金",
-          "資金流向"
-        ],
-        "en": [
-          "southbound",
-          "capital flows",
-          "liquidity"
-        ]
-      },
-      "sent": "bull",
-      "date": "2026-12-17",
-      "model": "deepseek-flash",
-      "conf": 75,
+      "conf": 74,
       "read": 5
     },
     {
-      "zhT": "期權雙牆20,000／25,000 界定短線區間",
-      "enT": "Options Walls at 20,000 / 25,000 Frame the Near-Term Range",
-      "zhA": "期權行使價牆分別位於Put 20,000及Call 25,000，形成上下兩個參考邊界。恒指收於21,872.67，處於區間中段，距下方Put牆較距上方Call牆為近。此結構意味短線走勢或偏向區間震盪，下方20,000為主要觀察位。",
-      "enA": "Options positioning shows walls at Put 20,000 and Call 25,000, marking the two reference boundaries. With the HSI at 21,872.67, the index sits mid-range and closer to the put wall than the call wall. That structure points to range-bound trading near term, with 20,000 the key level to watch on the downside.",
+      "zhT": "北水連續5日淨流入，資金面靠穩",
+      "enT": "Southbound Inflows Extend Five-Day Streak",
+      "zhA": "北水淨流入HK$2.2B，連續5日錄得淨買入，在本地成交低迷下成為主要邊際買盤來源。資金持續流入有助限制指數下行空間，但金額相對大市成交仍屬溫和，未見積極追價。",
+      "enA": "Southbound net inflow reached HK$2.2B, a fifth consecutive session of net buying, making mainland money the main marginal buyer amid weak local turnover. The sustained flow helps cushion downside, but the size remains modest relative to overall market volume, with no sign of aggressive chasing.",
+      "tags": {
+        "zh": [
+          "北水",
+          "資金流向",
+          "南向通"
+        ],
+        "en": [
+          "Southbound",
+          "Fund Flows",
+          "Stock Connect"
+        ]
+      },
+      "sent": "bull",
+      "date": "2026-12-18",
+      "model": "deepseek-flash",
+      "conf": 75,
+      "read": 3
+    },
+    {
+      "zhT": "期權牆20,000/25,000，估值區間待破",
+      "enT": "Options Wall at 20,000/25,000 Frames the Range",
+      "zhA": "期權行使價牆分布於Put 20,000與Call 25,000，指數現價處於兩者之間，形成短期上下限參考。低成交配合區間定價，反映市場預期維持窄幅波動，需留意突破時的波動風險。",
+      "enA": "The options wall sits with puts at 20,000 and calls at 25,000, placing the index between the two and defining near-term support and resistance references. Thin turnover alongside range-bound positioning suggests investors expect continued narrow trading, though a break would raise volatility risk.",
       "tags": {
         "zh": [
           "期權",
           "行使價牆",
-          "區間震盪"
+          "估值區間"
         ],
         "en": [
-          "options",
-          "strike walls",
-          "range trading"
+          "Options",
+          "Strike Wall",
+          "Valuation Range"
         ]
       },
-      "sent": "neutral",
-      "date": "2026-12-17",
+      "sent": "caut",
+      "date": "2026-12-18",
       "model": "deepseek-flash",
-      "conf": 70,
-      "read": 4
+      "conf": 74,
+      "read": 6
     }
   ]
 }
