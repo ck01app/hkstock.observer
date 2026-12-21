@@ -2,38 +2,38 @@
   "score": 60,
   "lines": {
     "zh": [
-      "恒指收報22,215.11點，升0.95%，重新站上22,000關口。",
-      "市場廣度49升2平44跌，升跌接近五五，指數升幅與個股表現背馳。",
-      "大市成交僅HK$611億，反彈缺乏成交配合，資金參與度偏低。",
-      "北水淨流出HK$127億，內地資金同步撤出，短線承接力受考驗。",
-      "期權行使價牆為Put 20,000／Call 22,000，現貨已升穿上方Call牆。",
-      "下方20,000有Put牆承托，22,000以上則缺乏期權對沖買盤支持。"
+      "恒指收報22,210.98點，升0.93%，但收市位已處於22,000點call牆之上，短線阻力浮現。",
+      "市場廣度為上升47家、平盤3家、下跌45家，升跌家數接近持平，升勢未算全面。",
+      "大市成交額僅HK$917億，資金參與度偏低，指數上揚欠缺成交量配合。",
+      "北水淨流出HK$12.7B，屬明顯規模，本地買盤需承接南向沽壓。",
+      "期權行使價牆Put 20,000 / Call 22,000，下方支撐距離較遠，上方22,000為主要阻力。",
+      "指數上升但北水走資、成交縮減，短線宜審慎，留意20,000點期權支撐區。"
     ],
     "en": [
-      "HSI closed at 22,215.11, up 0.95%, reclaiming the 22,000 level.",
-      "Breadth was 49 up / 2 flat / 44 down — near-even, diverging from the index gain.",
-      "Turnover was only HK$61.1B, leaving the rebound short of volume confirmation.",
-      "Southbound saw a net outflow of HK$12.7B, testing near-term dip-buying support.",
-      "Options walls sit at Put 20,000 / Call 22,000, with spot already above the call wall.",
-      "The 20,000 put wall offers downside support; above 22,000 there is little hedging bid."
+      "HSI closed at 22,210.98, up 0.93%, but the close sits above the 22,000 call wall, flagging nearby resistance.",
+      "Breadth was 47 up / 3 flat / 45 down — near-even splits suggest the rally is not broad-based.",
+      "Turnover was a thin HK$91.7B, so the index gain lacks volume confirmation.",
+      "Southbound recorded a net outflow of HK$12.7B, leaving local buyers to absorb the selling.",
+      "Options wall stands at Put 20,000 / Call 22,000, with support distant and 22,000 the key cap.",
+      "Index up while southbound exits and turnover shrinks — stay cautious and watch the 20,000 options support zone."
     ]
   },
   "reports": [
     {
-      "zhT": "指數重上22,000，惟廣度與成交未確認",
-      "enT": "Index Reclaims 22,000, But Breadth and Turnover Lack Confirmation",
-      "zhA": "恒指收報22,215.11點，升0.95%，收復22,000關口。不過市場廣度為49升2平44跌，升跌家數接近五五，指數升幅主要由部分權重股帶動。大市成交僅HK$611億，反彈欠缺成交量配合，短線走勢仍需觀察廣度能否改善。",
-      "enA": "The HSI closed at 22,215.11, up 0.95%, recovering the 22,000 level. Breadth was near-even at 49 up / 2 flat / 44 down, suggesting the gain was carried by a handful of heavyweights. With turnover at just HK$61.1B, the rebound lacks volume confirmation and needs broader participation to hold.",
+      "zhT": "恒指升0.93%惟廣度未確認",
+      "enT": "HSI Gains 0.93% but Breadth Lacks Confirmation",
+      "zhA": "恒指收報22,210.98點，升0.93%，但升跌家數為47升對45跌，反映升勢集中而非全面。大市成交僅HK$917億，指數上行缺乏成交量配合，技術上說服力有限。",
+      "enA": "The HSI closed at 22,210.98, up 0.93%, yet advancers of 47 versus 45 decliners point to a narrow rather than broad move. With turnover at only HK$91.7B, the advance lacks volume confirmation and carries limited technical conviction.",
       "tags": {
         "zh": [
-          "恒指",
-          "技術走勢",
-          "市場廣度"
+          "恒生指數",
+          "市場廣度",
+          "技術走勢"
         ],
         "en": [
           "HSI",
-          "Technicals",
-          "Market Breadth"
+          "Market Breadth",
+          "Technicals"
         ]
       },
       "sent": "neutral",
@@ -43,46 +43,46 @@
       "read": 3
     },
     {
-      "zhT": "北水淨流出HK$127億，反彈缺乏內資承接",
-      "enT": "Southbound Outflow of HK$12.7B Leaves Rebound Without Mainland Support",
-      "zhA": "今日北水淨流出HK$12.7B，與指數上升方向相反，顯示內地資金在反彈中減持。在成交僅HK$611億的背景下，外流規模相對顯著，短線承接力或受壓。若流出持續，指數上行動能恐難維持。",
-      "enA": "Southbound recorded a net outflow of HK$12.7B today, moving against the index's advance and indicating mainland selling into strength. Against turnover of only HK$61.1B, the outflow is relatively large and may weigh on near-term support. A sustained outflow would make further upside harder to sustain.",
+      "zhT": "北水淨流出HK$12.7B，資金面轉審慎",
+      "enT": "Southbound Net Outflow of HK$12.7B Signals Caution",
+      "zhA": "北水今日錄得HK$12.7B淨流出，規模明顯，與指數上升方向相反。成交額同時縮減至HK$917億，顯示南向資金取態轉趨審慎，本地買盤需承接沽壓。",
+      "enA": "Southbound flows showed a net outflow of HK$12.7B, a notable size that runs against the index's gain. Turnover simultaneously shrank to HK$91.7B, indicating a more cautious stance from mainland money while local buyers absorb the selling.",
       "tags": {
         "zh": [
           "北水",
           "資金流向",
-          "港股通"
+          "成交額"
         ],
         "en": [
           "Southbound",
-          "Fund Flows",
-          "Stock Connect"
+          "Capital Flows",
+          "Turnover"
         ]
       },
-      "sent": "caut",
+      "sent": "bear",
       "date": "2026-12-21",
       "model": "deepseek-flash",
       "conf": 68,
       "read": 5
     },
     {
-      "zhT": "現貨升穿22,000 Call牆，下方20,000 Put牆承托",
-      "enT": "Spot Pushes Above 22,000 Call Wall With 20,000 Put Wall Below",
-      "zhA": "期權行使價牆分布為Put 20,000與Call 22,000，現貨22,215.11已處於上方Call牆之上。22,000一線或由阻力轉為短線參考支持，而20,000的Put牆提供較遠的下方承托。惟現貨位於兩堵期權牆之外，區間內的對沖力量有限。",
-      "enA": "The options walls sit at Put 20,000 and Call 22,000, with spot at 22,215.11 already above the call wall. The 22,000 line may flip from resistance to a near-term reference level, while the 20,000 put wall sits well below as backstop support. Still, with spot outside both walls, hedging flows offer limited support inside the range.",
+      "zhT": "期權牆22,000成阻力，下方支撐較遠",
+      "enT": "22,000 Call Wall Caps Upside; Support Sits Far Below",
+      "zhA": "期權行使價牆為Put 20,000 / Call 22,000，指數收於22,210.98點，已處於call牆之上，向上阻力增加。下方20,000點支撐距離較遠，一旦回吐，緩衝空間有限。",
+      "enA": "The options wall sits at Put 20,000 / Call 22,000, and with the index closing at 22,210.98 it is already above the call wall, adding upside resistance. Downside support at 20,000 is distant, leaving limited cushion if the market gives back gains.",
       "tags": {
         "zh": [
           "期權",
           "行使價牆",
-          "估值区间"
+          "風險管理"
         ],
         "en": [
           "Options",
-          "Strike Walls",
-          "Valuation Range"
+          "Strike Wall",
+          "Risk Management"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-12-21",
       "model": "deepseek-flash",
       "conf": 74,
