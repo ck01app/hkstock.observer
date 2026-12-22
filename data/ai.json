@@ -1,37 +1,39 @@
 {
-  "score": 65,
+  "score": 55,
   "lines": {
     "zh": [
-      "恒生指數收報22,224.52點，微升0.04%，全日走勢偏窄。",
-      "市場廣度明顯偏強，上升65家、下跌29家，升跌比例逾2比1。",
-      "大市成交額1,457億元，交投維持中等活躍，未見放量突破。",
-      "北水淨流入14億元，僅連續1日淨買入，資金力度屬溫和。",
-      "期權行使價牆集中於22,000認購及20,000認沽，區間分明。",
-      "指數收於22,000認購牆之上，短線上方阻力值得留意。"
+      "恒指收報22,230.68點，微升0.07%，全日高位窄幅整固。",
+      "市場廣度明顯傾斜，上升62家對下跌31家，升跌比例約2比1，氣氛偏暖。",
+      "大市成交額HK$169.9B，交投維持中性，未見明顯放量突破。",
+      "北水淨流入HK$1.4B，連續1日錄得淨買入，力度屬溫和水平。",
+      "期權Call牆22,000已遭升穿，Put牆20,000距現貨約一成緩衝。",
+      "指數收復22,000關口，惟成交未配合，短線需留意回落風險。"
     ],
     "en": [
-      "HSI closed at 22,224.52, up just 0.04% in a narrow session.",
-      "Breadth was clearly positive: 65 advancers against 29 decliners, a ratio above 2:1.",
-      "Market turnover reached HK$145.7B, steady but showing no volume-driven breakout.",
-      "Southbound net inflow was HK$1.4B, a 1-day buying streak of modest scale.",
-      "Options walls sit at the 22,000 call and 20,000 put, marking a defined range.",
-      "The index settled above the 22,000 call wall, so nearby resistance warrants attention."
+      "HSI closed at 22,230.68, up 0.07%, consolidating near the day's highs.",
+      "Breadth skews positive: 62 advancers versus 31 decliners, roughly 2-to-1.",
+      "Turnover came in at HK$169.9B; participation is steady but shows no breakout volume.",
+      "Southbound net inflow reached HK$1.4B, a 1-day buying streak of modest size.",
+      "The call wall at 22,000 now sits below spot; the put wall at 20,000 is roughly 10% lower.",
+      "The index is back above the 22,000 handle, but flows lack conviction; watch pullback risk."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指微升0.04%，廣度偏強但缺乏成交配合",
-      "enT": "HSI Edges Up 0.04% with Strong Breadth but Thin Conviction",
-      "zhA": "恒指收報22,224.52點，僅升0.04%，指數層面幾乎原地踏步。不過市場廣度明顯向好，上升65家對下跌29家，反映升勢集中於中小型個股層面。大市成交1,457億元，未見明顯放量，指數短線或維持窄幅上落格局。",
-      "enA": "The HSI ended at 22,224.52, up only 0.04%, essentially flat at the index level. Breadth was clearly constructive at 65 gainers versus 29 decliners, suggesting strength was concentrated below the large caps. Turnover of HK$145.7B showed no real expansion, pointing to a continued narrow trading range near term.",
+      "zhT": "恒指微升站穩22,000，廣度勝於指數",
+      "enT": "HSI Holds 22,000 as Breadth Outshines the Index",
+      "zhA": "恒指收報22,230.68點，僅升0.07%，走勢屬高位橫行而非方向性突破。市場廣度明顯偏強，62家上升、31家下跌，升跌比例約2比1，說明板塊參與度好過指數點數所反映。不過成交額僅HK$169.9B，未見放量確認，技術上宜視為整固格局。",
+      "enA": "The HSI finished at 22,230.68, a gain of just 0.07%, so the move reads as high-level consolidation rather than a directional break. Breadth was clearly stronger than the index, with 62 advancers against 31 decliners, a ratio of about 2-to-1. Turnover of HK$169.9B did not confirm the move with volume, so the technical read stays one of consolidation.",
       "tags": {
         "zh": [
           "恒生指數",
+          "技術走勢",
           "市場廣度"
         ],
         "en": [
           "HSI",
-          "market breadth"
+          "Technicals",
+          "Breadth"
         ]
       },
       "sent": "neutral",
@@ -41,18 +43,20 @@
       "read": 3
     },
     {
-      "zhT": "北水淨流入14億元，連續1日、力度溫和",
+      "zhT": "北水淨流入HK$1.4B，連續1日但力度溫和",
       "enT": "Southbound Inflow of HK$1.4B, a Modest 1-Day Streak",
-      "zhA": "南向資金今日淨流入14億元，連續淨買入僅1日，顯示內地資金取態審慎。配合大市成交1,457億元，資金面未見明顯扭轉，屬邊際支持而非主導力量。若連續性未能延續，短線支持力度或有限。",
-      "enA": "Southbound flows recorded a HK$1.4B net inflow, extending the buying streak to just one day, which points to a cautious mainland stance. With turnover at HK$145.7B, the flow picture shows marginal support rather than a decisive shift. Without a sustained streak, near-term support may stay limited.",
+      "zhA": "北水今日淨流入HK$1.4B，為連續1日淨買入，方向偏正面但金額溫和。配合大市成交額HK$169.9B，資金面暫未見大規模加倉跡象。廣度偏強加上北水延續流入，短線資金環境屬中性偏穩。",
+      "enA": "Southbound flows recorded a net inflow of HK$1.4B today, a 1-day buying streak that is positive in direction but modest in size. Against turnover of HK$169.9B, there is no sign of large-scale positioning yet. With breadth skewed higher and southbound buying continuing, the near-term funding backdrop is neutral-to-steady.",
       "tags": {
         "zh": [
           "北水",
-          "資金流向"
+          "資金流向",
+          "成交額"
         ],
         "en": [
-          "southbound",
-          "capital flows"
+          "Southbound",
+          "Fund Flows",
+          "Turnover"
         ]
       },
       "sent": "neutral",
@@ -62,10 +66,10 @@
       "read": 4
     },
     {
-      "zhT": "期權牆22,000認購／20,000認沽，區間走勢格局",
-      "enT": "Options Walls at 22,000 Calls / 20,000 Puts Frame a Range",
-      "zhA": "期權行使價牆集中於22,000認購與20,000認沽，指數現價22,224.52已處於認購牆之上。上方22,000附近或形成阻力參考，下方20,000認沽牆距離較遠，構成較低一線的支持區。整體指向區間反覆、上行受限的風險回報結構。",
-      "enA": "Options positioning clusters at the 22,000 call and 20,000 put, with spot at 22,224.52 already above the call wall. The 22,000 area may act as an overhead reference, while the 20,000 put wall sits further away as a lower-tier support zone. The setup implies range-bound trading with capped upside risk-reward.",
+      "zhT": "Call牆22,000被升穿，Put牆20,000成下方緩衝",
+      "enT": "Call Wall at 22,000 Breached, Put Wall at 20,000 Below as Cushion",
+      "zhA": "期權行使價牆顯示Call集中在22,000，而現貨22,230.68已處於其上，該水平由阻力轉為短線參考支持。Put牆位於20,000，距現貨約一成，屬較遠的下方緩衝。整體期權布局反映市場對上行延續有一定定價，但保護集中在更低水平。",
+      "enA": "The options strike map shows the call wall at 22,000, with spot at 22,230.68 already above it, so that level flips from resistance to a near-term reference support. The put wall sits at 20,000, roughly 10% below spot, acting as a more distant downside cushion. The overall positioning prices in some upside continuation, while protection is concentrated much lower.",
       "tags": {
         "zh": [
           "期權",
@@ -73,12 +77,12 @@
           "風險管理"
         ],
         "en": [
-          "options",
-          "options wall",
-          "risk management"
+          "Options",
+          "Strike Walls",
+          "Risk"
         ]
       },
-      "sent": "caut",
+      "sent": "bull",
       "date": "2026-12-22",
       "model": "deepseek-flash",
       "conf": 74,
