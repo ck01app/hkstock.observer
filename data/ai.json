@@ -2,38 +2,38 @@
   "score": 85,
   "lines": {
     "zh": [
-      "恒生指數收報22,707.79點，單日升2.15%，全面反彈。",
-      "市場廣度一面倒：87家上升、1家平盤、7家下跌。",
-      "大市成交額HK$102.6B，升市下成交維持千億水平。",
-      "北水淨流出HK$1.4B，本地升勢未獲南向資金配合。",
-      "期權行使價牆：Put 20,000 / Call 22,600，上方阻力貼近現貨。",
-      "風險：指數收於22,600 Call牆之上，短線需防獲利回吐。"
+      "恒指收報22,663.30點，升1.95%，全日維持強勢。",
+      "市場廣度一面倒，84家上升、1家平盤、僅10家下跌。",
+      "大市成交額HK$117.3億，升市下成交未見顯著放大。",
+      "北水今日淨流出HK$1.4B，與指數升勢呈背馳。",
+      "期權Call牆在22,600，恒指收市已略高於該水平。",
+      "Put牆遠在20,000，下方潛在支持距現價逾2,600點。"
     ],
     "en": [
-      "HSI closed at 22,707.79, up 2.15% in a broad rally.",
-      "Breadth lopsided: 87 advancers, 1 flat, 7 decliners.",
-      "Turnover reached HK$102.6B on the upsession.",
-      "Southbound net outflow of HK$1.4B did not support the rally.",
-      "Options walls: Put at 20,000 / Call at 22,600, with resistance near spot.",
-      "Risk: index closed above the 22,600 Call wall, leaving room for profit-taking."
+      "HSI closed at 22,663.30, up 1.95% on the day.",
+      "Breadth was lopsided: 84 advancers, 1 flat, only 10 decliners.",
+      "Turnover reached HK$117.3B, with no clear volume expansion on the rally.",
+      "Southbound flows saw a net outflow of HK$1.4B, diverging from the index gain.",
+      "The options call wall sits at 22,600, just below the closing level.",
+      "The put wall is far away at 20,000, over 2,600 points below spot."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指升2.15% 廣度全面轉強",
-      "enT": "HSI Gains 2.15% as Breadth Turns Broadly Positive",
-      "zhA": "恒生指數收報22,707.79點，單日上升2.15%，走勢明顯轉強。市場廣度極度集中於買方，87家上升對7家下跌、1家平盤，反映升勢具備廣泛參與度。成交額HK$102.6B，配合反彈但未見極端放量。",
-      "enA": "The Hang Seng Index closed at 22,707.79, up 2.15% on the day, marking a clear technical recovery. Breadth was heavily skewed to the upside with 87 advancers against 7 decliners and 1 flat, indicating broad participation. Turnover of HK$102.6B accompanied the move.",
+      "zhT": "恒指升1.95%，收市站上22,600期權Call牆",
+      "enT": "HSI Rises 1.95%, Closes Above the 22,600 Call Wall",
+      "zhA": "恒指收報22,663.30點，單日升1.95%，收市水平略高於22,600的期權Call牆。市場廣度極度集中於買方，84家上升對10家下跌，顯示升勢並非由少數權重股獨力支撐。惟成交額僅HK$117.3億，升市未見明顯放量，短線需觀察能否站穩Call牆之上。",
+      "enA": "The HSI closed at 22,663.30, gaining 1.95% and finishing just above the 22,600 options call wall. Breadth was heavily one-sided at 84 advancers versus 10 decliners, suggesting the move was not carried by a handful of index heavyweights. Turnover of HK$117.3B showed no clear volume expansion, so follow-through above the call wall is the near-term test.",
       "tags": {
         "zh": [
           "恒生指數",
-          "市場廣度",
-          "技術走勢"
+          "技術走勢",
+          "市場廣度"
         ],
         "en": [
-          "Hang Seng Index",
-          "Market Breadth",
-          "Technicals"
+          "HSI",
+          "Technicals",
+          "Breadth"
         ]
       },
       "sent": "bull",
@@ -43,33 +43,33 @@
       "read": 3
     },
     {
-      "zhT": "北水淨流出HK$1.4B 未配合本地升勢",
-      "enT": "Southbound Outflow of HK$1.4B Diverges from Local Rally",
-      "zhA": "北水今日淨流出HK$1.4B，與本地指數2.15%的升幅形成反差，顯示反彈主要由本地或非南向資金帶動。資金流向與價格走勢背馳，需留意升勢的可持續性。",
-      "enA": "Southbound flows recorded a net outflow of HK$1.4B, diverging from the index's 2.15% gain and suggesting the rebound was driven by non-southbound capital. The price-flow divergence warrants monitoring for sustainability.",
+      "zhT": "北水淨流出HK$1.4B，與指數升勢背馳",
+      "enT": "Southbound Net Outflow of HK$1.4B Diverges from Index Rally",
+      "zhA": "今日北水錄得HK$1.4B淨流出，與恒指1.95%的升幅方向相反。本地市場廣度強勁，但南向資金並未同步加倉，資金面與價格面出現分歧。在成交額僅HK$117.3億的背景下，升勢的持續性需視乎後續資金流向。",
+      "enA": "Southbound flows recorded a net outflow of HK$1.4B today, moving against the HSI's 1.95% gain. Local breadth was strong, yet southbound money did not add exposure in tandem, leaving a gap between flows and price action. With turnover at only HK$117.3B, the durability of the rally depends on whether flows turn supportive.",
       "tags": {
         "zh": [
           "北水",
           "資金流向",
-          "南向通"
+          "成交額"
         ],
         "en": [
           "Southbound",
-          "Capital Flows",
-          "Stock Connect"
+          "Fund Flows",
+          "Turnover"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-12-23",
       "model": "deepseek-flash",
       "conf": 67,
       "read": 3
     },
     {
-      "zhT": "期權Call牆22,600 指數收於其上",
-      "enT": "Call Wall at 22,600 Sits Just Below the Close",
-      "zhA": "期權行使價牆顯示Call集中於22,600、Put集中於20,000，指數收報22,707.79，已企於Call牆之上。上方阻力貼近現貨，短線或出現區間震盪與獲利回吐；下方20,000 Put牆距離較遠。",
-      "enA": "Options positioning shows the Call wall at 22,600 and the Put wall at 20,000, while the index closed at 22,707.79, just above the Call strike. With overhead resistance close to spot, near-term consolidation or profit-taking is possible, while the 20,000 Put wall remains far below.",
+      "zhT": "期權布局：22,600 Call牆近在咫尺，20,000 Put牆遠離現貨",
+      "enT": "Options Positioning: 22,600 Call Wall Nearby, 20,000 Put Wall Far Below",
+      "zhA": "期權行使價牆顯示Call集中於22,600，與恒指收市22,663.30點幾乎重疊；Put牆則遠在20,000。上方阻力近、下方支持遠，意味短線走勢對22,600的爭奪較為敏感。若指數未能守住該水平，回吐空間或較預期為大。",
+      "enA": "Options walls show calls clustered at 22,600, almost overlapping the HSI close of 22,663.30, while the put wall sits far below at 20,000. With resistance close and support distant, near-term price action is sensitive to the battle around 22,600. A failure to hold that level could open more room for a pullback than expected.",
       "tags": {
         "zh": [
           "期權",
@@ -82,7 +82,7 @@
           "Valuation & Risk"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-12-23",
       "model": "deepseek-flash",
       "conf": 70,
