@@ -1,89 +1,89 @@
 {
-  "score": 85,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒指收報22,593.49點，升1.63%，全日維持強勢。",
-      "市場廣度一面倒，79家上升、平盤3家、下跌13家。",
-      "大市成交額HK$182.6B，升市配合成交但未見過熱。",
-      "北水淨流出HK$1.9B，與本地升勢呈明顯背馳。",
-      "期權行使價牆Put 20,000／Call 22,600，阻力貼近現價。",
-      "指數距22,600 Call牆僅一步，短線須防衝高回吐。"
+      "恒生指數收報22,593.49點，升跌0.00%，全日走勢完全橫行，缺乏方向。",
+      "市場廣度極端：上升0家、下跌0家、95家平盤，反映全面觀望氣氛。",
+      "大市成交僅HK$1億，流動性顯著收縮，短線價格發現功能受限。",
+      "北水今日淨流出HK$1.9B，內地資金取態偏審慎，對大市支撐減弱。",
+      "期權行使價牆為Put 20,000、Call 25,000，下方防守區距現價較上方阻力略遠。",
+      "恒指距20,000 Put牆約2,593點，距25,000 Call牆約2,407點，上下空間大致對稱。"
     ],
     "en": [
-      "HSI closed at 22,593.49, up 1.63%, holding gains through the session.",
-      "Breadth was lopsided: 79 advancers, 3 flat, 13 decliners.",
-      "Turnover reached HK$182.6B, supporting the rally without signs of overheating.",
-      "Southbound saw a net outflow of HK$1.9B, diverging from the local rally.",
-      "Options wall sits at Put 20,000 / Call 22,600, with resistance close to spot.",
-      "Index is one step from the 22,600 call wall; watch for profit-taking spikes."
+      "HSI closed at 22,593.49, unchanged at +0.00%, a completely flat session with no direction.",
+      "Breadth is extreme: 0 advancers, 0 decliners, 95 unchanged, pointing to across-the-board hesitation.",
+      "Turnover was only HK$1B, liquidity clearly compressed and limiting short-term price discovery.",
+      "Southbound flows saw a net outflow of HK$1.9B, mainland positioning cautious and support for Hong Kong equities softening.",
+      "Options walls sit at Put 20,000 and Call 25,000, with the lower defence zone slightly further from spot than the upside cap.",
+      "Current level is about 2,593 points above the 20,000 put wall and 2,407 points below the 25,000 call wall, roughly symmetric."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指升1.63% 逼近22,600阻力",
-      "enT": "HSI Jumps 1.63%, Nearing 22,600 Resistance",
-      "zhA": "恒指收報22,593.49點，升1.63%，市場廣度極為強勢，79家上升僅13家下跌。成交額HK$182.6B，量價配合反映資金參與度提升。指數現價已貼近22,600期權Call牆，短線上望空間受限，須留意衝高後回吐。",
-      "enA": "The HSI closed at 22,593.49, up 1.63%, with breadth strongly positive at 79 advancers versus 13 decliners. Turnover of HK$182.6B points to healthier participation alongside the gain. With spot now just below the 22,600 call wall, near-term upside looks capped and pullback risk after spikes is elevated.",
+      "zhT": "恒指零升跌收官 橫行走勢未見突破訊號",
+      "enT": "HSI ends flat; sideways range yields no breakout signal",
+      "zhA": "恒指收報22,593.49點，升跌0.00%，全日無方向性。市場廣度顯示0家上升、0家下跌、95家平盤，反映參與者全面觀望。在缺乏方向及成交配合下，技術面暫未出現突破訊號。",
+      "enA": "The HSI closed at 22,593.49, unchanged at +0.00%, with no directional bias during the session. Breadth showed 0 advancers, 0 decliners and 95 unchanged, indicating broad hesitation among participants. With neither direction nor turnover support, technicals show no breakout signal for now.",
       "tags": {
         "zh": [
           "恒生指數",
-          "技術走勢",
-          "市場廣度"
+          "橫行走勢",
+          "技術面"
         ],
         "en": [
           "HSI",
-          "Technicals",
-          "Breadth"
+          "sideways",
+          "technicals"
         ]
       },
-      "sent": "bull",
-      "date": "2026-12-23",
+      "sent": "neutral",
+      "date": "2026-12-24",
       "model": "deepseek-flash",
-      "conf": 76,
-      "read": 3
+      "conf": 80,
+      "read": 4
     },
     {
-      "zhT": "北水淨流出HK$1.9B 與升市背馳",
-      "enT": "Southbound Outflow of HK$1.9B Diverges from Rally",
-      "zhA": "指數上升1.63%之際，北水錄得HK$1.9B淨流出，方向與本地升市相反。內地資金趁高減持跡象值得關注，若流出持續，升勢的資金基礎或轉弱。本地成交雖達HK$182.6B，但需觀察南向資金是否回補。",
-      "enA": "Southbound flows recorded a HK$1.9B net outflow even as the index rose 1.63%, moving against the local rally. The divergence suggests mainland funds may be trimming into strength, which could weaken the funding base if sustained. Local turnover of HK$182.6B is supportive, but a southbound reversal would need monitoring.",
+      "zhT": "北水淨流出HK$1.9B 成交萎縮添壓",
+      "enT": "Southbound net outflow of HK$1.9B adds pressure as turnover shrinks",
+      "zhA": "北水今日淨流出HK$1.9B，內地資金取態偏審慎。同時大市成交額僅HK$1億，流動性明顯收縮。資金面流出疊加成交低迷，短線對指數支撐構成壓力。",
+      "enA": "Southbound flows recorded a net outflow of HK$1.9B today, reflecting cautious mainland positioning. Market turnover was just HK$1B, showing notably compressed liquidity. Outflows combined with thin trading add near-term pressure on index support.",
       "tags": {
         "zh": [
           "北水",
           "資金流向",
-          "南向通"
+          "流動性"
         ],
         "en": [
           "Southbound",
-          "Fund Flows",
-          "Stock Connect"
+          "fund flows",
+          "liquidity"
         ]
       },
       "sent": "caut",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "model": "deepseek-flash",
       "conf": 67,
-      "read": 3
+      "read": 4
     },
     {
-      "zhT": "期權牆Call 22,600 上方阻力浮現",
-      "enT": "Options Wall: Call 22,600 Caps Upside",
-      "zhA": "期權行使價牆位於Put 20,000／Call 22,600，下方支持遠、上方阻力近。恒指收報22,593.49點，幾乎觸及Call牆，短線容易出現區間上沿受壓。Put牆遠離現價，反映市場對深度下行的對沖需求較低，但亦意味保護有限。",
-      "enA": "The options wall stands at Put 20,000 / Call 22,600, with support far below and resistance close to spot. At 22,593.49 the HSI is essentially at the call wall, a level where range-top pressure often builds. The distant put wall implies limited hedging demand for deep downside, though it also leaves thinner protection.",
+      "zhT": "期權牆20,000/25,000 上下空間大致對稱",
+      "enT": "Options walls at 20,000/25,000 frame a broadly symmetric range",
+      "zhA": "期權行使價牆為Put 20,000與Call 25,000，距現價分別約2,593點及2,407點。上下空間接近對稱，市場或預期指數於此區間內反覆。",
+      "enA": "Options walls stand at Put 20,000 and Call 25,000, roughly 2,593 points and 2,407 points from spot respectively. Upside and downside room are broadly symmetric, suggesting the market expects the index to chop within this range.",
       "tags": {
         "zh": [
           "期權",
           "行使價牆",
-          "阻力位"
+          "區間震盪"
         ],
         "en": [
-          "Options",
-          "Strike Wall",
-          "Resistance"
+          "options",
+          "strike walls",
+          "range-bound"
         ]
       },
       "sent": "neutral",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "model": "deepseek-flash",
       "conf": 70,
       "read": 4
