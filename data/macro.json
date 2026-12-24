@@ -11,65 +11,161 @@
   "usdhkd": 7.8371,
   "usdcnh": 6.703,
   "gold": {
-    "v": 3629.0,
-    "c": 0.3
+    "v": 3641.1,
+    "c": 0.6
   },
   "brent": {
-    "v": 88.5,
-    "c": -2.4
+    "v": 88.31,
+    "c": -2.6
   },
   "vix": {
     "v": 15.68,
     "c": -9.6
   },
   "dxy": {
-    "v": 106.32,
-    "c": 0.2
+    "v": 106.18,
+    "c": 0.1
   },
   "short": 17.0,
   "sbT": -19.2,
   "sbY": 4521.1,
   "perf": {
     "HSI": {
-      "m1": 1.3,
-      "m3": -10.1,
-      "ytd": -14.5
+      "m1": 1.7,
+      "m3": -9.8,
+      "ytd": -14.2
     },
     "HSTECH": {
-      "m1": 3.2,
-      "m3": -19.1,
-      "ytd": -37.6
+      "m1": 4.3,
+      "m3": -18.2,
+      "ytd": -36.9
     },
     "HSCEI": {
-      "m1": 2.9,
-      "m3": -8.1,
-      "ytd": -16.4
+      "m1": 3.5,
+      "m3": -7.5,
+      "ytd": -15.9
     }
   },
   "sectors": [
     {
-      "zh": "資訊科技",
-      "en": "Info Tech",
-      "w": 25,
-      "c": 1.8
+      "zh": "AI相關新股",
+      "en": "AI-related newly listed stocks",
+      "c": 2.23,
+      "tv": 7175675201.0,
+      "leader": {
+        "c": "00068",
+        "zh": "MANYCORE TECH",
+        "en": "MANYCORE TECH",
+        "tv": 192075792.0
+      }
     },
     {
-      "zh": "金融業",
-      "en": "Financials",
-      "w": 28,
-      "c": -0.4
+      "zh": "手機產業鏈",
+      "en": "Mobile phone industrial chain",
+      "c": 1.67,
+      "tv": 2446968644.0,
+      "leader": {
+        "c": "02018",
+        "zh": "瑞聲科技",
+        "en": "AAC TECH",
+        "tv": 56519486.0
+      }
     },
     {
-      "zh": "能源",
-      "en": "Energy",
-      "w": 6,
-      "c": 0.6
+      "zh": "Physical AI",
+      "en": "Physical AI",
+      "c": 3.35,
+      "tv": 2417146073.0,
+      "leader": {
+        "c": "02729",
+        "zh": "凱樂士科技",
+        "en": "GALAXIS TECH",
+        "tv": 346915763.0
+      }
     },
     {
-      "zh": "地產建築",
-      "en": "Properties",
-      "w": 8,
-      "c": -0.8
+      "zh": "半導體",
+      "en": "Semiconductors",
+      "c": 0.85,
+      "tv": 2342516296.0,
+      "leader": {
+        "c": "00977",
+        "zh": "KUXIN",
+        "en": "KUXIN",
+        "tv": 8892040.0
+      }
+    },
+    {
+      "zh": "生物科技",
+      "en": "Biotechnology",
+      "c": 1.03,
+      "tv": 1673880534.0,
+      "leader": {
+        "c": "02269",
+        "zh": "藥明生物",
+        "en": "WUXI BIO",
+        "tv": 526680695.0
+      }
+    },
+    {
+      "zh": "光學通訊",
+      "en": "Optical Communications",
+      "c": 1.65,
+      "tv": 1485378872.0,
+      "leader": {
+        "c": "06613",
+        "zh": "藍思科技",
+        "en": "LENS",
+        "tv": 47004343.0
+      }
+    },
+    {
+      "zh": "CRO",
+      "en": "CRO",
+      "c": 1.82,
+      "tv": 1397311520.0,
+      "leader": {
+        "c": "06127",
+        "zh": "昭衍新藥",
+        "en": "JOINN",
+        "tv": 92199362.0
+      }
+    },
+    {
+      "zh": "昨日升幅榜",
+      "en": "Top Gainers Yesterday",
+      "c": 2.87,
+      "tv": 1236227349.0,
+      "leader": {
+        "c": "03707",
+        "zh": "SSI NEWMATERIAL",
+        "en": "SSI NEWMATERIAL",
+        "tv": 875110.0
+      }
+    },
+    {
+      "zh": "電動車",
+      "en": "Electric Vehicles",
+      "c": 0.9,
+      "tv": 1148345405.0,
+      "leader": {
+        "c": "00175",
+        "zh": "吉利汽車",
+        "en": "GEELY AUTO",
+        "tv": 175282480.0
+      }
+    },
+    {
+      "zh": "汽車",
+      "en": "Automobile",
+      "c": 0.88,
+      "tv": 1144482653.0,
+      "leader": {
+        "c": "00175",
+        "zh": "吉利汽車",
+        "en": "GEELY AUTO",
+        "tv": 175282480.0
+      }
     }
   ],
   "us3": {
