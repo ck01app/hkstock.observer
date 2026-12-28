@@ -1,39 +1,39 @@
 {
-  "score": 15,
+  "score": 25,
   "lines": {
     "zh": [
-      "恒指收報 22,351.75 點，跌 1.52%，全日走勢偏弱。",
-      "市場廣度全面轉差，19 家上升、76 家下跌，無平盤。",
-      "大市成交 HK$137.4B，跌市下交投未見明顯放大。",
-      "北水淨流入僅 HK$0.7B，連續 1 日淨買入，力度偏溫和。",
-      "期權行使價牆 Put 20,000 / Call 25,000，下方保護需求較重。",
-      "短線風險偏下行，留意 20,000 點心理關口能否守穩。"
+      "恒指收報22,383.55點，跌1.38%，全日走勢偏弱。",
+      "市場廣度明顯轉差，19家上升、71家下跌，跌勢全面。",
+      "大市成交1,577億港元，量能未見放大，屬有序沽售。",
+      "北水淨流入僅7億港元，連續1日，支持力度有限。",
+      "期權行使價牆Put 20,000／Call 25,000，下方緩衝較厚。",
+      "短線宜守22,000點，反彈仍需成交配合。"
     ],
     "en": [
-      "HSI closed at 22,351.75, down 1.52% in a weak session.",
-      "Breadth deteriorated sharply: 19 advancers vs 76 decliners, no flat stocks.",
-      "Turnover reached HK$137.4B, with no clear volume expansion on the decline.",
-      "Southbound net inflow was just HK$0.7B, a 1-day buying streak of mild size.",
-      "Options wall sits at Put 20,000 / Call 25,000, with heavier downside protection demand.",
-      "Near-term risk skews lower; watch whether the 20,000 psychological level holds."
+      "HSI closed at 22,383.55, down 1.38% in a soft session.",
+      "Breadth deteriorated sharply: 19 up versus 71 down.",
+      "Turnover was HK$157.7B, with no volume expansion on the decline.",
+      "Southbound net inflow was just HK$0.7B, a 1-day streak, offering limited support.",
+      "Options wall sits at Put 20,000 / Call 25,000, leaving thicker downside cushion.",
+      "Watch 22,000 as near-term support; a rebound needs volume confirmation."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指跌1.52% 市場廣度全面轉弱",
-      "enT": "HSI Drops 1.52% as Market Breadth Broadly Weakens",
-      "zhA": "恒指收報 22,351.75 點，單日跌 1.52%。市場廣度明顯惡化，19 家上升對 76 家下跌，無平盤，屬全面性回調而非個別板塊拖累。短線技術面轉弱，需觀察 20,000 點關口能否提供支持。",
-      "enA": "The HSI closed at 22,351.75, down 1.52% on the day. Breadth deteriorated markedly, with 19 advancers against 76 decliners and no flat stocks, pointing to a broad-based pullback rather than sector-specific drag. The short-term technical picture has weakened, with the 20,000 level the key support to watch.",
+      "zhT": "恒指跌1.38%，廣度疲弱考驗22,000支持",
+      "enT": "HSI Drops 1.38% as Weak Breadth Tests 22,000 Support",
+      "zhA": "恒指收報22,383.55點，跌1.38%，跌勢遍及大市。上升19家、下跌71家，反映板塊普遍受壓，屬全面性回調而非個別權重拖累。成交1,577億港元，量能未見放大，短線焦點在22,000點能否守穩。",
+      "enA": "The HSI closed at 22,383.55, down 1.38%, with declines spread across the board. With 19 advancers against 71 decliners, the pullback was broad rather than driven by a few heavyweights. Turnover of HK$157.7B showed no volume expansion, keeping 22,000 as the near-term support to watch.",
       "tags": {
         "zh": [
-          "恒生指數",
-          "市場廣度",
-          "技術走勢"
+          "恒指",
+          "技術走勢",
+          "市場廣度"
         ],
         "en": [
           "HSI",
-          "Market Breadth",
-          "Technicals"
+          "Technicals",
+          "Breadth"
         ]
       },
       "sent": "bear",
@@ -43,46 +43,46 @@
       "read": 4
     },
     {
-      "zhT": "北水淨流入僅0.7B 連續1日買入",
-      "enT": "Southbound Inflow Just HK$0.7B, a 1-Day Buying Streak",
-      "zhA": "北水今日淨流入 HK$0.7B，連續 1 日錄得淨買入，規模相對大市成交偏小。在恒指跌 1.52%、76 家下跌的環境下，南向資金未見大舉承接。資金面暫屬溫和支撐，未形成明顯方向性動能。",
-      "enA": "Southbound net inflow was HK$0.7B, a 1-day net buying streak that is small relative to total turnover. With the HSI down 1.52% and 76 stocks declining, southbound flows showed no aggressive dip-buying. The funding backdrop offers only mild support and no clear directional momentum.",
+      "zhT": "北水淨流入僅7億港元，連續1日力度有限",
+      "enT": "Southbound Inflow Just HK$0.7B, Limited Support",
+      "zhA": "南向資金今日淨流入7億港元，僅連續1日。相對1,577億港元的成交額，北水佔比偏低，難以為跌市提供明顯承接。資金面屬中性偏審慎，需觀察流入是否持續。",
+      "enA": "Southbound net inflow was HK$0.7B today, marking a 1-day streak. Against turnover of HK$157.7B, the scale is modest and offers little cushion for a falling market. The flow picture is neutral-to-cautious pending a sustained streak.",
       "tags": {
         "zh": [
           "北水",
-          "南向資金",
-          "資金流向"
+          "資金流",
+          "南向通"
         ],
         "en": [
           "Southbound",
-          "Capital Flows",
-          "Net Inflow"
+          "Fund Flows",
+          "Stock Connect"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2026-12-28",
       "model": "deepseek-flash",
       "conf": 75,
       "read": 4
     },
     {
-      "zhT": "期權行使價牆 20,000／25,000 區間震盪",
-      "enT": "Options Wall at 20,000/25,000 Points to Range Trading",
-      "zhA": "期權行使價牆位於 Put 20,000 與 Call 25,000，兩端距現貨 22,351.75 點均有明顯緩衝。盤面顯示下方保護需求較重，上方 25,000 為主要阻力參考。在跌市與成交未放大下，短線或以區間震盪為主。",
-      "enA": "The options wall sits at Put 20,000 and Call 25,000, with meaningful cushion on both sides of the 22,351.75 spot level. Positioning suggests heavier downside protection demand, with 25,000 as the main upside reference. With breadth weak and turnover unexpanded, range trading looks the more likely near-term path.",
+      "zhT": "期權牆Put 20,000／Call 25,000，下行緩衝較厚",
+      "enT": "Options Wall at Put 20,000 / Call 25,000; Downside Cushion Thicker",
+      "zhA": "期權行使價牆位於Put 20,000與Call 25,000，現價22,383.55點大致處於區間中軸偏下。較厚的下方認沽緩衝有助降低急跌風險，但上方25,000的阻力仍遠。整體估值區間震盪格局未變。",
+      "enA": "The options wall sits at Put 20,000 and Call 25,000, leaving the index at 22,383.55 in the lower half of the range. Heavy put positioning at 20,000 adds a downside cushion, while 25,000 remains the distant cap. The valuation picture stays range-bound.",
       "tags": {
         "zh": [
           "期權",
-          "行使價牆",
-          "區間震盪"
+          "估值",
+          "行使價牆"
         ],
         "en": [
           "Options",
-          "Strike Wall",
-          "Range Trading"
+          "Valuation",
+          "Strike Wall"
         ]
       },
-      "sent": "caut",
+      "sent": "neutral",
       "date": "2026-12-28",
       "model": "deepseek-flash",
       "conf": 70,
