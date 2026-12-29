@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-12-28T16:33:10.389014",
+  "asOf": "2026-12-29T09:02:08.047631",
   "latest": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "direction": 0,
     "prob": 0.5,
     "pred_zh": "震盪",
     "pred_en": "Neutral",
-    "actual_zh": "陰",
-    "actual_en": "Bearish",
-    "actual_direction": -1,
+    "actual_zh": null,
+    "actual_en": null,
+    "actual_direction": null,
     "is_correct": null
   },
   "win_rates": {
@@ -17,6 +17,17 @@
     "all": 0.5817307692307693
   },
   "history": [
+    {
+      "date": "2026-12-29",
+      "direction": 0,
+      "prob": 0.5,
+      "pred_zh": "震盪",
+      "pred_en": "Neutral",
+      "actual_zh": null,
+      "actual_en": null,
+      "actual_direction": null,
+      "is_correct": null
+    },
     {
       "date": "2026-12-28",
       "direction": 0,
@@ -29,25 +40,14 @@
       "is_correct": null
     },
     {
-      "date": "2026-12-25",
-      "direction": 0,
-      "prob": 0.5,
-      "pred_zh": "震盪",
-      "pred_en": "Neutral",
-      "actual_zh": null,
-      "actual_en": null,
-      "actual_direction": null,
-      "is_correct": null
-    },
-    {
       "date": "2026-12-24",
       "direction": 0,
       "prob": 0.5,
       "pred_zh": "震盪",
       "pred_en": "Neutral",
-      "actual_zh": null,
-      "actual_en": null,
-      "actual_direction": null,
+      "actual_zh": "陽",
+      "actual_en": "Bullish",
+      "actual_direction": 1,
       "is_correct": null
     },
     {
