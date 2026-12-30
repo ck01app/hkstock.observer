@@ -1,0 +1,1435 @@
+{
+  "stocks": [
+    {
+      "code": "02333",
+      "name": "GWMOTOR",
+      "price": 5.97,
+      "yield": 0.07,
+      "pe": 8.66,
+      "market_cap": 51072071369.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "06818",
+      "name": "CEB BANK",
+      "price": 3.01,
+      "yield": 0.07,
+      "pe": 5.08,
+      "market_cap": 177847508694.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "00941",
+      "name": "CHINA MOBILE",
+      "price": 80.6,
+      "yield": 0.07,
+      "pe": 11.74,
+      "market_cap": 1749642112228.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "03998",
+      "name": "BOSIDENG",
+      "price": 4.78,
+      "yield": 0.07,
+      "pe": 11.94,
+      "market_cap": 56295843629.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "03311",
+      "name": "CHINA STATE CON",
+      "price": 9.9,
+      "yield": 0.06,
+      "pe": 5.93,
+      "market_cap": 52293945013.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "06806",
+      "name": "SWHY",
+      "price": 2.08,
+      "yield": 0.06,
+      "pe": 5.16,
+      "market_cap": 51957884962.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "06690",
+      "name": "HAIER SMARTHOME",
+      "price": 22.42,
+      "yield": 0.06,
+      "pe": 10.41,
+      "market_cap": 208436681037.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "03958",
+      "name": "DFZQ",
+      "price": 4.82,
+      "yield": 0.06,
+      "pe": 7.56,
+      "market_cap": 51931099255.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "01919",
+      "name": "COSCO SHIP HOLD",
+      "price": 19.37,
+      "yield": 0.06,
+      "pe": 7.35,
+      "market_cap": 294778949187.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "02318",
+      "name": "PING AN",
+      "price": 52.6,
+      "yield": 0.06,
+      "pe": 8.3,
+      "market_cap": 952461968937.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "00788",
+      "name": "CHINA TOWER",
+      "price": 8.98,
+      "yield": 0.06,
+      "pe": 9.88,
+      "market_cap": 158143611211.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "00293",
+      "name": "CATHAY PAC AIR",
+      "price": 14.94,
+      "yield": 0.06,
+      "pe": 6.77,
+      "market_cap": 90852052888.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "00883",
+      "name": "CNOOC",
+      "price": 22.44,
+      "yield": 0.06,
+      "pe": 6.58,
+      "market_cap": 1066572167401.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "02688",
+      "name": "ENN ENERGY",
+      "price": 52.95,
+      "yield": 0.06,
+      "pe": 8.47,
+      "market_cap": 59930889029.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "01929",
+      "name": "CHOW TAI FOOK",
+      "price": 11.96,
+      "yield": 0.06,
+      "pe": 10.26,
+      "market_cap": 118001321152.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "00316",
+      "name": "OOIL",
+      "price": 159.2,
+      "yield": 0.06,
+      "pe": 10.42,
+      "market_cap": 105131428882.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "00836",
+      "name": "CHINA RES POWER",
+      "price": 20.74,
+      "yield": 0.05,
+      "pe": 8.08,
+      "market_cap": 107372177528.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "01024",
+      "name": "KUAISHOU-W",
+      "price": 22.12,
+      "yield": 0.05,
+      "pe": 7.84,
+      "market_cap": 94192899662.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "00857",
+      "name": "PETROCHINA",
+      "price": 10.04,
+      "yield": 0.05,
+      "pe": 8.52,
+      "market_cap": 1837530617293.0,
+      "score": 100,
+      "label": "high"
+    },
+    {
+      "code": "00921",
+      "name": "HISENSE HA",
+      "price": 21.08,
+      "yield": 0.07,
+      "pe": 11.26,
+      "market_cap": 29169486447.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "01908",
+      "name": "C&D INTL GROUP",
+      "price": 12.64,
+      "yield": 0.07,
+      "pe": 7.14,
+      "market_cap": 29273388645.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "00576",
+      "name": "ZHEJIANGEXPRESS",
+      "price": 6.67,
+      "yield": 0.07,
+      "pe": 6.55,
+      "market_cap": 40304415235.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "03339",
+      "name": "LONKING",
+      "price": 2.99,
+      "yield": 0.07,
+      "pe": 7.71,
+      "market_cap": 12797499000.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "00991",
+      "name": "DATANG POWER",
+      "price": 2.58,
+      "yield": 0.06,
+      "pe": 7.23,
+      "market_cap": 47747313100.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "00956",
+      "name": "CHINA SUNTIEN",
+      "price": 3.6,
+      "yield": 0.06,
+      "pe": 8.87,
+      "market_cap": 16200962903.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "00384",
+      "name": "CHINA GAS HOLD",
+      "price": 5.49,
+      "yield": 0.06,
+      "pe": 10.96,
+      "market_cap": 29910358548.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "00552",
+      "name": "CHINACOMSERVICE",
+      "price": 4.04,
+      "yield": 0.06,
+      "pe": 7.04,
+      "market_cap": 27981114336.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "03969",
+      "name": "CHINA CRSC",
+      "price": 3.12,
+      "yield": 0.06,
+      "pe": 8.29,
+      "market_cap": 33093184375.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "00148",
+      "name": "KINGBOARD HLDG",
+      "price": 34.9,
+      "yield": 0.06,
+      "pe": 8.64,
+      "market_cap": 39150182586.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "00598",
+      "name": "SINOTRANS",
+      "price": 5.44,
+      "yield": 0.06,
+      "pe": 8.33,
+      "market_cap": 39025206675.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "01071",
+      "name": "HUADIAN POWER",
+      "price": 4.25,
+      "yield": 0.06,
+      "pe": 11.96,
+      "market_cap": 49291981411.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "06049",
+      "name": "POLY PPT SER",
+      "price": 27.54,
+      "yield": 0.06,
+      "pe": 8.31,
+      "market_cap": 15238801836.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "02669",
+      "name": "CHINA OVS PPT",
+      "price": 3.54,
+      "yield": 0.06,
+      "pe": 7.77,
+      "market_cap": 11608800226.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "09985",
+      "name": "WL DELICIOUS",
+      "price": 7.01,
+      "yield": 0.06,
+      "pe": 10.14,
+      "market_cap": 17033691378.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "01193",
+      "name": "CHINA RES GAS",
+      "price": 17.64,
+      "yield": 0.05,
+      "pe": 11.2,
+      "market_cap": 39993388084.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "01910",
+      "name": "SAMSONITE",
+      "price": 14.64,
+      "yield": 0.05,
+      "pe": 10.28,
+      "market_cap": 19869374738.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "01585",
+      "name": "YADEA",
+      "price": 9.66,
+      "yield": 0.05,
+      "pe": 10.61,
+      "market_cap": 30083736097.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "00586",
+      "name": "CONCH VENTURE",
+      "price": 7.3,
+      "yield": 0.05,
+      "pe": 6.35,
+      "market_cap": 13090859936.0,
+      "score": 95,
+      "label": "high"
+    },
+    {
+      "code": "00288",
+      "name": "WH GROUP",
+      "price": 7.18,
+      "yield": 0.15,
+      "pe": 9.52,
+      "market_cap": 92120976369.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "01378",
+      "name": "CHINAHONGQIAO",
+      "price": 16.71,
+      "yield": 0.1,
+      "pe": 5.13,
+      "market_cap": 162278443813.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "00762",
+      "name": "CHINA UNICOM",
+      "price": 5.39,
+      "yield": 0.09,
+      "pe": 10.05,
+      "market_cap": 165076880841.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "01928",
+      "name": "SANDS CHINA LTD",
+      "price": 9.59,
+      "yield": 0.08,
+      "pe": 11.22,
+      "market_cap": 77575043140.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "00902",
+      "name": "HUANENG POWER",
+      "price": 6.38,
+      "yield": 0.07,
+      "pe": 11.43,
+      "market_cap": 100153835630.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "00998",
+      "name": "CITIC BANK",
+      "price": 8.68,
+      "yield": 0.05,
+      "pe": 5.72,
+      "market_cap": 483000008452.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "00267",
+      "name": "CITIC",
+      "price": 13.67,
+      "yield": 0.05,
+      "pe": 5.64,
+      "market_cap": 397663890152.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "02601",
+      "name": "CPIC",
+      "price": 27.56,
+      "yield": 0.05,
+      "pe": 5.15,
+      "market_cap": 265136610500.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "00177",
+      "name": "JIANGSU EXPRESS",
+      "price": 11.71,
+      "yield": 0.05,
+      "pe": 10.98,
+      "market_cap": 58992023225.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "02611",
+      "name": "GTHT",
+      "price": 12.06,
+      "yield": 0.05,
+      "pe": 5.94,
+      "market_cap": 212027558853.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "02388",
+      "name": "BOC HONG KONG",
+      "price": 45.28,
+      "yield": 0.05,
+      "pe": 11.48,
+      "market_cap": 478735490444.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "01171",
+      "name": "YANKUANG ENERGY",
+      "price": 12.06,
+      "yield": 0.05,
+      "pe": 8.31,
+      "market_cap": 121044435361.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "00688",
+      "name": "CHINA OVERSEAS",
+      "price": 11.17,
+      "yield": 0.04,
+      "pe": 9.55,
+      "market_cap": 122254349086.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "01339",
+      "name": "PICC GROUP",
+      "price": 5.59,
+      "yield": 0.04,
+      "pe": 6.8,
+      "market_cap": 247212107359.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "06886",
+      "name": "HTSC",
+      "price": 14.13,
+      "yield": 0.04,
+      "pe": 5.86,
+      "market_cap": 127549585296.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "01099",
+      "name": "SINOPHARM",
+      "price": 17.97,
+      "yield": 0.04,
+      "pe": 6.72,
+      "market_cap": 56078191752.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "01658",
+      "name": "PSBC",
+      "price": 5.61,
+      "yield": 0.04,
+      "pe": 6.35,
+      "market_cap": 673132774823.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "01776",
+      "name": "GF SEC",
+      "price": 15.66,
+      "yield": 0.04,
+      "pe": 5.6,
+      "market_cap": 122537080702.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "00006",
+      "name": "POWER ASSETS",
+      "price": 65.0,
+      "yield": 0.04,
+      "pe": 7.74,
+      "market_cap": 138521835010.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "01109",
+      "name": "CHINA RES LAND",
+      "price": 26.76,
+      "yield": 0.04,
+      "pe": 8.15,
+      "market_cap": 219447534581.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "02328",
+      "name": "PICC P&C",
+      "price": 17.82,
+      "yield": 0.04,
+      "pe": 7.14,
+      "market_cap": 396366077699.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "01398",
+      "name": "ICBC",
+      "price": 8.12,
+      "yield": 0.04,
+      "pe": 6.46,
+      "market_cap": 2894018807563.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "06198",
+      "name": "QINGDAO PORT",
+      "price": 9.05,
+      "yield": 0.04,
+      "pe": 9.63,
+      "market_cap": 58744455000.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "00135",
+      "name": "KUNLUN ENERGY",
+      "price": 8.22,
+      "yield": 0.04,
+      "pe": 11.22,
+      "market_cap": 70898247398.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "02588",
+      "name": "BOC AVIATION",
+      "price": 83.75,
+      "yield": 0.04,
+      "pe": 9.24,
+      "market_cap": 58123365472.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "01766",
+      "name": "CRRC",
+      "price": 6.1,
+      "yield": 0.04,
+      "pe": 11.09,
+      "market_cap": 175063070937.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "00066",
+      "name": "MTR CORPORATION",
+      "price": 31.38,
+      "yield": 0.04,
+      "pe": 8.55,
+      "market_cap": 195334951106.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "03988",
+      "name": "BANK OF CHINA",
+      "price": 6.17,
+      "yield": 0.04,
+      "pe": 6.75,
+      "market_cap": 1988050580892.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "02628",
+      "name": "CHINA LIFE",
+      "price": 23.44,
+      "yield": 0.04,
+      "pe": 7.51,
+      "market_cap": 662524685200.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "03808",
+      "name": "SINOTRUK",
+      "price": 39.18,
+      "yield": 0.04,
+      "pe": 11.87,
+      "market_cap": 108175719022.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "03968",
+      "name": "CM BANK",
+      "price": 55.05,
+      "yield": 0.04,
+      "pe": 7.8,
+      "market_cap": 1388352500335.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "03328",
+      "name": "BANKCOMM",
+      "price": 8.9,
+      "yield": 0.04,
+      "pe": 6.76,
+      "market_cap": 786879498506.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "00939",
+      "name": "CCB",
+      "price": 10.67,
+      "yield": 0.04,
+      "pe": 6.74,
+      "market_cap": 2791276070168.0,
+      "score": 90,
+      "label": "high"
+    },
+    {
+      "code": "01128",
+      "name": "WYNN MACAU",
+      "price": 3.5,
+      "yield": 0.12,
+      "pe": 6.3,
+      "market_cap": 18537440157.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00579",
+      "name": "JNCEC",
+      "price": 1.81,
+      "yield": 0.11,
+      "pe": 5.53,
+      "market_cap": 14963782281.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00371",
+      "name": "BJ ENT WATER",
+      "price": 1.56,
+      "yield": 0.11,
+      "pe": 10.1,
+      "market_cap": 15714962948.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00564",
+      "name": "ZCZL",
+      "price": 13.55,
+      "yield": 0.11,
+      "pe": 6.64,
+      "market_cap": 24170781122.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00152",
+      "name": "SHENZHEN INT'L",
+      "price": 4.4,
+      "yield": 0.1,
+      "pe": 7.01,
+      "market_cap": 10784689238.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "03306",
+      "name": "JNBY",
+      "price": 22.98,
+      "yield": 0.1,
+      "pe": 10.67,
+      "market_cap": 12254889300.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00551",
+      "name": "YUE YUEN IND",
+      "price": 12.97,
+      "yield": 0.1,
+      "pe": 11.22,
+      "market_cap": 20811097623.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "03360",
+      "name": "FE HORIZON",
+      "price": 5.8,
+      "yield": 0.1,
+      "pe": 6.15,
+      "market_cap": 27950875677.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00590",
+      "name": "LUK FOOK HOLD",
+      "price": 18.88,
+      "yield": 0.08,
+      "pe": 5.18,
+      "market_cap": 11084596208.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00363",
+      "name": "SHANGHAI IND H",
+      "price": 13.69,
+      "yield": 0.08,
+      "pe": 7.31,
+      "market_cap": 14883926804.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "01157",
+      "name": "ZOOMLION",
+      "price": 5.58,
+      "yield": 0.08,
+      "pe": 10.83,
+      "market_cap": 48215583941.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "02367",
+      "name": "GIANT BIOGENE",
+      "price": 17.38,
+      "yield": 0.08,
+      "pe": 9.58,
+      "market_cap": 18452415520.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "01368",
+      "name": "XTEP INT'L",
+      "price": 3.71,
+      "yield": 0.07,
+      "pe": 7.12,
+      "market_cap": 10469890568.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "01044",
+      "name": "HENGAN INT'L",
+      "price": 22.02,
+      "yield": 0.07,
+      "pe": 9.07,
+      "market_cap": 25222278692.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "01513",
+      "name": "LIVZON PHARMA",
+      "price": 23.14,
+      "yield": 0.07,
+      "pe": 11.33,
+      "market_cap": 20546171937.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "02282",
+      "name": "MGM CHINA",
+      "price": 9.53,
+      "yield": 0.07,
+      "pe": 7.88,
+      "market_cap": 36195000010.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "06823",
+      "name": "HKT-SS",
+      "price": 12.23,
+      "yield": 0.07,
+      "pe": 17.27,
+      "market_cap": 92759742803.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00322",
+      "name": "TINGYI",
+      "price": 14.08,
+      "yield": 0.07,
+      "pe": 14.79,
+      "market_cap": 79380031949.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "06862",
+      "name": "HAIDILAO",
+      "price": 11.09,
+      "yield": 0.07,
+      "pe": 13.23,
+      "market_cap": 61815660000.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "01308",
+      "name": "SITC",
+      "price": 46.66,
+      "yield": 0.06,
+      "pe": 12.71,
+      "market_cap": 126519907352.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00728",
+      "name": "CHINA TELECOM",
+      "price": 4.75,
+      "yield": 0.06,
+      "pe": 13.06,
+      "market_cap": 435116444514.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00168",
+      "name": "TSINGTAO BREW",
+      "price": 45.84,
+      "yield": 0.06,
+      "pe": 12.29,
+      "market_cap": 62534704347.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "02313",
+      "name": "SHENZHOU INTL",
+      "price": 44.66,
+      "yield": 0.06,
+      "pe": 12.8,
+      "market_cap": 67116655626.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00914",
+      "name": "CONCH CEMENT",
+      "price": 17.58,
+      "yield": 0.06,
+      "pe": 16.35,
+      "market_cap": 92321432304.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "01088",
+      "name": "CHINA SHENHUA",
+      "price": 42.86,
+      "yield": 0.05,
+      "pe": 14.57,
+      "market_cap": 937195374269.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00995",
+      "name": "ANHUIEXPRESSWAY",
+      "price": 15.4,
+      "yield": 0.05,
+      "pe": 10.52,
+      "market_cap": 26312315091.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "02607",
+      "name": "SH PHARMA",
+      "price": 10.92,
+      "yield": 0.05,
+      "pe": 6.73,
+      "market_cap": 40495310954.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "02331",
+      "name": "LI NING",
+      "price": 13.04,
+      "yield": 0.05,
+      "pe": 9.65,
+      "market_cap": 33492205328.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00392",
+      "name": "BEIJING ENT",
+      "price": 33.04,
+      "yield": 0.05,
+      "pe": 6.95,
+      "market_cap": 41564427975.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "02314",
+      "name": "LEE & MAN PAPER",
+      "price": 3.26,
+      "yield": 0.05,
+      "pe": 5.59,
+      "market_cap": 14001700000.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "01066",
+      "name": "WEIGAO GROUP",
+      "price": 3.63,
+      "yield": 0.05,
+      "pe": 10.28,
+      "market_cap": 16323260304.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00525",
+      "name": "GUANGSHEN RAIL",
+      "price": 2.23,
+      "yield": 0.05,
+      "pe": 10.11,
+      "market_cap": 15688215342.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00151",
+      "name": "WANT WANT CHINA",
+      "price": 2.38,
+      "yield": 0.05,
+      "pe": 7.53,
+      "market_cap": 27618117701.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "03369",
+      "name": "QHD PORT",
+      "price": 2.88,
+      "yield": 0.05,
+      "pe": 8.56,
+      "market_cap": 16063809500.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "01681",
+      "name": "CONSUN PHARMA",
+      "price": 16.2,
+      "yield": 0.05,
+      "pe": 10.04,
+      "market_cap": 13589739457.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "02866",
+      "name": "COSCO SHIP DEV",
+      "price": 0.94,
+      "yield": 0.04,
+      "pe": 6.11,
+      "market_cap": 12278473033.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "03320",
+      "name": "CHINARES PHARMA",
+      "price": 4.87,
+      "yield": 0.04,
+      "pe": 6.4,
+      "market_cap": 30595825945.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00506",
+      "name": "CHINA FOODS",
+      "price": 3.98,
+      "yield": 0.04,
+      "pe": 10.67,
+      "market_cap": 11132949116.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "00868",
+      "name": "XINYI GLASS",
+      "price": 7.61,
+      "yield": 0.04,
+      "pe": 10.16,
+      "market_cap": 33945074315.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "01882",
+      "name": "HAITIAN INT'L",
+      "price": 18.26,
+      "yield": 0.04,
+      "pe": 7.98,
+      "market_cap": 29142960000.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "02883",
+      "name": "CHINA OILFIELD",
+      "price": 7.55,
+      "yield": 0.04,
+      "pe": 8.0,
+      "market_cap": 36025519600.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "01072",
+      "name": "DONGFANG ELEC",
+      "price": 14.37,
+      "yield": 0.04,
+      "pe": 9.07,
+      "market_cap": 49696637885.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "03877",
+      "name": "CSSC SHIPPING",
+      "price": 2.38,
+      "yield": 0.04,
+      "pe": 7.55,
+      "market_cap": 14799800328.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "01866",
+      "name": "CHINA XLX FERT",
+      "price": 9.23,
+      "yield": 0.04,
+      "pe": 7.9,
+      "market_cap": 11691714840.0,
+      "score": 85,
+      "label": "high"
+    },
+    {
+      "code": "02386",
+      "name": "SINOPEC SEG",
+      "price": 6.39,
+      "yield": 0.06,
+      "pe": 15.7,
+      "market_cap": 27959991345.0,
+      "score": 80,
+      "label": "high"
+    },
+    {
+      "code": "00220",
+      "name": "U-PRESID CHINA",
+      "price": 8.94,
+      "yield": 0.06,
+      "pe": 15.49,
+      "market_cap": 38614845960.0,
+      "score": 80,
+      "label": "high"
+    },
+    {
+      "code": "00934",
+      "name": "SINOPEC KANTONS",
+      "price": 4.19,
+      "yield": 0.06,
+      "pe": 12.25,
+      "market_cap": 10417010400.0,
+      "score": 80,
+      "label": "high"
+    },
+    {
+      "code": "02869",
+      "name": "GREENTOWN SER",
+      "price": 4.42,
+      "yield": 0.05,
+      "pe": 12.26,
+      "market_cap": 13732684640.0,
+      "score": 80,
+      "label": "high"
+    },
+    {
+      "code": "02145",
+      "name": "CHICMAX",
+      "price": 26.8,
+      "yield": 0.05,
+      "pe": 13.2,
+      "market_cap": 10430408768.0,
+      "score": 80,
+      "label": "high"
+    },
+    {
+      "code": "01579",
+      "name": "YIHAI INTL",
+      "price": 17.19,
+      "yield": 0.05,
+      "pe": 16.82,
+      "market_cap": 17820873000.0,
+      "score": 80,
+      "label": "high"
+    },
+    {
+      "code": "00027",
+      "name": "GALAXY ENT",
+      "price": 31.14,
+      "yield": 0.05,
+      "pe": 12.75,
+      "market_cap": 136588002872.0,
+      "score": 75,
+      "label": "high"
+    },
+    {
+      "code": "00386",
+      "name": "SINOPEC CORP",
+      "price": 4.75,
+      "yield": 0.05,
+      "pe": 12.13,
+      "market_cap": 573997348463.0,
+      "score": 75,
+      "label": "high"
+    },
+    {
+      "code": "01913",
+      "name": "PRADA",
+      "price": 34.26,
+      "yield": 0.04,
+      "pe": 12.36,
+      "market_cap": 87665310240.0,
+      "score": 75,
+      "label": "high"
+    },
+    {
+      "code": "03606",
+      "name": "FUYAO GLASS",
+      "price": 55.75,
+      "yield": 0.04,
+      "pe": 15.13,
+      "market_cap": 145493201909.0,
+      "score": 75,
+      "label": "high"
+    },
+    {
+      "code": "06186",
+      "name": "CHINA FEIHE",
+      "price": 3.09,
+      "yield": 0.08,
+      "pe": 13.32,
+      "market_cap": 27215683935.0,
+      "score": 70,
+      "label": "high"
+    },
+    {
+      "code": "01277",
+      "name": "KINETIC DEV",
+      "price": 1.8,
+      "yield": 0.08,
+      "pe": 12.16,
+      "market_cap": 15479114400.0,
+      "score": 70,
+      "label": "high"
+    },
+    {
+      "code": "00303",
+      "name": "VTECH HOLDINGS",
+      "price": 52.9,
+      "yield": 0.08,
+      "pe": 13.73,
+      "market_cap": 13413189951.0,
+      "score": 70,
+      "label": "high"
+    },
+    {
+      "code": "09896",
+      "name": "MNSO",
+      "price": 18.14,
+      "yield": 0.07,
+      "pe": 16.6,
+      "market_cap": 21323998485.0,
+      "score": 70,
+      "label": "high"
+    },
+    {
+      "code": "00517",
+      "name": "COSCO SHIP INTL",
+      "price": 8.69,
+      "yield": 0.07,
+      "pe": 16.54,
+      "market_cap": 12731961861.0,
+      "score": 70,
+      "label": "high"
+    },
+    {
+      "code": "00083",
+      "name": "SINO LAND",
+      "price": 10.78,
+      "yield": 0.05,
+      "pe": 22.74,
+      "market_cap": 104462518813.0,
+      "score": 70,
+      "label": "high"
+    },
+    {
+      "code": "02232",
+      "name": "CRYSTAL INTL",
+      "price": 8.88,
+      "yield": 0.05,
+      "pe": 13.75,
+      "market_cap": 25347323470.0,
+      "score": 70,
+      "label": "high"
+    },
+    {
+      "code": "00179",
+      "name": "JOHNSON ELEC H",
+      "price": 13.67,
+      "yield": 0.04,
+      "pe": 13.13,
+      "market_cap": 12773412505.0,
+      "score": 70,
+      "label": "high"
+    },
+    {
+      "code": "03899",
+      "name": "CIMC ENRIC",
+      "price": 7.51,
+      "yield": 0.04,
+      "pe": 12.55,
+      "market_cap": 15740163765.0,
+      "score": 70,
+      "label": "high"
+    },
+    {
+      "code": "02380",
+      "name": "CHINA POWER",
+      "price": 2.75,
+      "yield": 0.07,
+      "pe": 18.42,
+      "market_cap": 33956064448.0,
+      "score": 65,
+      "label": "mid"
+    },
+    {
+      "code": "02285",
+      "name": "CHERVON",
+      "price": 32.66,
+      "yield": 0.05,
+      "pe": 19.5,
+      "market_cap": 16615899467.0,
+      "score": 65,
+      "label": "mid"
+    },
+    {
+      "code": "01876",
+      "name": "BUD APAC",
+      "price": 6.25,
+      "yield": 0.07,
+      "pe": 22.89,
+      "market_cap": 82771231250.0,
+      "score": 60,
+      "label": "mid"
+    },
+    {
+      "code": "01209",
+      "name": "CHINA RES MIXC",
+      "price": 40.56,
+      "yield": 0.05,
+      "pe": 19.25,
+      "market_cap": 92578200000.0,
+      "score": 60,
+      "label": "mid"
+    },
+    {
+      "code": "00012",
+      "name": "HENDERSON LAND",
+      "price": 29.0,
+      "yield": 0.04,
+      "pe": 20.54,
+      "market_cap": 140400223087.0,
+      "score": 60,
+      "label": "mid"
+    },
+    {
+      "code": "06098",
+      "name": "CG SERVICES",
+      "price": 4.71,
+      "yield": 0.11,
+      "pe": 24.03,
+      "market_cap": 15382429124.0,
+      "score": 55,
+      "label": "mid"
+    },
+    {
+      "code": "00241",
+      "name": "ALI HEALTH-500",
+      "price": 2.7,
+      "yield": 0.08,
+      "pe": 21.09,
+      "market_cap": 43673312606.0,
+      "score": 55,
+      "label": "mid"
+    },
+    {
+      "code": "00683",
+      "name": "KERRY PPT",
+      "price": 17.95,
+      "yield": 0.08,
+      "pe": 24.56,
+      "market_cap": 26050937818.0,
+      "score": 55,
+      "label": "mid"
+    },
+    {
+      "code": "03933",
+      "name": "UNITED LAB",
+      "price": 6.75,
+      "yield": 0.07,
+      "pe": 21.41,
+      "market_cap": 13289515046.0,
+      "score": 55,
+      "label": "mid"
+    }
+  ],
+  "count": 143
+}
