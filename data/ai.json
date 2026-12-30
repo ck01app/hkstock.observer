@@ -2,38 +2,38 @@
   "score": 75,
   "lines": {
     "zh": [
-      "恒生指數收報22,751.74點，全日升1.14%，擺脫近日弱勢。",
-      "市場廣度全面轉好：上升78家、平盤2家、下跌15家，升跌比約5比1。",
-      "全日大市成交額HK$827億，升市集中但未見全面放量配合。",
-      "北水淨流出HK$2.4B，與今日升市形成反差，欠缺南向資金支持。",
-      "期權行使價牆Put 20,000／Call 25,000，指數短期料在區間內震盪。",
-      "風險方面，成交偏薄且北水流出，指數短線升勢持續性仍待觀察。"
+      "恒生指數收報22,709.05點，升0.95%，延續上行勢頭。",
+      "市場廣度74升3平18跌，升跌比例約4比1，普漲格局明顯。",
+      "大市成交額HK$905億，升勢配合但金額未算放大。",
+      "北水淨流出HK$2.4B，與本地普漲背馳，資金取態偏審慎。",
+      "期權行使價牆Put 20,000 / Call 25,000，下方支持、上方阻力各據一方。",
+      "恒指距25,000 call牆約10%，距20,000 put牆約12%。"
     ],
     "en": [
-      "HSI closed at 22,751.74, up 1.14% on the day, breaking out of its recent soft patch.",
-      "Breadth was solidly positive: 78 advancers, 2 flat, 15 decliners — an advance-decline ratio near 5:1.",
-      "Total turnover was HK$82.7B; gains were concentrated and not backed by broad volume expansion.",
-      "Southbound flows ran a net outflow of HK$2.4B, at odds with today's rally and lacking mainland support.",
-      "The options wall sits at Put 20,000 / Call 25,000, pointing to range-bound trade near term.",
-      "On risk, thin turnover plus southbound outflows mean the durability of this bounce still needs confirmation."
+      "HSI closed at 22,709.05, up 0.95%, extending its advance.",
+      "Breadth at 74 up / 3 flat / 18 down, roughly a 4-to-1 advance-decline split.",
+      "Turnover of HK$90.5B accompanies the gains but is not broadly expanded.",
+      "Southbound net outflow of HK$2.4B runs against the broad local rally, a cautious signal.",
+      "Options walls sit at Put 20,000 / Call 25,000, framing support and resistance.",
+      "The index sits about 10% below the 25,000 call wall and 12% above the 20,000 put wall."
     ]
   },
   "reports": [
     {
-      "zhT": "技術走勢：恒指升1.14%，廣度大幅好轉",
-      "enT": "Technicals: HSI Gains 1.14% with Firmly Positive Breadth",
-      "zhA": "恒指收報22,751.74點，升1.14%，主要由上升股份帶動，上升78家對下跌15家。不過成交額僅HK$827億，升勢缺乏全面放量配合，確認度有限。期權行使價牆在Put 20,000／Call 25,000，短期或在該區間內反覆。",
-      "enA": "The HSI closed at 22,751.74, up 1.14%, with breadth heavily skewed to gainers at 78 up versus 15 down. Turnover of just HK$82.7B suggests the advance lacked broad volume confirmation. With the options wall at Put 20,000 / Call 25,000, the index may chop within that range near term.",
+      "zhT": "指數與技術面：廣度全面轉強，成交未見配合",
+      "enT": "Trend & Technicals: Breadth Strong, Turnover Lags",
+      "zhA": "恒指收報22,709.05點，升0.95%，市場廣度達74升3平18跌，升跌比例約4比1，屬全面普漲而非少數權重股拉動。惟大市成交僅HK$905億，升勢欠缺成交量確認，技術上宜視為廣度改善但動能待考。",
+      "enA": "The HSI closed at 22,709.05, up 0.95%, with breadth at 74 up / 3 flat / 18 down, a roughly 4-to-1 split that points to a broad advance rather than a few index heavyweights. Turnover of only HK$90.5B leaves the move short of volume confirmation, so the improvement in breadth is firmer than the momentum evidence.",
       "tags": {
         "zh": [
-          "恒指",
-          "技術走勢",
-          "市場廣度"
+          "恒生指數",
+          "市場廣度",
+          "技術面"
         ],
         "en": [
           "HSI",
-          "technicals",
-          "market breadth"
+          "Market Breadth",
+          "Technicals"
         ]
       },
       "sent": "bull",
@@ -43,20 +43,20 @@
       "read": 4
     },
     {
-      "zhT": "資金流向：北水淨流出HK$2.4B，升市欠南向支持",
-      "enT": "Flows: Southbound Net Outflow of HK$2.4B Leaves Rally Unsupported",
-      "zhA": "今日恒指上升1.14%，但北水全日淨流出HK$2.4B，與升市方向相反。這意味著本輪反彈更多依靠本地資金推動，而非南向資金發力。在成交額僅HK$827億的背景下，資金面支持力度偏弱。",
-      "enA": "The HSI rose 1.14% today, yet southbound flows recorded a net outflow of HK$2.4B — the opposite direction to price action. That implies the bounce was driven more by local money than by mainland demand. With turnover at only HK$82.7B, the funding backdrop remains soft.",
+      "zhT": "資金流：北水淨流出HK$2.4B，與本地升市背馳",
+      "enT": "Capital Flows: Southbound Outflow of HK$2.4B Diverges from Rally",
+      "zhA": "今日北水錄得HK$2.4B淨流出，方向與恒指升0.95%及74家上升的本地普漲格局相反。在成交額僅HK$905億的背景下，內地資金流出削弱了升勢的持續性。資金面訊號偏審慎，需觀察流出是否延續。",
+      "enA": "Southbound flows showed a HK$2.4B net outflow, moving opposite to the HSI's 0.95% gain and the broad 74-advancer session. With turnover at just HK$90.5B, the mainland outflow weakens the durability of the rally. The flow signal is cautious pending confirmation of whether outflows persist.",
       "tags": {
         "zh": [
           "北水",
-          "南向資金",
-          "資金流向"
+          "資金流",
+          "淨流出"
         ],
         "en": [
-          "southbound",
-          "capital flows",
-          "liquidity"
+          "Southbound",
+          "Capital Flows",
+          "Net Outflow"
         ]
       },
       "sent": "caut",
@@ -66,20 +66,20 @@
       "read": 6
     },
     {
-      "zhT": "期權與估值：行使價牆指向區間震盪",
-      "enT": "Options & Valuation: Walls Point to Range-Bound Trading",
-      "zhA": "期權行使價牆位於Put 20,000／Call 25,000，較現貨22,751.74點呈對稱分佈，反映市場傾向區間操作。當前成交額HK$827億偏低，短線難以突破上下兩端。整體風險回報維持中性。",
-      "enA": "The options wall sits at Put 20,000 / Call 25,000, broadly symmetric around the 22,751.74 spot level, suggesting traders expect range-bound action. With turnover thin at HK$82.7B, a decisive break of either boundary looks unlikely near term. Risk-reward is therefore neutral.",
+      "zhT": "期權與估值：20,000 / 25,000 雙牆定區間",
+      "enT": "Options & Valuation: 20,000 / 25,000 Walls Define the Range",
+      "zhA": "期權行使價牆分佈於Put 20,000及Call 25,000，現價22,709.05點大致處於兩牆中段，距上方call牆約10%，距下方put牆約12%。此結構意味短期或有區間上落的傾向，投資者宜以該兩水平作為風險與目標參考。",
+      "enA": "Options walls sit at Put 20,000 and Call 25,000, with the index at 22,709.05 roughly in the middle of that corridor, about 10% below the call wall and 12% above the put wall. The structure suggests range-bound behaviour in the near term, with the two levels serving as practical risk and target markers.",
       "tags": {
         "zh": [
-          "期權",
-          "估值",
-          "區間交易"
+          "期權行使價牆",
+          "區間交易",
+          "估值"
         ],
         "en": [
-          "options",
-          "valuation",
-          "range trade"
+          "Options Walls",
+          "Range Trading",
+          "Valuation"
         ]
       },
       "sent": "neutral",
