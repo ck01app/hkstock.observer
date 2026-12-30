@@ -139,6 +139,27 @@ zh:{
 's7.past.read': '閱讀報告 →',
 's7.past.pending': '投票進行中...',
 's7.past.empty': '暫無過往紀錄',
+'nav.dividend': '好息之途',
+'nav.dividend.cap': 'High Dividend',
+'div.kick': '好息之途',
+'div.title': '高息股安全篩選器',
+'div.sub': '嚴選股息率豐厚、派息穩定且估值合理的長線收息股。安全評分基於當前股息率、5年平均息率、市盈率、市值及派息比率綜合計算。',
+'div.method': '方法：五維度安全評分 (25/25/20/15/15)；點擊表頭可排序。',
+'c.code': '代號',
+'c.name': '名稱',
+'c.price': '現價',
+'c.yield': '股息率',
+'c.avg5y': '5年平均息率',
+'c.payout': '派息比率',
+'c.pe': '市盈率',
+'c.mcap': '市值(億)',
+'c.score': '安全評分',
+'f.yield': '最低股息率',
+'f.score': '最低安全評分',
+'f.search': '搜尋代號或名稱',
+'f.any': '任何',
+'c.dist_high': '距52W高',
+'c.dist_low': '距52W低',
 },
 en:{
 'skip':'Skip to content','brand.tag':'Hong Kong Equities Research','common.afterhours':'Updated on','common.asOf':'Data as of',
@@ -259,6 +280,27 @@ en:{
 's7.past.read': 'Read report →',
 's7.past.pending': 'Voting in progress...',
 's7.past.empty': 'No past records yet',
+'nav.dividend': 'High Dividend',
+'nav.dividend.cap': '好息之途',
+'div.kick': 'HIGH DIVIDEND',
+'div.title': 'Dividend Safety Screener',
+'div.sub': 'Screening for high-yield, stable-payout, and reasonably valued long-term dividend stocks. Safety score is based on yield, 5Y avg yield, PE, market cap, and payout ratio.',
+'div.method': 'Method: 5-Pillar Safety Score (25/25/20/15/15); click table headers to sort.',
+'c.code': 'Code',
+'c.name': 'Name',
+'c.price': 'Price',
+'c.yield': 'Div Yield',
+'c.avg5y': '5Y Avg Yield',
+'c.payout': 'Payout Ratio',
+'c.pe': 'PE Ratio',
+'c.mcap': 'Mkt Cap(B)',
+'c.score': 'Safety Score',
+'f.yield': 'Min Yield',
+'f.score': 'Min Score',
+'f.search': 'Search code or name',
+'f.any': 'Any',
+'c.dist_high': 'Dist 52W High',
+'c.dist_low': 'Dist 52W Low',
 }
 };
 
@@ -416,7 +458,7 @@ function animateTab(id) {
     if (id === 'data') requestAnimationFrame(animateMdBars);
 }
 /* ---------- tabs ---------- */
-var TABS = ['overview', 'factors', 'ai', 'data', 'prediction', 'reports', 'quotes', 'dugu'];
+var TABS = ['overview', 'factors', 'ai', 'data', 'prediction', 'reports', 'dividend', 'quotes', 'dugu'];
 function setTab(id, push) {
     if (TABS.indexOf(id) < 0) id = 'overview';
     state.tab = id;
@@ -1252,7 +1294,7 @@ function drawWinRateChart(winRates) {
     }
 }
 
-/* ---------- Tab 7: Individual Stock Reports (尋龍點金：個股深探) ---------- */
+/* ---------- Tab 6: Individual Stock Reports (尋龍點金：個股深探) ---------- */
 var REPORTS_DATA = null;
 var VOTE_DATA = null;
 var CURRENT_VOTES = { tallies: {} };
@@ -1921,7 +1963,7 @@ function bindEvents() {
         if (PRED_DATA && state.tab === 'prediction') {
             renderPredictions(PRED_DATA);
         }
-        // Fix Tab 7 language switch: reload iframe and re-render components
+        // Fix Tab 6 language switch: reload iframe and re-render components
         updatePlaceholders();
         if (state.tab === 'reports' && S7_SELECTED) {
             populateVoteDropdown();
@@ -1978,7 +2020,7 @@ function bindEvents() {
     /* AI */
     $('#regenBtn').onclick = function () { aiIdx++; typeLine(); };
 
-    /* Tab 7: Reports timeline click */
+    /* Tab 6: Reports timeline click */
     document.addEventListener('click', function (e) {
         var card = e.target.closest('.s7-timeline-card');
         if (card) {
@@ -1993,7 +2035,7 @@ function bindEvents() {
         }
     });
 
-    /* Tab 7: Search input */
+    /* Tab 6: Search input */
     var s7Search = $('#s7Search');
     if (s7Search) {
         s7Search.addEventListener('input', function (e) {
@@ -2002,7 +2044,7 @@ function bindEvents() {
         });
     }
 
-    /* Tab 7: Print button */
+    /* Tab 6: Print button */
     var s7PrintBtn = $('#s7PrintBtn');
     if (s7PrintBtn) {
         s7PrintBtn.addEventListener('click', function () {
@@ -2045,6 +2087,103 @@ function bindEvents() {
     addEventListener('scroll', function () { $('#toTop').classList.toggle('show', scrollY > 600); }, { passive: true });
     $('#toTop').onclick = function () { scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' }); };
 }
+
+// ── TAB 7: DIVIDEND STOCKS ──
+(function() {
+  let divData = [];
+  let divSortCol = 'score';
+  let divSortAsc = false;
+
+  function fmtPct(val, d) { return (val === null || val === undefined || isNaN(val)) ? '—' : (val * 100).toFixed(d) + '%'; }
+  
+  // NEW: Color-coded percentage for 52W distances (Red=Up, Green=Down)
+  function fmtPctColor(val, d) { 
+    if (val === null || val === undefined || isNaN(val)) return '—'; 
+    let str = (val * 100).toFixed(d) + '%';
+    let cls = val >= 0 ? 'up' : 'down';
+    return `<span class="${cls}"><b>${str}</b></span>`; 
+  }
+  
+  function fmtPE(pe) { return (pe === null || pe === undefined || isNaN(pe)) ? '—' : pe.toFixed(2); }
+  function fmtMcap(cap) { return (!cap) ? '—' : (cap / 1e9).toFixed(1); }
+  function getBadge(s, l) { const i = {high:'🟢', mid:'🟡', low:'🔴'}; return `<span class="score-badge ${l}">${i[l]||'⚪'} ${s}</span>`; }
+
+  function renderDivTable() {
+    const tbody = document.getElementById('divTableBody');
+    if (!tbody) return;
+    const lang = localStorage.getItem('hkp-lang') || 'zh';
+    const minY = parseFloat(document.getElementById('divFilterYield').value) / 100;
+    const minS = parseInt(document.getElementById('divFilterScore').value);
+    const q = document.getElementById('divSearchInput').value.toLowerCase();
+
+    let filtered = divData.filter(d => {
+      if (d.yield < minY || d.score < minS) return false;
+      const nZh = d.name_zh || d.name || '';
+      const nEn = d.name_en || d.name || '';
+      if (q && !d.code.toLowerCase().includes(q) && !nZh.toLowerCase().includes(q) && !nEn.toLowerCase().includes(q)) return false;
+      return true;
+    });
+
+    filtered.sort((a, b) => {
+      let va = a[divSortCol], vb = b[divSortCol];
+      if (va === null || va === undefined) va = divSortAsc ? Infinity : -Infinity;
+      if (vb === null || vb === undefined) vb = divSortAsc ? Infinity : -Infinity;
+      if (typeof va === 'string') return divSortAsc ? va.localeCompare(vb) : vb.localeCompare(va);
+      return divSortAsc ? va - vb : vb - va;
+    });
+
+    if (filtered.length === 0) {
+      tbody.innerHTML = `<tr><td colspan="10" style="text-align:center;padding:40px;color:var(--muted)">沒有符合條件的股票 / No stocks match</td></tr>`;
+      return;
+    }
+
+    tbody.innerHTML = filtered.map(d => {
+      const nZh = d.name_zh || d.name || 'Unknown';
+      const nEn = d.name_en || d.name || 'Unknown';
+      const dn = lang === 'zh' ? nZh : nEn;
+      const ds = lang === 'zh' ? nEn : nZh;
+      const avg = d.avg_yield_5y || d.avg_yield_3y || null;
+      const priceStr = d.price ? d.price.toFixed(2) : '—';
+      
+      return `<tr>
+        <td><b class="num">${d.code}</b><br><span class="num" style="font-size:12px;color:var(--ink2)">${priceStr}</span></td>
+        <td class="nm"><b>${dn}</b><i>${ds}</i></td>
+        <td class="num up"><b>${fmtPct(d.yield, 3)}</b></td>
+        <td class="num">${fmtPct(avg, 3)}</td>
+        <td class="num">${fmtPct(d.payout_ratio, 1)}</td>
+        <td class="num">${fmtPE(d.pe)}</td>
+        <td class="num">${fmtMcap(d.market_cap)}</td>
+        <td class="num">${fmtPctColor(d.dist_52w_high, 1)}</td>
+        <td class="num">${fmtPctColor(d.dist_52w_low, 1)}</td>
+        <td>${getBadge(d.score, d.label)}</td>
+      </tr>`;
+    }).join('');
+  }
+
+  async function loadDivData() {
+    try {
+      const res = await fetch('data/dividend_stocks.json');
+      if (res.ok) { divData = (await res.json()).stocks || []; renderDivTable(); }
+    } catch (e) { console.error('Dividend data load error:', e); }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    loadDivData();
+    document.getElementById('divFilterYield')?.addEventListener('change', renderDivTable);
+    document.getElementById('divFilterScore')?.addEventListener('change', renderDivTable);
+    document.getElementById('divSearchInput')?.addEventListener('input', renderDivTable);
+    document.querySelectorAll('#panel-dividend th[data-sort]').forEach(th => {
+      th.addEventListener('click', () => {
+        const col = th.getAttribute('data-sort');
+        if (divSortCol === col) divSortAsc = !divSortAsc;
+        else { divSortCol = col; divSortAsc = false; }
+        renderDivTable();
+      });
+    });
+    const langObs = new MutationObserver(() => { if(divData.length) renderDivTable(); });
+    langObs.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  });
+})();
 
 /* ---------------- AdSense slots ---------------- */
 function initAds() {

@@ -1182,3 +1182,24 @@ footer{padding-top:20px;padding-bottom:20px}
     max-width: none !important;
     border: none;
 }
+
+/* ── Tab 7: Sticky Columns for Dividend Table ── */
+.tbl-sticky-cols th:nth-child(1), .tbl-sticky-cols td:nth-child(1) {
+  position: sticky; left: 0; background: var(--panel2); z-index: 1;
+  width: 90px; min-width: 90px; text-align: left; vertical-align: top;
+}
+.tbl-sticky-cols th:nth-child(2), .tbl-sticky-cols td:nth-child(2) {
+  position: sticky; left: 90px; background: var(--panel2); z-index: 1;
+  min-width: 140px;
+}
+.tbl-sticky-cols tbody td:nth-child(1), .tbl-sticky-cols tbody td:nth-child(2) {
+  background: var(--panel);
+}
+.tbl-sticky-cols tbody tr:hover td:nth-child(1), 
+.tbl-sticky-cols tbody tr:hover td:nth-child(2) {
+  background: var(--panel2);
+}
+.score-badge{display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:6px;font-family:var(--mono);font-weight:700;font-size:12px}
+.score-badge.high{background:var(--down-bg);color:var(--down)}
+.score-badge.mid{background:rgba(183,138,46,.15);color:var(--gold)}
+.score-badge.low{background:var(--up-bg);color:var(--up)}
