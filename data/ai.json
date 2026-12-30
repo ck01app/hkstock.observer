@@ -1,52 +1,52 @@
 {
-  "score": 65,
+  "score": 50,
   "lines": {
     "zh": [
-      "恒指收報22,496.09點，升0.50%，全日維持溫和升勢。",
-      "市場廣度明顯偏強：71家上升、2家平盤、22家下跌，升多跌少。",
-      "大市成交額HK$138.7B，量能未見明顯放大，升勢未獲成交配合。",
-      "北水淨流出HK$2.4B，與指數上升方向相反，為今日主要反向力量。",
-      "期權行使價牆位於Put 20,000及Call 25,000，暗示區間操作格局。",
-      "風險提示：指數靠廣度推動，若北水持續流出，升幅或難延續。"
+      "恒生指數收報22,496.09點，升跌0.00%，全日走勢完全橫行。",
+      "市場廣度：上升0家、平盤95家、下跌0家，全線無升跌。",
+      "大市成交額僅HK$2億，交投極度淡靜，流動性明顯偏低。",
+      "北水錄得淨流出HK$2.4B，資金面呈淨走資格局。",
+      "期權行使價牆位於Put 20,000與Call 25,000，界定上下方參考區間。",
+      "成交薄弱疊加北水流出，指數方向未明，須留意區間突破風險。"
     ],
     "en": [
-      "HSI closed at 22,496.09, up 0.50%, holding a mild gain through the session.",
-      "Breadth was clearly positive: 71 advancers, 2 flat, 22 decliners.",
-      "Turnover was HK$138.7B, showing no notable expansion to back the advance.",
-      "Southbound flows saw a HK$2.4B net outflow, running against the index move.",
-      "Options walls sit at Put 20,000 and Call 25,000, pointing to range-bound positioning.",
-      "Risk: the advance rests on breadth; a sustained southbound outflow could cap it."
+      "HSI closed at 22,496.09, unchanged at +0.00% for a fully flat session.",
+      "Breadth showed 0 advancers, 95 unchanged and 0 decliners across the board.",
+      "Market turnover was just HK$2B, an extremely thin and quiet trading day.",
+      "Southbound flows posted a net outflow of HK$2.4B, a net capital exit.",
+      "Options wall sits at Put 20,000 and Call 25,000, framing the range above and below.",
+      "Thin turnover plus southbound outflows leave direction unclear; watch for range breaks."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指升0.50% 廣度偏強但成交未配合",
-      "enT": "HSI +0.50%: Breadth Firm, Turnover Lags",
-      "zhA": "恒指收報22,496.09點，升0.50%，市場廣度顯示71家上升、僅22家下跌，升勢在個股層面獲得支撐。惟大市成交額僅HK$138.7B，量能未見放大。技術面短線偏正面，但需成交配合方可確認。",
-      "enA": "The HSI closed at 22,496.09, up 0.50%, with breadth showing 71 advancers against 22 decliners, so the gain was supported at the stock level. Turnover was only HK$138.7B and showed no meaningful expansion. The technical picture is mildly positive, but confirmation requires volume.",
+      "zhT": "恒指零變動全線橫行 技術面待變",
+      "enT": "HSI Flat With Zero Net Move; Technicals Await Direction",
+      "zhA": "恒生指數收報22,496.09點，升跌0.00%，全日缺乏方向。市場廣度為上升0家、平盤95家、下跌0家，個股幾乎全數無變動，反映報價層面極度靜止。在無升跌格局下，短線技術訊號中性，須待成交或廣度改善才有明確方向。",
+      "enA": "The HSI closed at 22,496.09, unchanged at +0.00%, with no directional drive on the day. Breadth was 0 up, 95 flat and 0 down, meaning quotes were effectively static across the board. With no net movement, short-term technical signals are neutral and a clearer trend needs turnover or breadth to improve.",
       "tags": {
         "zh": [
           "恒生指數",
-          "市場廣度",
-          "技術面"
+          "技術面",
+          "市場廣度"
         ],
         "en": [
           "HSI",
-          "Market Breadth",
-          "Technicals"
+          "Technicals",
+          "Breadth"
         ]
       },
-      "sent": "bull",
-      "date": "2026-12-29",
+      "sent": "neutral",
+      "date": "2026-12-30",
       "model": "deepseek-flash",
-      "conf": 79,
-      "read": 3
+      "conf": 76,
+      "read": 4
     },
     {
-      "zhT": "北水淨流出HK$2.4B 資金面轉趨觀望",
-      "enT": "Southbound Net Outflow of HK$2.4B Turns Flows Cautious",
-      "zhA": "北水今日淨流出HK$2.4B，方向與指數上升相反，屬今日主要反向資金力量。成交額HK$138.7B亦顯示資金未見積極回流。若流出情況延續，將限制指數進一步上行空間。",
-      "enA": "Southbound flows recorded a HK$2.4B net outflow today, moving opposite to the index gain and acting as the main offsetting force. Turnover of HK$138.7B also suggests no aggressive return of funds. A continuation of outflows would limit further upside for the index.",
+      "zhT": "大市成交僅HK$2億 北水淨流出HK$2.4B",
+      "enT": "Turnover at HK$2B; Southbound Net Outflow HK$2.4B",
+      "zhA": "大市成交額僅HK$2億，交投異常淡靜，承接力有限。同期北水錄得淨流出HK$2.4B，資金面呈淨走資格局，且流出規模相對成交額並不小。流動性偏低之下，資金流向訊號的參考價值需審慎看待。",
+      "enA": "Market turnover was only HK$2B, unusually quiet with limited absorption capacity. Southbound flows recorded a net outflow of HK$2.4B, a net exit that is not small relative to that thin turnover. With liquidity this low, flow signals should be read with caution.",
       "tags": {
         "zh": [
           "北水",
@@ -55,38 +55,38 @@
         ],
         "en": [
           "Southbound",
-          "Capital Flows",
+          "Fund Flows",
           "Turnover"
         ]
       },
-      "sent": "caut",
-      "date": "2026-12-29",
+      "sent": "bear",
+      "date": "2026-12-30",
       "model": "deepseek-flash",
-      "conf": 77,
+      "conf": 74,
       "read": 6
     },
     {
-      "zhT": "期權牆Put 20,000 / Call 25,000 區間格局",
-      "enT": "Options Walls at Put 20,000 / Call 25,000 Signal Range Trading",
-      "zhA": "期權行使價牆集中於下方Put 20,000與上方Call 25,000，反映市場傾向區間操作。兩端行使價與現貨22,496.09均有距離，下方防守位置相對明確。",
-      "enA": "Options walls cluster at Put 20,000 below and Call 25,000 above, suggesting the market is positioned for range trading. Both strikes sit away from the spot level of 22,496.09, with downside defence relatively better defined.",
+      "zhT": "期權牆Put 20,000 / Call 25,000 界定區間",
+      "enT": "Options Wall at Put 20,000 / Call 25,000 Frames the Range",
+      "zhA": "期權行使價牆集中於下方Put 20,000及上方Call 25,000，為現貨提供上下方參考邊界。恒指收報22,496.09點，處於兩者之間，短線或傾向區間運行。在成交薄弱環境下，一旦突破該區間，波幅可能較易放大。",
+      "enA": "The options wall is concentrated at Put 20,000 below and Call 25,000 above, giving reference boundaries for the spot index. With the HSI at 22,496.09, it sits between the two, suggesting range-bound trading near term. In such thin turnover, a break outside the range could amplify volatility.",
       "tags": {
         "zh": [
           "期權",
           "行使價牆",
-          "估值"
+          "區間交易"
         ],
         "en": [
           "Options",
-          "Open Interest Walls",
-          "Valuation"
+          "Strike Wall",
+          "Range Trading"
         ]
       },
       "sent": "neutral",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "model": "deepseek-flash",
-      "conf": 80,
-      "read": 4
+      "conf": 68,
+      "read": 6
     }
   ]
 }
