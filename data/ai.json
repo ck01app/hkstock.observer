@@ -1,33 +1,33 @@
 {
-  "score": 50,
+  "score": 35,
   "lines": {
     "zh": [
-      "恒生指數收報22,496.09點，升跌0.00%，全日走勢完全橫行。",
-      "市場廣度：上升0家、平盤95家、下跌0家，全線無升跌。",
-      "大市成交額僅HK$2億，交投極度淡靜，流動性明顯偏低。",
-      "北水錄得淨流出HK$2.4B，資金面呈淨走資格局。",
-      "期權行使價牆位於Put 20,000與Call 25,000，界定上下方參考區間。",
-      "成交薄弱疊加北水流出，指數方向未明，須留意區間突破風險。"
+      "恒指收報22,425.24點，跌0.31%，跌幅溫和但走勢偏軟。",
+      "市場廣度明顯轉弱，上升16家、下跌49家，跌勢覆蓋面較廣。",
+      "大市成交額僅HK$13億，交投極度淡靜，資金入市意願偏低。",
+      "北水淨流出HK$2.4B，南向資金撤離，短線承接力受壓。",
+      "期權行使價牆Put 20,000／Call 25,000，下方20,000為主要支持參考。",
+      "指數距25,000期權牆約11%，短期區間上落格局未變。"
     ],
     "en": [
-      "HSI closed at 22,496.09, unchanged at +0.00% for a fully flat session.",
-      "Breadth showed 0 advancers, 95 unchanged and 0 decliners across the board.",
-      "Market turnover was just HK$2B, an extremely thin and quiet trading day.",
-      "Southbound flows posted a net outflow of HK$2.4B, a net capital exit.",
-      "Options wall sits at Put 20,000 and Call 25,000, framing the range above and below.",
-      "Thin turnover plus southbound outflows leave direction unclear; watch for range breaks."
+      "HSI closed at 22,425.24, down 0.31% — a mild but soft finish.",
+      "Breadth weakened clearly: 16 up versus 49 down, declines broadly spread.",
+      "Turnover was only HK$13B, extremely thin with little appetite to enter.",
+      "Southbound net outflow of HK$2.4B, pressuring near-term support.",
+      "Options wall at Put 20,000 / Call 25,000, with 20,000 the key downside reference.",
+      "At 22,425 the index sits roughly 11% below the 25,000 call wall; range intact."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指零變動全線橫行 技術面待變",
-      "enT": "HSI Flat With Zero Net Move; Technicals Await Direction",
-      "zhA": "恒生指數收報22,496.09點，升跌0.00%，全日缺乏方向。市場廣度為上升0家、平盤95家、下跌0家，個股幾乎全數無變動，反映報價層面極度靜止。在無升跌格局下，短線技術訊號中性，須待成交或廣度改善才有明確方向。",
-      "enA": "The HSI closed at 22,496.09, unchanged at +0.00%, with no directional drive on the day. Breadth was 0 up, 95 flat and 0 down, meaning quotes were effectively static across the board. With no net movement, short-term technical signals are neutral and a clearer trend needs turnover or breadth to improve.",
+      "zhT": "恒指微跌0.31%，疲弱廣度限制反彈",
+      "enT": "HSI slips 0.31% as weak breadth caps any rebound",
+      "zhA": "恒指收報22,425.24點，跌0.31%，跌幅不算大但方向偏軟。市場廣度為16升、30平、49跌，下跌家數明顯佔優，反映指數層面的抗跌主要來自少數權重股。成交額僅HK$13億，缺乏成交量配合下，短線反彈力度有限。",
+      "enA": "The HSI closed at 22,425.24, down 0.31% — a modest decline but a soft tone. Breadth stood at 16 up, 30 flat and 49 down, with declines clearly dominant, suggesting index resilience rests on a handful of heavyweights. With turnover at just HK$13B, follow-through on any rebound looks limited.",
       "tags": {
         "zh": [
           "恒生指數",
-          "技術面",
+          "技術走勢",
           "市場廣度"
         ],
         "en": [
@@ -36,17 +36,17 @@
           "Breadth"
         ]
       },
-      "sent": "neutral",
+      "sent": "bear",
       "date": "2026-12-30",
       "model": "deepseek-flash",
       "conf": 76,
       "read": 4
     },
     {
-      "zhT": "大市成交僅HK$2億 北水淨流出HK$2.4B",
-      "enT": "Turnover at HK$2B; Southbound Net Outflow HK$2.4B",
-      "zhA": "大市成交額僅HK$2億，交投異常淡靜，承接力有限。同期北水錄得淨流出HK$2.4B，資金面呈淨走資格局，且流出規模相對成交額並不小。流動性偏低之下，資金流向訊號的參考價值需審慎看待。",
-      "enA": "Market turnover was only HK$2B, unusually quiet with limited absorption capacity. Southbound flows recorded a net outflow of HK$2.4B, a net exit that is not small relative to that thin turnover. With liquidity this low, flow signals should be read with caution.",
+      "zhT": "北水淨流出HK$2.4B，成交淡靜添壓",
+      "enT": "Southbound outflow of HK$2.4B adds pressure to thin turnover",
+      "zhA": "南向資金今日淨流出HK$2.4B，在交投淡靜的環境下，資金撤離對短線承接力構成壓力。大市成交額僅HK$13億，反映整體資金參與度低。在缺乏增量買盤下，指數要突破上方阻力難度增加。",
+      "enA": "Southbound flows saw a net outflow of HK$2.4B today, and with turnover already thin, the exit adds pressure on near-term support. Total market turnover was only HK$13B, pointing to low overall participation. Without incremental buying, clearing overhead resistance becomes harder.",
       "tags": {
         "zh": [
           "北水",
@@ -59,26 +59,26 @@
           "Turnover"
         ]
       },
-      "sent": "bear",
+      "sent": "caut",
       "date": "2026-12-30",
       "model": "deepseek-flash",
       "conf": 74,
       "read": 6
     },
     {
-      "zhT": "期權牆Put 20,000 / Call 25,000 界定區間",
-      "enT": "Options Wall at Put 20,000 / Call 25,000 Frames the Range",
-      "zhA": "期權行使價牆集中於下方Put 20,000及上方Call 25,000，為現貨提供上下方參考邊界。恒指收報22,496.09點，處於兩者之間，短線或傾向區間運行。在成交薄弱環境下，一旦突破該區間，波幅可能較易放大。",
-      "enA": "The options wall is concentrated at Put 20,000 below and Call 25,000 above, giving reference boundaries for the spot index. With the HSI at 22,496.09, it sits between the two, suggesting range-bound trading near term. In such thin turnover, a break outside the range could amplify volatility.",
+      "zhT": "期權牆20,000／25,000，區間格局延續",
+      "enT": "Options walls at 20,000 / 25,000 point to a continued range",
+      "zhA": "期權行使價牆位於Put 20,000與Call 25,000，構成短期上下參考區間。恒指收報22,425.24點，距下方20,000支持約11%，距上方25,000阻力亦約11%。在成交淡靜與北水流出背景下，指數料續於區間內反覆。",
+      "enA": "The options wall sits at Put 20,000 and Call 25,000, framing the near-term trading range. With the HSI at 22,425.24, the index is roughly 11% above the 20,000 support and about 11% below the 25,000 resistance. Given thin turnover and southbound outflows, range-bound trading looks likely to persist.",
       "tags": {
         "zh": [
           "期權",
-          "行使價牆",
+          "估值",
           "區間交易"
         ],
         "en": [
           "Options",
-          "Strike Wall",
+          "Valuation",
           "Range Trading"
         ]
       },
