@@ -2105,7 +2105,12 @@ function bindEvents() {
   }
   
   function fmtPE(pe) { return (pe === null || pe === undefined || isNaN(pe)) ? '—' : pe.toFixed(2); }
-  function fmtMcap(cap) { return (!cap) ? '—' : (cap / 1e9).toFixed(1); }
+  function fmtMcap(cap, lang) { 
+      if (!cap) return '—'; 
+      // Chinese uses 億 (1e8), English uses Billion (1e9). 1B = 10 億.
+      const divisor = (lang === 'zh') ? 1e8 : 1e9;
+      return (cap / divisor).toFixed(1); 
+  }
   function getBadge(s, l) { const i = {high:'🟢', mid:'🟡', low:'🔴'}; return `<span class="score-badge ${l}">${i[l]||'⚪'} ${s}</span>`; }
 
   function renderDivTable() {
@@ -2152,7 +2157,7 @@ function bindEvents() {
         <td class="num">${fmtPct(avg, 3)}</td>
         <td class="num">${fmtPct(d.payout_ratio, 1)}</td>
         <td class="num">${fmtPE(d.pe)}</td>
-        <td class="num">${fmtMcap(d.market_cap)}</td>
+        <td class="num">${fmtMcap(d.market_cap, lang)}</td>
         <td class="num">${fmtPctColor(d.dist_52w_high, 1)}</td>
         <td class="num">${fmtPctColor(d.dist_52w_low, 1)}</td>
         <td>${getBadge(d.score, d.label)}</td>
