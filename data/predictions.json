@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-31T09:02:20.674263",
+  "asOf": "2027-01-01T09:02:07.147717",
   "latest": {
-    "date": "2026-12-31",
-    "direction": -1,
-    "prob": 0.6633469856634089,
-    "pred_zh": "陰",
-    "pred_en": "Bearish",
+    "date": "2027-01-01",
+    "direction": 0,
+    "prob": 0.5,
+    "pred_zh": "震盪",
+    "pred_en": "Neutral",
     "actual_zh": null,
     "actual_en": null,
     "actual_direction": null,
@@ -17,6 +17,17 @@
     "all": 0.583732057416268
   },
   "history": [
+    {
+      "date": "2027-01-01",
+      "direction": 0,
+      "prob": 0.5,
+      "pred_zh": "震盪",
+      "pred_en": "Neutral",
+      "actual_zh": null,
+      "actual_en": null,
+      "actual_direction": null,
+      "is_correct": null
+    },
     {
       "date": "2026-12-31",
       "direction": -1,
