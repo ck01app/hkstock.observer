@@ -2,36 +2,38 @@
   "score": 55,
   "lines": {
     "zh": [
-      "恒指收報22,773.48，升0.22%，走勢靠穩但升幅有限。",
-      "市場廣度52升4平39跌，上升家數略多於下跌家數。",
-      "大市成交額HK$106.8B，資金未見明顯放大跡象。",
-      "北水淨流入HK$11.8B，連續兩日淨買入。",
-      "期權行使價牆Put 21,200 / Call 24,000，上下方均有關口。",
-      "升勢面偏窄，短線需觀察成交能否同步配合。"
+      "恒指收報22,773.48點，全日升0.22%，高位窄幅上落，走勢靠穩。",
+      "市場廣度偏強：上升52家、平盤4家、下跌39家，升跌比例約1.3比1。",
+      "大市成交額HK$106.8B，資金流轉未見明顯放大，量能配合有限。",
+      "北水淨流入HK$11.8B，連續兩日淨買入，為大市提供承接力。",
+      "期權行使價牆位於Put 21,200與Call 24,000，指數短線受制於區間上落。",
+      "風險提示：成交未能同步放大，接近24,000點Call牆或見回吐壓力。"
     ],
     "en": [
-      "HSI closed at 22,773.48, up 0.22% — steady but with a limited gain.",
-      "Breadth at 52 up / 4 flat / 39 down, advancers modestly outnumber decliners.",
-      "Turnover came in at HK$106.8B, with no clear sign of a volume expansion.",
-      "Southbound net inflow reached HK$11.8B, a second straight session of buying.",
-      "Options wall sits at Put 21,200 / Call 24,000, framing both sides of the range.",
-      "Gains look narrow in participation; watch whether turnover confirms the move."
+      "HSI closed at 22,773.48, up 0.22% on the day, steady within a narrow high-level range.",
+      "Breadth tilted positive: 52 advancers, 4 flat, 39 decliners, an advance-decline ratio of about 1.3 to 1.",
+      "Turnover was HK$106.8B, with no clear pickup in traded value and limited volume confirmation.",
+      "Southbound net inflow reached HK$11.8B, a second straight day of net buying, lending support to the market.",
+      "The options wall sits at Put 21,200 and Call 24,000, keeping the index boxed in a short-term range.",
+      "Risk watch: turnover has not expanded in tandem, so the 24,000 Call wall may cap further upside and invite profit-taking."
     ]
   },
   "reports": [
     {
-      "zhT": "恒指微升靠穩 成交未見配合",
-      "enT": "HSI Edges Higher, But Turnover Lacks Confirmation",
-      "zhA": "恒指收報22,773.48，升0.22%，維持靠穩格局。市場廣度52升39跌，上升家數略佔上風，反映氣氛偏正面但未見全面普漲。大市成交額HK$106.8B，升勢說服力仍待成交放大確認。",
-      "enA": "The HSI closed at 22,773.48 for a 0.22% gain, holding a steady tone. Breadth of 52 up versus 39 down shows advancers modestly in front, suggesting a mildly positive but not broad-based session. With turnover at HK$106.8B, the advance still needs volume confirmation.",
+      "zhT": "恒指微升0.22% 廣度偏強但量能未配合",
+      "enT": "HSI Edges Up 0.22%; Breadth Positive But Volume Lags",
+      "zhA": "恒指收報22,773.48點，升0.22%，升跌家數為52對39，市場廣度明顯偏強。惟大市成交額僅HK$106.8B，量能未見放大，指數短線大致在Put 21,200至Call 24,000的區間內運行。走勢靠穩但缺乏突破動力，宜觀察成交能否跟上。",
+      "enA": "The HSI closed at 22,773.48, up 0.22%, with advancers outnumbering decliners 52 to 39, a clearly positive breadth reading. Turnover, however, was only HK$106.8B, offering little volume confirmation, and the index is broadly range-bound between the Put 21,200 and Call 24,000 levels. The tone is steady but lacks breakout momentum until turnover expands.",
       "tags": {
         "zh": [
-          "恒生指數",
-          "技術走勢"
+          "恒指",
+          "技術走勢",
+          "市場廣度"
         ],
         "en": [
           "HSI",
-          "Technicals"
+          "Technicals",
+          "Breadth"
         ]
       },
       "sent": "neutral",
@@ -41,18 +43,20 @@
       "read": 3
     },
     {
-      "zhT": "北水連續兩日淨流入 累計動能待觀察",
-      "enT": "Southbound Buying Extends to a Second Session",
-      "zhA": "北水今日淨流入HK$11.8B，已連續兩日錄得淨買入。內地資金流向與指數微升同步，為大市提供一定承接力。惟成交額僅HK$106.8B，南向資金對整體氣氛的帶動作用仍需時觀察。",
-      "enA": "Southbound net inflow was HK$11.8B today, marking a second consecutive session of net buying. The mainland flow has moved in step with the index's modest gain, offering some support. Still, with turnover at just HK$106.8B, the flow's impact on overall sentiment needs more time to show.",
+      "zhT": "北水連續兩日淨流入 HK$11.8B提供承接",
+      "enT": "Southbound Inflow Streak Reaches Two Days at HK$11.8B",
+      "zhA": "北水今日淨流入HK$11.8B，為連續第二日錄得淨買入。在成交額僅HK$106.8B的背景下，南向資金成為主要承接力之一。資金面偏暖，但需觀察流入持續性及是否配合大市量能回升。",
+      "enA": "Southbound net inflow came in at HK$11.8B today, marking a second consecutive session of net buying. Against a turnover of just HK$106.8B, mainland flows stand out as one of the main sources of support. The flow picture is supportive, though sustainability and whether it is matched by a broader pickup in turnover remain to be seen.",
       "tags": {
         "zh": [
           "北水",
-          "資金流向"
+          "資金流向",
+          "南向通"
         ],
         "en": [
           "Southbound",
-          "Fund Flows"
+          "Fund Flows",
+          "Stock Connect"
         ]
       },
       "sent": "bull",
@@ -62,21 +66,23 @@
       "read": 5
     },
     {
-      "zhT": "期權牆分居上下 界定短線區間",
-      "enT": "Options Walls Frame the Near-Term Range",
-      "zhA": "期權行使價牆位於Put 21,200與Call 24,000，分別在現水平下方與上方，為短線走勢提供參考區間。指數收報22,773.48，處於兩道期權牆之間，方向突破仍需成交與資金配合。",
-      "enA": "The options wall stands at Put 21,200 and Call 24,000, sitting below and above the current level and framing a reference range for the near term. At 22,773.48, the index trades between the two walls, and any directional break would still require turnover and flow support.",
+      "zhT": "期權牆界定區間 Put 21,200／Call 24,000",
+      "enT": "Options Walls Frame the Range: Put 21,200 / Call 24,000",
+      "zhA": "期權行使價牆位於Put 21,200與Call 24,000，下方有PUT支撐、上方有CALL阻力，指數短線傾向區間上落。恒指現處22,773.48點，距上方Call牆約5%空間，距下方Put牆約7%。在成交未放大前，兩端行使價料續成短線參考位。",
+      "enA": "The options wall stands at Put 21,200 and Call 24,000, providing support below and resistance above, which favours range trading in the near term. With the HSI at 22,773.48, the index sits roughly 5% below the Call wall and about 7% above the Put wall. Until turnover expands, these two strike levels are likely to remain the key short-term reference points.",
       "tags": {
         "zh": [
           "期權",
-          "區間走勢"
+          "行使價牆",
+          "區間交易"
         ],
         "en": [
           "Options",
+          "Strike Wall",
           "Range Trading"
         ]
       },
-      "sent": "neutral",
+      "sent": "caut",
       "date": "2027-01-01",
       "model": "deepseek-flash",
       "conf": 70,
